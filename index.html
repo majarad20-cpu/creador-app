@@ -525,6 +525,37 @@ body.sin-scroll{overflow:hidden}
 .v-acciones { margin-top: auto; padding-top: 6px; display: flex; gap: 5px; flex-wrap: wrap; }
 .v-acciones .btn.sm { flex: 1; padding: 5px 7px; font-size: 11.5px; border-radius: 7px; }
 
+/* Estado de publicación (Cola semanal / Ya publicado) */
+.v-pub-bar { display: flex; gap: 5px; padding-top: 2px; }
+.v-pub-btn {
+  flex: 1; border: 1px solid var(--line); background: var(--surface-2); color: var(--muted);
+  font-size: 11px; font-weight: 700; padding: 4px 6px; border-radius: 7px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px; transition: all .14s ease;
+}
+.v-pub-btn:hover { border-color: var(--accent); color: var(--ink); }
+.v-pub-btn.activo-semana { background: var(--postit); color: var(--postit-ink); border-color: #eab308; }
+.v-pub-btn.activo-pub { background: var(--ok-soft); color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, var(--line)); }
+.v-card.ya-publicado .v-thumb img { opacity: .72; }
+.v-pill.sem { background: #F8B028; color: #172133; }
+.v-pill.pub { background: rgba(21, 128, 61, .95); color: #fff; }
+
+/* Franja inteligente de Calendario Tributario Chileno */
+.bib-cal-box {
+  background: var(--surface); border: 1px solid color-mix(in srgb, var(--gold) 65%, var(--line));
+  border-left: 5px solid var(--gold); border-radius: 16px; padding: 15px 18px; margin-bottom: 18px;
+  box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px;
+}
+.bib-cal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.bib-cal-kicker {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .06em; color: var(--warm); margin-bottom: 3px;
+}
+.bib-cal-t { margin: 0; font-size: 16.5px; font-weight: 800; color: var(--ink); }
+.bib-cal-sub { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+.bib-cal-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bib-cal-hora { font-size: 11.5px; font-weight: 700; background: var(--surface-2); color: var(--ink); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
+.voz-nota { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
 /* Modal Reproductor Rápido (Vídeo + Carrusel) */
 .v-modal {
   position: fixed; inset: 0; z-index: 260; background: rgba(12, 18, 28, .72); backdrop-filter: blur(4px);
@@ -653,6 +684,7 @@ body.sin-scroll{overflow:hidden}
     <div class="gen-progress" id="genProgress" hidden></div>
     <div id="genMsg" hidden></div>
 
+    <div id="pVozBox"></div>
     <div id="pMusicaBox"></div>
     <div id="pRevision"></div>
     <h2 style="margin-top:10px">Mis guiones</h2>
@@ -688,7 +720,7 @@ body.sin-scroll{overflow:hidden}
             <div class="fact"><b id="fPal">0</b><span>palabras de voz</span></div>
             <div class="fact"><b id="fDib">0</b><span>dibujos</span></div>
           </div>
-          <p class="note">La vista previa usa la misma maquetación que el generador. El vídeo final lleva tu mano real, la voz mexicana y el sonido del rotulador.</p>
+          <p class="note">La vista previa usa la misma maquetación que el generador. El vídeo final lleva tu mano real, la voz chilena que elijas y el sonido del plumón.</p>
           <div id="finalVideo" hidden></div>
         </div>
       </div>
@@ -725,7 +757,11 @@ body.sin-scroll{overflow:hidden}
     </label>
     <label class="note voz-toggle" for="hPagina"><input type="checkbox" id="hPagina"> Página de cómic: 4 viñetas por lámina (solo carrusel)</label>
     <label class="f" for="hNarrador">Voz que narra (vídeo)
-      <select id="hNarrador"><option value="manuel">Manuel (su voz, sugerida)</option><option value="catalina">Catalina (mujer, voz real)</option><option value="lorenzo">Lorenzo (hombre chileno natural · rápida)</option><option value="catalina_cl">Catalina CL (mujer chilena natural · rápida)</option><option value="sofia">Sofía (mujer chilena diseñada)</option><option value="dora">Dora</option><option value="alex">Alex</option><option value="santa">Santa</option><option value="tomas">Tomás</option><option value="sofia_anterior">Sofía anterior</option></select>
+      <div class="row" style="flex-wrap:nowrap">
+        <select id="hNarrador"><option value="lorenzo">Lorenzo (hombre chileno natural · rápida)</option><option value="catalina_cl">Catalina CL (mujer chilena natural · rápida)</option><option value="manuel">Manuel (tu voz real clonada)</option><option value="catalina">Catalina (mujer, voz real clonada)</option><option value="gonzalo">Gonzalo (hombre neutro)</option><option value="salome">Salomé (mujer neutra)</option><option value="sofia">Sofía (mujer chilena diseñada)</option><option value="dora">Dora</option><option value="alex">Alex</option><option value="santa">Santa</option><option value="tomas">Tomás</option><option value="sofia_anterior">Sofía anterior</option></select>
+        <button class="btn sm btn-escuchar" id="hBtnVoz" type="button">▶ Escuchar</button>
+      </div>
+      <span class="voz-nota" id="hVozNota" hidden></span>
     </label>
     <div id="hMusicaBox"></div>
     <div id="hRevision"></div>
@@ -827,6 +863,12 @@ body.sin-scroll{overflow:hidden}
         </div>
       </div>
       <div class="bib-seg-group">
+        <div class="bib-seg" id="vPub" role="group" aria-label="Estado de publicación en redes">
+          <button type="button" data-pub="todo" aria-pressed="true">Todo</button>
+          <button type="button" data-pub="por_subir" aria-pressed="false">Por subir</button>
+          <button type="button" data-pub="semana" aria-pressed="false" id="vBtnSem">★ Esta semana</button>
+          <button type="button" data-pub="publicado" aria-pressed="false" id="vBtnPub">✓ Publicados</button>
+        </div>
         <div class="bib-seg" id="vTipo" role="group" aria-label="Tipo de pieza">
           <button type="button" data-tipo="todo" aria-pressed="true">Todo</button>
           <button type="button" data-tipo="video" aria-pressed="false">Videos</button>
@@ -840,6 +882,7 @@ body.sin-scroll{overflow:hidden}
       </div>
     </div>
   </div>
+  <section id="vSugeridos" hidden></section>
   <div class="bib-layout">
     <aside class="bib-cats" id="vCats" aria-label="Categorías"></aside>
     <div class="bib-main" id="vLista"><div class="empty">Cargando biblioteca…</div></div>
@@ -944,6 +987,7 @@ body.sin-scroll{overflow:hidden}
     <label class="f" for="fTemaVisual" id="fTemaBox">Colores
       <select id="fTemaVisual"><option value="oscuro">Oscuro (morado con brillo)</option><option value="marca">Mi marca (crema y naranja)</option></select>
     </label>
+    <div id="fVozBox"></div>
     <div id="fMusicaBox"></div>
     <div id="fRevision"></div>
     <p class="note" id="fVisibles"></p>
@@ -990,7 +1034,7 @@ body.sin-scroll{overflow:hidden}
             <div class="fact"><b id="ffEsc">0</b><span>escenas</span></div>
             <div class="fact"><b id="ffDur">0 s</b><span>duración estimada</span></div>
           </div>
-          <p class="note">Vista previa muda y con tiempos estimados. El vídeo final lleva la voz (Dora y Alex) y sus tiempos reales.</p>
+          <p class="note">Vista previa muda con tiempos estimados. El vídeo final lleva las voces chilenas elegidas, subtítulos sincronizados y efectos de sonido.</p>
           <div id="fFinal" hidden></div>
         </div>
       </div>
@@ -2932,7 +2976,7 @@ const hFacts = () => {
   $('hfPal').textContent = d.reduce((a, x) => a + words(x.voz), 0);
   $('hNota').textContent = notaEstilo() + (hFormato === 'carrusel'
     ? 'Láminas de 1080×1350 listas para Instagram. Lo que ves aquí es exactamente lo que se exporta.'
-    : 'Vista previa con tiempos estimados. El vídeo final lleva la voz mexicana, la boca sincronizada con el audio y los sonidos de transición.');
+    : 'Vista previa con tiempos estimados. El vídeo final lleva la voz chilena elegida, la boca sincronizada con el audio y los sonidos de transición.');
 };
 const hStrip = () => {
   const s = $('hStrip'); s.textContent = '';
@@ -3725,7 +3769,7 @@ const camposConfig = (d) => {
   if (fFmt === 'dialogo') {
     g.push(fGrupo('Escenario', fSelect('Dónde conversan', [['dormitorio', 'Dormitorio (sugerido)'], ['oficina', 'Oficina'], ['cafe', 'Café'], ['living', 'Living'], ['liso', 'Fondo de marca']], d.escenario ?? 'dormitorio', (v) => { d.escenario = v; })));
     d.personajes.forEach((p, i) => g.push(fGrupo(`${i === 0 ? 'Izquierda' : 'Derecha'}: ${p.nombre || p.id}`,
-      fSelect('Tipo (define la voz)', [['hombre', 'Hombre · voz de Alex'], ['mujer', 'Mujer · voz de Dora']], p.tipo, (v) => { p.tipo = v; }),
+      fSelect('Apariencia', [['hombre', 'Hombre'], ['mujer', 'Mujer']], p.tipo, (v) => { p.tipo = v; }),
       fSelect('Peinado', [['', 'Sugerido'], ['corto', 'Corto'], ['coleta', 'Coleta con moño'], ['largo', 'Largo'], ['mono', 'Tomado arriba'], ['calvo', 'Calvo']], p.peinado ?? '', (v) => { if (v) p.peinado = v; else delete p.peinado; }),
       fCheck('Lentes', p.lentes, (v) => { if (v) p.lentes = true; else delete p.lentes; }),
       fCheck('Barba', p.barba, (v) => { if (v) p.barba = true; else delete p.barba; }))));
@@ -4119,6 +4163,146 @@ selectorMusica('pMusicaBox', 'pMusica', () => guion?.musica, (v) => { if (v) gui
 selectorMusica('hMusicaBox', 'hMusica', () => hist?.musica, (v) => { if (v) hist.musica = v; else delete hist.musica; hChanged(true); });
 selectorMusica('fMusicaBox', 'fMusica', () => fDatos?.musica, (v) => { if (v) fDatos.musica = v; else delete fDatos.musica; fCambio(true); });
 
+// ===================== Selector de Voces Chilenas con muestra de audio =====================
+const VOCES_ESTUDIO = [
+  ['lorenzo', 'Lorenzo · Chileno natural (rápida)'],
+  ['catalina_cl', 'Catalina CL · Chilena natural (rápida)'],
+  ['manuel', 'Manuel · Tu voz real clonada'],
+  ['catalina', 'Catalina · Voz real clonada'],
+  ['gonzalo', 'Gonzalo · Hombre neutro'],
+  ['salome', 'Salomé · Mujer neutra'],
+  ['sofia', 'Sofía · Chilena diseñada'],
+  ['alex', 'Alex'],
+  ['dora', 'Dora'],
+  ['santa', 'Santa'],
+  ['tomas', 'Tomás'],
+  ['sofia_anterior', 'Sofía anterior'],
+];
+
+const crearFilaVoz = (etiqueta, obtener, poner) => {
+  const sel = h('select', {});
+  const llenar = (actual) => {
+    sel.textContent = '';
+    let ocultosVoz = new Set();
+    try { if (OCULTOS?.voces) ocultosVoz = OCULTOS.voces; } catch {}
+    for (const [v, t] of VOCES_ESTUDIO) {
+      if (!ocultosVoz.has(v) || v === actual) sel.append(h('option', {value: v}, t));
+    }
+    if (actual && ![...sel.options].some((o) => o.value === actual)) sel.append(h('option', {value: actual}, actual));
+    sel.value = actual || 'lorenzo';
+  };
+  const nota = h('span', {class: 'voz-nota', hidden: ''});
+  const actNota = (v) => {
+    if (v === 'manuel' || v === 'catalina') {
+      nota.hidden = false;
+      nota.textContent = 'Voz clonada propia (se genera al renderizar el vídeo final).';
+    } else {
+      nota.hidden = true;
+    }
+  };
+  const inicial = obtener() || 'lorenzo';
+  llenar(inicial);
+  actNota(sel.value);
+  const btn = h('button', {class: 'btn sm btn-escuchar', type: 'button'}, '▶ Escuchar');
+  sel.addEventListener('change', () => {
+    actNota(sel.value);
+    poner(sel.value);
+  });
+  btn.addEventListener('click', () => {
+    const v = sel.value;
+    if (typeof VOCES_APP !== 'undefined' && VOCES_APP[v]) {
+      escuchar(v, btn);
+    } else {
+      nota.hidden = false;
+      nota.textContent = v === 'manuel' || v === 'catalina'
+        ? 'Tu voz real clonada está resguardada en privado y se aplica al renderizar.'
+        : 'Muestra no disponible en el navegador; se genera al renderizar.';
+    }
+  });
+  const wrap = h('label', {class: 'f'}, etiqueta, h('div', {class: 'row', style: 'flex-wrap:nowrap'}, sel, btn), nota);
+  return { wrap, sel, sync: () => { const v = obtener(); if (v && document.activeElement !== sel && sel.value !== v) { llenar(v); actNota(v); } } };
+};
+
+// 1. Pizarra
+if ($('pVozBox')) {
+  const pVoz = crearFilaVoz('Voz que narra la pizarra', () => guion?.hablante || 'manuel', (v) => {
+    if (v === 'manuel') delete guion.hablante; else guion.hablante = v;
+    changed(true);
+  });
+  $('pVozBox').append(pVoz.wrap);
+  setInterval(pVoz.sync, 800);
+}
+
+// 2. Historia (botón ▶ Escuchar junto a #hNarrador)
+if ($('hBtnVoz') && $('hNarrador')) {
+  const actH = () => {
+    const n = $('hVozNota');
+    if (!n) return;
+    const v = $('hNarrador').value;
+    n.hidden = !(v === 'manuel' || v === 'catalina');
+    if (!n.hidden) n.textContent = 'Voz clonada propia (se genera al renderizar el vídeo final).';
+  };
+  $('hNarrador').addEventListener('change', actH);
+  $('hBtnVoz').addEventListener('click', () => {
+    const v = $('hNarrador').value;
+    if (typeof VOCES_APP !== 'undefined' && VOCES_APP[v]) escuchar(v, $('hBtnVoz'));
+    else if ($('hVozNota')) { $('hVozNota').hidden = false; $('hVozNota').textContent = 'Tu voz real clonada está resguardada en privado y se aplica al renderizar.'; }
+  });
+  actH();
+}
+
+// 3. Formatos contables (se adapta automáticamente a 1 voz o 2 voces según el formato activo)
+if ($('fVozBox')) {
+  const DOS_VOCES_AB = new Set(['podcast', 'audios', 'noticiero', 'debate', 'sketch', 'clase', 'consulta']);
+  let firmaVoz = '';
+  let syncFns = [];
+  const reconstruirFVoz = () => {
+    if (typeof fDatos === 'undefined' || !fDatos) return;
+    const tipo = DOS_VOCES_AB.has(fFmt)
+      ? `ab:${fDatos.a?.nombre || 'A'}|${fDatos.b?.nombre || 'B'}`
+      : fFmt === 'pantalla'
+        ? 'pantalla'
+        : fFmt === 'dialogo'
+          ? `dialogo:${fDatos.personajes?.[0]?.nombre || '1'}|${fDatos.personajes?.[1]?.nombre || '2'}`
+          : 'una';
+    if (tipo === firmaVoz) { syncFns.forEach((fn) => fn()); return; }
+    firmaVoz = tipo;
+    syncFns = [];
+    const box = $('fVozBox');
+    box.replaceChildren();
+    const cont = h('div', {class: 'stack', style: 'gap:8px'});
+    if (DOS_VOCES_AB.has(fFmt)) {
+      const f1 = crearFilaVoz(`Voz 1 · ${fDatos.a?.nombre || 'Quien pregunta / abre'}`, () => fDatos.a?.voz || 'catalina_cl', (v) => { (fDatos.a ||= {nombre: 'Cliente'}).voz = v; fCambio(true); });
+      const f2 = crearFilaVoz(`Voz 2 · ${fDatos.b?.nombre || 'Contadora / Contador'}`, () => fDatos.b?.voz || 'lorenzo', (v) => { (fDatos.b ||= {nombre: 'Contador'}).voz = v; fCambio(true); });
+      cont.append(f1.wrap, f2.wrap);
+      syncFns.push(f1.sync, f2.sync);
+    } else if (fFmt === 'pantalla') {
+      const f1 = crearFilaVoz('Voz de la pregunta', () => fDatos.vozPregunta || 'catalina_cl', (v) => { fDatos.vozPregunta = v; fCambio(true); });
+      const f2 = crearFilaVoz('Voz de la respuesta', () => fDatos.vozRespuesta || 'lorenzo', (v) => { fDatos.vozRespuesta = v; fCambio(true); });
+      cont.append(f1.wrap, f2.wrap);
+      syncFns.push(f1.sync, f2.sync);
+    } else if (fFmt === 'dialogo' && Array.isArray(fDatos.personajes)) {
+      fDatos.personajes.slice(0, 2).forEach((p, idx) => {
+        const fi = crearFilaVoz(`Voz ${idx + 1} · ${p.nombre || p.id}`, () => p.voz || (p.tipo === 'mujer' ? 'catalina_cl' : 'lorenzo'), (v) => { p.voz = v; fCambio(true); });
+        cont.append(fi.wrap);
+        syncFns.push(fi.sync);
+      });
+    } else {
+      const f1 = crearFilaVoz('Voz que narra el vídeo', () => fDatos.hablante || fDatos.gancho?.hablante || 'lorenzo', (v) => {
+        fDatos.hablante = v;
+        if (fDatos.gancho && typeof fDatos.gancho === 'object') fDatos.gancho.hablante = v;
+        if (fDatos.cierre && typeof fDatos.cierre === 'object' && fDatos.cierre.hablante) fDatos.cierre.hablante = v;
+        fCambio(true);
+      });
+      cont.append(f1.wrap);
+      syncFns.push(f1.sync);
+    }
+    box.append(cont);
+  };
+  setInterval(reconstruirFVoz, 500);
+  reconstruirFVoz();
+}
+
 
 // ===================== Revisión de datos antes de entregar =====================
 // Marca cifras, tasas, plazos, fechas y normas que no están en la lista de datos verificados (generador/datos-verificados.json)
@@ -4358,14 +4542,18 @@ const galCapacidades = () => {
   }, () => {});
 };
 
-// ---------- Biblioteca Editorial de Contenidos (Vídeos y Carruseles por Categorías) ----------
-let vLista = [];
-let vFiltro = '';
-let vAgrupar = 'tema';      // 'tema' | 'formato' | 'series'
-let vTipo = 'todo';         // 'todo' | 'video' | 'carrusel'
-let vEstado = 'todos';      // 'todos' | 'renovados' | 'pendientes'
-let vCatActiva = 'todas';   // 'todas' | '__series__' | id de categoría
-let vModalCleanup = null;
+// ---------- Biblioteca Editorial de Contenidos (Categorías + Control de Publicación + Calendario SII + ZIP Carrusel) ----------
+var vLista = [];
+var vFiltro = '';
+var vAgrupar = 'tema';      // 'tema' | 'formato' | 'series'
+var vTipo = 'todo';         // 'todo' | 'video' | 'carrusel'
+var vEstado = 'todos';      // 'todos' | 'renovados' | 'pendientes'
+var vPubFiltro = 'todo';    // 'todo' | 'por_subir' | 'semana' | 'publicado'
+var vCatActiva = 'todas';   // 'todas' | 'serie:...' | id de categoría
+var vModalCleanup = null;
+var vPubMapa = store.get('cda-pub') || {};
+var vCalColapsado = !!store.get('cda-cal-colapsado');
+var vListo = false;
 
 const TEMAS_CONTABLES = [
   { id: 'iva', corto: 'IVA y F29', nombre: 'IVA, Facturación y F29', sub: 'Facturas, boletas, crédito fiscal, registro de compras y declaración mensual' },
@@ -4414,7 +4602,9 @@ const ESTILOS_NOMBRE = {
   boceto: 'Boceto', marcador: 'Marcador', crayon: 'Crayón', manga: 'Manga', titeres: 'Títeres', papercut: 'Paper cut', glass: 'Glass',
 };
 
-const vFecha = (ms) => { try { return ms ? new Date(ms).toLocaleDateString('es-CL', {day: 'numeric', month: 'short'}) : ''; } catch { return ''; } };
+const HORAS_SUGERIDAS = { 0: '18:00 o 20:00', 1: '16:00', 2: '16:00', 3: '13:00', 4: '15:00 o 20:00', 5: '21:00', 6: '20:00' };
+const DIAS_NOM = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+
 const vDur = (s) => (s ? `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}` : '');
 const vNombreFmt = (x) => {
   if (x.tipo === 'carrusel' || x.formato === 'carrusel') {
@@ -4472,6 +4662,21 @@ const vEsRenovado = (x) => {
   return false;
 };
 
+// ---------- Estado de Publicación (★ Para esta semana / ✓ Publicado) ----------
+const vEstadoPub = (id) => vPubMapa[id] || '';
+const vGuardarPub = async () => {
+  store.set('cda-pub', vPubMapa);
+  if (db) {
+    try { await db.collection('ajustes').doc('publicaciones').set({ mapa: vPubMapa, actualizado: Date.now() }); } catch {}
+  }
+};
+const vCambiarPub = (id, nuevo) => {
+  if (vPubMapa[id] === nuevo) delete vPubMapa[id];
+  else vPubMapa[id] = nuevo;
+  vGuardarPub();
+  vRender();
+};
+
 const vMiniatura = (x) => {
   if (x.portada && !String(x.portada).startsWith('repo://')) return x.portada;
   if (x.laminas?.length && !String(x.laminas[0]).startsWith('repo://')) return x.laminas[0];
@@ -4495,6 +4700,18 @@ const vAviso = (el, txt) => {
   setTimeout(() => { el.textContent = prev; }, 2000);
 };
 
+const vGuardarBlob = async (blob, nombre) => {
+  if (downloads) {
+    try { await downloads.save({filename: nombre, data: blob}); return true; } catch (e) { if (e?.code === 'declined') return false; }
+  }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = nombre;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+  return true;
+};
+
 const vBajar = async (url, nombre, btn) => {
   if (!url || String(url).startsWith('repo://')) {
     const ruta = String(url || '').replace(/^repo:\/\//, '');
@@ -4502,19 +4719,168 @@ const vBajar = async (url, nombre, btn) => {
     return;
   }
   try {
-    if (downloads) {
-      btn.disabled = true; btn.textContent = 'Preparando…';
-      const blob = await (await fetch(url)).blob();
-      await downloads.save({filename: nombre, data: blob});
-      btn.disabled = false; vAviso(btn, 'Descargado ✓');
-      return;
-    }
-  } catch (e) {
+    btn.disabled = true; btn.textContent = 'Preparando…';
+    const blob = await (await fetch(url)).blob();
+    const ok = await vGuardarBlob(blob, nombre);
     btn.disabled = false;
-    if (e && e.code === 'declined') { vAviso(btn, 'Cancelado'); return; }
+    vAviso(btn, ok ? 'Descargado ✓' : 'Cancelado');
+    return;
+  } catch {
+    btn.disabled = false;
   }
   window.open(url, '_blank', 'noopener');
   if (btn?.dataset?.txt) btn.textContent = btn.dataset.txt;
+};
+
+// ---------- Empaquetador ZIP nativo sin dependencias para Carruseles en 1 clic ----------
+const CRC_TABLE = (() => {
+  const t = new Uint32Array(256);
+  for (let i = 0; i < 256; i++) {
+    let c = i;
+    for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+    t[i] = c >>> 0;
+  }
+  return t;
+})();
+
+const vCrc32 = (bytes) => {
+  let c = 0xFFFFFFFF;
+  for (let i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xFF] ^ (c >>> 8);
+  return (c ^ 0xFFFFFFFF) >>> 0;
+};
+
+const vCrearZip = (archivos) => {
+  const enc = new TextEncoder();
+  const partes = [];
+  const directorio = [];
+  let offset = 0;
+
+  for (const f of archivos) {
+    const nomBytes = enc.encode(f.nombre);
+    const data = f.bytes;
+    const crc = vCrc32(data);
+
+    const local = new Uint8Array(30 + nomBytes.length);
+    const dv = new DataView(local.buffer);
+    dv.setUint32(0, 0x04034b50, true);
+    dv.setUint16(4, 20, true);
+    dv.setUint16(6, 0x0800, true); // UTF-8
+    dv.setUint16(8, 0, true);      // STORE
+    dv.setUint16(10, 0, true);
+    dv.setUint16(12, 0x21, true);
+    dv.setUint32(14, crc, true);
+    dv.setUint32(18, data.length, true);
+    dv.setUint32(22, data.length, true);
+    dv.setUint16(26, nomBytes.length, true);
+    dv.setUint16(28, 0, true);
+    local.set(nomBytes, 30);
+
+    const cd = new Uint8Array(46 + nomBytes.length);
+    const cdv = new DataView(cd.buffer);
+    cdv.setUint32(0, 0x02014b50, true);
+    cdv.setUint16(4, 20, true);
+    cdv.setUint16(6, 20, true);
+    cdv.setUint16(8, 0x0800, true);
+    cdv.setUint16(10, 0, true);
+    cdv.setUint16(12, 0, true);
+    cdv.setUint16(14, 0x21, true);
+    cdv.setUint32(16, crc, true);
+    cdv.setUint32(20, data.length, true);
+    cdv.setUint32(24, data.length, true);
+    cdv.setUint16(28, nomBytes.length, true);
+    cdv.setUint16(30, 0, true);
+    cdv.setUint16(32, 0, true);
+    cdv.setUint16(34, 0, true);
+    cdv.setUint16(36, 0, true);
+    cdv.setUint32(38, 0, true);
+    cdv.setUint32(42, offset, true);
+    cd.set(nomBytes, 46);
+
+    partes.push(local, data);
+    directorio.push(cd);
+    offset += local.length + data.length;
+  }
+
+  const cdSize = directorio.reduce((s, b) => s + b.length, 0);
+  const eocd = new Uint8Array(22);
+  const edv = new DataView(eocd.buffer);
+  edv.setUint32(0, 0x06054b50, true);
+  edv.setUint16(4, 0, true);
+  edv.setUint16(6, 0, true);
+  edv.setUint16(8, archivos.length, true);
+  edv.setUint16(10, archivos.length, true);
+  edv.setUint32(12, cdSize, true);
+  edv.setUint32(16, offset, true);
+  edv.setUint16(20, 0, true);
+
+  return new Blob([...partes, ...directorio, eocd], { type: 'application/zip' });
+};
+
+const vSvgAPngBytes = async (svgEl) => {
+  const xml = new XMLSerializer().serializeToString(svgEl);
+  const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml);
+  const img = new Image();
+  img.decoding = 'sync';
+  await new Promise((res, rej) => { img.onload = res; img.onerror = rej; img.src = url; });
+  const canvas = document.createElement('canvas');
+  canvas.width = 1080; canvas.height = 1350;
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, 1080, 1350);
+  ctx.drawImage(img, 0, 0, 1080, 1350);
+  const blob = await new Promise((res) => canvas.toBlob(res, 'image/png'));
+  return new Uint8Array(await blob.arrayBuffer());
+};
+
+const vBajarCarruselZip = async (doc, btn) => {
+  const x = doc.data();
+  const base = (x.archivo || slug(x.titulo || 'carrusel')).replace(/-carrusel$/, '');
+  const esRepo = String(x.laminas?.[0] || '').startsWith('repo://');
+  const prevTxt = btn.dataset.txt || btn.textContent;
+  btn.dataset.txt = prevTxt;
+  btn.disabled = true;
+  btn.textContent = 'Armando .zip…';
+
+  try {
+    const archivos = [];
+    if (!esRepo && x.laminas?.length) {
+      const respuestas = await Promise.all(x.laminas.map((u) => fetch(u).then((r) => r.arrayBuffer())));
+      respuestas.forEach((ab, idx) => {
+        archivos.push({ nombre: `${String(idx + 1).padStart(2, '0')}-lamina.png`, bytes: new Uint8Array(ab) });
+      });
+    } else {
+      const docHist = (typeof hLibDocs !== 'undefined' ? hLibDocs : []).find((d) => d.id === x.docOrigen?.id);
+      if (!docHist || typeof HT === 'undefined' || !HT.pintarLamina) throw new Error('sin_fuente');
+      const nTotal = x.numLaminas || HT.numLaminas(docHist.data().historia);
+      const cajaTmp = document.createElement('div');
+      cajaTmp.style.position = 'fixed'; cajaTmp.style.left = '-9999px'; cajaTmp.style.width = '1080px'; cajaTmp.style.height = '1350px';
+      document.body.appendChild(cajaTmp);
+      try {
+        for (let i = 0; i < nTotal; i++) {
+          cajaTmp.replaceChildren();
+          HT.pintarLamina(cajaTmp, docHist.data().historia, i);
+          const sv = cajaTmp.querySelector('svg');
+          if (sv) {
+            sv.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+            archivos.push({ nombre: `${String(i + 1).padStart(2, '0')}-lamina.png`, bytes: await vSvgAPngBytes(sv) });
+          }
+        }
+      } finally {
+        cajaTmp.remove();
+      }
+    }
+
+    if (x.pie) {
+      archivos.push({ nombre: 'texto-publicacion.txt', bytes: new TextEncoder().encode(x.pie) });
+    }
+    const zipBlob = vCrearZip(archivos);
+    const ok = await vGuardarBlob(zipBlob, `${base}-carrusel.zip`);
+    btn.disabled = false;
+    vAviso(btn, ok ? '¡ZIP descargado ✓!' : 'Cancelado');
+  } catch {
+    btn.disabled = false;
+    vAviso(btn, 'Error al empaquetar');
+  }
 };
 
 const vCopiarTexto = async (txt, btn) => {
@@ -4532,6 +4898,84 @@ const vCopiarTexto = async (txt, btn) => {
       vAviso(btn, 'Copiado ✓');
     } catch { vAviso(btn, 'Error al copiar'); }
   }
+};
+
+// ---------- Hito del Calendario Tributario Chileno según la fecha actual ----------
+const vHitoTributarioHoy = (hoy = new Date()) => {
+  const dia = hoy.getDate();
+  const mes = hoy.getMonth() + 1; // 1..12
+  const hora = HORAS_SUGERIDAS[hoy.getDay()] || '16:00';
+  const nombreDia = DIAS_NOM[hoy.getDay()];
+
+  if (mes === 4) {
+    return {
+      etiqueta: 'Calendario Tributario · Abril',
+      titulo: 'Operación Renta y Formulario 22 en curso',
+      detalle: 'Momento clave para explicar devolución vs. pago, regímenes Pro Pyme y errores frecuentes en el F22.',
+      temas: ['renta', 'sii'],
+      claves: /f22|renta|regimen|pro-pyme|14-a|14-d/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  if ((mes === 2 || mes === 3) && (dia < 12 || dia > 20)) {
+    return {
+      etiqueta: 'Calendario Tributario · Pre-Renta',
+      titulo: 'Preparación de Declaraciones Juradas y Regímenes Tributarios',
+      detalle: 'Ideal para educar sobre 14 D N°3 vs. 14 D N°8, sueldos, libro de caja y orden previo a abril.',
+      temas: ['renta', 'sii', 'laboral'],
+      claves: /regimen|pro-pyme|14-d|libro-de-caja|balance|renta/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  if (dia >= 11 && dia <= 20) {
+    const faltan = 20 - dia;
+    return {
+      etiqueta: faltan === 0 ? '¡Hoy vence el F29!' : `Faltan ${faltan} ${faltan === 1 ? 'día' : 'días'} para el F29`,
+      titulo: 'Recta final de IVA, facturas y Registro de Compras (día 20)',
+      detalle: 'Los temas de crédito fiscal, facturas rechazadas, boletas y F29 generan más guardados y consultas esta semana.',
+      temas: ['iva', 'orden'],
+      claves: /f29|iva|factura|registro-de-compras|supermercado|auto-con-el-rut|dia-20/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  if (mes === 12 && dia <= 10) {
+    return {
+      etiqueta: 'Calendario Tributario · Cierre de Año y Sueldos',
+      titulo: 'Inicio de diciembre: remuneraciones, cierre anual y boletas 2027',
+      detalle: 'Excelente semana para publicar sobre liquidaciones, contratos, gastos aceptados por el SII y la nueva retención de honorarios.',
+      temas: ['laboral', 'honorarios', 'orden'],
+      claves: /liquidacion|contrato|sueldo|boleta-2027|honorario|semaforo|cierra-tu-mes|factura-en-diciembre/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  if (mes === 1 && dia <= 10) {
+    return {
+      etiqueta: 'Calendario Tributario · Enero',
+      titulo: 'Nueva retención anual de Boletas de Honorarios e inicio de año pyme',
+      detalle: 'Todos los independientes buscan cuánto retiene su boleta este año y cómo ordenar su negocio desde enero.',
+      temas: ['honorarios', 'orden', 'renta'],
+      claves: /honorario|retencion|boleta-2027|cierra-tu-mes|orden/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  if (dia <= 10) {
+    return {
+      etiqueta: 'Calendario Mensual · Días 1 al 10',
+      titulo: 'Cierre del mes anterior, liquidaciones de sueldo y contratos',
+      detalle: 'Buen momento para contenidos de remuneraciones, imposiciones, respaldos contables y cierre mensual.',
+      temas: ['laboral', 'orden', 'sii'],
+      claves: /liquidacion|contrato|sueldo|cierra-tu-mes|carpeta|libro/,
+      hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+    };
+  }
+  return {
+    etiqueta: 'Calendario Mensual · Post-F29',
+    titulo: 'Flujo de caja real, margen de ganancia y orden de la pyme',
+    detalle: 'Pasado el pago de impuestos del día 20, los dueños de pymes buscan entender a dónde se fue la plata y cuánto les queda.',
+    temas: ['caja', 'orden', 'emprendedor'],
+    claves: /bolsillo|caja|conviene|semaforo|audios|consulta|debate/,
+    hora: `${nombreDia}: mejor hora sugerida ${hora} hrs`,
+  };
 };
 
 // ---------- Modal de Vista Rápida (Reproductor de Vídeo o Visor de Carrusel) ----------
@@ -4560,7 +5004,7 @@ const vAbrirModal = (doc) => {
 
   const mediaBox = h('div', {class: 'v-modal-media'});
   let idxLam = 0;
-  let btnBajarActual = null;
+  let btnBajarUna = null;
 
   if (esCarr) {
     const nTotal = x.numLaminas || x.laminas?.length || 1;
@@ -4587,10 +5031,10 @@ const vAbrirModal = (doc) => {
         const mini = vMiniatura(x);
         if (mini) marco.append(h('img', {src: mini, alt: titulo, style: 'width:100%;height:100%;object-fit:cover;'}));
       }
-      if (btnBajarActual && !esRepo) {
-        const txt = `Descargar lámina ${idxLam + 1}`;
-        btnBajarActual.textContent = txt;
-        btnBajarActual.dataset.txt = txt;
+      if (btnBajarUna && !esRepo) {
+        const txt = `Solo lámina ${idxLam + 1}`;
+        btnBajarUna.textContent = txt;
+        btnBajarUna.dataset.txt = txt;
       }
     };
 
@@ -4639,6 +5083,24 @@ const vAbrirModal = (doc) => {
     ...(serie ? [h('span', {class: 'v-tag'}, `Serie: ${serie.nombre}${serie.numero ? ` · ${serie.numero}/${serie.total || '?'}` : ''}`)] : [])
   );
 
+  // Control rápido de publicación dentro del modal
+  const barraPubModal = h('div', {class: 'v-pub-bar'});
+  const pintarPubModal = () => {
+    const est = vEstadoPub(doc.id);
+    const bSem = h('button', {
+      class: 'v-pub-btn' + (est === 'semana' ? ' activo-semana' : ''),
+      type: 'button',
+      onclick: () => { vCambiarPub(doc.id, 'semana'); pintarPubModal(); }
+    }, est === 'semana' ? '★ En cola de esta semana' : '☆ Marcar para esta semana');
+    const bPub = h('button', {
+      class: 'v-pub-btn' + (est === 'publicado' ? ' activo-pub' : ''),
+      type: 'button',
+      onclick: () => { vCambiarPub(doc.id, 'publicado'); pintarPubModal(); }
+    }, est === 'publicado' ? '✓ Ya publicado en redes' : '○ Marcar como publicado');
+    barraPubModal.replaceChildren(bSem, bPub);
+  };
+  pintarPubModal();
+
   // Pie de publicación
   const bCopiarPie = h('button', {class: 'btn sm', type: 'button', 'data-txt': 'Copiar texto'}, 'Copiar texto');
   bCopiarPie.addEventListener('click', () => vCopiarTexto(x.pie || '', bCopiarPie));
@@ -4650,13 +5112,16 @@ const vAbrirModal = (doc) => {
   // Botones de acción
   const acciones = h('div', {class: 'v-modal-actions'});
   if (esCarr) {
-    const txtBtn = esRepo ? 'Copiar carpeta de láminas' : 'Descargar lámina 1';
-    btnBajarActual = h('button', {class: 'btn primary', type: 'button', 'data-txt': txtBtn}, txtBtn);
-    btnBajarActual.addEventListener('click', () => {
-      if (esRepo) vBajar(`repo://salida/${x.carpeta || base + '-carrusel'}`, '', btnBajarActual);
-      else if (x.laminas?.[idxLam]) vBajar(x.laminas[idxLam], `${base}-lamina-${idxLam + 1}.png`, btnBajarActual);
-    });
-    acciones.append(btnBajarActual);
+    const bTodoZip = h('button', {class: 'btn primary', type: 'button', 'data-txt': 'Descargar todas (.zip)'}, 'Descargar todas (.zip)');
+    bTodoZip.addEventListener('click', () => vBajarCarruselZip(doc, bTodoZip));
+    acciones.append(bTodoZip);
+    if (!esRepo) {
+      btnBajarUna = h('button', {class: 'btn', type: 'button', 'data-txt': 'Solo lámina 1'}, 'Solo lámina 1');
+      btnBajarUna.addEventListener('click', () => {
+        if (x.laminas?.[idxLam]) vBajar(x.laminas[idxLam], `${base}-lamina-${idxLam + 1}.png`, btnBajarUna);
+      });
+      acciones.append(btnBajarUna);
+    }
   } else {
     const txtVid = esRepo ? 'Copiar ruta del MP4' : 'Descargar MP4';
     const bDesc = h('button', {class: 'btn primary', type: 'button', 'data-txt': txtVid}, txtVid);
@@ -4687,6 +5152,7 @@ const vAbrirModal = (doc) => {
   const side = h('div', {class: 'v-modal-side'},
     h('div', {class: 'v-modal-top'}, h('h3', {class: 'v-modal-t'}, titulo), bCerrar),
     tags,
+    barraPubModal,
     pieBox,
     acciones
   );
@@ -4709,6 +5175,7 @@ const vTarjeta = (doc, mostrarTema = false) => {
   const serie = vNormSerie(x.serie);
   const renov = vEsRenovado(x);
   const temaObj = TEMAS_CONTABLES.find((t) => t.id === vClasificarTema(x));
+  const estPub = vEstadoPub(doc.id);
 
   const pillIzq = esCarr
     ? h('span', {class: 'v-pill carrusel'}, `Carrusel · ${x.numLaminas || x.laminas?.length || 0} lám.`)
@@ -4716,10 +5183,15 @@ const vTarjeta = (doc, mostrarTema = false) => {
       ? h('span', {class: 'v-pill renovado'}, '✓ Renovado')
       : h('span', {class: 'v-pill pendiente'}, 'Por renovar');
 
-  const badges = h('div', {class: 'v-badges-top'},
-    pillIzq,
-    ...(serie?.numero ? [h('span', {class: 'v-pill serie'}, `${serie.numero}${serie.total ? '/' + serie.total : ''}`)] : [])
-  );
+  const pillDer = estPub === 'publicado'
+    ? h('span', {class: 'v-pill pub'}, '✓ Publicado')
+    : estPub === 'semana'
+      ? h('span', {class: 'v-pill sem'}, '★ Semana')
+      : serie?.numero
+        ? h('span', {class: 'v-pill serie'}, `${serie.numero}${serie.total ? '/' + serie.total : ''}`)
+        : null;
+
+  const badges = h('div', {class: 'v-badges-top'}, pillIzq, ...(pillDer ? [pillDer] : []));
 
   const thumb = h('button', {class: 'v-thumb', type: 'button', 'aria-label': `Ver ${titulo}`, onclick: () => vAbrirModal(doc)},
     mini
@@ -4729,18 +5201,29 @@ const vTarjeta = (doc, mostrarTema = false) => {
     h('div', {class: 'v-play-overlay'}, h('span', {class: 'v-play-circle'}, esCarr ? '☷' : '▶'))
   );
 
-  const bVer = h('button', {class: 'btn sm primary', type: 'button'}, esCarr ? 'Ver láminas' : 'Reproducir');
+  // Botones rápidos de planificación/publicación
+  const bSem = h('button', {
+    class: 'v-pub-btn' + (estPub === 'semana' ? ' activo-semana' : ''),
+    type: 'button',
+    title: 'Guardar en tu cola para publicar esta semana',
+    onclick: () => vCambiarPub(doc.id, 'semana'),
+  }, estPub === 'semana' ? '★ Semana' : '☆ Semana');
+
+  const bPub = h('button', {
+    class: 'v-pub-btn' + (estPub === 'publicado' ? ' activo-pub' : ''),
+    type: 'button',
+    title: 'Marcar como ya subido a Instagram / TikTok',
+    onclick: () => vCambiarPub(doc.id, 'publicado'),
+  }, estPub === 'publicado' ? '✓ Subido' : '○ Subido');
+
+  const bVer = h('button', {class: 'btn sm primary', type: 'button'}, esCarr ? 'Láminas' : 'Ver');
   bVer.addEventListener('click', () => vAbrirModal(doc));
 
-  const txtBajar = esRepo ? 'Ruta' : 'Bajar';
-  const bBajar = h('button', {class: 'btn sm', type: 'button', 'data-txt': txtBajar}, txtBajar);
+  const txtBajar = esCarr ? 'ZIP' : (esRepo ? 'Ruta' : 'Bajar');
+  const bBajar = h('button', {class: 'btn sm', type: 'button', 'data-txt': txtBajar, title: esCarr ? 'Descargar todas las láminas juntas en .zip' : 'Descargar archivo'}, txtBajar);
   bBajar.addEventListener('click', () => {
-    if (esCarr) {
-      if (esRepo) vBajar(`repo://salida/${x.carpeta || base + '-carrusel'}`, '', bBajar);
-      else if (x.laminas?.[0]) vBajar(x.laminas[0], `${base}-lamina-1.png`, bBajar);
-    } else {
-      vBajar(x.video, base + '.mp4', bBajar);
-    }
+    if (esCarr) vBajarCarruselZip(doc, bBajar);
+    else vBajar(x.video, base + '.mp4', bBajar);
   });
 
   const bPie = x.pie ? h('button', {class: 'btn sm', type: 'button', 'data-txt': 'Pie'}, 'Pie') : null;
@@ -4751,12 +5234,81 @@ const vTarjeta = (doc, mostrarTema = false) => {
   metaItems.push(vNombreFmt(x));
   if (x.duracion) metaItems.push('·', vDur(x.duracion));
 
-  return h('article', {class: 'v-card' + (esCarr ? ' es-carrusel' : '')},
+  return h('article', {class: 'v-card' + (esCarr ? ' es-carrusel' : '') + (estPub === 'publicado' ? ' ya-publicado' : '')},
     thumb,
     h('div', {class: 'v-info'},
       h('div', {class: 'v-titulo', onclick: () => vAbrirModal(doc)}, titulo),
       h('div', {class: 'v-meta'}, ...metaItems),
+      h('div', {class: 'v-pub-bar'}, bSem, bPub),
       h('div', {class: 'v-acciones'}, bVer, bBajar, ...(bPie ? [bPie] : []))
+    )
+  );
+};
+
+// ---------- Franja de Sugeridos según Calendario Tributario Chileno ----------
+const vPintarSugeridos = () => {
+  const box = $('vSugeridos');
+  if (!box) return;
+  if (!vLista.length || vFiltro.trim() || vCatActiva !== 'todas' || vPubFiltro === 'publicado') {
+    box.hidden = true;
+    return;
+  }
+
+  const hito = vHitoTributarioHoy();
+  const candidatos = vLista.filter((d) => vEstadoPub(d.id) !== 'publicado');
+  const puntuados = candidatos.map((d) => {
+    const x = d.data();
+    const tema = vClasificarTema(x);
+    const base = vNormTexto(`${x.archivo || ''} ${x.titulo || ''}`);
+    let pts = 0;
+    if (vEsRenovado(x)) pts += 30;
+    const idxTema = hito.temas.indexOf(tema);
+    if (idxTema === 0) pts += 25;
+    else if (idxTema > 0) pts += 15;
+    if (hito.claves.test(base)) pts += 20;
+    if (vEstadoPub(d.id) === 'semana') pts += 8;
+    return { doc: d, pts, esCarr: x.tipo === 'carrusel', fmt: x.formato };
+  }).sort((a, b) => b.pts - a.pts);
+
+  // Elegir 4 piezas variadas (intentando incluir 3 videos de formato distinto + 1 carrusel afín)
+  const elegidos = [];
+  const fmtsUsados = new Set();
+  const carAfin = puntuados.find((p) => p.esCarr && p.pts >= 40);
+  for (const p of puntuados) {
+    if (elegidos.length >= (carAfin ? 3 : 4)) break;
+    if (p.esCarr) continue;
+    if (fmtsUsados.has(p.fmt)) continue;
+    fmtsUsados.add(p.fmt);
+    elegidos.push(p.doc);
+  }
+  if (carAfin && elegidos.length < 4) elegidos.push(carAfin.doc);
+  for (const p of puntuados) {
+    if (elegidos.length >= 4) break;
+    if (!elegidos.includes(p.doc)) elegidos.push(p.doc);
+  }
+
+  if (!elegidos.length) { box.hidden = true; return; }
+
+  box.hidden = false;
+  const bToggle = h('button', {
+    class: 'btn sm', type: 'button',
+    onclick: () => { vCalColapsado = !vCalColapsado; store.set('cda-cal-colapsado', vCalColapsado); vPintarSugeridos(); }
+  }, vCalColapsado ? 'Mostrar sugeridos de hoy' : 'Ocultar');
+
+  box.replaceChildren(
+    h('div', {class: 'bib-cal-box'},
+      h('div', {class: 'bib-cal-head'},
+        h('div', {},
+          h('div', {class: 'bib-cal-kicker'}, '📅 ', hito.etiqueta),
+          h('h3', {class: 'bib-cal-t'}, hito.titulo),
+          ...(vCalColapsado ? [] : [h('p', {class: 'bib-cal-sub'}, hito.detalle)])
+        ),
+        h('div', {class: 'bib-cal-meta'},
+          h('span', {class: 'bib-cal-hora'}, '🕒 ', hito.hora),
+          bToggle
+        )
+      ),
+      ...(vCalColapsado ? [] : [h('div', {class: 'v-grid'}, ...elegidos.map((d) => vTarjeta(d, true)))])
     )
   );
 };
@@ -4791,16 +5343,24 @@ const vArmarSeries = (docs, soloMultiparte = false) => {
   return grupos;
 };
 
-const vRender = () => {
+function vRender() {
+  if (!vListo) return;
   const cont = $('vLista');
   const rail = $('vCats');
   if (!cont) return;
 
-  // Contadores globales en barra superior
+  // Contadores globales
   const totalVideos = vLista.filter((d) => d.data().tipo !== 'carrusel').length;
   const totalCarr = vLista.filter((d) => d.data().tipo === 'carrusel').length;
   const totalRenov = vLista.filter((d) => d.data().tipo !== 'carrusel' && vEsRenovado(d.data())).length;
+  const nSemana = vLista.filter((d) => vEstadoPub(d.id) === 'semana').length;
+  const nPub = vLista.filter((d) => vEstadoPub(d.id) === 'publicado').length;
+
   if ($('navBiblioCount')) $('navBiblioCount').textContent = vLista.length ? String(vLista.length) : '0';
+  if ($('vBtnSem')) $('vBtnSem').textContent = nSemana ? `★ Esta semana (${nSemana})` : '★ Esta semana';
+  if ($('vBtnPub')) $('vBtnPub').textContent = nPub ? `✓ Publicados (${nPub})` : '✓ Publicados';
+
+  vPintarSugeridos();
 
   const q = vNormTexto(vFiltro.trim());
   const baseFiltrada = vLista.filter((d) => {
@@ -4811,6 +5371,10 @@ const vRender = () => {
     const renov = vEsRenovado(x);
     if (vEstado === 'renovados' && !renov) return false;
     if (vEstado === 'pendientes' && renov) return false;
+    const ep = vEstadoPub(d.id);
+    if (vPubFiltro === 'por_subir' && ep === 'publicado') return false;
+    if (vPubFiltro === 'semana' && ep !== 'semana') return false;
+    if (vPubFiltro === 'publicado' && ep !== 'publicado') return false;
     if (q) {
       const temaObj = TEMAS_CONTABLES.find((t) => t.id === vClasificarTema(x));
       const serie = vNormSerie(x.serie);
@@ -4822,7 +5386,7 @@ const vRender = () => {
 
   if ($('vCuenta')) {
     $('vCuenta').textContent = vLista.length
-      ? `· ${baseFiltrada.length} visibles (${totalRenov}/${totalVideos} videos renovados · ${totalCarr} carruseles)`
+      ? `· ${baseFiltrada.length} visibles (${totalRenov}/${totalVideos} videos renovados · ${totalCarr} carruseles${nPub ? ` · ${nPub} publicados` : ''})`
       : '';
   }
 
@@ -4905,14 +5469,18 @@ const vRender = () => {
   }
 
   if (!baseFiltrada.length) {
-    cont.replaceChildren(h('div', {class: 'empty'}, 'Ningún contenido coincide con la búsqueda o filtros seleccionados.'));
+    const msgVacio = vPubFiltro === 'semana'
+      ? 'Aún no has marcado piezas con «★ Semana». Toca ☆ Semana en las tarjetas que quieras publicar estos días.'
+      : vPubFiltro === 'publicado'
+        ? 'Aún no has marcado piezas como «✓ Subido».'
+        : 'Ningún contenido coincide con la búsqueda o filtros seleccionados.';
+    cont.replaceChildren(h('div', {class: 'empty'}, msgVacio));
     return;
   }
 
   const bloques = [];
 
-  // Estantería destacada de series multiparte cuando se ven todas las categorías sin búsqueda específica
-  if (vCatActiva === 'todas' && !q && seriesMultiparte.length) {
+  if (vCatActiva === 'todas' && !q && vPubFiltro === 'todo' && seriesMultiparte.length) {
     bloques.push(
       h('section', {class: 'bib-series-box'},
         h('div', {class: 'bib-sec-head', style: 'border-bottom:0;padding-bottom:0;'},
@@ -4960,10 +5528,10 @@ const vRender = () => {
   }
 
   cont.replaceChildren(...bloques);
-};
+}
 
 // ---------- Inicialización y Eventos ----------
-const vCapacidades = () => {
+function vCapacidades() {
   $('vBuscar')?.addEventListener('input', (e) => { vFiltro = e.target.value; vRender(); });
 
   document.querySelectorAll('#vAgrupar button').forEach((btn) => {
@@ -4971,6 +5539,14 @@ const vCapacidades = () => {
       vAgrupar = btn.dataset.agrupar;
       vCatActiva = 'todas';
       document.querySelectorAll('#vAgrupar button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      vRender();
+    });
+  });
+
+  document.querySelectorAll('#vPub button').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      vPubFiltro = btn.dataset.pub;
+      document.querySelectorAll('#vPub button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
       vRender();
     });
   });
@@ -4995,6 +5571,20 @@ const vCapacidades = () => {
     $('vLista')?.replaceChildren(h('div', {class: 'empty'}, 'Abre esta página en línea para explorar tu biblioteca de contenidos.'));
     return;
   }
+
+  // Sincronizar estado de publicaciones ("semana" / "publicado") guardado en la colección ajustes
+  db.collection('ajustes').onSnapshot((snap) => {
+    const docPub = snap.docs.find((x) => x.id === 'publicaciones');
+    const data = docPub ? docPub.data() : null;
+    if (data?.mapa && typeof data.mapa === 'object') {
+      vPubMapa = data.mapa;
+      store.set('cda-pub', vPubMapa);
+      vRender();
+    } else if (!docPub && Object.keys(vPubMapa).length) {
+      vGuardarPub();
+    }
+  }, () => {});
+
   const timer = setTimeout(() => {
     if (!vLista.length) $('vLista')?.replaceChildren(h('div', {class: 'empty'}, 'No se pudo cargar la biblioteca todavía.'));
   }, 10000);
@@ -5007,7 +5597,9 @@ const vCapacidades = () => {
     clearTimeout(timer);
     $('vLista')?.replaceChildren(h('div', {class: 'empty'}, 'Se perdió la conexión. Recarga la página para reintentar.'));
   });
-};
+}
+window.vCrearZip = vCrearZip;
+vListo = true;
 
 </script>
 
