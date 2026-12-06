@@ -28,7 +28,7 @@ const datos = [
   `const VOCES_APP = ${JSON.stringify(fs.existsSync(dir + 'voces') ? Object.fromEntries(fs.readdirSync(dir + 'voces').filter((f) => f.endsWith('.mp3')).map((f) => [f.slice(0, -4), b64(dir + 'voces/' + f, 'audio/mpeg')])) : {})};`,
   `const MAPAS_F = ${JSON.stringify(MAPAS_RECORRIDO)};`,
   `window.ARCHIVOS_ESTATICOS = {'fonts/marca-900.woff2': window.FUENTES_EXTRA.marca900, 'fonts/marca-600.woff2': window.FUENTES_EXTRA.marca600, 'marca/logo.png': window.LOGO_MARCA, 'fonts/titular.woff2': window.FUENTES_EXTRA.titular, 'fonts/texto.woff2': window.FUENTES_EXTRA.texto, 'fonts/texto-bold.woff2': window.FUENTES_EXTRA.textoBold};`,
-  `const EJEMPLO_H = Object.assign(${leer(raiz + 'historias/reunion-con-el-contador.json')}, {estilo: 'marca', dibujo: 'corporativo', narrador: 'lorenzo', cuenta: '@creandogestion_contabilidad'});`,
+  `const EJEMPLO_H = Object.assign(${leer(raiz + 'historias/reunion-con-el-contador.json')}, {estilo: 'marca', dibujo: 'editorial', narrador: 'lorenzo', cuenta: '@creandogestion_contabilidad'});`,
   `const FUENTES = ${JSON.stringify({hand: b64(raiz + 'public/hand.woff2', 'font/woff2'), caveat: b64(raiz + 'public/caveat.woff2', 'font/woff2')})};`,
   leer(raiz + 'generador/validar-historia.mjs').replace(/^export /m, ''),
   leer(raiz + 'generador/boceto.mjs').replace(/^export /m, ''),
