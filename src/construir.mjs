@@ -1,0 +1,47 @@
+// Genera interfaz/creador.html (el artefacto) a partir de la plantilla, incrustando todo lo necesario.
+import fs from 'node:fs';
+import {FORMATOS, PUBLICO, MAPAS_RECORRIDO} from '../generador/formatos.mjs';
+import {reglasHistoria, FORMA_HISTORIA, OBJETOS, OPCIONES, PLANTILLAS, REGLAS_ESTILO} from '../generador/prompt-historia.mjs';
+const dir = new URL('.', import.meta.url).pathname;
+const raiz = new URL('..', import.meta.url).pathname;
+const leer = (f) => fs.readFileSync(f, 'utf8');
+const b64 = (f, mime) => `data:${mime};base64,` + fs.readFileSync(f).toString('base64');
+const seguro = (js) => js.replace(/<\/script/gi, '<\\/script');
+
+let out = leer(dir + 'plantilla.html')
+  .replace('/*ICONS*/{}', leer(dir + 'iconos.json'))
+  .replace('"__HAND__"', JSON.stringify(b64(dir + 'mano.webp', 'image/webp')));
+
+const datos = [
+  `const PLANTILLAS = ${JSON.stringify(PLANTILLAS)};`,
+  `const REGLAS_H = ${JSON.stringify(reglasHistoria())};`,
+  `const FORMA_H = ${JSON.stringify(FORMA_HISTORIA)};`,
+  `const OBJETOS_H = ${JSON.stringify(OBJETOS)};`,
+  `const OPC = ${JSON.stringify(OPCIONES)};`,
+  `const REGLAS_ESTILO = ${JSON.stringify(REGLAS_ESTILO)};`,
+  `window.LOGO_MARCA = ${JSON.stringify(b64(raiz + 'public/marca/logo.png', 'image/png'))};`,
+  `window.FUENTES_EXTRA = ${JSON.stringify({titular: b64(raiz + 'public/fonts/titular.woff2', 'font/woff2'), texto: b64(raiz + 'public/fonts/texto.woff2', 'font/woff2'), textoBold: b64(raiz + 'public/fonts/texto-bold.woff2', 'font/woff2'), pixel: b64(raiz + 'public/fonts/pixel.woff2', 'font/woff2'), marca900: b64(raiz + 'public/fonts/marca-900.woff2', 'font/woff2'), marca600: b64(raiz + 'public/fonts/marca-600.woff2', 'font/woff2')})};`,
+  `const FORMATOS_F = ${JSON.stringify(Object.fromEntries(Object.entries(FORMATOS).map(([k, v]) => [k, {nombre: v.nombre, ejemplo: v.ejemplo, reglas: v.reglas, temas: v.temas}])))};`,
+  `const PUBLICO_F = ${JSON.stringify(PUBLICO)};`,
+  `const MINIATURAS = ${JSON.stringify(Object.fromEntries(fs.readdirSync(dir + 'miniaturas').filter((f) => f.endsWith('.webp')).map((f) => [f.slice(0, -5), b64(dir + 'miniaturas/' + f, 'image/webp')])))};`,
+  `const MUSICA_APP = ${JSON.stringify(Object.fromEntries(['suave', 'animada', 'reflexiva', 'tension'].map((m) => [m, b64(dir + 'musica/' + m + '.mp3', 'audio/mpeg')])))};`,
+  `const VOCES_APP = ${JSON.stringify(fs.existsSync(dir + 'voces') ? Object.fromEntries(fs.readdirSync(dir + 'voces').filter((f) => f.endsWith('.mp3')).map((f) => [f.slice(0, -4), b64(dir + 'voces/' + f, 'audio/mpeg')])) : {})};`,
+  `const MAPAS_F = ${JSON.stringify(MAPAS_RECORRIDO)};`,
+  `window.ARCHIVOS_ESTATICOS = {'fonts/marca-900.woff2': window.FUENTES_EXTRA.marca900, 'fonts/marca-600.woff2': window.FUENTES_EXTRA.marca600, 'marca/logo.png': window.LOGO_MARCA, 'fonts/titular.woff2': window.FUENTES_EXTRA.titular, 'fonts/texto.woff2': window.FUENTES_EXTRA.texto, 'fonts/texto-bold.woff2': window.FUENTES_EXTRA.textoBold};`,
+  `const EJEMPLO_H = ${leer(raiz + 'historias/los-libros-del-abuelo.json')};`,
+  `const FUENTES = ${JSON.stringify({hand: b64(raiz + 'public/hand.woff2', 'font/woff2'), caveat: b64(raiz + 'public/caveat.woff2', 'font/woff2')})};`,
+  leer(raiz + 'generador/validar-historia.mjs').replace(/^export /m, ''),
+  leer(raiz + 'generador/boceto.mjs').replace(/^export /m, ''),
+  leer(raiz + 'generador/revisar.mjs').replace(/^export /m, ''),
+  `const DATOS_VERIF = ${leer(raiz + 'generador/datos-verificados.json')};`,
+].join('\n');
+
+const extra = `<script>${seguro(leer(dir + 'historieta.js'))}</script>\n<script>\n${seguro(datos)}\n${seguro(leer(dir + 'historia.js'))}\n${seguro(leer(dir + 'formatos.js'))}
+${seguro(leer(dir + 'plan.js'))}
+${seguro(leer(dir + 'galeria.js'))}
+${seguro(leer(dir + 'post.js'))}
+${seguro(leer(dir + 'videos.js'))}\n</script>\n`;
+const fin = out.lastIndexOf('</script>') + '</script>'.length;
+out = out.slice(0, fin) + '\n' + extra + out.slice(fin);
+fs.writeFileSync(dir + 'creador.html', out);
+console.log('creador.html', (out.length / 1024).toFixed(0), 'KB');

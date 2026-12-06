@@ -1,0 +1,1561 @@
+<title>Creando Gestión — Biblioteca y Estudio de Contenidos</title>
+<meta name="description" content="Biblioteca organizada por categorías contables y estudio de creación de videos y carruseles de Creando Gestión (@creandogestion_contabilidad).">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Patrick+Hand&display=swap">
+<style>
+/* Layout: Biblioteca editorial por categorías + Estudio de creación de tres columnas */
+:root {
+  --bg: #f6f4ef;
+  --surface: #ffffff;
+  --surface-2: #efeae0;
+  --ink: #172133;
+  --muted: #596579;
+  --line: #e2dcd0;
+  --accent: #1E2A44;
+  --accent-ink: #ffffff;
+  --accent-soft: #e6ebf4;
+  --warm: #c2410c;
+  --warm-soft: #ffedd5;
+  --gold: #F8B028;
+  --postit: #ffe27a;
+  --postit-ink: #3d3200;
+  --ok: #15803d;
+  --ok-soft: #dcfce7;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --danger: #b42318;
+  --board: #ffffff;
+  --card: #ffffff;
+  --shadow: 0 1px 3px rgba(23, 33, 51, .06), 0 10px 26px rgba(23, 33, 51, .06);
+  --f-display: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+  --f-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1520; --surface: #17202e; --surface-2: #1f2b3d; --ink: #edf1f7; --muted: #9aa6b8;
+    --line: #2a374b; --accent: #F8B028; --accent-ink: #141d2e; --accent-soft: #263449;
+    --warm: #fb923c; --warm-soft: #3b2313; --gold: #F8B028;
+    --postit: #f3d35e; --postit-ink: #2b2300; --ok: #4ade80; --ok-soft: #143123; --warn: #fbbf24;
+    --warn-soft: #36280f; --danger: #ff8a7a; --board: #fdfdfb; --card: #17202e;
+    --shadow: 0 1px 3px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1520; --surface: #17202e; --surface-2: #1f2b3d; --ink: #edf1f7; --muted: #9aa6b8;
+  --line: #2a374b; --accent: #F8B028; --accent-ink: #141d2e; --accent-soft: #263449;
+  --warm: #fb923c; --warm-soft: #3b2313; --gold: #F8B028;
+  --postit: #f3d35e; --postit-ink: #2b2300; --ok: #4ade80; --ok-soft: #143123; --warn: #fbbf24;
+  --warn-soft: #36280f; --danger: #ff8a7a; --board: #fdfdfb; --card: #17202e;
+  --shadow: 0 1px 3px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 14px; line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 32px;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.top {
+  display: flex; flex-direction: column; gap: 10px; padding-block: 14px 12px;
+  max-width: 1440px; margin: 0 auto 8px; border-bottom: 1px solid var(--line);
+}
+.top-main { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand-wrap { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand-logo { height: 38px; width: auto; display: block; border-radius: 8px; background: #fff; padding: 3px 8px; border: 1px solid var(--line); }
+.brand { margin: 0; font-family: var(--f-body); font-weight: 800; font-size: 20px; line-height: 1.15; letter-spacing: -0.02em; color: var(--ink); }
+.brand span { color: var(--warm); font-weight: 700; }
+.brand-sub { display: block; font-size: 12px; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-top: 2px; }
+.nav-main { display: inline-flex; gap: 4px; background: var(--surface-2); padding: 4px; border-radius: 12px; border: 1px solid var(--line); }
+.nav-main button {
+  border: 0; background: transparent; padding: 8px 16px; border-radius: 9px; cursor: pointer;
+  font-weight: 700; font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; transition: background .15s, color .15s;
+}
+.nav-main button:hover { color: var(--ink); }
+.nav-main button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); box-shadow: 0 2px 8px rgba(23,33,51,.14); }
+.nav-count { font-size: 11.5px; font-weight: 800; padding: 1px 8px; border-radius: 999px; background: rgba(255,255,255,.18); }
+.nav-main button[aria-selected="false"] .nav-count { background: var(--surface); color: var(--ink); }
+.top-crear { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 6px; border-top: 1px dashed var(--line); }
+.tagline { color: var(--muted); font-size: 13px; }
+.top .spacer { flex: 1; }
+.app {
+  display: grid; gap: 16px; max-width: 1440px; margin: 0 auto;
+  grid-template-columns: minmax(260px, 310px) minmax(0, 1fr) minmax(300px, 380px);
+  align-items: start;
+}
+@media (max-width: 1100px) { .app { grid-template-columns: minmax(0, 1fr) minmax(300px, 360px); } .lib { grid-column: 1 / -1; } }
+@media (max-width: 760px) { .app { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; min-width: 0; box-shadow: 0 1px 2px rgba(23,33,51,.03); }
+.panel h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 10px; font-weight: 700; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+label.f { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); font-weight: 600; }
+input[type=text], textarea, select {
+  width: 100%; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--ink);
+}
+textarea { resize: vertical; min-height: 60px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); background: var(--surface);
+  border-radius: 8px; padding: 8px 12px; cursor: pointer; font-weight: 600; white-space: nowrap;
+}
+.btn:hover { border-color: var(--accent); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn.ghost { background: transparent; }
+.btn.sm { padding: 5px 9px; font-size: 12px; }
+.btn.icon { padding: 6px; width: 32px; height: 32px; }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; letter-spacing: .02em; }
+.chip.borrador { background: var(--surface-2); color: var(--muted); }
+.chip.pedido { background: var(--warn-soft); color: var(--warn); }
+.chip.listo { background: var(--ok-soft); color: var(--ok); }
+.chip.ejemplo { background: var(--postit); color: var(--postit-ink); }
+.note { font-size: 12px; color: var(--muted); }
+.msg { font-size: 13px; padding: 8px 10px; border-radius: 8px; background: var(--surface-2); }
+.msg.err { background: color-mix(in srgb, var(--danger) 12%, var(--surface)); color: var(--danger); }
+.msg.ok { background: var(--ok-soft); color: var(--ok); }
+
+/* Biblioteca */
+.lib-list { display: flex; flex-direction: column; gap: 6px; max-height: 420px; overflow: auto; }
+.lib-item { text-align: left; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: var(--surface); cursor: pointer; display: flex; flex-direction: column; gap: 4px; }
+.lib-item:hover { border-color: var(--accent); }
+.lib-item.sel { border-color: var(--accent); background: var(--accent-soft); }
+.lib-item .t { font-weight: 600; }
+.lib-item .m { display: flex; gap: 6px; align-items: center; font-size: 11px; color: var(--muted); }
+.empty { border: 1px dashed var(--line); border-radius: 8px; padding: 14px; color: var(--muted); font-size: 13px; text-align: center; }
+
+/* Escenario */
+.stage { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.stage-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+input.title-in { font-family: var(--f-display); font-size: 30px; font-weight: 700; background: transparent; border: 1px solid transparent; padding: 0 6px; border-radius: 6px; flex: 1; min-width: 160px; }
+input.title-in:hover, input.title-in:focus { border-color: var(--line); background: var(--surface); }
+.player { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 560px) { .player { grid-template-columns: minmax(0, 1fr); justify-items: center; } }
+.phone {
+  width: min(340px, 78vw); aspect-ratio: 9 / 16; max-width: 100%; border-radius: 22px; overflow: hidden; background: var(--board);
+  box-shadow: var(--shadow), 0 0 0 8px var(--ink); position: relative; margin: 8px;
+}
+.phone > svg, .phone .hview > svg { width: 100%; height: 100%; display: block; }
+.phone .badge { position: absolute; top: 10px; left: 10px; font-family: var(--f-mono); font-size: 11px; background: rgba(20,25,32,.75); color: #fff; padding: 3px 7px; border-radius: 6px; }
+.controls { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.time { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 13px; color: var(--muted); }
+.bar { height: 6px; background: var(--surface-2); border-radius: 99px; overflow: hidden; cursor: pointer; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.fact { background: var(--surface-2); border-radius: 8px; padding: 8px 10px; }
+.fact b { display: block; font-family: var(--f-mono); font-size: 16px; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 11px; color: var(--muted); }
+.strip { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 8px; }
+.thumb { flex: none; width: 92px; border: 2px solid var(--line); border-radius: 10px; background: var(--board); cursor: pointer; padding: 0; position: relative; overflow: hidden; }
+.thumb.sel { border-color: var(--accent); }
+.thumb svg { display: block; width: 100%; aspect-ratio: 9 / 16; }
+.thumb .n { position: absolute; left: 6px; top: 4px; font-family: var(--f-display); font-weight: 700; font-size: 20px; color: var(--accent); }
+.thumb .d { position: absolute; right: 5px; bottom: 4px; font-family: var(--f-mono); font-size: 10px; color: #5d6775; background: rgba(255,255,255,.85); padding: 0 4px; border-radius: 4px; }
+.thumb.add { display: grid; place-items: center; background: transparent; border-style: dashed; color: var(--muted); font-weight: 700; aspect-ratio: 9/16; height: auto; }
+
+/* Inspector */
+.el-list { display: flex; flex-direction: column; gap: 8px; }
+.el { border: 1px solid var(--line); border-radius: 8px; padding: 8px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; align-items: start; background: var(--surface); }
+.el .kind { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; display: flex; gap: 6px; align-items: center; }
+.el .ops { display: flex; gap: 2px; }
+.el .body { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.el .body input[type=text] { flex: 1 1 140px; }
+.el .body select { width: auto; flex: 0 0 auto; }
+.icon-btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px 4px 4px; background: var(--surface-2); cursor: pointer; }
+.icon-btn svg { width: 30px; height: 30px; background: #fff; border-radius: 6px; padding: 3px; }
+.picker { position: fixed; inset: 0; background: rgba(10, 14, 20, .45); display: grid; place-items: center; z-index: 50; padding: 16px; }
+.picker-box { background: var(--surface); border-radius: 12px; width: min(560px, 100%); max-height: min(560px, 90vh); display: flex; flex-direction: column; gap: 10px; padding: 14px; box-shadow: var(--shadow); }
+.picker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 6px; overflow: auto; }
+.picker-grid button { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 8px 4px 4px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; color: var(--muted); }
+.picker-grid button:hover { border-color: var(--accent); }
+.picker-grid svg { width: 34px; height: 34px; background: #fff; border-radius: 6px; padding: 4px; }
+.tabs { display: flex; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 9px; }
+.tabs button { flex: 1; border: 0; background: transparent; padding: 6px 8px; border-radius: 7px; cursor: pointer; font-weight: 600; color: var(--muted); }
+.tabs button[aria-selected=true] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.voz-toggle { display: flex; gap: 8px; align-items: flex-start; }
+.voz-toggle input { margin-top: 3px; flex: none; }
+.formato-tabs { min-width: 300px; flex-wrap: wrap; }
+.formato-tabs button { padding: 7px 14px; white-space: nowrap; }
+@media (max-width: 760px) { .formato-tabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; min-width: 0; } }
+.phone.story { background: #fffdf8; }
+.phone.story.carr { aspect-ratio: 4 / 5; border-radius: 14px; }
+.hview { position: absolute; inset: 0; }
+.phone.story .badge { top: auto; bottom: 10px; right: 10px; left: auto; }
+.thumb.carr svg, .thumb.carr .tv { aspect-ratio: 4 / 5; }
+.thumb .tv { display: block; width: 100%; aspect-ratio: 9 / 16; }
+.pj { border: 1px solid var(--line); border-radius: 8px; padding: 8px; display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 10px; }
+.pj .av { width: 84px; height: 130px; background: #fffdf8; border-radius: 8px; }
+.pj .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.pj .fields .full { grid-column: 1 / -1; }
+.pj label { font-size: 11px; color: var(--muted); font-weight: 600; display: flex; flex-direction: column; gap: 2px; }
+.pj input[type=color] { width: 100%; height: 32px; padding: 2px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); }
+.checks { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; }
+.checks label { flex-direction: row; align-items: center; gap: 4px; }
+.mini-sel { width: auto !important; padding: 5px 6px !important; font-size: 12px; }
+details.doc { border: 1px dashed var(--line); border-radius: 8px; padding: 6px 10px; }
+details.doc summary { cursor: pointer; font-weight: 600; font-size: 13px; }
+details.doc[open] { display: flex; flex-direction: column; gap: 8px; padding-bottom: 10px; }
+.gen-progress { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.banner { display: flex; gap: 10px; align-items: flex-start; background: var(--postit); color: var(--postit-ink); border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+.banner code { font-family: var(--f-mono); background: rgba(255,255,255,.55); padding: 1px 5px; border-radius: 4px; }
+video.final { width: 100%; border-radius: 10px; background: #000; aspect-ratio: 9/16; max-height: 520px; }
+.fgrupo { border-top: 1px solid var(--line); padding-top: 10px; }
+.fgrupo h3 { margin: 0; font-size: 13px; font-weight: 700; color: var(--muted); }
+#fJson { font-family: var(--f-mono); font-size: 12px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.cat{border:1px solid var(--line, #e2e8f0);border-radius:10px;padding:6px 10px;margin:8px 0}
+.cat legend{font-weight:700;font-size:12px;padding:0 4px}
+label.vis{display:flex;gap:6px;align-items:flex-start;font-size:13px;padding:2px 0;cursor:pointer}
+.revision{border-radius:12px;padding:10px 12px;margin:8px 0;font-size:13px;border:1px solid var(--line)}
+.revision.ok{background:color-mix(in srgb, #16a34a 10%, transparent);border-color:color-mix(in srgb, #16a34a 45%, transparent)}
+.revision.pend{background:color-mix(in srgb, #f59f00 14%, transparent);border-color:color-mix(in srgb, #f59f00 60%, transparent)}
+.revision .rev-t{font-weight:800;margin-bottom:4px}
+.revision ul{margin:4px 0 6px 18px;padding:0}
+.revision li{margin:3px 0}
+.revision.flash{animation:flash 1.2s ease 2}
+@keyframes flash{50%{box-shadow:0 0 0 4px color-mix(in srgb, #f59f00 55%, transparent)}}
+.saltos{display:none}
+@media (max-width: 760px) {
+  .brand { font-size: 26px; }
+  .saltos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; width: 100%; position: sticky; top: 0; z-index: 40; background: var(--bg); padding: 6px 0; }
+  .saltos button { font: inherit; font-size: 14px; font-weight: 600; padding: 10px 6px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+  #topActions { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--surface); border-top: 1px solid var(--line); padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 8px; box-shadow: 0 -6px 18px rgba(0,0,0,.08); }
+  #topActions .btn { flex: 1; min-height: 46px; }
+  #btnExport { display: none; }
+  body { padding-bottom: 86px; }
+  .app > section { scroll-margin-top: 64px; }
+  .saltos { margin-bottom: 8px; }
+}
+body.sin-scroll{overflow:hidden}
+.galeria{position:fixed;inset:0;z-index:200;background:var(--bg);overflow:auto;padding:0 20px 40px}
+.galeria[hidden]{display:none}
+.gal-cab{position:sticky;top:0;z-index:2;background:var(--bg);padding:14px 0 10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.gal-fila{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gal-t{font-size:20px;margin:0;flex:1;min-width:180px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.gal-fila input[type=search]{flex:1;min-width:200px;font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.gal-cuenta{font-weight:700}
+.gal-secs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:thin}
+.gal-sec{flex:none;font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:flex;gap:6px;align-items:center}
+.gal-sec[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink, #fff)}
+.gal-n{font-size:11px;opacity:.75}
+.galeria .tabs button{white-space:nowrap}
+@media (max-width: 560px){.gal-t{font-size:16px;min-width:0}.gal-cab{gap:8px;padding:10px 0 8px}.gal-ayuda{font-size:12px}}
+.gal-aviso{margin-top:10px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb, #f59f00 18%, transparent);font-weight:700}
+.gal-icono{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:30px}
+.gal-icono.con-play{justify-content:flex-start;padding-left:14px}
+.gal-play{position:absolute;top:50%;right:10px;transform:translateY(-50%)}
+.gal-grid.texto{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.gal-card.solo-ver{cursor:default}
+.gal-card.solo-ver:hover{transform:none;box-shadow:none}
+.gal-check{display:flex;gap:6px;align-items:center}
+.gal-ayuda{margin:12px 0 0}
+.gal-grupo{margin-top:22px}
+.gal-gcab{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+.gal-gcab h3{margin:0;font-size:16px}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.gal-card{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:8px;cursor:pointer;font:inherit;color:var(--ink);transition:transform .12s, box-shadow .12s}
+.gal-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.gal-card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gal-card.actual{border:2px solid var(--accent)}
+.gal-img{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--surface-2)}
+.gal-img img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-badge{position:absolute;top:6px;left:6px;font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px}
+.gal-badge.si{background:#16a34a;color:#fff}
+.gal-badge.no{background:#475569;color:#fff}
+.gal-card.oculto .gal-img img{filter:grayscale(1);opacity:.35}
+.gal-card.oculto .gal-nombre{opacity:.55;text-decoration:line-through}
+.gal-nombre{font-weight:700;font-size:13px;line-height:1.25}
+.gal-info{font-size:11.5px;color:var(--muted);line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width: 560px){.galeria{padding:0 12px 30px}.gal-grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:10px}.gal-info{display:none}}
+.plan{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.plan-item{border:1px solid var(--line, #e2e8f0);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.plan-dia{font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.plan-que{font-weight:700}
+.plan-tema{font-size:13px}
+.plan-item .btn{align-self:flex-start;margin-top:4px}
+/* ==================== Biblioteca Editorial por Categorías ==================== */
+.videos-app { max-width: 1440px; margin: 0 auto; width: 100%; padding: 4px 0 36px; }
+.bib-hero {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  padding: 18px 20px; margin-bottom: 16px; box-shadow: var(--shadow);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.bib-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.v-h { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.v-sub { margin: 3px 0 0; font-size: 13.5px; color: var(--muted); }
+.bib-search-wrap { position: relative; width: min(380px, 100%); flex: 1 1 260px; max-width: 420px; }
+#vBuscar {
+  width: 100%; padding: 10px 34px 10px 14px; border-radius: 10px; border: 1px solid var(--line);
+  font: inherit; font-size: 13.5px; background: var(--surface-2); color: var(--ink); transition: border-color .15s, background .15s;
+}
+#vBuscar:focus { background: var(--surface); border-color: var(--accent); outline: none; }
+.bib-controls {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  padding-top: 12px; border-top: 1px solid var(--line);
+}
+.bib-seg-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.bib-seg-label { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-right: 2px; }
+.bib-seg { display: inline-flex; background: var(--surface-2); padding: 3px; border-radius: 10px; border: 1px solid var(--line); gap: 2px; flex-wrap: wrap; }
+.bib-seg button {
+  border: 0; background: transparent; padding: 6px 12px; border-radius: 7px; cursor: pointer;
+  font-size: 12.5px; font-weight: 700; color: var(--muted); white-space: nowrap; transition: background .12s, color .12s;
+}
+.bib-seg button:hover { color: var(--ink); }
+.bib-seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.09); }
+
+.bib-layout { display: grid; grid-template-columns: 256px minmax(0, 1fr); gap: 20px; align-items: start; }
+.bib-cats {
+  position: sticky; top: 14px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 3px;
+  max-height: calc(100vh - 28px); overflow-y: auto; box-shadow: 0 1px 2px rgba(23,33,51,.03);
+}
+.bib-cats-t { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding: 4px 10px 6px; }
+.bib-cat-btn {
+  width: 100%; border: 0; background: transparent; border-radius: 9px; padding: 8px 10px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; text-align: left;
+  cursor: pointer; font-size: 13px; font-weight: 600; color: var(--ink); transition: background .12s;
+}
+.bib-cat-btn:hover { background: var(--surface-2); }
+.bib-cat-btn[aria-current="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.bib-cat-n { font-family: var(--f-mono); font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--muted); flex: none; }
+.bib-cat-btn[aria-current="true"] .bib-cat-n { background: rgba(255,255,255,.2); color: inherit; }
+
+.bib-main { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+.bib-sec { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 18px; }
+.bib-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.bib-sec-t { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+.bib-sec-sub { font-size: 12.5px; color: var(--muted); margin: 2px 0 0; }
+.bib-sec-count { font-family: var(--f-mono); font-size: 12px; font-weight: 600; color: var(--muted); background: var(--surface-2); padding: 2px 9px; border-radius: 999px; }
+
+/* Bloque agrupado de Series */
+.bib-series-box {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px;
+  display: flex; flex-direction: column; gap: 14px; box-shadow: var(--shadow);
+}
+.bib-serie-grupo { background: var(--surface-2); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.bib-serie-cab { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.bib-serie-nombre { font-weight: 800; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+.bib-serie-tag { background: var(--accent); color: var(--accent-ink); font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: 3px 9px; border-radius: 999px; }
+
+/* Tarjetas compactas y limpias */
+.v-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)); gap: 14px; }
+.v-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  display: flex; flex-direction: column; transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.v-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.v-thumb {
+  position: relative; width: 100%; aspect-ratio: 9 / 16; background: #18202c; overflow: hidden;
+  cursor: pointer; border: 0; padding: 0; display: block; text-align: left;
+}
+.v-card.es-carrusel .v-thumb { aspect-ratio: 4 / 5; }
+.v-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
+.v-card:hover .v-thumb img { transform: scale(1.03); }
+.v-thumb-fallback {
+  width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 16px; text-align: center; background: linear-gradient(160deg, #1E2A44, #293859); color: #fff; font-weight: 700; font-size: 13px;
+}
+.v-badges-top { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; pointer-events: none; }
+.v-card.es-carrusel .v-badges-top { top: auto; bottom: 8px; }
+.v-pill { font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; line-height: 1.2; backdrop-filter: blur(6px); }
+.v-pill.renovado { background: rgba(21, 128, 61, .92); color: #fff; }
+.v-pill.pendiente { background: rgba(23, 33, 51, .76); color: #f1f5f9; }
+.v-pill.carrusel { background: rgba(194, 65, 12, .94); color: #fff; }
+.v-pill.serie { background: #F8B028; color: #172133; }
+.v-play-overlay {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(15, 21, 32, .18); opacity: 0; transition: opacity .16s ease; pointer-events: none;
+}
+.v-card:hover .v-play-overlay, .v-thumb:focus-visible .v-play-overlay { opacity: 1; }
+.v-play-circle {
+  width: 46px; height: 46px; border-radius: 23px; background: rgba(255,255,255,.95); color: #172133;
+  display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900; box-shadow: 0 6px 18px rgba(0,0,0,.28);
+}
+.v-info { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.v-titulo {
+  font-weight: 700; font-size: 14px; line-height: 1.28; color: var(--ink); cursor: pointer;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.v-titulo:hover { color: var(--warm); }
+.v-meta { font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+.v-meta-cat { font-weight: 700; color: var(--ink); opacity: .82; }
+.v-acciones { margin-top: auto; padding-top: 6px; display: flex; gap: 5px; flex-wrap: wrap; }
+.v-acciones .btn.sm { flex: 1; padding: 5px 7px; font-size: 11.5px; border-radius: 7px; }
+
+/* Estado de publicación (Cola semanal / Ya publicado) */
+.v-pub-bar { display: flex; gap: 5px; padding-top: 2px; }
+.v-pub-btn {
+  flex: 1; border: 1px solid var(--line); background: var(--surface-2); color: var(--muted);
+  font-size: 11px; font-weight: 700; padding: 4px 6px; border-radius: 7px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px; transition: all .14s ease;
+}
+.v-pub-btn:hover { border-color: var(--accent); color: var(--ink); }
+.v-pub-btn.activo-semana { background: var(--postit); color: var(--postit-ink); border-color: #eab308; }
+.v-pub-btn.activo-pub { background: var(--ok-soft); color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, var(--line)); }
+.v-card.ya-publicado .v-thumb img { opacity: .72; }
+.v-pill.sem { background: #F8B028; color: #172133; }
+.v-pill.pub { background: rgba(21, 128, 61, .95); color: #fff; }
+
+/* Franja inteligente de Calendario Tributario Chileno */
+.bib-cal-box {
+  background: var(--surface); border: 1px solid color-mix(in srgb, var(--gold) 65%, var(--line));
+  border-left: 5px solid var(--gold); border-radius: 16px; padding: 15px 18px; margin-bottom: 18px;
+  box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 12px;
+}
+.bib-cal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.bib-cal-kicker {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800;
+  text-transform: uppercase; letter-spacing: .06em; color: var(--warm); margin-bottom: 3px;
+}
+.bib-cal-t { margin: 0; font-size: 16.5px; font-weight: 800; color: var(--ink); }
+.bib-cal-sub { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+.bib-cal-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bib-cal-hora { font-size: 11.5px; font-weight: 700; background: var(--surface-2); color: var(--ink); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
+.voz-nota { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+/* Modal Reproductor Rápido (Vídeo + Carrusel) */
+.v-modal {
+  position: fixed; inset: 0; z-index: 260; background: rgba(12, 18, 28, .72); backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center; padding: 18px;
+}
+.v-modal-box {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.4);
+  width: min(940px, 100%); max-height: min(880px, 92vh); overflow: hidden;
+  display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+}
+.v-modal-media {
+  background: #0d131d; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative; min-height: 360px; max-height: 92vh; overflow: hidden;
+}
+.v-modal-media video { width: 100%; height: 100%; max-height: 84vh; object-fit: contain; display: block; }
+.v-modal-carr { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; gap: 10px; }
+.v-modal-carr-img { max-width: 100%; max-height: 70vh; border-radius: 10px; object-fit: contain; display: block; background: #fff; }
+.v-modal-carr-nav { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 13px; font-weight: 700; }
+.v-modal-carr-nav button { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; padding: 5px 12px; cursor: pointer; font-weight: 700; }
+.v-modal-carr-nav button:disabled { opacity: .35; cursor: default; }
+.v-modal-side { padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; max-height: 92vh; }
+.v-modal-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.v-modal-t { margin: 0; font-size: 20px; font-weight: 800; line-height: 1.22; }
+.v-modal-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.v-tag { font-size: 11.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--ink); }
+.v-tag.ok { background: var(--ok-soft); color: var(--ok); }
+.v-tag.warn { background: var(--warn-soft); color: var(--warn); }
+.v-modal-pie-box {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 8px; flex: 1; min-height: 140px;
+}
+.v-modal-pie-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.v-modal-pie { white-space: pre-wrap; font-size: 13px; line-height: 1.5; margin: 0; overflow-y: auto; max-height: 300px; color: var(--ink); }
+.v-modal-actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; border-top: 1px solid var(--line); }
+
+@media (max-width: 960px) {
+  .bib-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .bib-cats {
+    position: static; flex-direction: row; overflow-x: auto; max-height: none; padding: 8px; gap: 6px;
+    scrollbar-width: thin;
+  }
+  .bib-cats-t { display: none; }
+  .bib-cat-btn { width: auto; flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-2); }
+}
+@media (max-width: 760px) {
+  .v-modal { padding: 10px; }
+  .v-modal-box { grid-template-columns: 1fr; max-height: 94vh; overflow-y: auto; }
+  .v-modal-media { min-height: 280px; max-height: 54vh; }
+  .v-modal-media video { max-height: 52vh; }
+  .v-modal-side { max-height: none; padding: 16px; }
+}
+@media (max-width: 560px) {
+  .v-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .bib-hero { padding: 14px; }
+  .v-info { padding: 8px 10px 10px; }
+  .v-titulo { font-size: 13px; }
+}
+</style>
+
+<header class="top">
+  <div class="top-main">
+    <div class="brand-wrap">
+      <img id="brandLogo" class="brand-logo" alt="Creando Gestión" hidden>
+      <h1 class="brand">Creando <span>Gestión</span> <small class="brand-sub">Biblioteca y Estudio de Contenidos · @creandogestion_contabilidad</small></h1>
+    </div>
+    <nav class="nav-main" aria-label="Sección principal">
+      <button type="button" id="navBiblio" aria-selected="true">Biblioteca <span class="nav-count" id="navBiblioCount">…</span></button>
+      <button type="button" id="navCrear" aria-selected="false">Crear contenido</button>
+    </nav>
+  </div>
+  <div class="top-crear" id="barraCrear" hidden>
+    <div class="tabs formato-tabs" id="tabsFormato" role="tablist" aria-label="Herramienta de creación">
+      <button type="button" role="tab" data-modo="formatos" aria-selected="false">Formatos contables</button>
+      <button type="button" role="tab" data-modo="post" aria-selected="false">Post (imagen)</button>
+      <button type="button" role="tab" data-modo="carrusel" aria-selected="false">Carrusel</button>
+      <button type="button" role="tab" data-modo="video" aria-selected="false">Vídeo animado</button>
+      <button type="button" role="tab" data-modo="pizarra" aria-selected="false">Pizarra</button>
+      <button type="button" role="tab" data-modo="videos" aria-selected="true" hidden>Biblioteca</button>
+    </div>
+    <div class="row" id="topActions">
+      <button class="btn" id="btnExport" type="button">Exportar JSON</button>
+      <button class="btn" id="btnSave" type="button">Guardar</button>
+      <button class="btn primary" id="btnOrder" type="button">Pedir vídeo</button>
+    </div>
+  </div>
+</header>
+<nav class="saltos" id="saltos" aria-label="Ir a" hidden><button type="button" data-ir="lib">Crear</button><button type="button" data-ir="stage">Vista previa</button><button type="button" data-ir="editor">Editar</button></nav>
+
+<main class="app" id="modoPizarra" hidden>
+  <!-- Biblioteca + nuevo guion -->
+  <section class="panel lib stack" aria-label="Biblioteca">
+    <h2>Nuevo guion con Claude</h2>
+    <label class="f" for="inTema">Tema del vídeo
+      <textarea id="inTema" rows="3" placeholder="Ej.: Qué es el flujo de caja, explicado en 40 segundos"></textarea>
+    </label>
+    <div class="row">
+      <label class="f" for="inNicho" style="flex:1">Nicho
+        <select id="inNicho">
+          <option>Relaciones</option><option>Salud</option><option>Finanzas personales</option>
+          <option selected>Contabilidad</option><option>Psicología</option><option>Educación</option><option>Negocios</option><option>Otro</option>
+        </select>
+      </label>
+      <label class="f" for="inTono" style="flex:1">Tono
+        <select id="inTono"><option>Cercano</option><option>Emotivo</option><option>Educativo</option><option>Divertido</option><option>Directo</option></select>
+      </label>
+    </div>
+    <label class="f" for="inLargo">Duración
+      <select id="inLargo"><option value="3">Corto · 3 pizarras (~30 s)</option><option value="4" selected>Medio · 4 pizarras (~40 s)</option><option value="5">Largo · 5 pizarras (~50 s)</option></select>
+    </label>
+    <label class="f" for="inColores">Colores de la pizarra
+      <select id="inColores"><option value="blanca">Blanca con azul (sugerida)</option><option value="marca">Mi marca (naranja)</option><option value="verde">Verde de tiza</option></select>
+    </label>
+    <details class="doc"><summary>Desde un documento (opcional)</summary>
+      <label class="f" for="inDoc">Pega el texto o carga un archivo .txt / .md
+        <textarea id="inDoc" rows="4" placeholder="Pega aquí un informe, un artículo, apuntes de clase…"></textarea>
+      </label>
+      <input type="file" id="inDocFile" accept=".txt,.md,text/plain,text/markdown" aria-label="Cargar archivo de texto">
+      <p class="note">Para un PDF, copia y pega su texto, o pásamelo en el chat.</p>
+    </details>
+    <div class="row">
+      <button class="btn primary" id="btnGen" type="button" style="flex:1">Escribir guion</button>
+      <button class="btn" id="btnStopGen" type="button" hidden>Detener</button>
+    </div>
+    <div class="gen-progress" id="genProgress" hidden></div>
+    <div id="genMsg" hidden></div>
+
+    <div id="pVozBox"></div>
+    <div id="pMusicaBox"></div>
+    <div id="pRevision"></div>
+    <h2 style="margin-top:10px">Mis guiones</h2>
+    <div class="lib-list" id="libList"><div class="empty">Cargando tus guiones…</div></div>
+    <button class="btn ghost sm" id="btnNew" type="button">+ Guion en blanco</button>
+  </section>
+
+  <!-- Escenario -->
+  <section class="stage" aria-label="Vista previa">
+    <div class="panel stack">
+      <div class="stage-head">
+        <input class="title-in" id="inTitulo" type="text" aria-label="Título del vídeo" value="">
+        <span id="stateChip"></span>
+      </div>
+      <div id="orderBanner" hidden></div>
+      <div class="player">
+        <div class="phone">
+          <svg id="board" viewBox="0 0 1080 1920" role="img" aria-label="Vista previa de la pizarra"></svg>
+          <div class="badge" id="badge">1 / 1</div>
+        </div>
+        <div class="controls">
+          <div class="row">
+            <button class="btn primary" id="btnPlay" type="button">▶ Reproducir</button>
+            <button class="btn" id="btnPrev" type="button" aria-label="Pizarra anterior">◀</button>
+            <button class="btn" id="btnNext" type="button" aria-label="Pizarra siguiente">▶</button>
+          </div>
+          <label class="note voz-toggle" for="inVoz"><input type="checkbox" id="inVoz"> Leer la voz en off con el navegador (aproximada)</label>
+          <div class="bar" id="bar" title="Ir a un momento"><i id="barFill"></i></div>
+          <div class="time" id="time">0:00 / 0:00</div>
+          <div class="facts">
+            <div class="fact"><b id="fDur">0 s</b><span>duración estimada</span></div>
+            <div class="fact"><b id="fPiz">0</b><span>pizarras + cierre</span></div>
+            <div class="fact"><b id="fPal">0</b><span>palabras de voz</span></div>
+            <div class="fact"><b id="fDib">0</b><span>dibujos</span></div>
+          </div>
+          <p class="note">La vista previa usa la misma maquetación que el generador. El vídeo final lleva tu mano real, la voz chilena que elijas y el sonido del plumón.</p>
+          <div id="finalVideo" hidden></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Pizarras</h2>
+      <div class="strip" id="strip"></div>
+    </div>
+  </section>
+
+  <!-- Inspector -->
+  <section class="panel stack" aria-label="Editor de pizarra" id="inspector"></section>
+</main>
+
+
+<main class="app" id="modoHistoria" hidden>
+  <section class="panel lib stack" aria-label="Historias">
+    <h2>Nueva historia con Claude</h2>
+    <label class="f" for="hTema">De qué trata
+      <textarea id="hTema" rows="3" placeholder="Ej.: Vendía mucho y nunca le alcanzaba la plata"></textarea>
+    </label>
+    <details class="doc"><summary>Desde un documento (opcional)</summary>
+      <label class="f" for="hDoc">Pega el texto o carga un archivo .txt / .md
+        <textarea id="hDoc" rows="4" placeholder="Claude lo convertirá en una historia con personajes"></textarea>
+      </label>
+      <input type="file" id="hDocFile" accept=".txt,.md,text/plain,text/markdown" aria-label="Cargar archivo de texto">
+      <p class="note">Para un PDF, copia y pega su texto, o pásamelo en el chat.</p>
+    </details>
+    <label class="f" for="hEstilo">Estilo visual
+      <select id="hEstilo"><option value="comic">Cómic ilustrado (personajes)</option><option value="tipografico">Tipográfico (frases grandes)</option><option value="chat">Historia en chat</option><option value="tinta">Bosquejo a tinta</option><option value="cuaderno">Apuntes de cuaderno</option><option value="monigotes">Monigotes</option><option value="tiza">Tiza en pizarra</option><option value="plano">Vector plano moderno</option><option value="acuarela">Acuarela</option><option value="iso">Isométrico 3D</option><option value="grano">Vector grano</option><option value="vintage">Vintage editorial</option><option value="memphis">Neo-Memphis</option><option value="chibi">Chibi (caricatura)</option><option value="marca">Creando Gestión (mi marca)</option><option value="boceto">Boceto a lápiz</option><option value="marcador">Marcador grueso</option><option value="crayon">Crayón infantil</option><option value="manga">Manga</option><option value="titeres">Teatro de títeres</option><option value="papercut">Paper cut</option><option value="glass">Glassmorphism</option></select>
+    </label>
+    <label class="f" for="hDibujo">Dibujo de las personas
+      <select id="hDibujo"><option value="">Automático (según el estilo)</option><option value="personaje">El de cada personaje</option><option value="clasico">Clásico</option><option value="estilizado">Estilizado</option><option value="corporativo">Plano corporativo</option><option value="semirealista">Semi-realista</option><option value="ojazos">Ojos grandes (cartoon moderno)</option><option value="manguera">Años 30 (brazos de goma)</option><option value="linea">Línea continua</option></select>
+    </label>
+    <label class="note voz-toggle" for="hPagina"><input type="checkbox" id="hPagina"> Página de cómic: 4 viñetas por lámina (solo carrusel)</label>
+    <label class="f" for="hNarrador">Voz que narra (vídeo)
+      <div class="row" style="flex-wrap:nowrap">
+        <select id="hNarrador"><option value="lorenzo">Lorenzo (hombre chileno natural · rápida)</option><option value="catalina_cl">Catalina CL (mujer chilena natural · rápida)</option><option value="manuel">Manuel (tu voz real clonada)</option><option value="catalina">Catalina (mujer, voz real clonada)</option><option value="gonzalo">Gonzalo (hombre neutro)</option><option value="salome">Salomé (mujer neutra)</option><option value="sofia">Sofía (mujer chilena diseñada)</option><option value="dora">Dora</option><option value="alex">Alex</option><option value="santa">Santa</option><option value="tomas">Tomás</option><option value="sofia_anterior">Sofía anterior</option></select>
+        <button class="btn sm btn-escuchar" id="hBtnVoz" type="button">▶ Escuchar</button>
+      </div>
+      <span class="voz-nota" id="hVozNota" hidden></span>
+    </label>
+    <div id="hMusicaBox"></div>
+    <div id="hRevision"></div>
+    <label class="f" for="hSubtitulos">Subtítulos (vídeo)
+      <select id="hSubtitulos"><option value="manuscrito">Manuscritos con resaltado (sugeridos)</option><option value="limpio">Limpios en mayúsculas</option><option value="ninguno">Sin subtítulos</option></select>
+    </label>
+    <label class="f" for="hPlantilla">Plantilla
+      <select id="hPlantilla"></select>
+    </label>
+    <p class="note" id="hPlantillaInfo"></p>
+    <div class="row">
+      <label class="f" for="hNicho" style="flex:1">Nicho
+        <select id="hNicho"><option>Relaciones</option><option>Familia</option><option>Salud</option><option>Finanzas personales</option><option selected>Contabilidad</option><option>Psicología</option><option>Educación</option><option>Negocios</option><option>Otro</option></select>
+      </label>
+      <label class="f" for="hTono" style="flex:1">Tono
+        <select id="hTono"><option>Emotivo</option><option>Cercano</option><option>Educativo</option><option>Divertido</option><option>Directo</option></select>
+      </label>
+    </div>
+    <label class="f" for="hVinetas">Viñetas
+      <select id="hVinetas"><option value="5">5 · corta</option><option value="7" selected>7 · media</option><option value="9">9 · larga</option></select>
+    </label>
+    <div class="row">
+      <button class="btn primary" id="hBtnGen" type="button" style="flex:1">Escribir historia</button>
+      <button class="btn" id="hBtnStop" type="button" hidden>Detener</button>
+    </div>
+    <div class="gen-progress" id="hProgress" hidden></div>
+    <div id="hMsg" hidden></div>
+    <h2 style="margin-top:10px">Mis historias</h2>
+    <div class="lib-list" id="hLib"><div class="empty">Cargando tus historias…</div></div>
+    <button class="btn ghost sm" id="hBtnNew" type="button">+ Historia en blanco</button>
+  </section>
+
+  <section class="stage" aria-label="Vista previa de la historia">
+    <div class="panel stack">
+      <div class="stage-head">
+        <input class="title-in" id="hTitulo" type="text" aria-label="Título de la historia" value="">
+        <span id="hChip"></span>
+      </div>
+      <div id="hBanner" hidden></div>
+      <div class="player">
+        <div class="phone story" id="hPhone"><div id="hView" class="hview"></div><div class="badge" id="hBadge">1 / 1</div></div>
+        <div class="controls">
+          <div class="row" id="hCtrlCarr">
+            <button class="btn" id="hPrev" type="button" aria-label="Lámina anterior">◀</button>
+            <span class="time" id="hNum">1 / 1</span>
+            <button class="btn" id="hNext" type="button" aria-label="Lámina siguiente">▶</button>
+          </div>
+          <div class="stack" id="hCtrlVid" hidden>
+            <div class="row"><button class="btn primary" id="hPlay" type="button">▶ Reproducir</button></div>
+            <label class="note voz-toggle" for="hVoz"><input type="checkbox" id="hVoz"> Leer la voz con el navegador (aproximada)</label>
+            <div class="bar" id="hBar" title="Ir a un momento"><i id="hBarFill"></i></div>
+            <div class="time" id="hTime">0:00 / 0:00</div>
+          </div>
+          <div class="facts">
+            <div class="fact"><b id="hfLam">0</b><span id="hfLamL">láminas</span></div>
+            <div class="fact"><b id="hfPer">0</b><span>personajes</span></div>
+            <div class="fact"><b id="hfDur">0 s</b><span>duración del vídeo</span></div>
+            <div class="fact"><b id="hfPal">0</b><span>palabras de voz</span></div>
+          </div>
+          <p class="note" id="hNota"></p>
+          <div id="hFinal" hidden></div>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2 id="hStripTitle">Láminas</h2>
+      <div class="strip" id="hStrip"></div>
+    </div>
+  </section>
+
+  <section class="panel stack" aria-label="Editor de historia">
+    <div class="tabs" role="tablist" aria-label="Qué editar">
+      <button type="button" role="tab" data-tab="vineta" aria-selected="true">Viñeta</button>
+      <button type="button" role="tab" data-tab="personajes" aria-selected="false">Personajes</button>
+      <button type="button" role="tab" data-tab="cierre" aria-selected="false">Cierre</button>
+    </div>
+    <div id="hInspector" class="stack"></div>
+  </section>
+</main>
+
+<main class="app" id="modoPost" hidden>
+  <section class="panel lib stack" aria-label="Plantillas y contenido del post">
+    <div class="row" style="justify-content:space-between;align-items:center">
+      <h2 style="margin:0">Creador de Posts</h2>
+      <button class="btn sm ghost" id="postDeshacer" type="button" disabled title="Deshacer (Ctrl+Z)">↶ Deshacer</button>
+    </div>
+    <div class="stack" style="gap:6px;padding:10px;border-radius:12px;background:rgba(30,42,68,0.04);border:1px solid rgba(30,42,68,0.1)">
+      <label class="f" style="margin:0">Crear post con IA (escribe solo el tema)
+        <input id="postTemaIA" type="text" placeholder="Ej. Patente municipal de enero para pymes">
+      </label>
+      <button class="btn sm primary" id="postBtnIA" type="button">✨ Redactar post con IA</button>
+      <div id="postIAMsg" class="msg" hidden></div>
+    </div>
+    <div id="postPresets" class="row" style="flex-wrap:wrap;gap:6px"></div>
+    <div class="stack" style="gap:6px">
+      <span class="small" style="font-weight:700;color:var(--muted)">Estilo de color (1 clic)</span>
+      <div id="postPaletas" class="row" style="flex-wrap:wrap;gap:6px"></div>
+    </div>
+    <div class="row" style="gap:8px;align-items:flex-end">
+      <label class="f" style="flex:1">Tamaño
+        <select id="postFormato">
+          <option value="4:5">4:5 Vertical (1080×1350)</option>
+          <option value="1:1">1:1 Cuadrado (1080×1080)</option>
+          <option value="9:16">9:16 Historia (1080×1920)</option>
+        </select>
+      </label>
+      <div class="stack" style="gap:4px">
+        <span class="small" style="font-weight:700;color:var(--muted)">Texto</span>
+        <div id="postEscalas" class="row" style="gap:4px">
+          <button class="btn sm" type="button" data-escala="S">S</button>
+          <button class="btn sm primary" type="button" data-escala="M">M</button>
+          <button class="btn sm" type="button" data-escala="L">L</button>
+        </div>
+      </div>
+      <div class="stack" style="gap:4px">
+        <span class="small" style="font-weight:700;color:var(--muted)">Alinear</span>
+        <div id="postAlinear" class="row" style="gap:4px">
+          <button class="btn sm primary" type="button" data-alinear="left" title="Izquierda">⫷</button>
+          <button class="btn sm" type="button" data-alinear="center" title="Centrado">☰</button>
+        </div>
+      </div>
+    </div>
+    <div class="row" style="gap:8px">
+      <label class="f" style="flex:1">Ícono visual
+        <select id="postIcono"></select>
+      </label>
+      <label class="f" style="flex:1">Foto de fondo (opcional)
+        <input id="postFoto" type="file" accept="image/*" style="font-size:12px">
+      </label>
+    </div>
+    <div class="row" id="postFotoOscWrap" hidden style="gap:8px;align-items:center">
+      <label class="f" style="flex:1;margin:0">Oscurecer foto
+        <input id="postFotoOsc" type="range" min="30" max="88" value="62">
+      </label>
+      <button class="btn sm ghost" id="postQuitarFoto" type="button" hidden>Quitar foto</button>
+    </div>
+    <label class="f">Etiqueta superior
+      <input id="postEtiqueta" type="text" placeholder="Ej. HONORARIOS 2027 · SII">
+    </label>
+    <label class="f">Cifra o sello destacado (opcional)
+      <input id="postDato" type="text" placeholder="Ej. 15,25% → 16%">
+    </label>
+    <label class="f">Titular (*palabra* = destacada en color)
+      <textarea id="postTitulo" rows="2"></textarea>
+    </label>
+    <label class="f">Bajada o filas (1 por línea en Semáforo / Checklist / Chat / Mito; «A | B» en Comparativa)
+      <textarea id="postBajada" rows="4"></textarea>
+    </label>
+    <label class="f">Fuente legal al pie
+      <input id="postFuente" type="text" placeholder="Ej. Fuente: Ley N° 21.133 · SII">
+    </label>
+  </section>
+
+  <section class="panel stage stack" aria-label="Vista previa del post" style="align-items:center;justify-content:center">
+    <canvas id="postCanvas" width="1080" height="1350" style="width:100%;max-width:410px;height:auto;border-radius:16px;box-shadow:0 18px 42px rgba(15,23,42,0.18);border:1px solid rgba(15,23,42,0.08)"></canvas>
+    <div class="row" style="justify-content:center;flex-wrap:wrap;gap:8px;margin-top:10px">
+      <button class="btn primary" id="postDescargar" type="button">⬇ PNG</button>
+      <button class="btn" id="postDescargarJpg" type="button">⬇ JPG</button>
+      <button class="btn" id="postCopiarImg" type="button">📋 Copiar imagen</button>
+      <button class="btn" id="postGuardar" type="button">💾 Guardar post</button>
+    </div>
+  </section>
+
+  <section class="panel editor stack" aria-label="Texto de publicación y posts guardados">
+    <h2>Texto de publicación</h2>
+    <p class="small" style="margin:0;color:var(--muted)">Cierra con el dato y su fuente legal, sin llamados a la acción ni 👇.</p>
+    <textarea id="postPie" rows="9" style="width:100%"></textarea>
+    <div id="postPieAviso" class="msg" hidden></div>
+    <button class="btn" id="postCopiarPie" type="button">Copiar texto</button>
+    <hr style="border:none;border-top:1px solid rgba(30,42,68,0.1);margin:6px 0">
+    <h2 style="margin:0;font-size:15px">Mis posts guardados (<span id="postCountGuardados">0</span>)</h2>
+    <div id="postListaGuardados" class="stack" style="gap:6px;max-height:240px;overflow:auto"></div>
+  </section>
+</main>
+
+<main class="videos-app" id="modoVideos">
+  <div class="bib-hero">
+    <div class="bib-top">
+      <div>
+        <h2 class="v-h">Biblioteca de Contenidos</h2>
+        <p class="v-sub">Videos y carruseles listos para revisar, descargar y publicar. <strong id="vCuenta"></strong></p>
+      </div>
+      <div class="bib-search-wrap">
+        <input id="vBuscar" type="search" placeholder="Buscar por tema (IVA, F22, honorarios…), título o formato…" aria-label="Buscar contenidos">
+      </div>
+    </div>
+    <div class="bib-controls">
+      <div class="bib-seg-group">
+        <span class="bib-seg-label">Ordenar:</span>
+        <div class="bib-seg" id="vAgrupar" role="group" aria-label="Cómo agrupar">
+          <button type="button" data-agrupar="tema" aria-pressed="true">Por tema contable</button>
+          <button type="button" data-agrupar="formato" aria-pressed="false">Por tipo de formato</button>
+          <button type="button" data-agrupar="series" aria-pressed="false">Solo series</button>
+        </div>
+      </div>
+      <div class="bib-seg-group">
+        <div class="bib-seg" id="vPub" role="group" aria-label="Estado de publicación en redes">
+          <button type="button" data-pub="todo" aria-pressed="true">Todo</button>
+          <button type="button" data-pub="por_subir" aria-pressed="false">Por subir</button>
+          <button type="button" data-pub="semana" aria-pressed="false" id="vBtnSem">★ Esta semana</button>
+          <button type="button" data-pub="publicado" aria-pressed="false" id="vBtnPub">✓ Publicados</button>
+        </div>
+        <div class="bib-seg" id="vTipo" role="group" aria-label="Tipo de pieza">
+          <button type="button" data-tipo="todo" aria-pressed="true">Todo</button>
+          <button type="button" data-tipo="video" aria-pressed="false">Videos</button>
+          <button type="button" data-tipo="carrusel" aria-pressed="false">Carruseles</button>
+        </div>
+        <div class="bib-seg" id="vEstado" role="group" aria-label="Estado de renovación">
+          <button type="button" data-estado="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-estado="renovados" aria-pressed="false">✓ Renovados</button>
+          <button type="button" data-estado="pendientes" aria-pressed="false">Por renovar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section id="vSugeridos" hidden></section>
+  <div class="bib-layout">
+    <aside class="bib-cats" id="vCats" aria-label="Categorías"></aside>
+    <div class="bib-main" id="vLista"><div class="empty">Cargando biblioteca…</div></div>
+  </div>
+</main>
+<div class="v-modal" id="vModal" role="dialog" aria-modal="true" aria-label="Vista rápida de contenido" hidden></div>
+
+<main class="app" id="modoFormatos" hidden>
+  <section class="panel lib stack" aria-label="Más formatos">
+    <h2>Formato</h2>
+    <label class="f" for="fFormato">Tipo de vídeo
+      <select id="fFormato">
+        <option value="secuencia">Secuencia (escenas combinadas)</option>
+        <option value="info">Infografía animada</option>
+        <option value="recorrido">Recorrido (mapa con reloj)</option>
+        <option value="dialogo">Diálogo (dos personas)</option>
+        <option value="pantalla">Pantalla · Pregúntale a tu contador</option>
+        <option value="panel">Panel (pantallas con números)</option>
+        <option value="clip">Clip (texto cinético, mito, quiz, noticia)</option>
+        <option value="niveles">Ranking por niveles (tier list)</option>
+        <option value="top">Top 5 (cuenta regresiva)</option>
+        <option value="boleta">Boleta desglosada</option>
+        <option value="grafico">Gráfico que cuenta una historia</option>
+        <option value="comparar">Esto o aquello / Así sí, así no</option>
+        <option value="calendario">Línea de tiempo</option>
+        <option value="analogia">Analogía con objeto</option>
+        <option value="tipos">Tipos de… (¿cuál eres tú?)</option>
+        <option value="titular">Reacción a un comentario o titular</option>
+        <option value="calculadora">Calculadora en vivo</option>
+        <option value="arbol">Árbol de decisión (sí / no)</option>
+        <option value="antesdespues">Antes y después</option>
+        <option value="escenario">¿Y si…? (elige tu camino)</option>
+        <option value="medidor">Medidor de riesgo (semáforo)</option>
+        <option value="carrera">Carrera de barras</option>
+        <option value="plazo">Cuenta regresiva a un plazo</option>
+        <option value="adivina">Adivina la cifra</option>
+        <option value="glosario">Palabra del día (glosario)</option>
+        <option value="ciclo">Ciclo</option>
+        <option value="iceberg">Iceberg (lo que se ve y lo que no)</option>
+        <option value="cascada">Cascada (de la venta a tu bolsillo)</option>
+        <option value="banderas">Banderas rojas y verdes</option>
+        <option value="sipero">«Sí, pero…» (la letra chica)</option>
+        <option value="balanza">Balanza (pros y contras)</option>
+        <option value="piramide">Pirámide de prioridades</option>
+        <option value="bingo">Bingo del emprendedor</option>
+        <option value="dicevs">Lo que dice vs. lo que escuchas</option>
+        <option value="notas">Notas del celular</option>
+        <option value="rafaga">Preguntas rápidas (sí, no, depende)</option>
+        <option value="rutina">Una vez al día / semana / mes</option>
+        <option value="error">Encuentra el error</option>
+        <option value="anatomia">Anatomía de un documento</option>
+        <option value="perdidas">Errores con precio</option>
+        <option value="postits">Notas adhesivas</option>
+        <option value="puntaje">Puntaje del 1 al 10</option>
+        <option value="letrachica">Zoom a la letra chica</option>
+        <option value="truco">Truco para recordar</option>
+        <option value="ejercicio">Ejercicio resuelto</option>
+        <option value="wrapped">Resumen del año (estilo Wrapped)</option>
+        <option value="expectativa">Expectativa vs. realidad</option>
+        <option value="envez">En vez de esto, haz esto</option>
+        <option value="asiento">Asiento animado</option>
+        <option value="balance">Balance que se equilibra</option>
+        <option value="simulador">Simulador «¿y si cambio…?»</option>
+        <option value="expediente">Expediente: caso cerrado</option>
+        <option value="agenda">Calendario del mes</option>
+        <option value="norma">La norma anotada en el cuaderno</option>
+        <option value="ficha">Ficha de la norma</option>
+        <option value="seguidor">Pregunta de un seguidor, al cuaderno</option>
+        <option value="pizarron">Clase en el pizarrón</option>
+        <option value="liquidacion">Liquidación paso a paso</option>
+        <option value="rcv">Revisemos tu registro de compras y ventas</option>
+        <option value="f29">Recorrido por un formulario (F29)</option>
+        <option value="escalera">Escalera de cálculo (lógica del F22)</option>
+        <option value="radiografia">Radiografía de dos documentos</option>
+        <option value="planilla">La planilla habla</option>
+        <option value="libro">Abriendo un libro contable</option>
+        <option value="ley">Abriendo un libro de ley</option>
+        <option value="tramite">Trámite presencial</option>
+        <option value="portal">Trámite en línea</option>
+        <option value="podcast">Podcast (dos voces)</option>
+        <option value="audios">Chat de audios (dos voces)</option>
+        <option value="noticiero">Noticiero (dos voces)</option>
+        <option value="debate">Debate (dos voces)</option>
+        <option value="sketch">Sketch (dos voces)</option>
+        <option value="clase">Clase: profe y alumno (dos voces)</option>
+        <option value="consulta">Consulta en la oficina (dos voces)</option>
+        <option value="carpeta">Arma tu carpeta</option>
+        <option value="tablero">El tablero de tu negocio</option>
+        <option value="flujo">Flujo (proceso en diagrama)</option>
+        <option value="tabla">Tabla comparativa</option>
+        <option value="tutorial">Tutorial con cursor y lupa</option>
+        <option value="reaccion">Reacción del contador (pantalla dividida)</option>
+        <option value="audiograma">Audiograma de estudio (onda real)</option>
+        <option value="conviene">¿Qué te conviene más? (simulador A vs B)</option>
+        <option value="semaforo">Semáforo del SII (verde, amarillo y rojo)</option>
+        <option value="bolsillo">Termómetro de bolsillo en vivo (cuánto queda)</option>
+        <option value="whatsapp">Consulta por WhatsApp + Diagnóstico</option>
+        <option value="test">Test rápido con reloj en pantalla</option>
+      </select>
+    </label>
+    <p class="note" id="fFormatoInfo"></p>
+    <label class="f" for="fTemaVisual" id="fTemaBox">Colores
+      <select id="fTemaVisual"><option value="oscuro">Oscuro (morado con brillo)</option><option value="marca">Mi marca (crema y naranja)</option></select>
+    </label>
+    <div id="fVozBox"></div>
+    <div id="fMusicaBox"></div>
+    <div id="fRevision"></div>
+    <p class="note" id="fVisibles"></p>
+    <details class="doc" id="fDescarte"><summary>Elegir qué formatos ver (descarte)</summary>
+      <p class="note">Desmarca los que no usarás: dejan de aparecer en la lista y en el plan de la semana. Se guarda en tu biblioteca.</p>
+      <div id="fDescarteLista"></div>
+      <button class="btn sm" id="fMostrarTodos" type="button">Mostrar todos</button>
+    </details>
+    <h2 style="margin-top:6px">Plan de la semana</h2>
+    <p class="note">Claude propone 5 publicaciones variadas (formato, dibujo y tema), sin repetir lo reciente y aprovechando las fechas tributarias.</p>
+    <button class="btn" id="fBtnPlan" type="button">Armar plan de la semana</button>
+    <div id="fPlan" class="plan"></div>
+    <h2 style="margin-top:6px">Nuevo con Claude</h2>
+    <label class="f" for="fTema">De qué trata
+      <textarea id="fTema" rows="3" placeholder="Ej.: Cuánto IVA pago si vendo $8 millones y compro $5 millones"></textarea>
+    </label>
+    <div class="row">
+      <button class="btn primary" id="fBtnGen" type="button" style="flex:1">Escribir con Claude</button>
+      <button class="btn" id="fBtnStop" type="button" hidden>Detener</button>
+    </div>
+    <div class="gen-progress" id="fProgress" hidden></div>
+    <div id="fMsg" hidden></div>
+    <h2 style="margin-top:10px">Mis guiones y piezas</h2>
+    <input type="search" id="fBuscarPieza" placeholder="Filtrar piezas por título o formato…" aria-label="Filtrar piezas" style="width:100%;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);font-size:12.5px">
+    <div class="lib-list" id="fLib"><div class="empty">Cargando tus piezas…</div></div>
+    <button class="btn ghost sm" id="fBtnEjemplo" type="button">+ Empezar desde el ejemplo</button>
+  </section>
+
+  <section class="stage" aria-label="Vista previa">
+    <div class="panel stack">
+      <div class="stage-head">
+        <input class="title-in" id="fTitulo" type="text" aria-label="Título de la pieza" value="">
+        <span id="fChip"></span>
+      </div>
+      <div class="player">
+        <div class="phone story" id="fPhone"><div id="fView" class="hview"></div><div class="badge" id="fBadge">0:00</div></div>
+        <div class="controls">
+          <div class="stack">
+            <div class="row"><button class="btn primary" id="fPlay" type="button">▶ Reproducir</button></div>
+            <div class="bar" id="fBar" title="Ir a un momento"><i id="fBarFill"></i></div>
+            <div class="time" id="fTime">0:00 / 0:00</div>
+          </div>
+          <div class="facts">
+            <div class="fact"><b id="ffEsc">0</b><span>escenas</span></div>
+            <div class="fact"><b id="ffDur">0 s</b><span>duración estimada</span></div>
+          </div>
+          <p class="note">Vista previa muda con tiempos estimados. El vídeo final lleva las voces chilenas elegidas, subtítulos sincronizados y efectos de sonido.</p>
+          <div id="fFinal" hidden></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel stack" aria-label="Editor de textos">
+    <h2>Textos</h2>
+    <div id="fCampos" class="stack"></div>
+    <details class="doc"><summary>Edición avanzada (números y gráficos)</summary>
+      <textarea id="fJson" rows="16" spellcheck="false" aria-label="Datos de la pieza en JSON"></textarea>
+      <button class="btn sm" id="fAplicar" type="button">Aplicar cambios</button>
+    </details>
+    <h2 style="margin:10px 0 0">Pie de publicación</h2>
+    <textarea id="fPie" rows="6" aria-label="Pie de publicación"></textarea>
+    <div class="row"><button class="btn sm" id="fCopiarPie" type="button">Copiar pie</button></div>
+  </section>
+</main>
+
+<div class="picker" id="picker" hidden>
+  <div class="picker-box" role="dialog" aria-modal="true" aria-labelledby="pickTitle">
+    <div class="row"><strong id="pickTitle" style="flex:1">Elige un dibujo</strong><button class="btn sm" id="pickClose" type="button">Cerrar</button></div>
+    <input type="text" id="pickSearch" placeholder="Buscar: dinero, corazón, casa, cerebro…" aria-label="Buscar dibujo">
+    <div class="picker-grid" id="pickGrid"></div>
+  </div>
+</div>
+
+<script>
+// ---------- Datos embebidos ----------
+const ICONS = /*ICONS*/{};
+const HAND = "__HAND__";
+// Búsqueda en español → nombres de iconos
+const ALIAS = {
+  dinero: 'wallet piggy-bank banknote coins credit-card circle-dollar-sign badge-dollar-sign', ahorro: 'piggy-bank coins', banco: 'landmark',
+  sueldo: 'wallet banknote', deuda: 'credit-card receipt', impuesto: 'receipt percent file-text landmark', factura: 'receipt file-text',
+  contabilidad: 'calculator file-text clipboard-list chart-bar receipt', grafico: 'chart-line chart-bar chart-pie trending-up trending-down',
+  casa: 'house home sofa bed', hogar: 'house sofa', comida: 'utensils apple carrot salad fish', cafe: 'coffee', compra: 'shopping-cart shopping-bag store',
+  amor: 'heart heart-handshake hand-heart', corazon: 'heart heart-crack heart-pulse', pareja: 'users heart', ruptura: 'heart-crack', persona: 'user user-round person-standing', gente: 'users',
+  cerebro: 'brain', mente: 'brain', emocion: 'smile frown angry meh laugh annoyed', feliz: 'smile laugh', triste: 'frown cloud-rain', enojo: 'angry flame',
+  salud: 'stethoscope heart-pulse activity pill', medico: 'stethoscope syringe', pastilla: 'pill', agua: 'droplet droplets glass-water', ejercicio: 'dumbbell bike footprints',
+  tiempo: 'clock hourglass alarm-clock timer calendar', trabajo: 'briefcase building handshake', negocio: 'briefcase store handshake rocket target', idea: 'lightbulb sparkles',
+  meta: 'target trophy flag rocket', exito: 'trophy crown star', estudio: 'book book-open graduation-cap notebook-pen school', telefono: 'phone smartphone',
+  mensaje: 'message-circle messages-square mail', alerta: 'triangle-alert circle-alert bell', si: 'check circle-check thumbs-up', no: 'x circle-x ban thumbs-down',
+  pregunta: 'circle-help', seguridad: 'shield shield-check lock', secreto: 'lock key eye-off', mascara: 'drama mask', viaje: 'plane car map compass route', flecha: 'arrow-right arrow-down repeat',
+};
+
+// ---------- Utilidades ----------
+const $ = (id) => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; };
+const h = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const k in props) { if (k === 'class') n.className = props[k]; else if (k.startsWith('on')) n.addEventListener(k.slice(2), props[k]); else if (props[k] !== undefined && props[k] !== null) n.setAttribute(k, props[k]); } for (const c of kids) if (c != null) n.append(c); return n; };
+const clone = (o) => JSON.parse(JSON.stringify(o));
+const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const words = (t) => (t || '').trim().split(/\s+/).filter(Boolean).length;
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const iconSvg = (name, size = 24, data = ICONS) => { const s = el('svg', {viewBox: '0 0 24 24', width: size, height: size, fill: 'none', stroke: '#1d1d1f', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'}); for (const d of data[name] || []) el('path', {d}, s); return s; };
+
+// ---------- Guion de ejemplo (se muestra al abrir; no es un registro guardado) ----------
+const EJEMPLO = {
+  titulo: 'La regla 50 30 20',
+  escenas: [
+    {voz: '¿Cobras y a fin de mes no sabes dónde se fue tu dinero? Hay una regla muy simple que lo cambia todo.', elementos: [{tipo: 'texto', texto: '¿A dónde se fue', estilo: 'titulo'}, {tipo: 'texto', texto: 'tu sueldo?', estilo: 'acento'}, {tipo: 'icono', nombre: 'wallet'}, {tipo: 'icono', nombre: 'circle-help', estilo: 'acento'}]},
+    {voz: 'Divide tu sueldo en tres partes. El cincuenta por ciento va a tus necesidades: arriendo, comida, cuentas y transporte.', elementos: [{tipo: 'texto', texto: '50%', estilo: 'acento'}, {tipo: 'icono', nombre: 'house'}, {tipo: 'icono', nombre: 'shopping-cart'}, {tipo: 'icono', nombre: 'receipt'}, {tipo: 'texto', texto: 'Necesidades', estilo: 'normal'}]},
+    {voz: 'El treinta por ciento es para tus gustos: salir, comer fuera, tus series. Sí, disfrutar también está en el plan.', elementos: [{tipo: 'texto', texto: '30%', estilo: 'acento'}, {tipo: 'icono', nombre: 'coffee'}, {tipo: 'icono', nombre: 'gamepad-2'}, {tipo: 'icono', nombre: 'plane'}, {tipo: 'texto', texto: 'Gustos', estilo: 'normal'}]},
+    {voz: 'Y el veinte por ciento, apenas cobras, directo al ahorro o a pagar deudas. Primero te pagas a ti.', elementos: [{tipo: 'texto', texto: '20%', estilo: 'acento'}, {tipo: 'icono', nombre: 'piggy-bank', estilo: 'acento'}, {tipo: 'flecha'}, {tipo: 'texto', texto: 'Primero te pagas a ti', estilo: 'normal'}]},
+  ],
+  cierre: {nota: ['No es cuánto', 'ganas.', '', 'Es cuánto', 'decides', 'guardar.'], cta: 'Guárdalo para tu próximo sueldo', voz: 'No es cuánto ganas, es cuánto decides guardar. Guarda este video para tu próximo sueldo.'},
+  pie: 'La regla 50/30/20 para que tu sueldo te alcance 💸 ¿Cuál de las tres partes te cuesta más? 👇\n\n#finanzaspersonales #ahorro #dinero #educacionfinanciera #presupuesto',
+};
+
+// ---------- Maquetación (misma lógica que generador/maquetar.mjs) ----------
+// colores de la pizarra: blanca (sugerida), marca o verde (tiza)
+const PALETAS_P = {blanca: {fondo: '#fdfdfb', tinta: '#1d1d1f', acento: '#1e88e5', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}, marca: {fondo: '#fffbf0', tinta: '#1a1a1a', acento: '#c2410c', postit: '#F8B028', postitTinta: '#1a1a1a', postitAcento: '#1E2A44'}, verde: {fondo: '#26473c', tinta: '#f3f1e7', acento: '#ffe066', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}};
+let PALP = PALETAS_P.blanca, INK = PALP.tinta, ACCENT = PALP.acento;
+const W = 1080, MARGEN = 80, ANCHO = W - 2 * MARGEN, ZONA = {top: 230, bottom: 1700}, FPS = 30, TRANS = 16;
+let ESTILOS = {};
+const aplicarPaleta = (t) => { PALP = PALETAS_P[t] ?? PALETAS_P.blanca; INK = PALP.tinta; ACCENT = PALP.acento; ESTILOS = {titulo: {size: 104, color: INK}, acento: {size: 96, color: ACCENT, sub: true}, normal: {size: 74, color: INK}, pequeno: {size: 58, color: INK}}; };
+aplicarPaleta('blanca');
+const CHAR_W = 0.47;
+const envolver = (t, size) => {
+  const max = Math.floor(ANCHO / (size * CHAR_W)); const ps = t.split(/\s+/);
+  if (Math.max(...ps.map((p) => p.length)) > max) return envolver(t, Math.floor(size * 0.9));
+  const ls = []; let a = '';
+  for (const p of ps) { if ((a + ' ' + p).trim().length > max) { ls.push(a); a = p; } else a = (a + ' ' + p).trim(); }
+  if (a) ls.push(a);
+  if (ls.length === 2 && ls[1].split(' ').length === 1 && ls[0].split(' ').length > 2) { const m = Math.ceil(ps.length / 2); return {size, lineas: [ps.slice(0, m).join(' '), ps.slice(m).join(' ')]}; }
+  return {size, lineas: ls};
+};
+const fTexto = (t) => Math.max(14, Math.min(46, Math.round(t.length * 1.25)));
+const bloques = (els) => {
+  const out = [];
+  for (const e of els) {
+    if (e.tipo === 'icono') { if (!ICONS[e.nombre]) continue; const l = out[out.length - 1]; if (l && l.tipo === 'iconos' && l.items.length < 3) l.items.push(e); else out.push({tipo: 'iconos', items: [e]}); }
+    else if (e.tipo === 'texto' && (e.texto || '').trim()) { const est = ESTILOS[e.estilo] || ESTILOS.normal; const t = e.texto.trim(); const base = t.length <= 4 ? est.size * 2.1 : t.length <= 8 ? est.size * 1.35 : est.size; const {size, lineas} = envolver(t, Math.round(base)); out.push({tipo: 'texto', est, size, lineas}); }
+    else if (e.tipo === 'flecha') out.push({tipo: 'flecha'});
+    else if (e.tipo === 'gesto' && GESTOS_WB.includes(e.gesto)) out.push({tipo: 'gesto', gesto: e.gesto});
+    else if (e.tipo === 'imagen' && e.trazos?.length) out.push({tipo: 'imagen', el: e});
+  }
+  return out;
+};
+const GESTOS_WB = ['presentar', 'borrar'];
+const alto = (b) => b.tipo === 'gesto' ? 0 : b.tipo === 'imagen' ? b.el.alto * Math.min(ANCHO / b.el.ancho, 760 / b.el.alto) + 20 : b.tipo === 'iconos' ? (b.items.length === 1 ? 380 : b.items.length === 2 ? 320 : 260) : b.tipo === 'flecha' ? 130 : b.lineas.length * b.size * 1.18 + (b.est.sub ? 30 : 0);
+const maquetarEscena = (esc) => {
+  const tramos = [[]];
+  for (const e of esc.elementos || []) { if (e.tipo === 'gesto' && e.gesto === 'borrar') tramos.push([e], []); else tramos[tramos.length - 1].push(e); }
+  return tramos.flatMap((t) => (t.length === 1 && t[0].tipo === 'gesto' && t[0].gesto === 'borrar' ? [{kind: 'gesto', gesto: 'borrar', frames: 44, gap: 4}] : maquetarTramo(t)));
+};
+const maquetarTramo = (elementos) => {
+  const bs = bloques(elementos); const GAP = 56;
+  const total = bs.reduce((a, b) => a + alto(b), 0) + GAP * Math.max(0, bs.length - 1);
+  const k = Math.min(1, (ZONA.bottom - ZONA.top) / Math.max(1, total));
+  let y = ZONA.top + ((ZONA.bottom - ZONA.top) - total * k) / 2; const st = [];
+  bs.forEach((b, bi) => {
+    const hh = alto(b) * k; const gap = bi === 0 ? 2 : 5;
+    if (b.tipo === 'gesto') { st.push({kind: 'gesto', gesto: b.gesto, frames: 40, gap: 4}); return; }
+    if (b.tipo === 'imagen') { const {ancho, alto: al, trazos} = b.el; const sc = Math.min(ANCHO / ancho, 760 / al) * k;
+      st.push({kind: 'path', d: trazos.map((t) => t).join(' '), x: W / 2 - (ancho / 2) * sc, y: y + hh / 2 - (al / 2) * sc, sc, width: 6, color: b.el.estilo === 'acento' ? ACCENT : INK, frames: Math.max(40, Math.min(170, Math.round(trazos.join('').length / 30))), gap}); y += hh + GAP * k; return; }
+    if (b.tipo === 'iconos') { const n = b.items.length; const size = (n === 1 ? 300 : n === 2 ? 250 : 210) * k; const paso = ANCHO / n;
+      b.items.forEach((it, i) => st.push({kind: 'icon', name: it.nombre, x: MARGEN + paso * (i + 0.5), y: y + hh / 2, s: size / 24, color: it.estilo === 'acento' ? ACCENT : INK, frames: 30, gap: i === 0 ? gap : 3})); }
+    else if (b.tipo === 'flecha') st.push({kind: 'path', d: 'M 0 -55 C 20 -18 -15 18 0 55 M 0 55 l -18 -26 M 0 55 l 20 -24', x: W / 2, y: y + hh / 2, width: 7, color: INK, frames: 12, gap});
+    else { const size = Math.round(b.size * k); b.lineas.forEach((l, li) => { const base = y + size * 1.18 * li + size * 0.95;
+      st.push({kind: 'text', text: l, x: W / 2, y: base, size, color: b.est.color, frames: fTexto(l), gap: li === 0 ? gap : 2});
+      if (b.est.sub && li === b.lineas.length - 1) { const w = Math.min(ANCHO, l.length * size * CHAR_W); st.push({kind: 'path', d: `M ${-w / 2} 0 C ${-w / 4} 10 ${w / 4} -8 ${w / 2} 4`, x: W / 2, y: base + size * 0.28, width: 7, color: ACCENT, frames: 10, gap: 1}); } }); }
+    y += hh + GAP * k;
+  });
+  return st;
+};
+// Duración de la voz estimada (la voz real se mide al generar el vídeo)
+const vozSeg = (t) => words(t) / 2.6 + 0.4;
+const construir = (g) => {
+  const escenas = (g.escenas || []).map((e) => ({strokes: maquetarEscena(e), voz: e.voz || ''}));
+  if (g.cierre) { const nota = (g.cierre.nota || []).slice(0, 7); escenas.push({cierre: true, voz: g.cierre.voz || '', strokes: [{kind: 'note', lines: nota, frames: Math.max(45, nota.join('').length * 1.4 | 0), gap: 2}, ...(g.cierre.cta ? [{kind: 'text', text: g.cierre.cta, x: 540, y: 1560, size: 66, color: ACCENT, frames: fTexto(g.cierre.cta), gap: 8}] : []), ...(GESTOS_WB.includes(g.cierre.gesto) ? [{kind: 'gesto', gesto: g.cierre.gesto, frames: 40, gap: 4}] : [])]}); }
+  let t = 0; const out = [];
+  escenas.forEach((sc, si) => {
+    if (si > 0) t += TRANS;
+    const draw = sc.strokes.reduce((a, s) => a + s.gap + s.frames, 0); const voice = Math.ceil(vozSeg(sc.voz) * FPS);
+    const kk = voice * 0.92 > draw && draw > 0 ? (voice * 0.92) / draw : 1; const start = t;
+    sc.strokes.forEach((s) => { s.frames = Math.round(s.frames * kk); s.gap = Math.round(s.gap * kk); t += s.gap; s.start = t; t += s.frames; s.end = t; s.scene = si; });
+    const newDraw = t - start; t += Math.max(sc.cierre ? 40 : 16, voice - newDraw + 14);
+    out.push({...sc, start, end: t, index: si});
+  });
+  return {escenas: out, total: t};
+};
+
+// ---------- Dibujo de la pizarra (SVG) ----------
+let fontsReady = false;
+const pintar = (svg, plan, opts = {}) => {
+  svg.textContent = '';
+  el('rect', {x: -5000, y: -500, width: 20000, height: 3000, fill: PALP.fondo}, svg);
+  const cam = el('g', {}, svg); const drawn = [];
+  plan.escenas.forEach((sc) => {
+    const ox = sc.index * W; const g = el('g', {transform: `translate(${ox},0)`}, cam);
+    for (const s of sc.strokes) {
+      if (s.kind === 'icon') {
+        const gi = el('g', {transform: `translate(${s.x},${s.y}) scale(${s.s}) translate(-12,-12)`}, g);
+        const paths = (ICONS[s.name] || []).map((d) => el('path', {d, fill: 'none', stroke: s.color, 'stroke-width': 9 / s.s, 'stroke-linecap': 'round', 'stroke-linejoin': 'round'}, gi));
+        const lens = paths.map((p) => { try { return p.getTotalLength(); } catch { return 10; } });
+        paths.forEach((p, i) => { p.style.strokeDasharray = lens[i]; p.style.strokeDashoffset = 0; });
+        drawn.push({s, paths, lens, ox, tot: lens.reduce((a, b) => a + b, 0)});
+      } else if (s.kind === 'path') {
+        const p = el('path', {d: s.d, transform: `translate(${s.x},${s.y}) scale(${s.sc || 1})`, fill: 'none', stroke: s.color, 'stroke-width': s.width / (s.sc || 1), 'stroke-linecap': 'round', 'stroke-linejoin': 'round'}, g);
+        let L = 10; try { L = p.getTotalLength(); } catch {} p.style.strokeDasharray = L; p.style.strokeDashoffset = 0; drawn.push({s, paths: [p], lens: [L], ox, tot: L});
+      } else if (s.kind === 'text') {
+        const id = 'c' + Math.random().toString(36).slice(2, 9);
+        const cp = el('clipPath', {id}, g); const r = el('rect', {x: 0, y: s.y - s.size * 1.1, width: W, height: s.size * 1.5}, cp);
+        const tx = el('text', {x: s.x, y: s.y, 'text-anchor': 'middle', 'font-family': 'Patrick Hand, Caveat, cursive', 'font-size': s.size, fill: s.color, 'clip-path': `url(#${id})`}, g); tx.textContent = s.text;
+        let bw = s.text.length * s.size * CHAR_W; try { bw = tx.getComputedTextLength() || bw; } catch {}
+        drawn.push({s, clip: r, left: s.x - bw / 2, bw, ox});
+      } else if (s.kind === 'gesto') {
+        const nombres = {presentar: '✋ Tu mano presenta', borrar: '🧽 Tu mano borra la pizarra'};
+        const gg = el('g', {opacity: 0}, g);
+        el('rect', {x: 240, y: 1700, width: 600, height: 110, rx: 55, fill: '#1a1f26', opacity: 0.85}, gg);
+        const tx = el('text', {x: 540, y: 1772, 'text-anchor': 'middle', 'font-family': 'Figtree, sans-serif', 'font-size': 46, 'font-weight': 700, fill: '#fff'}, gg); tx.textContent = nombres[s.gesto];
+        drawn.push({s, gesto: gg, ox});
+      } else if (s.kind === 'note') {
+        const lineH = 92, n = s.lines.length, top = 880 - (n * lineH) / 2 - 60;
+        const gn = el('g', {transform: 'rotate(-3 540 880)'}, g);
+        el('rect', {x: 160 + 14, y: top + 22, width: 760, height: n * lineH + 120, rx: 6, fill: 'rgba(0,0,0,.12)'}, gn);
+        el('rect', {x: 160, y: top, width: 760, height: n * lineH + 120, rx: 4, fill: PALP.postit}, gn);
+        const lines = []; let k = 0;
+        s.lines.forEach((l, li) => { if (!l) return; const id = 'n' + Math.random().toString(36).slice(2, 9); const cp = el('clipPath', {id}, gn); const yb = top + 60 + li * lineH + 66; const r = el('rect', {x: 0, y: yb - 80, width: W, height: 100}, cp);
+          const tx = el('text', {x: 540, y: yb, 'text-anchor': 'middle', 'font-family': 'Caveat, cursive', 'font-weight': 700, 'font-size': 78, fill: li >= 3 ? PALP.postitAcento : PALP.postitTinta, 'clip-path': `url(#${id})`}, gn); tx.textContent = l;
+          let bw = l.length * 34; try { bw = tx.getComputedTextLength() || bw; } catch {} lines.push({clip: r, left: 540 - bw / 2, bw, yb, k: k++}); });
+        drawn.push({s, note: gn, lines, ox, top});
+      }
+    }
+  });
+  const hand = opts.hand ? el('image', {href: HAND, width: 713, height: 803, x: 4000, y: 4000}, cam) : null;
+  return {cam, drawn, hand};
+};
+// Aplica el instante f (en frames) a la escena pintada
+const aplicar = (view, plan, f) => {
+  let camX = 0;
+  plan.escenas.forEach((sc, i) => { if (i > 0) { const k = Math.min(1, Math.max(0, (f - (sc.start - TRANS)) / TRANS)); camX += (k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2) * W; } });
+  view.cam.setAttribute('transform', `translate(${-camX},0)`);
+  let tip = null;
+  const borrar = view.drawn.filter((d) => d.gesto && d.s.gesto === 'borrar' && f >= d.s.start);
+  for (const d of view.drawn) {
+    if (d.gesto) { d.gesto.setAttribute('opacity', f >= d.s.start && f < d.s.end ? 1 : 0); continue; }
+    const b = borrar.find((x) => x.s.scene === d.s.scene && d.s.end <= x.s.start);
+    const op = b ? Math.max(0, 1 - (f - b.s.start) / Math.max(1, b.s.end - b.s.start)) : 1;
+    (d.paths || []).forEach((pa) => pa.setAttribute('opacity', op)); if (d.clip) d.clip.parentNode.parentNode.querySelector(`[clip-path="url(#${d.clip.parentNode.id})"]`)?.setAttribute('opacity', op);
+    const s = d.s; const p = Math.min(1, Math.max(0, (f - s.start) / Math.max(1, s.end - s.start)));
+    const active = f >= s.start && f < s.end;
+    if (d.paths) {
+      let acc = p * d.tot;
+      d.paths.forEach((pa, i) => { const L = d.lens[i]; const take = Math.min(L, Math.max(0, acc)); pa.style.strokeDashoffset = L - take; if (active && acc > 0 && acc <= L) { try { const pt = pa.getPointAtLength(take); tip = s.kind === 'icon' ? {x: d.ox + s.x + (pt.x - 12) * s.s, y: s.y + (pt.y - 12) * s.s} : {x: d.ox + s.x + pt.x * (s.sc || 1), y: s.y + pt.y * (s.sc || 1)}; } catch {} } acc -= L; });
+    } else if (d.clip) {
+      if (p >= 1) { d.clip.setAttribute('x', -W); d.clip.setAttribute('width', 3 * W); } else { d.clip.setAttribute('x', d.left - 10); d.clip.setAttribute('width', p * (d.bw + 20)); }
+      if (active) tip = {x: d.ox + d.left + p * d.bw, y: s.y - s.size * 0.32 + Math.sin(f * 1.7) * s.size * 0.15};
+    } else if (d.note) {
+      const drop = Math.min(1, Math.max(0, (f - s.start) / 10)); d.note.style.opacity = f >= s.start ? 1 : 0;
+      d.note.setAttribute('transform', `translate(0 ${(1 - (1 - Math.pow(1 - drop, 3))) * -1400}) rotate(-3 540 880)`);
+      const wp = Math.max(0, (p - 0.2) / 0.8); const n = d.lines.length;
+      d.lines.forEach((ln) => { const lp = Math.min(1, Math.max(0, wp * n - ln.k)); if (lp >= 1) { ln.clip.setAttribute('x', -W); ln.clip.setAttribute('width', 3 * W); } else { ln.clip.setAttribute('x', ln.left - 10); ln.clip.setAttribute('width', lp * (ln.bw + 20)); } if (active && lp > 0 && lp < 1) tip = {x: d.ox + ln.left + lp * ln.bw, y: ln.yb - 30 + Math.sin(f * 1.7) * 10}; });
+    }
+  }
+  if (view.hand) {
+    if (!tip) tip = {x: camX + 1400, y: 2700};
+    view.lastTip = view.lastTip ? {x: view.lastTip.x + (tip.x - view.lastTip.x) * 0.35, y: view.lastTip.y + (tip.y - view.lastTip.y) * 0.35} : tip;
+    view.hand.setAttribute('x', view.lastTip.x - 2.25); view.hand.setAttribute('y', view.lastTip.y - 322.6); view.hand.setAttribute('transform', `rotate(-26 ${view.lastTip.x} ${view.lastTip.y})`);
+  }
+};
+
+// ---------- Estado ----------
+let guion = clone(EJEMPLO);
+let docId = null, estado = 'ejemplo', videoUrl = null;
+let sel = 0, plan = null, view = null, frame = 0, playing = false, raf = 0, lastTs = 0, spokenScene = -1;
+let db = null, sample = null, downloads = null, canWrite = true;
+let biblio = [];
+
+const guardarBorrador = () => store.set('cda-borrador', {guion, docId, estado});
+
+// ---------- Render general ----------
+const rebuild = (keepFrame) => {
+  aplicarPaleta(guion.tema); $('inColores').value = guion.tema || 'blanca';
+  plan = construir(clone(guion));
+  view = pintar($('board'), plan, {hand: true});
+  if (!keepFrame) frame = plan.escenas[sel] ? plan.escenas[sel].end - 1 : 0;
+  frame = Math.min(frame, plan.total);
+  aplicar(view, plan, frame);
+  renderFacts(); renderStrip(); renderTime();
+};
+const renderFacts = () => {
+  $('fDur').textContent = Math.round(plan.total / FPS) + ' s';
+  $('fPiz').textContent = (guion.escenas || []).length + (guion.cierre ? ' + 1' : '');
+  $('fPal').textContent = [...(guion.escenas || []).map((e) => e.voz), guion.cierre?.voz].reduce((a, t) => a + words(t), 0);
+  $('fDib').textContent = (guion.escenas || []).reduce((a, e) => a + (e.elementos || []).filter((x) => x.tipo === 'icono').length, 0);
+};
+const renderTime = () => {
+  $('time').textContent = `${fmt(frame / FPS)} / ${fmt(plan.total / FPS)}`;
+  $('barFill').style.width = (100 * frame / Math.max(1, plan.total)) + '%';
+  const cur = plan.escenas.findIndex((s) => frame < s.end);
+  $('badge').textContent = `${(cur < 0 ? plan.escenas.length - 1 : cur) + 1} / ${plan.escenas.length}`;
+};
+const renderStrip = () => {
+  const strip = $('strip'); strip.textContent = '';
+  plan.escenas.forEach((sc, i) => {
+    const sv = el('svg', {viewBox: `${i * W} 0 1080 1920`});
+    const v = pintar(sv, {escenas: plan.escenas, total: plan.total});
+    aplicar(v, plan, sc.end - 1); v.cam.setAttribute('transform', 'translate(0,0)');
+    const b = h('button', {class: 'thumb' + (i === sel ? ' sel' : ''), type: 'button', 'aria-label': sc.cierre ? 'Cierre' : `Pizarra ${i + 1}`, onclick: () => { sel = i; stop(); frame = sc.end - 1; aplicar(view, plan, frame); renderTime(); renderStrip(); renderInspector(); }},
+      sv, h('span', {class: 'n'}, sc.cierre ? '★' : String(i + 1)), h('span', {class: 'd'}, Math.round((sc.end - sc.start) / FPS) + 's'));
+    strip.append(b);
+  });
+  strip.append(h('button', {class: 'thumb add', type: 'button', onclick: () => { stop(); guion.escenas.push({voz: '', elementos: [{tipo: 'texto', texto: 'Nueva idea', estilo: 'normal'}]}); sel = guion.escenas.length - 1; changed(); }}, '+ Pizarra'));
+};
+
+// ---------- Inspector ----------
+const renderInspector = () => {
+  const box = $('inspector'); box.textContent = '';
+  const nEsc = (guion.escenas || []).length;
+  const esCierre = sel >= nEsc;
+  if (esCierre && guion.cierre) {
+    const c = guion.cierre;
+    box.append(h('h2', {}, 'Cierre · post-it final'),
+      h('label', {class: 'f', for: 'cNota'}, 'Frase del post-it (una línea por renglón, máx. ~16 letras)', Object.assign(h('textarea', {id: 'cNota', rows: 6, oninput: (e) => { c.nota = e.target.value.split('\n'); changed(true); }}), {value: (c.nota || []).join('\n')})),
+      h('label', {class: 'f', for: 'cCta'}, 'Llamada a la acción', Object.assign(h('input', {id: 'cCta', type: 'text', oninput: (e) => { c.cta = e.target.value; changed(true); }}), {value: c.cta || ''})),
+      h('label', {class: 'f', for: 'cGesto'}, 'Gesto final con tu mano', (() => { const sg = h('select', {id: 'cGesto', onchange: (ev) => { if (ev.target.value) c.gesto = ev.target.value; else delete c.gesto; changed(); }}); for (const [v, t] of [['', 'Ninguno'], ['presentar', '✋ Presentar (palma)']].filter(([v]) => !v || GESTOS_WB.includes(v) || v === c.gesto)) sg.append(h('option', {value: v}, t)); sg.value = c.gesto || ''; return sg; })()),
+      vozField(c, 'cVoz'));
+  } else {
+    const e = guion.escenas[sel]; if (!e) return;
+    box.append(h('div', {class: 'row'}, h('h2', {style: 'flex:1;margin:0'}, `Pizarra ${sel + 1}${sel === 0 ? ' · gancho' : ''}`),
+      h('button', {class: 'btn sm', type: 'button', 'aria-label': 'Mover pizarra antes', disabled: sel === 0 ? '' : null, onclick: () => { [guion.escenas[sel - 1], guion.escenas[sel]] = [guion.escenas[sel], guion.escenas[sel - 1]]; sel--; changed(); }}, '←'),
+      h('button', {class: 'btn sm', type: 'button', 'aria-label': 'Mover pizarra después', disabled: sel >= nEsc - 1 ? '' : null, onclick: () => { [guion.escenas[sel + 1], guion.escenas[sel]] = [guion.escenas[sel], guion.escenas[sel + 1]]; sel++; changed(); }}, '→'),
+      h('button', {class: 'btn sm', type: 'button', disabled: nEsc <= 1 ? '' : null, onclick: () => { guion.escenas.splice(sel, 1); sel = Math.max(0, sel - 1); changed(); }}, 'Borrar')));
+    box.append(vozField(e, 'eVoz'));
+    const list = h('div', {class: 'el-list'});
+    (e.elementos || []).forEach((it, i) => list.append(elementoRow(e, it, i)));
+    box.append(h('h2', {style: 'margin:6px 0 0'}, 'Lo que dibuja la mano'), list,
+      h('div', {class: 'row'},
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'texto', texto: 'Texto', estilo: 'normal'}); changed(); }}, '+ Texto'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'icono', nombre: 'lightbulb'}); changed(); }}, '+ Dibujo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'flecha'}); changed(); }}, '+ Flecha'),
+        GESTOS_WB.length ? h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'gesto', gesto: GESTOS_WB[0]}); changed(); }}, '+ Gesto') : null,
+        h('button', {class: 'btn sm', type: 'button', onclick: () => elegirImagen(e)}, '+ Imagen a boceto')),
+      h('p', {class: 'note', id: 'imgMsg'}),
+      h('button', {class: 'btn', type: 'button', id: 'btnRegen', onclick: regenerarPizarra, hidden: sample ? null : ''}, '↻ Reescribir esta pizarra con Claude'),
+      h('div', {id: 'regenMsg'}));
+  }
+  box.append(h('h2', {style: 'margin:10px 0 0'}, 'Pie de publicación'),
+    Object.assign(h('textarea', {id: 'inPie', rows: 4, 'aria-label': 'Pie de publicación', oninput: (ev) => { guion.pie = ev.target.value; changed(true); }}), {value: guion.pie || ''}),
+    h('div', {class: 'row'}, h('button', {class: 'btn sm', type: 'button', onclick: (ev) => copiar(guion.pie || '', ev.target)}, 'Copiar pie')));
+};
+const vozField = (obj, id) => {
+  const info = h('span', {class: 'note'});
+  const upd = () => { info.textContent = `${words(obj.voz)} palabras · ~${vozSeg(obj.voz).toFixed(1)} s`; };
+  const ta = Object.assign(h('textarea', {id, rows: 3, oninput: (e) => { obj.voz = e.target.value; upd(); changed(true); }}), {value: obj.voz || ''});
+  upd();
+  return h('label', {class: 'f', for: id}, 'Voz en off', ta, info);
+};
+const elementoRow = (e, it, i) => {
+  const move = (dir) => { const j = i + dir; if (j < 0 || j >= e.elementos.length) return; [e.elementos[i], e.elementos[j]] = [e.elementos[j], e.elementos[i]]; changed(); };
+  const ops = h('div', {class: 'ops'},
+    h('button', {class: 'btn icon sm', type: 'button', 'aria-label': 'Subir', onclick: () => move(-1)}, '↑'),
+    h('button', {class: 'btn icon sm', type: 'button', 'aria-label': 'Bajar', onclick: () => move(1)}, '↓'),
+    h('button', {class: 'btn icon sm', type: 'button', 'aria-label': 'Quitar', onclick: () => { e.elementos.splice(i, 1); changed(); }}, '×'));
+  const body = h('div', {class: 'body'});
+  const estiloSel = (opts) => { const s = h('select', {'aria-label': 'Estilo', onchange: (ev) => { it.estilo = ev.target.value || undefined; changed(); }}); for (const [v, t] of opts) s.append(h('option', {value: v}, t)); s.value = it.estilo || opts[0][0]; return s; };
+  let kind = 'Flecha';
+  if (it.tipo === 'texto') {
+    kind = 'Texto';
+    body.append(Object.assign(h('input', {type: 'text', 'aria-label': 'Texto', oninput: (ev) => { it.texto = ev.target.value; changed(true); }}), {value: it.texto || ''}),
+      estiloSel([['normal', 'Normal'], ['titulo', 'Título'], ['acento', 'Acento azul'], ['pequeno', 'Pequeño']]));
+    if ((it.texto || '').split(/\s+/).length > 8) body.append(h('span', {class: 'note', style: 'color:var(--warn)'}, 'Mejor ≤ 8 palabras'));
+  } else if (it.tipo === 'gesto') {
+    kind = 'Gesto con tu mano';
+    const sg = h('select', {'aria-label': 'Gesto', onchange: (ev) => { it.gesto = ev.target.value; changed(); }});
+    for (const [v, t] of [['presentar', '✋ Presentar (palma)'], ['borrar', '🧽 Borrar la pizarra']].filter(([v]) => GESTOS_WB.includes(v) || v === it.gesto)) sg.append(h('option', {value: v}, t));
+    sg.value = it.gesto || 'presentar'; body.append(sg);
+    if (it.gesto === 'borrar') body.append(h('span', {class: 'note'}, 'Lo anterior se borra; lo que sigue se dibuja en limpio.'));
+  } else if (it.tipo === 'imagen') {
+    kind = 'Imagen a boceto';
+    const mini = el('svg', {viewBox: `0 0 ${it.ancho} ${it.alto}`, width: 64, height: 64, style: 'background:#fff;border-radius:6px;border:1px solid var(--line)'});
+    for (const d of it.trazos || []) el('path', {d, fill: 'none', stroke: '#1d1d1f', 'stroke-width': Math.max(1, it.ancho / 90)}, mini);
+    body.append(mini, h('span', {class: 'note'}, `${(it.trazos || []).length} trazos · ${it.nombre || 'imagen'}`), estiloSel([['', 'Negro'], ['acento', 'Azul']]));
+  } else if (it.tipo === 'icono') {
+    kind = 'Dibujo';
+    body.append(h('button', {class: 'icon-btn', type: 'button', onclick: () => abrirPicker((n) => { it.nombre = n; changed(); })}, iconSvg(it.nombre), it.nombre),
+      estiloSel([['', 'Negro'], ['acento', 'Azul']]));
+  }
+  return h('div', {class: 'el'}, h('div', {class: 'kind'}, kind), ops, body);
+};
+
+// ---------- Documento: cargar archivo de texto ----------
+const cargarTexto = (inputId, areaId) => $(inputId)?.addEventListener('change', async (e) => { const f = e.target.files?.[0]; if (f) { try { $(areaId).value = (await f.text()).slice(0, 60000); } catch {} } });
+cargarTexto('inDocFile', 'inDoc');
+
+// ---------- Imagen → boceto (en el navegador) ----------
+const elegirImagen = (esc) => {
+  const inp = h('input', {type: 'file', accept: 'image/*'});
+  inp.addEventListener('change', async () => {
+    const f = inp.files?.[0]; if (!f) return;
+    const msg = $('imgMsg'); if (msg) msg.textContent = 'Convirtiendo a boceto…';
+    try {
+      const url = URL.createObjectURL(f); const im = new Image(); im.src = url; await im.decode();
+      const k = Math.min(1, 320 / Math.max(im.naturalWidth, im.naturalHeight));
+      const w = Math.max(2, Math.round(im.naturalWidth * k)), hh = Math.max(2, Math.round(im.naturalHeight * k));
+      const cv = document.createElement('canvas'); cv.width = w; cv.height = hh; const cx = cv.getContext('2d');
+      cx.fillStyle = '#fff'; cx.fillRect(0, 0, w, hh); cx.drawImage(im, 0, 0, w, hh); URL.revokeObjectURL(url);
+      const px = cx.getImageData(0, 0, w, hh).data; const gris = new Uint8Array(w * hh);
+      for (let i = 0; i < w * hh; i++) gris[i] = 0.299 * px[i * 4] + 0.587 * px[i * 4 + 1] + 0.114 * px[i * 4 + 2];
+      const r = vectorizar(gris, w, hh);
+      if (!r.trazos.length) throw new Error('vacío');
+      esc.elementos.push({tipo: 'imagen', nombre: f.name, ...r}); changed();
+    } catch { if (msg) { msg.textContent = 'No se pudo convertir esa imagen. Prueba con otra (JPG o PNG con buen contraste).'; msg.style.color = 'var(--danger)'; } }
+  });
+  inp.click();
+};
+
+// ---------- Selector de dibujos ----------
+let pickCb = null, pickFuente = null;
+const abrirPicker = (cb, fuente) => { pickCb = cb; pickFuente = fuente || {nombres: Object.keys(ICONS), data: ICONS}; $('picker').hidden = false; $('pickSearch').value = ''; llenarPicker(''); $('pickSearch').focus(); };
+const llenarPicker = (q) => {
+  const grid = $('pickGrid'); grid.textContent = '';
+  const qn = q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+  let names = pickFuente.nombres;
+  if (qn) { const extra = Object.entries(ALIAS).filter(([k]) => k.startsWith(qn) || qn.startsWith(k)).flatMap(([, v]) => v.split(' ')); names = names.filter((n) => n.includes(qn) || extra.includes(n)); }
+  for (const n of names) grid.append(h('button', {type: 'button', onclick: () => { $('picker').hidden = true; pickCb && pickCb(n); }}, iconSvg(n, 24, pickFuente.data), n));
+  if (!names.length) grid.append(h('div', {class: 'empty'}, 'Sin resultados. Prueba con otra palabra.'));
+};
+$('pickSearch').addEventListener('input', (e) => llenarPicker(e.target.value));
+$('pickClose').addEventListener('click', () => { $('picker').hidden = true; });
+$('picker').addEventListener('click', (e) => { if (e.target.id === 'picker') $('picker').hidden = true; });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('picker').hidden = true; });
+
+// ---------- Cambios ----------
+let rebuildTimer = 0;
+const changed = (soft) => {
+  if (estado === 'listo' || estado === 'pedido') { estado = 'borrador'; }
+  if (estado === 'ejemplo') estado = 'borrador';
+  guardarBorrador(); renderHead();
+  clearTimeout(rebuildTimer);
+  if (soft) rebuildTimer = setTimeout(() => rebuild(true), 350);
+  else { rebuild(); renderInspector(); }
+};
+const renderHead = () => {
+  $('inTitulo').value = guion.titulo || '';
+  const map = {ejemplo: ['ejemplo', 'Ejemplo'], borrador: ['borrador', docId ? 'Borrador guardado' : 'Sin guardar'], pedido: ['pedido', 'Vídeo pedido'], listo: ['listo', 'Vídeo listo']};
+  const [c, t] = map[estado] || map.borrador;
+  $('stateChip').replaceChildren(h('span', {class: 'chip ' + c}, t));
+  const fv = $('finalVideo');
+  if (estado === 'listo' && videoUrl) { fv.hidden = false; fv.replaceChildren(h('h2', {}, 'Vídeo final'), h('video', {class: 'final', src: videoUrl, controls: '', playsinline: ''})); }
+  else fv.hidden = true;
+  const ob = $('orderBanner');
+  if (estado === 'pedido') { ob.hidden = false; ob.replaceChildren(h('div', {class: 'banner'}, h('div', {}, 'Vídeo pedido. Para generarlo, escríbele a Claude en el chat: ', h('code', {}, 'Renderiza mis vídeos pedidos'), '. Cuando esté listo aparecerá aquí.'))); }
+  else ob.hidden = true;
+};
+$('inTitulo').addEventListener('input', (e) => { guion.titulo = e.target.value; guardarBorrador(); });
+
+// ---------- Reproductor ----------
+const tick = (ts) => {
+  if (!playing) return;
+  const dt = lastTs ? (ts - lastTs) / 1000 : 0; lastTs = ts;
+  frame += dt * FPS;
+  if (frame >= plan.total) { frame = plan.total; stop(); }
+  const cur = plan.escenas.findIndex((s) => frame >= s.start && frame < s.end);
+  if (cur >= 0 && cur !== spokenScene) { spokenScene = cur; hablar(plan.escenas[cur].voz); if (cur !== sel) { sel = cur; renderStrip(); renderInspector(); } }
+  aplicar(view, plan, frame); renderTime();
+  if (playing) raf = requestAnimationFrame(tick);
+};
+const play = () => { if (frame >= plan.total - 1) frame = 0; playing = true; lastTs = 0; spokenScene = -1; $('btnPlay').textContent = '❚❚ Pausa'; raf = requestAnimationFrame(tick); };
+const stop = () => { playing = false; cancelAnimationFrame(raf); $('btnPlay').textContent = '▶ Reproducir'; try { speechSynthesis.cancel(); } catch {} };
+const hablar = (t) => { if (!$('inVoz').checked || !t) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'es-MX'; u.rate = 1.05; speechSynthesis.speak(u); } catch {} };
+$('btnPlay').addEventListener('click', () => (playing ? stop() : play()));
+const irA = (i) => { stop(); sel = Math.max(0, Math.min(plan.escenas.length - 1, i)); frame = plan.escenas[sel].end - 1; aplicar(view, plan, frame); renderTime(); renderStrip(); renderInspector(); };
+$('btnPrev').addEventListener('click', () => irA(sel - 1));
+$('btnNext').addEventListener('click', () => irA(sel + 1));
+$('bar').addEventListener('click', (e) => { const r = e.currentTarget.getBoundingClientRect(); frame = ((e.clientX - r.left) / r.width) * plan.total; view.lastTip = null; aplicar(view, plan, frame); renderTime(); });
+
+// ---------- Claude: escribir guiones ----------
+const CATALOGO = Object.keys(ICONS);
+const REGLAS = `Eres guionista de vídeos verticales "whiteboard": una mano dibuja y escribe en una pizarra mientras una voz en off explica. Escribes en español latinoamericano neutro.
+Reglas:
+- Pizarra 1 = gancho: pregunta o afirmación que genere curiosidad o tensión. Nunca empieces con "Hola" ni presentaciones.
+- En la pizarra van palabras clave, NO la narración. Cada texto máximo 8 palabras; cifras y palabras sueltas impactan más.
+- En "voz", escribe las preguntas con «¿…?» y las exclamaciones con «¡…!»: la voz sube en las preguntas y suena con más energía en las exclamaciones.
+- Como máximo un texto con estilo "acento" (color de acento) por pizarra, para la idea clave.
+- Cada pizarra lleva 1-3 dibujos (tipo "icono") que ilustren la idea. SOLO puedes usar nombres exactos de este catálogo: ${CATALOGO.join(', ')}.
+- Usa {"tipo":"flecha"} para causa → consecuencia.
+- "voz": 1-2 frases, 12-30 palabras, tono cercano, segunda persona ("tú").
+- Salud, finanzas o legal: información correcta y prudente, sin prometer resultados; si procede, sugiere consultar a un profesional.
+- Cierre: frase final en el post-it partida en 3-6 líneas de máximo 16 caracteres (puede haber una línea vacía para separar), una llamada a la acción corta y su voz.
+- "pie": texto para la publicación de Instagram/TikTok con una pregunta para comentarios y 5-8 hashtags.`;
+const FORMA = `{"titulo": string, "escenas": [{"voz": string, "elementos": [{"tipo":"texto","texto":string,"estilo":"titulo"|"acento"|"normal"|"pequeno"} | {"tipo":"icono","nombre":string,"estilo"?:"acento"} | {"tipo":"flecha"} | {"tipo":"gesto","gesto":"presentar"|"borrar"}]}], "cierre": {"nota": [string], "cta": string, "voz": string}, "pie": string}`;
+const limpiar = (g) => {
+  if (!g || !Array.isArray(g.escenas) || !g.escenas.length) throw {code: 'invalid_json'};
+  g.titulo = String(g.titulo || 'Sin título');
+  g.escenas = g.escenas.map((e) => ({voz: String(e.voz || ''), elementos: (e.elementos || []).filter((x) => x && (x.tipo === 'flecha' || (x.tipo === 'texto' && x.texto) || (x.tipo === 'icono' && ICONS[x.nombre]) || (x.tipo === 'gesto' && GESTOS_WB.includes(x.gesto))))}));
+  if (g.cierre) g.cierre = {nota: (g.cierre.nota || []).map(String), cta: String(g.cierre.cta || ''), voz: String(g.cierre.voz || '')};
+  g.pie = String(g.pie || '');
+  return g;
+};
+const errTexto = (e) => ({not_granted: 'No diste permiso para usar Claude en esta página.', rate_limited: 'Demasiadas peticiones seguidas. Espera un momento y vuelve a intentarlo.', refused: 'Claude no quiso escribir sobre este tema. Prueba a plantearlo de otra forma.', invalid_json: 'La respuesta no vino en el formato esperado. Pulsa de nuevo para reintentar.', session_expired: 'Tu sesión expiró. Vuelve a iniciar sesión en Claude.', cancelled: 'Detenido.'}[e?.code] || 'No se pudo completar. Inténtalo de nuevo en un momento.');
+let genCtl = null;
+$('btnGen').addEventListener('click', async () => {
+  const tema = $('inTema').value.trim();
+  const msg = $('genMsg');
+  if (!tema && !$('inDoc').value.trim()) { msg.hidden = false; msg.className = 'msg err'; msg.textContent = 'Escribe el tema del vídeo o pega un documento.'; return; }
+  if (!sample) return;
+  genCtl = new AbortController(); stop();
+  $('btnGen').disabled = true; $('btnStopGen').hidden = false; msg.hidden = true;
+  const prog = $('genProgress'); prog.hidden = false; prog.textContent = 'Pensando el guion…';
+  const doc = $('inDoc').value.trim();
+  const prompt = `${REGLAS}\n${GESTOS_WB.length ? `- Gestos de mano real ({"tipo":"gesto","gesto":${GESTOS_WB.map((g) => `"${g}"`).join('|')}}), 1-3 por vídeo; usa SOLO esos gestos: ${GESTOS_WB.map((g) => ({borrar: '"borrar" para pasar de un mito a la verdad en la misma pizarra', presentar: '"presentar" para mostrar una solución'})[g]).join(', ')}.` : '- No uses gestos de mano.'}\n\n${doc ? `Basa el guion en este documento (resume lo esencial, usa sus datos):\n<documento>\n${doc.slice(0, 60000)}\n</documento>\n\n` : ''}Tema: ${tema}\nNicho de la cuenta: ${$('inNicho').value}\nTono: ${$('inTono').value}\nNúmero de pizarras (sin contar el cierre): ${$('inLargo').value}\n\nResponde SOLO con un objeto JSON con esta forma:\n${FORMA}`;
+  try {
+    const g = await sample.json(prompt, {signal: genCtl.signal, cache: false, onText: ({text}) => { prog.textContent = `Escribiendo… ${text.length} caracteres`; }});
+    guion = limpiar(g); if ($('inColores').value !== 'blanca') guion.tema = $('inColores').value; if (store.get('cda-cuenta')) guion.cuenta = store.get('cda-cuenta'); docId = null; estado = 'borrador'; videoUrl = null; sel = 0;
+    guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib();
+    msg.hidden = false; msg.className = 'msg ok'; msg.textContent = 'Guion listo. Revísalo, ajústalo y pulsa Guardar.';
+  } catch (e) {
+    msg.hidden = false; msg.className = 'msg' + (e?.code === 'cancelled' ? '' : ' err'); msg.textContent = errTexto(e);
+    if (['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'].includes(e?.code)) { $('btnGen').hidden = true; }
+  } finally { $('btnGen').disabled = false; $('btnStopGen').hidden = true; prog.hidden = true; }
+});
+$('btnStopGen').addEventListener('click', () => genCtl?.abort());
+async function regenerarPizarra() {
+  if (!sample) return;
+  const b = $('btnRegen'), m = $('regenMsg'); b.disabled = true; b.textContent = 'Reescribiendo…'; m.className = ''; m.textContent = '';
+  const prompt = `${REGLAS}\n\nEste es el guion completo:\n${JSON.stringify(guion)}\n\nReescribe SOLO la pizarra número ${sel + 1} para que sea más clara e impactante, manteniendo la coherencia con las demás. Responde SOLO con un objeto JSON {"voz": string, "elementos": [...]} con el mismo formato de elementos.`;
+  try {
+    const r = await sample.json(prompt, {cache: false});
+    const limpio = limpiar({titulo: 'x', escenas: [r]}).escenas[0];
+    if (!limpio.elementos.length) throw {code: 'invalid_json'};
+    guion.escenas[sel] = limpio; changed();
+  } catch (e) { m.className = 'msg err'; m.textContent = errTexto(e); b.disabled = false; b.textContent = '↻ Reescribir esta pizarra con Claude'; }
+}
+
+// ---------- Biblioteca (db) ----------
+const renderLib = () => {
+  const list = $('libList'); list.textContent = '';
+  if (!db) { list.append(h('div', {class: 'empty'}, 'Tu biblioteca no está disponible en esta vista. Puedes seguir editando y exportar el JSON.')); return; }
+  if (!biblio.length) { list.append(h('div', {class: 'empty'}, 'Aún no tienes guiones guardados. Escribe uno con Claude o edita el ejemplo y pulsa Guardar.')); return; }
+  for (const d of biblio) {
+    const x = d.data(); const st = x.estado || 'borrador';
+    list.append(h('button', {class: 'lib-item' + (d.id === docId ? ' sel' : ''), type: 'button', onclick: () => abrir(d)},
+      h('span', {class: 't'}, x.titulo || 'Sin título'),
+      h('span', {class: 'm'}, h('span', {class: 'chip ' + st}, {borrador: 'Borrador', pedido: 'Pedido', listo: 'Vídeo listo'}[st] || st), x.nicho || '', x.actualizado ? new Date(x.actualizado).toLocaleDateString('es') : '')));
+  }
+};
+const abrir = (d) => {
+  const x = d.data(); stop();
+  guion = clone(x.guion || EJEMPLO); docId = d.id; estado = x.estado || 'borrador'; videoUrl = x.videoUrl || null; sel = 0;
+  if (x.nicho) $('inNicho').value = x.nicho;
+  guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib();
+};
+const guardar = async (nuevoEstado) => {
+  if (!db) { aviso('No se puede guardar en esta vista. Usa Exportar JSON.', true); return false; }
+  const body = {titulo: guion.titulo || 'Sin título', nicho: $('inNicho').value, guion: clone(guion), estado: nuevoEstado || (estado === 'ejemplo' ? 'borrador' : estado === 'listo' ? 'borrador' : estado), actualizado: Date.now()};
+  if (body.estado !== 'listo') body.videoUrl = null;
+  try {
+    if (docId) await db.collection('guiones').doc(docId).set(body);
+    else { const ref = await db.collection('guiones').add(body); docId = ref.id; }
+    estado = body.estado; videoUrl = body.videoUrl; guardarBorrador(); renderHead(); renderLib();
+    return true;
+  } catch (e) {
+    aviso(e?.code === 'invalid_argument' ? 'No tienes permiso para guardar en esta biblioteca.' : e?.code === 'quota_exceeded' ? 'La biblioteca está llena. Borra guiones antiguos.' : 'No se pudo guardar. Inténtalo de nuevo.', true);
+    return false;
+  }
+};
+const aviso = (t, err) => { const m = $('genMsg'); m.hidden = false; m.className = 'msg' + (err ? ' err' : ' ok'); m.textContent = t; };
+$('btnSave').addEventListener('click', async () => { const b = $('btnSave'); b.disabled = true; if (await guardar()) { b.textContent = 'Guardado ✓'; setTimeout(() => (b.textContent = 'Guardar'), 1600); } b.disabled = false; });
+$('btnOrder').addEventListener('click', async () => { const b = $('btnOrder'); b.disabled = true; if (await guardar('pedido')) aviso('Vídeo pedido. Pídele a Claude en el chat: «Renderiza mis vídeos pedidos».'); b.disabled = false; });
+$('btnNew').addEventListener('click', () => { stop(); guion = {titulo: 'Nuevo vídeo', escenas: [{voz: '', elementos: [{tipo: 'texto', texto: 'Tu gancho aquí', estilo: 'titulo'}]}], cierre: {nota: ['Frase final'], cta: 'Guárdalo', voz: ''}, pie: ''}; docId = null; estado = 'borrador'; videoUrl = null; sel = 0; guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib(); });
+
+// ---------- Exportar ----------
+const copiar = async (texto, btn) => { try { await navigator.clipboard.writeText(texto); if (btn) { const t = btn.textContent; btn.textContent = 'Copiado ✓'; setTimeout(() => (btn.textContent = t), 1400); } } catch { aviso('No se pudo copiar automáticamente. Selecciona el texto y cópialo a mano.', true); } };
+const slug = (s) => (s || 'guion').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'guion';
+$('btnExport').addEventListener('click', async () => {
+  const json = JSON.stringify(guion, null, 2);
+  if (downloads) { try { await downloads.save({filename: slug(guion.titulo) + '.json', data: json}); return; } catch (e) { if (e?.code === 'declined') return; } }
+  copiar(json, $('btnExport'));
+});
+
+$('inColores').addEventListener('change', (e) => { if (e.target.value === 'blanca') delete guion.tema; else guion.tema = e.target.value; changed(); rebuild(true); });
+
+// ---------- Arranque ----------
+(async () => {
+  const b = store.get('cda-borrador');
+  if (b && b.guion && Array.isArray(b.guion.escenas)) { guion = b.guion; docId = b.docId || null; estado = b.estado || 'borrador'; }
+  renderHead(); rebuild(); renderInspector(); renderLib();
+  try { await document.fonts.ready; await Promise.all([document.fonts.load('80px "Patrick Hand"'), document.fonts.load('700 78px Caveat')]); } catch {}
+  fontsReady = true; rebuild(true);
+  if (!window.claude?.use) { $('btnGen').disabled = true; $('btnGen').title = 'Disponible al abrir la página en Claude'; renderLib(); if (typeof vCapacidades === 'function') vCapacidades(); return; }
+  const [s, d, dl, u] = await Promise.all(['sample', 'db', 'downloads', 'user'].map((n) => window.claude.use(n).catch(() => null)));
+  sample = s; db = d; downloads = dl;
+  if (typeof hCapacidades === 'function') hCapacidades(u);
+  if (typeof fCapacidades === 'function') fCapacidades();
+  if (typeof planCapacidades === 'function') planCapacidades();
+  if (typeof galCapacidades === 'function') galCapacidades();
+  if (typeof vCapacidades === 'function') vCapacidades();
+  if (!sample) { $('btnGen').disabled = true; $('btnGen').title = 'Claude no está disponible en esta vista'; }
+  renderInspector();
+  if (u) { try { const w = await u.can('data.write'); if (w === false) { canWrite = false; $('btnSave').disabled = true; $('btnOrder').disabled = true; } } catch {} }
+  if (!db) { renderLib(); return; }
+  let timer = setTimeout(() => { if (!biblio.length) $('libList').replaceChildren(h('div', {class: 'empty'}, 'No se puede conectar con tu biblioteca todavía.')); }, 10000);
+  db.collection('guiones').orderBy('actualizado', 'desc').onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    biblio = snap.docs;
+    // si el guion abierto cambió fuera (p. ej. Claude subió el vídeo), refresca su estado
+    const cur = biblio.find((x) => x.id === docId);
+    if (cur) { const x = cur.data(); if (x.estado !== estado || x.videoUrl !== videoUrl) { estado = x.estado; videoUrl = x.videoUrl || null; renderHead(); } }
+    renderLib();
+  }, () => { clearTimeout(timer); $('libList').replaceChildren(h('div', {class: 'empty'}, 'Se perdió la conexión con tu biblioteca. Recarga la página para reintentar.')); });
+})();
+</script>
