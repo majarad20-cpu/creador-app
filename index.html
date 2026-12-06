@@ -703,13 +703,19 @@ body.sin-scroll{overflow:hidden}
       </label>
     </div>
     <div class="row">
+      <label class="f" for="inCaligrafia" style="flex:1">Caligrafía / Escritura
+        <select id="inCaligrafia">
+          <option value="plumon">Plumón expresivo (Caveat)</option>
+          <option value="tecnica">Trazo técnico a mano alzada</option>
+          <option value="cursiva">Caligrafía inclinada fluida</option>
+          <option value="editorial">Editorial mixta (agencia)</option>
+        </select>
+      </label>
       <label class="f" for="inLargo" style="flex:1">Duración
         <select id="inLargo"><option value="3">3 pizarras (~30 s)</option><option value="4" selected>4 pizarras (~40 s)</option><option value="5">5 pizarras (~50 s)</option></select>
       </label>
-      <label class="f" for="inTono" style="flex:1">Tono
-        <select id="inTono"><option>Cercano</option><option>Educativo</option><option>Directo</option><option>Emotivo</option><option>Divertido</option></select>
-      </label>
     </div>
+    <select id="inTono" hidden><option selected>Cercano</option></select>
     <select id="inNicho" hidden><option selected>Contabilidad</option></select>
     <details class="doc"><summary>Desde un documento (opcional)</summary>
       <label class="f" for="inDoc">Pega el texto o carga un archivo .txt / .md
@@ -1510,6 +1516,7 @@ const rebuild = (keepFrame) => {
   const esTizaSup = temaNorm === 'verde' || temaNorm === 'negra';
   const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (esTizaSup ? 'tiza_ia' : 'plumon_ia'));
   if ($('inMano')) $('inMano').value = manoSel;
+  if ($('inCaligrafia')) $('inCaligrafia').value = guion.caligrafia || 'plumon';
   plan = construir(clone(guion));
   view = pintar($('board'), plan, {hand: true, mano: manoSel});
   if (!keepFrame) frame = plan.escenas[sel] ? plan.escenas[sel].end - 1 : 0;
@@ -1824,6 +1831,10 @@ $('inColores').addEventListener('change', (e) => {
 if ($('inMano')) $('inMano').addEventListener('change', (e) => {
   guion.mano = e.target.value;
   if ((e.target.value === 'tiza_ia' || e.target.value === 'tiza') && guion.tema !== 'verde') guion.tema = 'verde';
+  changed(); rebuild(true);
+});
+if ($('inCaligrafia')) $('inCaligrafia').addEventListener('change', (e) => {
+  guion.caligrafia = e.target.value;
   changed(); rebuild(true);
 });
 
@@ -3061,17 +3072,25 @@ const ACENTOS = {
   'ó': ['o', 'M 5 2.4 L 3 4.2'], 'ú': ['u', 'M 4.8 2.4 L 2.8 4.2'], 'ü': ['u', 'M 2.4 2.8 L 2.4 3.5', 'M 5 2.8 L 5 3.5'],
 };
 
-const shiftPath = (d, dx, dy, s) =>
+const shiftPath = (d, dx, dy, s, slant = 0) =>
   d.replace(/([MLQ])\s*([-\d.]+)\s+([-\d.]+)(?:\s+([-\d.]+)\s+([-\d.]+))?/g, (_, cmd, x1, y1, x2, y2) => {
-    const a = `${(+x1 * s + dx).toFixed(1)} ${(+y1 * s + dy).toFixed(1)}`;
-    if (cmd === 'Q') return `Q ${a} ${(+x2 * s + dx).toFixed(1)} ${(+y2 * s + dy).toFixed(1)}`;
+    const px1 = +x1 * s + dx + (14 - +y1) * s * slant;
+    const py1 = +y1 * s + dy;
+    const a = `${px1.toFixed(1)} ${py1.toFixed(1)}`;
+    if (cmd === 'Q') {
+      const px2 = +x2 * s + dx + (14 - +y2) * s * slant;
+      const py2 = +y2 * s + dy;
+      return `Q ${a} ${px2.toFixed(1)} ${py2.toFixed(1)}`;
+    }
     return `${cmd} ${a}`;
   });
 
 // Convierte una línea de texto en un único path SVG centrado horizontalmente en (0, 0) sobre su línea base.
-function textoAManoAlzada(texto, size = 80) {
+// estilo: 'tecnica' (recta limpia) | 'cursiva' (inclinada caligráfica) | 'plumon' (trazo más ancho y cercano)
+function textoAManoAlzada(texto, size = 80, estilo = 'tecnica') {
   const s = size / 16.5;
-  const kerning = 1.15;
+  const kerning = estilo === 'cursiva' ? 0.75 : estilo === 'plumon' ? 1.0 : 1.2;
+  const slant = estilo === 'cursiva' ? 0.22 : estilo === 'plumon' ? 0.06 : 0;
   const items = [];
   let ancho = 0;
   for (const ch of String(texto || '')) {
@@ -3087,8 +3106,8 @@ function textoAManoAlzada(texto, size = 80) {
   const partes = [];
   for (const it of items) {
     const x0 = ox + it.x;
-    for (const p of it.g.p) partes.push(shiftPath(p, x0, oy, s));
-    if (it.ac) for (let i = 1; i < it.ac.length; i++) partes.push(shiftPath(it.ac[i], x0, oy, s));
+    for (const p of it.g.p) partes.push(shiftPath(p, x0, oy, s, slant));
+    if (it.ac) for (let i = 1; i < it.ac.length; i++) partes.push(shiftPath(it.ac[i], x0, oy, s, slant));
   }
   return {d: partes.join(' '), ancho, alto: 14 * s};
 }

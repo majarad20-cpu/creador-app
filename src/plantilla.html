@@ -545,13 +545,19 @@ body.sin-scroll{overflow:hidden}
       </label>
     </div>
     <div class="row">
+      <label class="f" for="inCaligrafia" style="flex:1">Caligrafía / Escritura
+        <select id="inCaligrafia">
+          <option value="plumon">Plumón expresivo (Caveat)</option>
+          <option value="tecnica">Trazo técnico a mano alzada</option>
+          <option value="cursiva">Caligrafía inclinada fluida</option>
+          <option value="editorial">Editorial mixta (agencia)</option>
+        </select>
+      </label>
       <label class="f" for="inLargo" style="flex:1">Duración
         <select id="inLargo"><option value="3">3 pizarras (~30 s)</option><option value="4" selected>4 pizarras (~40 s)</option><option value="5">5 pizarras (~50 s)</option></select>
       </label>
-      <label class="f" for="inTono" style="flex:1">Tono
-        <select id="inTono"><option>Cercano</option><option>Educativo</option><option>Directo</option><option>Emotivo</option><option>Divertido</option></select>
-      </label>
     </div>
+    <select id="inTono" hidden><option selected>Cercano</option></select>
     <select id="inNicho" hidden><option selected>Contabilidad</option></select>
     <details class="doc"><summary>Desde un documento (opcional)</summary>
       <label class="f" for="inDoc">Pega el texto o carga un archivo .txt / .md
@@ -1352,6 +1358,7 @@ const rebuild = (keepFrame) => {
   const esTizaSup = temaNorm === 'verde' || temaNorm === 'negra';
   const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (esTizaSup ? 'tiza_ia' : 'plumon_ia'));
   if ($('inMano')) $('inMano').value = manoSel;
+  if ($('inCaligrafia')) $('inCaligrafia').value = guion.caligrafia || 'plumon';
   plan = construir(clone(guion));
   view = pintar($('board'), plan, {hand: true, mano: manoSel});
   if (!keepFrame) frame = plan.escenas[sel] ? plan.escenas[sel].end - 1 : 0;
@@ -1666,6 +1673,10 @@ $('inColores').addEventListener('change', (e) => {
 if ($('inMano')) $('inMano').addEventListener('change', (e) => {
   guion.mano = e.target.value;
   if ((e.target.value === 'tiza_ia' || e.target.value === 'tiza') && guion.tema !== 'verde') guion.tema = 'verde';
+  changed(); rebuild(true);
+});
+if ($('inCaligrafia')) $('inCaligrafia').addEventListener('change', (e) => {
+  guion.caligrafia = e.target.value;
   changed(); rebuild(true);
 });
 

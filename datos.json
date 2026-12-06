@@ -679,6 +679,187 @@
       "videoUrl": "salida/renta-2027-libro-de-caja-obligatorio.mp4",
       "actualizado": 1796597390228
     },
+    "g_renta-2027-mito-vs-verdad-ruta": {
+      "titulo": "Renta 2027: Mito vs. Verdad para pymes",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: Mito vs. Verdad para pymes",
+        "tema": "acrilica",
+        "mano": "plumon_ia",
+        "caligrafia": "editorial",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Muchos dueños de pyme me preguntan: si el SII ya tiene mi propuesta lista en abril, ¿basta con apretar aceptar?",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "RENTA 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "globo",
+                "texto": "\"Si el SII ya tiene propuesta, ¿solo aprieto aceptar?\"",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Cuidado con ese mito. Que haya propuesta no significa que esté cuadrada: el SII solo cruza lo que informan terceros, pero los gastos, créditos y tu régimen dependen de tu contabilidad.",
+            "elementos": [
+              {
+                "tipo": "dos_columnas",
+                "izq": {
+                  "titulo": "MITO",
+                  "items": [
+                    "La propuesta viene lista",
+                    "Si no vendí, no declaro",
+                    "Abril se ve en abril"
+                  ]
+                },
+                "der": {
+                  "titulo": "VERDAD",
+                  "items": [
+                    "Debes cuadrar tu RCV",
+                    "Se revisan DDJJ y F22",
+                    "Empieza en marzo"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "voz": "Esta es la hoja de ruta real: cierra tus respaldos en diciembre, presenta tus Declaraciones Juradas al veintinueve de marzo y revisa tu Formulario veintidós en abril.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "HOJA DE RUTA",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "linea_tiempo",
+                "hitos": [
+                  {
+                    "fecha": "DIC",
+                    "texto": "Cierra bancos y respaldos 2026"
+                  },
+                  {
+                    "fecha": "29 MAR",
+                    "texto": "DJ 1887 sueldos y DJ 1879 honorarios"
+                  },
+                  {
+                    "fecha": "ABR",
+                    "texto": "Revisa y envía tu Formulario 22"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Propuesta ≠ Cuadrada",
+            "",
+            "Dic · 29 Mar · Abril",
+            "Declara sin observaciones"
+          ],
+          "cta": "",
+          "voz": "Seguir esta ruta desde diciembre hasta abril te ahorra multas, rectificatorias y dolores de cabeza con el SII."
+        },
+        "pie": "Mitos vs. Verdad sobre la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• La propuesta del SII es un borrador: siempre debe cuadrarse contra tu Registro de Compras y Ventas (RCV), tus Declaraciones Juradas y tu régimen tributario.\n• 29 de marzo de 2027: vencen la DJ 1887 (sueldos) y la DJ 1879 (honorarios).\n• Abril de 2027: declaración del Formulario 22 (F22).\n\nDato: calendario de DDJJ AT 2027 fijado en Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #MitoVsVerdad #F22 #SII #PymesChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-mito-vs-verdad-para-pymes.mp4",
+      "actualizado": 1796599985702
+    },
+    "g_renta-2027-pro-pyme-mapa-semaforo": {
+      "titulo": "Pro Pyme en 30 segundos: mapa, semáforo y pasos",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Pro Pyme en 30 segundos: mapa, semáforo y pasos",
+        "tema": "marca",
+        "mano": "editorial_ia",
+        "caligrafia": "cursiva",
+        "hablante": "catalina_cl",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Así funciona el régimen Pro Pyme General en un mapa simple: tributas sobre ingresos percibidos, rebajas gastos efectivamente pagados y pagas doce coma cinco por ciento en la Renta dos mil veintisiete.",
+            "elementos": [
+              {
+                "tipo": "mapa_mental",
+                "centro": "PRO PYME",
+                "ramas": [
+                  "Ingresos percibidos",
+                  "Gastos pagados",
+                  "Tasa 12,5% AT 2027"
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Para no fallar con los gastos, mira este semáforo: verde para gastos del giro pagados y respaldados; amarillo para compras con factura aún impagas al treinta y uno de diciembre; rojo para gastos personales sin relación con el negocio.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "SEMÁFORO DE GASTOS",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "semaforo_pizarra",
+                "luces": [
+                  {
+                    "luz": "verde",
+                    "texto": "Del giro, pagados y con respaldo"
+                  },
+                  {
+                    "luz": "amarillo",
+                    "texto": "Factura sin pagar al 31 dic"
+                  },
+                  {
+                    "luz": "rojo",
+                    "texto": "Gastos personales en la pyme"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Sigue esta escalera simple antes de abril: ordena tu caja, cuadra tus declaraciones juradas y proyecta tu impuesto con tiempo.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "3 PASOS CLAVE",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "escalera",
+                "pasos": [
+                  "Ordena caja",
+                  "Cuadra DDJJ",
+                  "Declara F22"
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Pro Pyme 14 D N°3",
+            "",
+            "12,5% AT 2027",
+            "Caja ordenada = Renta limpia"
+          ],
+          "cta": "",
+          "voz": "Entender estas tres reglas del régimen Pro Pyme te permite pagar justo lo que corresponde, sin sorpresas en abril."
+        },
+        "pie": "Resumen visual del régimen Pro Pyme General (art. 14 D N° 3 LIR) para la Operación Renta 2027:\n\n• Base imponible: como regla general, ingresos percibidos menos gastos efectivamente pagados al 31 de diciembre de 2026.\n• Tasa IDPC AT 2027: 12,5% (rebaja transitoria Ley N° 21.755).\n• Tope de ingresos promedio últimos 3 años: 75.000 UF.\n\nDato: art. 14 D N° 3 de la Ley sobre Impuesto a la Renta y Ley N° 21.755.\n\n#ProPyme #OperacionRenta2027 #PymesChile #SII #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/pro-pyme-en-30-segundos-mapa-semaforo-y-pasos.mp4",
+      "actualizado": 1796599986254
+    },
     "g_renta-2027-que-se-declara-en-abril": {
       "titulo": "Operación Renta 2027: ¿qué se declara?",
       "nicho": "contabilidad e impuestos (Chile)",
@@ -13701,6 +13882,21 @@
         "id": "p_postits_tu-plan-financiero-en-6-notas"
       }
     },
+    "v_pro-pyme-en-30-segundos-mapa-semaforo-y-pasos": {
+      "tipo": "video",
+      "titulo": "Pro Pyme en 30 segundos: mapa, semáforo y pasos",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796600885005,
+      "video": "salida/pro-pyme-en-30-segundos-mapa-semaforo-y-pasos.mp4",
+      "portada": "salida/pro-pyme-en-30-segundos-mapa-semaforo-y-pasos-portada.png",
+      "pie": "Resumen visual del régimen Pro Pyme General (art. 14 D N° 3 LIR) para la Operación Renta 2027:\n\n• Base imponible: como regla general, ingresos percibidos menos gastos efectivamente pagados al 31 de diciembre de 2026.\n• Tasa IDPC AT 2027: 12,5% (rebaja transitoria Ley N° 21.755).\n• Tope de ingresos promedio últimos 3 años: 75.000 UF.\n\nDato: art. 14 D N° 3 de la Ley sobre Impuesto a la Renta y Ley N° 21.755.\n\n#ProPyme #OperacionRenta2027 #PymesChile #SII #ContabilidadChile #CreandoGestion",
+      "archivo": "pro-pyme-en-30-segundos-mapa-semaforo-y-pasos.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-pro-pyme-mapa-semaforo"
+      }
+    },
     "v_puntaje-le-pongo-nota-a-5-formas-de-cobrar": {
       "tipo": "video",
       "titulo": "Le pongo nota a 5 formas de cobrar",
@@ -13864,6 +14060,21 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-libro-caja-kraft"
+      }
+    },
+    "v_renta-2027-mito-vs-verdad-para-pymes": {
+      "tipo": "video",
+      "titulo": "Renta 2027: Mito vs. Verdad para pymes",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796600395111,
+      "video": "salida/renta-2027-mito-vs-verdad-para-pymes.mp4",
+      "portada": "salida/renta-2027-mito-vs-verdad-para-pymes-portada.png",
+      "pie": "Mitos vs. Verdad sobre la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• La propuesta del SII es un borrador: siempre debe cuadrarse contra tu Registro de Compras y Ventas (RCV), tus Declaraciones Juradas y tu régimen tributario.\n• 29 de marzo de 2027: vencen la DJ 1887 (sueldos) y la DJ 1879 (honorarios).\n• Abril de 2027: declaración del Formulario 22 (F22).\n\nDato: calendario de DDJJ AT 2027 fijado en Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #MitoVsVerdad #F22 #SII #PymesChile #CreandoGestion",
+      "archivo": "renta-2027-mito-vs-verdad-para-pymes.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-mito-vs-verdad-ruta"
       }
     },
     "v_renta-2027-rebaja-hasta-50-con-14-e": {
