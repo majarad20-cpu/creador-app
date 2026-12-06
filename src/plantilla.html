@@ -527,7 +527,14 @@ body.sin-scroll{overflow:hidden}
         <select id="inColores"><option value="marca" selected>Mi marca (naranja)</option><option value="blanca">Blanca con azul</option><option value="verde">Verde de tiza</option></select>
       </label>
       <label class="f" for="inMano" style="flex:1">Mano y sonido
-        <select id="inMano"><option value="plumon">Tu mano (plumón)</option><option value="cerca">Mano primer plano</option><option value="tiza">Tiza + polvo</option></select>
+        <select id="inMano">
+          <option value="plumon_ia">Mano IA · Plumón corporativo</option>
+          <option value="tiza_ia">Mano IA · Tiza blanca (+ polvo)</option>
+          <option value="editorial_ia">Mano IA · Ilustrada editorial</option>
+          <option value="solo_plumon">Solo plumón flotante</option>
+          <option value="plumon">Tu mano real (actual)</option>
+          <option value="cerca">Tu mano real (primer plano)</option>
+        </select>
       </label>
     </div>
     <div class="row">
@@ -1106,6 +1113,15 @@ body.sin-scroll{overflow:hidden}
 // ---------- Datos embebidos ----------
 const ICONS = /*ICONS*/{};
 const HAND = "__HAND__";
+const MANOS_IA = /*MANOS_IA*/{};
+const manoPreviewCfg = (id) => {
+  const k = id === 'tiza' ? 'tiza_ia' : (id || 'plumon_ia');
+  if (k === 'plumon_ia' && MANOS_IA.plumon_ia) return {href: MANOS_IA.plumon_ia, w: 698, h: 670, tx: 0, ty: 131, rot: -10};
+  if (k === 'tiza_ia' && MANOS_IA.tiza_ia) return {href: MANOS_IA.tiza_ia, w: 670, h: 628, tx: 0, ty: 38, rot: -4};
+  if (k === 'editorial_ia' && MANOS_IA.editorial_ia) return {href: MANOS_IA.editorial_ia, w: 692, h: 650, tx: 0, ty: 139, rot: -8};
+  if (k === 'solo_plumon' && MANOS_IA.solo_plumon) return {href: MANOS_IA.solo_plumon, w: 448, h: 205, tx: 0, ty: 200, rot: 8};
+  return {href: HAND, w: 713, h: 803, tx: 2.25, ty: 322.6, rot: -26};
+};
 // Búsqueda en español → nombres de iconos
 const ALIAS = {
   dinero: 'wallet piggy-bank banknote coins credit-card circle-dollar-sign badge-dollar-sign', ahorro: 'piggy-bank coins', banco: 'landmark',
@@ -1264,8 +1280,9 @@ const pintar = (svg, plan, opts = {}) => {
       }
     }
   });
-  const hand = opts.hand ? el('image', {href: HAND, width: 713, height: 803, x: 4000, y: 4000}, cam) : null;
-  return {cam, drawn, hand};
+  const mcfg = manoPreviewCfg(opts.mano);
+  const hand = opts.hand ? el('image', {href: mcfg.href, width: mcfg.w, height: mcfg.h, x: 4000, y: 4000}, cam) : null;
+  return {cam, drawn, hand, mcfg};
 };
 // Aplica el instante f (en frames) a la escena pintada
 const aplicar = (view, plan, f) => {
@@ -1297,9 +1314,10 @@ const aplicar = (view, plan, f) => {
     }
   }
   if (view.hand) {
+    const mc = view.mcfg || {tx: 2.25, ty: 322.6, rot: -26};
     if (!tip) tip = {x: camX + 1400, y: 2700};
     view.lastTip = view.lastTip ? {x: view.lastTip.x + (tip.x - view.lastTip.x) * 0.35, y: view.lastTip.y + (tip.y - view.lastTip.y) * 0.35} : tip;
-    view.hand.setAttribute('x', view.lastTip.x - 2.25); view.hand.setAttribute('y', view.lastTip.y - 322.6); view.hand.setAttribute('transform', `rotate(-26 ${view.lastTip.x} ${view.lastTip.y})`);
+    view.hand.setAttribute('x', view.lastTip.x - mc.tx); view.hand.setAttribute('y', view.lastTip.y - mc.ty); view.hand.setAttribute('transform', `rotate(${mc.rot} ${view.lastTip.x} ${view.lastTip.y})`);
   }
 };
 
@@ -1315,9 +1333,10 @@ const guardarBorrador = () => store.set('cda-borrador', {guion, docId, estado});
 // ---------- Render general ----------
 const rebuild = (keepFrame) => {
   aplicarPaleta(guion.tema); $('inColores').value = guion.tema || 'blanca';
-  if ($('inMano')) $('inMano').value = guion.mano || (guion.tema === 'verde' ? 'tiza' : 'plumon');
+  const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (guion.tema === 'verde' ? 'tiza_ia' : 'plumon_ia'));
+  if ($('inMano')) $('inMano').value = manoSel;
   plan = construir(clone(guion));
-  view = pintar($('board'), plan, {hand: true});
+  view = pintar($('board'), plan, {hand: true, mano: manoSel});
   if (!keepFrame) frame = plan.escenas[sel] ? plan.escenas[sel].end - 1 : 0;
   frame = Math.min(frame, plan.total);
   aplicar(view, plan, frame);
@@ -1623,20 +1642,20 @@ $('btnExport').addEventListener('click', async () => {
 
 $('inColores').addEventListener('change', (e) => {
   if (e.target.value === 'blanca') delete guion.tema; else guion.tema = e.target.value;
-  if (e.target.value === 'verde' && (!guion.mano || guion.mano === 'plumon')) guion.mano = 'tiza';
-  if (e.target.value !== 'verde' && guion.mano === 'tiza') guion.mano = 'plumon';
+  if (e.target.value === 'verde' && (!guion.mano || guion.mano === 'plumon_ia' || guion.mano === 'plumon')) guion.mano = 'tiza_ia';
+  if (e.target.value !== 'verde' && (guion.mano === 'tiza_ia' || guion.mano === 'tiza')) guion.mano = 'plumon_ia';
   changed(); rebuild(true);
 });
 if ($('inMano')) $('inMano').addEventListener('change', (e) => {
   guion.mano = e.target.value;
-  if (e.target.value === 'tiza' && guion.tema !== 'verde') guion.tema = 'verde';
+  if ((e.target.value === 'tiza_ia' || e.target.value === 'tiza') && guion.tema !== 'verde') guion.tema = 'verde';
   changed(); rebuild(true);
 });
 
 const P_PLANTILLAS = {
   caja: {
     titulo: 'Flujo de caja vs. Utilidad en tu pyme',
-    tema: 'marca', mano: 'plumon', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
+    tema: 'marca', mano: 'plumon_ia', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
     escenas: [
       {voz: 'Vender mucho no siempre significa tener plata en la cuenta.', elementos: [{tipo: 'texto', texto: '¿VENDES BIEN', estilo: 'titulo'}, {tipo: 'texto', texto: 'PERO SIN CAJA?', estilo: 'acento'}, {tipo: 'icono', nombre: 'scale', estilo: 'acento'}]},
       {voz: 'La utilidad mide lo que facturaste menos tus costos, aunque tu cliente aún no te pague.', elementos: [{tipo: 'texto', texto: 'UTILIDAD', estilo: 'titulo'}, {tipo: 'texto', texto: 'Ventas facturadas - costos', estilo: 'normal'}, {tipo: 'gesto', gesto: 'borrar'}, {tipo: 'texto', texto: 'FLUJO DE CAJA', estilo: 'acento'}, {tipo: 'texto', texto: 'Dinero real que entra y sale hoy', estilo: 'normal'}]},
@@ -1647,7 +1666,7 @@ const P_PLANTILLAS = {
   },
   patente: {
     titulo: 'Patente municipal de enero: evita multas',
-    tema: 'blanca', mano: 'cerca', hablante: 'catalina_cl', cuenta: '@creandogestion_contabilidad',
+    tema: 'blanca', mano: 'editorial_ia', hablante: 'catalina_cl', cuenta: '@creandogestion_contabilidad',
     escenas: [
       {voz: 'En enero vence la segunda cuota de la patente municipal de tu pyme.', elementos: [{tipo: 'texto', texto: 'PATENTE', estilo: 'titulo'}, {tipo: 'texto', texto: 'VENCE EN ENERO', estilo: 'acento'}, {tipo: 'icono', nombre: 'calendar', estilo: 'acento'}]},
       {voz: 'Su valor anual va entre dos coma cinco y cinco por mil del capital propio tributario.', elementos: [{tipo: 'texto', texto: '2,5 a 5 ‰', estilo: 'acento'}, {tipo: 'texto', texto: 'Del capital propio tributario', estilo: 'normal'}, {tipo: 'texto', texto: 'Mínimo 1 UTM anual', estilo: 'pequeno'}]},
@@ -1658,7 +1677,7 @@ const P_PLANTILLAS = {
   },
   propyme: {
     titulo: 'Pro Pyme: pagar en diciembre vs. enero',
-    tema: 'verde', mano: 'tiza', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
+    tema: 'verde', mano: 'tiza_ia', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
     escenas: [
       {voz: 'En Pro Pyme General no basta la fecha de la factura: manda cuándo la pagas.', elementos: [{tipo: 'texto', texto: 'PRO PYME', estilo: 'titulo'}, {tipo: 'texto', texto: 'MANDA EL PAGO', estilo: 'acento'}, {tipo: 'icono', nombre: 'calendar', estilo: 'acento'}]},
       {voz: 'Si pagas el treinta y uno de diciembre rebajas tu base de este año; si pagas en enero pasa al siguiente.', elementos: [{tipo: 'texto', texto: 'PAGADA 31 DIC', estilo: 'acento'}, {tipo: 'texto', texto: 'Rebaja tu renta actual', estilo: 'normal'}, {tipo: 'gesto', gesto: 'borrar'}, {tipo: 'texto', texto: 'PAGADA EN ENERO', estilo: 'titulo'}, {tipo: 'texto', texto: 'Recién entra el próximo año', estilo: 'normal'}]},

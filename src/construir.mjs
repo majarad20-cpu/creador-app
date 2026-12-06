@@ -8,9 +8,16 @@ const leer = (f) => fs.readFileSync(f, 'utf8');
 const b64 = (f, mime) => `data:${mime};base64,` + fs.readFileSync(f).toString('base64');
 const seguro = (js) => js.replace(/<\/script/gi, '<\\/script');
 
+const MANOS_IA = {
+  plumon_ia: b64(dir + 'manos-ia/ia-plumon.webp', 'image/webp'),
+  tiza_ia: b64(dir + 'manos-ia/ia-tiza.webp', 'image/webp'),
+  editorial_ia: b64(dir + 'manos-ia/ia-editorial.webp', 'image/webp'),
+  solo_plumon: b64(dir + 'manos-ia/ia-solo-plumon.webp', 'image/webp'),
+};
 let out = leer(dir + 'plantilla.html')
   .replace('/*ICONS*/{}', leer(dir + 'iconos.json'))
-  .replace('"__HAND__"', JSON.stringify(b64(dir + 'mano.webp', 'image/webp')));
+  .replace('"__HAND__"', JSON.stringify(b64(dir + 'mano.webp', 'image/webp')))
+  .replace('/*MANOS_IA*/{}', JSON.stringify(MANOS_IA));
 
 const datos = [
   `const PLANTILLAS = ${JSON.stringify(PLANTILLAS)};`,
