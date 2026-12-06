@@ -845,7 +845,10 @@ body.sin-scroll{overflow:hidden}
 
 <main class="app" id="modoPost" hidden>
   <section class="panel lib stack" aria-label="Plantillas y contenido del post">
-    <h2>Creador de Posts</h2>
+    <div class="row" style="justify-content:space-between;align-items:center">
+      <h2 style="margin:0">Creador de Posts</h2>
+      <button class="btn sm ghost" id="postDeshacer" type="button" disabled title="Deshacer (Ctrl+Z)">↶ Deshacer</button>
+    </div>
     <div class="stack" style="gap:6px;padding:10px;border-radius:12px;background:rgba(30,42,68,0.04);border:1px solid rgba(30,42,68,0.1)">
       <label class="f" style="margin:0">Crear post con IA (escribe solo el tema)
         <input id="postTemaIA" type="text" placeholder="Ej. Patente municipal de enero para pymes">
@@ -854,13 +857,11 @@ body.sin-scroll{overflow:hidden}
       <div id="postIAMsg" class="msg" hidden></div>
     </div>
     <div id="postPresets" class="row" style="flex-wrap:wrap;gap:6px"></div>
-    <div class="row" style="gap:8px">
-      <label class="f" style="flex:1">Fondo
-        <select id="postFondo">
-          <option value="oscuro">Azul marino (alto contraste)</option>
-          <option value="claro">Crema marca (editorial)</option>
-        </select>
-      </label>
+    <div class="stack" style="gap:6px">
+      <span class="small" style="font-weight:700;color:var(--muted)">Estilo de color (1 clic)</span>
+      <div id="postPaletas" class="row" style="flex-wrap:wrap;gap:6px"></div>
+    </div>
+    <div class="row" style="gap:8px;align-items:flex-end">
       <label class="f" style="flex:1">Tamaño
         <select id="postFormato">
           <option value="4:5">4:5 Vertical (1080×1350)</option>
@@ -868,6 +869,21 @@ body.sin-scroll{overflow:hidden}
           <option value="9:16">9:16 Historia (1080×1920)</option>
         </select>
       </label>
+      <div class="stack" style="gap:4px">
+        <span class="small" style="font-weight:700;color:var(--muted)">Texto</span>
+        <div id="postEscalas" class="row" style="gap:4px">
+          <button class="btn sm" type="button" data-escala="S">S</button>
+          <button class="btn sm primary" type="button" data-escala="M">M</button>
+          <button class="btn sm" type="button" data-escala="L">L</button>
+        </div>
+      </div>
+      <div class="stack" style="gap:4px">
+        <span class="small" style="font-weight:700;color:var(--muted)">Alinear</span>
+        <div id="postAlinear" class="row" style="gap:4px">
+          <button class="btn sm primary" type="button" data-alinear="left" title="Izquierda">⫷</button>
+          <button class="btn sm" type="button" data-alinear="center" title="Centrado">☰</button>
+        </div>
+      </div>
     </div>
     <div class="row" style="gap:8px">
       <label class="f" style="flex:1">Ícono visual
@@ -902,17 +918,23 @@ body.sin-scroll{overflow:hidden}
 
   <section class="panel stage stack" aria-label="Vista previa del post" style="align-items:center;justify-content:center">
     <canvas id="postCanvas" width="1080" height="1350" style="width:100%;max-width:410px;height:auto;border-radius:16px;box-shadow:0 18px 42px rgba(15,23,42,0.18);border:1px solid rgba(15,23,42,0.08)"></canvas>
-    <div class="row" style="justify-content:center;gap:10px;margin-top:10px">
-      <button class="btn primary" id="postDescargar" type="button">⬇ Descargar imagen PNG</button>
+    <div class="row" style="justify-content:center;flex-wrap:wrap;gap:8px;margin-top:10px">
+      <button class="btn primary" id="postDescargar" type="button">⬇ PNG</button>
+      <button class="btn" id="postDescargarJpg" type="button">⬇ JPG</button>
+      <button class="btn" id="postCopiarImg" type="button">📋 Copiar imagen</button>
+      <button class="btn" id="postGuardar" type="button">💾 Guardar post</button>
     </div>
   </section>
 
-  <section class="panel editor stack" aria-label="Texto de publicación">
+  <section class="panel editor stack" aria-label="Texto de publicación y posts guardados">
     <h2>Texto de publicación</h2>
     <p class="small" style="margin:0;color:var(--muted)">Cierra con el dato y su fuente legal, sin llamados a la acción ni 👇.</p>
-    <textarea id="postPie" rows="13" style="width:100%"></textarea>
+    <textarea id="postPie" rows="9" style="width:100%"></textarea>
     <div id="postPieAviso" class="msg" hidden></div>
     <button class="btn" id="postCopiarPie" type="button">Copiar texto</button>
+    <hr style="border:none;border-top:1px solid rgba(30,42,68,0.1);margin:6px 0">
+    <h2 style="margin:0;font-size:15px">Mis posts guardados (<span id="postCountGuardados">0</span>)</h2>
+    <div id="postListaGuardados" class="stack" style="gap:6px;max-height:240px;overflow:auto"></div>
   </section>
 </main>
 
@@ -4748,8 +4770,16 @@ const galCapacidades = () => {
   }, () => {});
 };
 
-// ---------- Creador de Posts Pro (Lote 1: IA, 9 plantillas virales, 9:16 Historia, foto de fondo e íconos) ----------
+// ---------- Creador de Posts Pro (Lotes 1 + 2: IA, 9 plantillas, 9:16, foto, íconos, 5 estilos Canva, S/M/L, alineación, Ctrl+Z, copiar imagen, PNG/JPG e historial guardado) ----------
 // Usa var + function para evitar TDZ al concatenarse con historia.js y formatos.js.
+var POST_PALETAS = {
+  marino:    {nombre: 'Azul Marino', oscuro: true,  g0: '#1e3054', g1: '#131f36', g2: '#0b1324', fg: '#ffffff', muted: '#cbd5e1', ac: '#F8B028', pillBg: 'rgba(248,176,40,0.18)', pillBd: 'rgba(248,176,40,0.42)', cardBg: 'rgba(255,255,255,0.09)', swatch: '#131f36'},
+  crema:     {nombre: 'Crema Marca', oscuro: false, g0: '#fffaf0', g1: '#fef0c7', g2: '#fde6ad', fg: '#131f36', muted: '#475569', ac: '#d9480f', pillBg: 'rgba(30,42,68,0.08)',  pillBd: 'rgba(30,42,68,0.15)',  cardBg: '#ffffff',                swatch: '#fde6ad'},
+  esmeralda: {nombre: 'Esmeralda',   oscuro: true,  g0: '#14532d', g1: '#0b3b24', g2: '#052014', fg: '#ffffff', muted: '#bbf7d0', ac: '#F8B028', pillBg: 'rgba(248,176,40,0.18)', pillBd: 'rgba(248,176,40,0.45)', cardBg: 'rgba(255,255,255,0.09)', swatch: '#0b3b24'},
+  grafito:   {nombre: 'Grafito',     oscuro: true,  g0: '#27272a', g1: '#18181b', g2: '#09090b', fg: '#ffffff', muted: '#d4d4d8', ac: '#fb923c', pillBg: 'rgba(251,146,60,0.18)', pillBd: 'rgba(251,146,60,0.42)', cardBg: 'rgba(255,255,255,0.08)', swatch: '#18181b'},
+  terracota: {nombre: 'Terracota',   oscuro: true,  g0: '#9a3412', g1: '#7c2d12', g2: '#431407', fg: '#ffffff', muted: '#fed7aa', ac: '#fde68a', pillBg: 'rgba(253,230,138,0.18)',pillBd: 'rgba(253,230,138,0.45)',cardBg: 'rgba(255,255,255,0.10)', swatch: '#7c2d12'},
+};
+
 var POST_ICONOS = [
   {id: '', nombre: 'Sin ícono'},
   {id: 'alerta', nombre: '⚠ Alerta'},
@@ -4764,117 +4794,72 @@ var POST_ICONOS = [
 
 var POST_PRESETS = [
   {
-    id: 'alerta',
-    nombre: 'Dato / Alerta',
-    fondo: 'oscuro',
-    formato: '4:5',
-    icono: 'alerta',
-    etiqueta: 'HONORARIOS 2027 · SII',
-    dato: '15,25% → 16%',
+    id: 'alerta', nombre: 'Dato / Alerta', paleta: 'marino', formato: '4:5', icono: 'alerta',
+    etiqueta: 'HONORARIOS 2027 · SII', dato: '15,25% → 16%',
     titulo: 'Desde el 1 de enero de 2027 *sube la retención* de boletas.',
     bajada: 'Por cada $1.000.000 bruto recibirás $840.000 líquidos (en vez de $847.500 en 2026). Para cobrar líquido exacto, divide por 0,84.',
     fuente: 'Fuente: Ley N° 21.133 · Servicio de Impuestos Internos (sii.cl)',
     pie: 'Desde el 1 de enero de 2027 la retención de boletas de honorarios en Chile sube de 15,25% a 16%.\n\n• Sobre $1.000.000 bruto (ejemplo): recibes $840.000 líquidos.\n• Para cobrar un monto líquido exacto en 2027: divide el líquido por 0,84.\n\nContenido educativo y general.\n\nDato: la escala gradual de retención fija 15,25% en 2026, 16% en 2027 y 17% en 2028 (Ley N° 21.133, SII).\n\n#BoletaDeHonorarios #Retencion2027 #SII #IndependientesChile #CreandoGestion',
   },
   {
-    id: 'formula',
-    nombre: 'Fórmula rápida',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'calc',
-    etiqueta: 'CÁLCULO RÁPIDO · IVA CHILE',
-    dato: 'TOTAL ÷ 1,19 = NETO',
+    id: 'formula', nombre: 'Fórmula rápida', paleta: 'crema', formato: '4:5', icono: 'calc',
+    etiqueta: 'CÁLCULO RÁPIDO · IVA CHILE', dato: 'TOTAL ÷ 1,19 = NETO',
     titulo: 'Cómo sacar el *IVA exacto* de una compra con IVA incluido.',
     bajada: 'Ejemplo: compra de $59.500 total → $59.500 ÷ 1,19 = $50.000 neto → IVA 19% = $9.500. Nunca saques el 19% directo sobre el total.',
     fuente: 'Fuente: D.L. N° 825 (tasa general de IVA 19% y art. 23 crédito fiscal)',
     pie: 'Fórmula exacta para desglosar una compra con IVA incluido ($59.500 de ejemplo):\n\n1. Total ÷ 1,19 = Neto ($50.000)\n2. Total − Neto = IVA 19% ($9.500)\n\nDato: el crédito fiscal corresponde al IVA recargado en facturas de compras del giro (D.L. N° 825, art. 23).\n\n#IVAChile #CreditoFiscal #PymesChile #ContabilidadChile #CreandoGestion',
   },
   {
-    id: 'semaforo',
-    nombre: 'Semáforo (3 claves)',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'alerta',
-    etiqueta: 'GASTOS DE DICIEMBRE · SII',
-    dato: 'VERDE · AMARILLO · ROJO',
+    id: 'semaforo', nombre: 'Semáforo (3 claves)', paleta: 'crema', formato: '4:5', icono: 'alerta',
+    etiqueta: 'GASTOS DE DICIEMBRE · SII', dato: 'VERDE · AMARILLO · ROJO',
     titulo: 'Aguinaldos, regalos y cenas: *¿qué acepta el SII?*',
     bajada: 'Aguinaldo a trabajadores con criterio general en liquidación de sueldo.\nCena de equipo o regalos a clientes: exige documento, razonabilidad y vínculo al giro.\nRegalos familiares o compras personales con factura: gasto rechazado (40% art. 21).',
     fuente: 'Fuente: Ley sobre Impuesto a la Renta, arts. 21 y 31 · SII',
     pie: 'Semáforo de gastos de diciembre frente al SII:\n\n• Verde: aguinaldo con criterio general en liquidación de sueldo.\n• Amarillo: cena de equipo o atenciones de fin de año con respaldo y razonabilidad.\n• Rojo: regalos familiares o compras personales con factura de la empresa.\n\nDato: solo se aceptan gastos necesarios para producir la renta debidamente acreditados (art. 31 LIR); los gastos rechazados en régimen 14 A se afectan con impuesto único de 40% (art. 21 LIR).\n\n#GastosRechazados #CierreContable #PymesChile #SII #CreandoGestion',
   },
   {
-    id: 'comparativa',
-    nombre: 'Antes vs. Después',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'balanza',
-    etiqueta: 'COMPARATIVA · HONORARIOS',
-    dato: 'BOLETA DE $1.000.000',
+    id: 'comparativa', nombre: 'Antes vs. Después', paleta: 'crema', formato: '4:5', icono: 'balanza',
+    etiqueta: 'COMPARATIVA · HONORARIOS', dato: 'BOLETA DE $1.000.000',
     titulo: 'Misma boleta bruta, *distinto líquido* en enero.',
     bajada: 'AÑO 2026 (15,25%) | $847.500 líquidos · te retienen $152.500\nAÑO 2027 (16,00%) | $840.000 líquidos · te retienen $160.000',
     fuente: 'Fuente: Ley N° 21.133 (escala gradual de retención) · SII',
     pie: 'Comparativa sobre una boleta bruta de ejemplo de $1.000.000:\n\n• 2026 (15,25%): recibes $847.500 líquidos.\n• 2027 (16,00%): recibes $840.000 líquidos ($7.500 menos por millón).\n\nDato: desde el 1 de enero de 2027 rige la tasa de retención de 16% (Ley N° 21.133, SII).\n\n#BoletaDeHonorarios #Retencion2027 #IndependientesChile #SII #CreandoGestion',
   },
   {
-    id: 'checklist',
-    nombre: 'Checklist numerado',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'check',
-    etiqueta: 'CIERRE ANUAL 2026 · PYME',
-    dato: 'ANTES DEL 31 DE DICIEMBRE',
+    id: 'checklist', nombre: 'Checklist numerado', paleta: 'crema', formato: '4:5', icono: 'check',
+    etiqueta: 'CIERRE ANUAL 2026 · PYME', dato: 'ANTES DEL 31 DE DICIEMBRE',
     titulo: '4 cosas que definen tu *Operación Renta* este mes.',
     bajada: 'Facturas de compra del giro efectivamente pagadas (clave en Pro Pyme).\nCartolas bancarias de enero a diciembre conciliadas.\nInventario valorizado al 31 de diciembre si vendes mercadería.\nNóminas de sueldos y honorarios listas para DJ 1887 y 1879.',
     fuente: 'Fuente: LIR art. 14 D N° 3 · Res. Ex. SII N° 135 de 2026',
     pie: 'Checklist rápido antes del 31 de diciembre para pymes en Chile:\n\n1. Facturas de compra del giro pagadas al 31/12 (Pro Pyme).\n2. Cartolas bancarias del año conciliadas.\n3. Inventario valorizado al cierre.\n4. Sueldos y honorarios completos para las DJ 1887 y 1879.\n\nDato: el año comercial cierra el 31 de diciembre (LIR) y las DJ 1887 y 1879 del AT 2027 vencen el 29 de marzo de 2027 (Res. Ex. SII N° 135 de 2026).\n\n#CierreAnual2026 #OperacionRenta2027 #PymesChile #ContabilidadChile #CreandoGestion',
   },
   {
-    id: 'chat',
-    nombre: 'Chat WhatsApp',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'chat',
-    etiqueta: 'CONSULTA FRECUENTE · PYME',
-    dato: 'PRO PYME GENERAL',
+    id: 'chat', nombre: 'Chat WhatsApp', paleta: 'crema', formato: '4:5', icono: 'chat',
+    etiqueta: 'CONSULTA FRECUENTE · PYME', dato: 'PRO PYME GENERAL',
     titulo: '«Compré en diciembre, *¿bajo mi impuesto* si pago en enero?»',
     bajada: 'CLIENTE: Emitieron mi factura el 28 de diciembre, pero voy a transferir el 3 de enero. ¿Me sirve para bajar la Renta 2026?\nCONTADOR: En Pro Pyme General (art. 14 D N° 3) manda la fecha del pago efectivo al 31 de diciembre. Si pagas en enero, ese gasto recién entra en 2027.',
     fuente: 'Fuente: Ley sobre Impuesto a la Renta, art. 14 D N° 3 · Ley N° 21.755',
     pie: 'Consulta real típica de diciembre en Pro Pyme General:\n\nSi la factura es de diciembre pero el pago se realiza en enero, ese gasto no rebaja la base imponible del año comercial 2026 sino la del ejercicio siguiente.\n\nDato: en Pro Pyme General (art. 14 D N° 3 LIR) la base imponible se determina por ingresos percibidos menos gastos efectivamente pagados al 31 de diciembre; la tasa de IDPC AT 2027 es 12,5% (Ley N° 21.755).\n\n#ProPyme #OperacionRenta2027 #ContabilidadChile #PymesChile #CreandoGestion',
   },
   {
-    id: 'cita',
-    nombre: 'Cita editorial',
-    fondo: 'oscuro',
-    formato: '4:5',
-    icono: 'cita',
-    etiqueta: 'FINANZAS PYME · CLAVE',
-    dato: '',
+    id: 'cita', nombre: 'Cita editorial', paleta: 'esmeralda', formato: '4:5', icono: 'cita',
+    etiqueta: 'FINANZAS PYME · CLAVE', dato: '',
     titulo: 'Facturar mucho y *quedarte sin plata* en el banco no es mala suerte: es confundir utilidad con flujo de caja.',
     bajada: 'Vender a 60 días y pagar IVA, sueldos y proveedores al contado ahoga hasta al negocio más rentable.',
     fuente: 'Creando Gestión · Educación financiera para pymes en Chile',
     pie: 'Facturar bien no garantiza tener caja disponible: cuando cobras a plazo largo y pagas IVA, proveedores e imposiciones al contado, la utilidad en el papel puede convivir con falta de liquidez en el banco.\n\nDato: el IVA recaudado en ventas corresponde a débito fiscal que debe declararse y enterarse en el F29 (D.L. N° 825, art. 64).\n\n#FlujoDeCaja #FinanzasPyme #PymesChile #ContabilidadChile #CreandoGestion',
   },
   {
-    id: 'mito',
-    nombre: 'Mito vs. Realidad',
-    fondo: 'oscuro',
-    formato: '4:5',
-    icono: 'balanza',
-    etiqueta: 'MITO VS. REALIDAD · PRO PYME',
-    dato: 'CIERRE 31 DE DICIEMBRE',
+    id: 'mito', nombre: 'Mito vs. Realidad', paleta: 'grafito', formato: '4:5', icono: 'balanza',
+    etiqueta: 'MITO VS. REALIDAD · PRO PYME', dato: 'CIERRE 31 DE DICIEMBRE',
     titulo: '«Basta la factura de diciembre para *bajar mi Renta*».',
     bajada: 'MITO: la fecha de emisión de la factura rebaja el impuesto del mismo año.\nREALIDAD: en Pro Pyme General manda la fecha de pago efectivo al 31 de diciembre.\nCLAVE: si transfieres en enero, ese gasto pasa al ejercicio siguiente.',
     fuente: 'Fuente: Ley sobre Impuesto a la Renta, art. 14 D N° 3 · Ley N° 21.755',
     pie: 'Mito frecuente de fin de año en pymes chilenas:\n\n• Mito: basta tener la factura emitida en diciembre para bajar el impuesto de este año.\n• Realidad: en Pro Pyme General (art. 14 D N° 3), la base imponible se calcula como regla general con ingresos percibidos y gastos efectivamente pagados al 31 de diciembre.\n\nDato: la tasa de IDPC para Pro Pyme General en el AT 2027 es 12,5% (Ley N° 21.755).\n\n#ProPyme #OperacionRenta2027 #ContabilidadChile #PymesChile #CreandoGestion',
   },
   {
-    id: 'fecha',
-    nombre: 'Fecha límite',
-    fondo: 'claro',
-    formato: '4:5',
-    icono: 'cal',
-    etiqueta: 'CALENDARIO TRIBUTARIO · SII',
-    dato: '29 DE MARZO 2027',
+    id: 'fecha', nombre: 'Fecha límite', paleta: 'terracota', formato: '4:5', icono: 'cal',
+    etiqueta: 'CALENDARIO TRIBUTARIO · SII', dato: '29 DE MARZO 2027',
     titulo: 'Vencimiento de *DJ 1887 y DJ 1879* para la Operación Renta AT 2027.',
     bajada: 'Las declaraciones juradas de sueldos (1887) y honorarios (1879) se construyen con tu cierre al 31 de diciembre. Revisar tus nóminas ahora evita multas en marzo.',
     fuente: 'Fuente: Resolución Exenta SII N° 135, del 2 de octubre de 2026',
@@ -4882,10 +4867,28 @@ var POST_PRESETS = [
   },
 ];
 
-var postEstado = Object.assign({fotoOsc: 62}, POST_PRESETS[0]);
+var postEstado = Object.assign({fotoOsc: 62, escala: 'M', alinear: 'left', docId: null}, POST_PRESETS[0]);
 var postLogoImg = null;
 var postFotoImg = null;
 var postIniciado = false;
+var postUndoStack = [];
+var postGuardados = [];
+
+function postPushUndo() {
+  var snap = JSON.stringify(postEstado);
+  if (postUndoStack.length && postUndoStack[postUndoStack.length - 1] === snap) return;
+  postUndoStack.push(snap);
+  if (postUndoStack.length > 30) postUndoStack.shift();
+  if ($('postDeshacer')) $('postDeshacer').disabled = postUndoStack.length < 2;
+}
+
+function postDeshacer() {
+  if (postUndoStack.length < 2) return;
+  postUndoStack.pop();
+  var prev = postUndoStack[postUndoStack.length - 1];
+  try { postEstado = JSON.parse(prev); } catch { return; }
+  postSyncInputs(true);
+}
 
 function postAsegurarLogo() {
   if (postLogoImg || !window.LOGO_MARCA) return;
@@ -4904,7 +4907,6 @@ function postRoundRect(ctx, x, y, w, h, r) {
   ctx.closePath();
 }
 
-// Dibuja un ícono vectorial nítido (estilo Lucide) dentro de un badge circular
 function postDrawIcono(ctx, id, x, y, size, color) {
   if (!id) return;
   ctx.save();
@@ -4973,9 +4975,11 @@ function postWrapTokens(ctx, texto, maxW, font) {
   return lines;
 }
 
-function postDrawTokens(ctx, lines, x, y, lineH, fg, ac) {
+function postDrawTokens(ctx, lines, x, y, lineH, fg, ac, centerW) {
   for (var i = 0; i < lines.length; i++) {
-    var cx = x;
+    var totalW = 0;
+    for (var t = 0; t < lines[i].length; t++) totalW += lines[i][t].w;
+    var cx = centerW ? x + Math.max(0, (centerW - totalW) / 2) : x;
     var ly = y + i * lineH;
     for (var j = 0; j < lines[i].length; j++) {
       var tk = lines[i][j];
@@ -4996,13 +5000,15 @@ function postDibujar() {
   if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
   var ctx = cv.getContext('2d');
   var conFoto = !!(postFotoImg && postFotoImg.complete && postFotoImg.naturalWidth);
-  var dark = conFoto ? true : postEstado.fondo === 'oscuro';
-  var fg = dark ? '#ffffff' : '#131f36';
-  var muted = dark ? '#cbd5e1' : '#475569';
-  var ac = dark ? '#F8B028' : '#d9480f';
+  var pal = POST_PALETAS[postEstado.paleta] || POST_PALETAS.marino;
+  var dark = conFoto ? true : pal.oscuro;
+  var fg = conFoto ? '#ffffff' : pal.fg;
+  var muted = conFoto ? '#cbd5e1' : pal.muted;
+  var ac = conFoto ? '#F8B028' : pal.ac;
+  var kEsc = postEstado.escala === 'S' ? 0.88 : postEstado.escala === 'L' ? 1.12 : 1.0;
+  var centrado = postEstado.alinear === 'center';
   var F = '"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 
-  // Fondo: foto personalizada (cover + velo oscuro) o degradado radial de marca
   if (conFoto) {
     var scale = Math.max(W / postFotoImg.naturalWidth, H / postFotoImg.naturalHeight);
     var dw = postFotoImg.naturalWidth * scale;
@@ -5016,19 +5022,13 @@ function postDibujar() {
     ctx.fillRect(0, 0, W, H);
   } else {
     var grad = ctx.createRadialGradient(W * 0.85, H * 0.14, 40, W * 0.5, H * 0.5, H * 0.95);
-    if (dark) {
-      grad.addColorStop(0, '#1e3054');
-      grad.addColorStop(0.55, '#131f36');
-      grad.addColorStop(1, '#0b1324');
-    } else {
-      grad.addColorStop(0, '#fffaf0');
-      grad.addColorStop(0.55, '#fef0c7');
-      grad.addColorStop(1, '#fde6ad');
-    }
+    grad.addColorStop(0, pal.g0);
+    grad.addColorStop(0.55, pal.g1);
+    grad.addColorStop(1, pal.g2);
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, W, H);
 
-    ctx.fillStyle = dark ? 'rgba(248,176,40,0.09)' : 'rgba(30,42,68,0.07)';
+    ctx.fillStyle = dark ? 'rgba(248,176,40,0.08)' : 'rgba(30,42,68,0.07)';
     for (var gx = 36; gx < W; gx += 36) {
       for (var gy = 36; gy < H; gy += 36) {
         ctx.beginPath(); ctx.arc(gx, gy, 1.6, 0, Math.PI * 2); ctx.fill();
@@ -5037,21 +5037,20 @@ function postDibujar() {
   }
 
   var padX = 72;
-  var topSafe = H === 1920 ? 150 : H === 1080 ? 58 : 74;
-  var y = topSafe;
+  var innerW = W - padX * 2;
+  var y = H === 1920 ? 150 : H === 1080 ? 58 : 74;
 
-  // Cabecera: píldora de categoría + logo Creando Gestión
   if (postEstado.etiqueta) {
     ctx.font = '800 21px ' + F;
     var etTxt = postEstado.etiqueta.toUpperCase();
     var etW = ctx.measureText(etTxt).width + 44;
     postRoundRect(ctx, padX, y, etW, 46, 23);
-    ctx.fillStyle = dark ? 'rgba(248,176,40,0.18)' : 'rgba(30,42,68,0.08)';
+    ctx.fillStyle = conFoto ? 'rgba(248,176,40,0.18)' : pal.pillBg;
     ctx.fill();
-    ctx.strokeStyle = dark ? 'rgba(248,176,40,0.42)' : 'rgba(30,42,68,0.15)';
+    ctx.strokeStyle = conFoto ? 'rgba(248,176,40,0.42)' : pal.pillBd;
     ctx.lineWidth = 2;
     ctx.stroke();
-    ctx.fillStyle = dark ? '#F8B028' : '#1E2A44';
+    ctx.fillStyle = dark ? ac : '#1E2A44';
     ctx.textBaseline = 'middle';
     ctx.fillText(etTxt, padX + 22, y + 24);
   }
@@ -5069,51 +5068,57 @@ function postDibujar() {
     }
   }
 
-  y += H === 1920 ? 250 : H === 1080 ? 102 : 168;
+  y += H === 1920 ? 250 : H === 1080 ? 100 : 165;
 
-  // Ícono visual + sello/cifra en la misma fila
-  var xCur = padX;
-  var rowUsed = false;
-  if (postEstado.icono) {
-    postRoundRect(ctx, xCur, y, 76, 76, 22);
-    ctx.fillStyle = dark ? 'rgba(248,176,40,0.2)' : '#1E2A44';
-    ctx.fill();
-    postDrawIcono(ctx, postEstado.icono, xCur + 18, y + 18, 40, '#F8B028');
-    xCur += 94;
-    rowUsed = true;
+  // Fila de ícono + sello destacado (centrada o a la izquierda)
+  var datoTxt = (postEstado.dato || '').trim();
+  var datoFs = Math.round((postEstado.id === 'formula' ? 40 : 42) * kEsc);
+  ctx.font = '900 ' + datoFs + 'px ' + F;
+  var icW = postEstado.icono ? 76 : 0;
+  var gapIc = postEstado.icono && datoTxt ? 18 : 0;
+  var dW = datoTxt ? Math.min(innerW - icW - gapIc, ctx.measureText(datoTxt).width + 52) : 0;
+  var totRowW = icW + gapIc + dW;
+  if (totRowW > 0) {
+    var xCur = centrado ? padX + Math.max(0, (innerW - totRowW) / 2) : padX;
+    if (postEstado.icono) {
+      postRoundRect(ctx, xCur, y, 76, 76, 22);
+      ctx.fillStyle = dark ? 'rgba(248,176,40,0.2)' : '#1E2A44';
+      ctx.fill();
+      postDrawIcono(ctx, postEstado.icono, xCur + 18, y + 18, 40, '#F8B028');
+      xCur += 76 + gapIc;
+    }
+    if (datoTxt) {
+      postRoundRect(ctx, xCur, y, dW, 76, 20);
+      ctx.fillStyle = postEstado.id === 'formula' ? '#1E2A44' : '#F8B028';
+      ctx.fill();
+      ctx.fillStyle = postEstado.id === 'formula' ? '#F8B028' : '#131f36';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(datoTxt, xCur + 26, y + 39, dW - 52);
+    }
+    y += 108;
   }
-  if (postEstado.dato && postEstado.dato.trim()) {
-    var datoTxt = postEstado.dato.trim();
-    var datoFs = postEstado.id === 'formula' ? 40 : 42;
-    ctx.font = '900 ' + datoFs + 'px ' + F;
-    var maxDW = W - padX - xCur;
-    var dW = Math.min(maxDW, ctx.measureText(datoTxt).width + 52);
-    postRoundRect(ctx, xCur, y, dW, 76, 20);
-    ctx.fillStyle = postEstado.id === 'formula' ? '#1E2A44' : '#F8B028';
-    ctx.fill();
-    ctx.fillStyle = postEstado.id === 'formula' ? '#F8B028' : '#131f36';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(datoTxt, xCur + 26, y + 39, dW - 52);
-    rowUsed = true;
-  }
-  if (rowUsed) y += 110;
 
   // Titular principal
-  var titFs = postEstado.id === 'cita' ? 56 : H === 1080 ? 50 : ((postEstado.titulo || '').length > 62 ? 52 : 60);
+  var baseTit = postEstado.id === 'cita' ? 54 : H === 1080 ? 48 : ((postEstado.titulo || '').length > 62 ? 50 : 58);
+  var titFs = Math.round(baseTit * kEsc);
   var titFont = '900 ' + titFs + 'px ' + F;
-  var titLines = postWrapTokens(ctx, postEstado.titulo || '', W - padX * 2, titFont);
+  var titLines = postWrapTokens(ctx, postEstado.titulo || '', innerW, titFont);
   ctx.font = titFont;
   ctx.textBaseline = 'top';
-  y = postDrawTokens(ctx, titLines, padX, y, Math.round(titFs * 1.16), fg, ac);
-  y += H === 1080 ? 26 : 36;
+  y = postDrawTokens(ctx, titLines, padX, y, Math.round(titFs * 1.16), fg, ac, centrado ? innerW : 0);
+  y += H === 1080 ? 24 : 34;
 
   // Cuerpo según plantilla
   var bajadaRaw = (postEstado.bajada || '').trim();
   if (bajadaRaw) {
     var filas = bajadaRaw.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+    var cardBg = conFoto ? 'rgba(255,255,255,0.1)' : pal.cardBg;
+    var cardBd = dark ? 'rgba(255,255,255,0.16)' : 'rgba(30,42,68,0.1)';
+    var bodyFs = Math.round(25 * kEsc);
+    var bodyLh = Math.round(bodyFs * 1.36);
 
     if (postEstado.id === 'comparativa' && filas.length >= 2) {
-      var colW = (W - padX * 2 - 24) / 2;
+      var colW = (innerW - 24) / 2;
       for (var c = 0; c < 2; c++) {
         var partes = filas[c].split('|');
         var cTit = (partes[0] || '').trim();
@@ -5121,108 +5126,89 @@ function postDibujar() {
         var cx = padX + c * (colW + 24);
         var isB = c === 1;
         postRoundRect(ctx, cx, y, colW, 240, 26);
-        ctx.fillStyle = dark ? (isB ? 'rgba(248,176,40,0.16)' : 'rgba(255,255,255,0.08)') : (isB ? '#fff7ed' : '#ffffff');
+        ctx.fillStyle = dark ? (isB ? 'rgba(248,176,40,0.16)' : cardBg) : (isB ? '#fff7ed' : '#ffffff');
         ctx.fill();
-        ctx.strokeStyle = isB ? ac : (dark ? 'rgba(255,255,255,0.16)' : 'rgba(30,42,68,0.12)');
+        ctx.strokeStyle = isB ? ac : cardBd;
         ctx.lineWidth = isB ? 3 : 2;
         ctx.stroke();
         ctx.font = '800 22px ' + F;
         ctx.fillStyle = isB ? ac : muted;
         ctx.textBaseline = 'top';
         ctx.fillText(cTit.toUpperCase(), cx + 26, y + 26, colW - 52);
-        var detFont = '800 28px ' + F;
+        var detFont = '800 ' + Math.round(27 * kEsc) + 'px ' + F;
         var detLines = postWrapTokens(ctx, cDet || cTit, colW - 52, detFont);
         ctx.font = detFont;
-        postDrawTokens(ctx, detLines, cx + 26, y + 72, 38, fg, ac);
+        postDrawTokens(ctx, detLines, cx + 26, y + 72, Math.round(37 * kEsc), fg, ac, 0);
       }
       y += 262;
     } else if (postEstado.id === 'checklist' && filas.length >= 2) {
-      var chkFont = '700 25px ' + F;
+      var chkFont = '700 ' + bodyFs + 'px ' + F;
       for (var q = 0; q < Math.min(filas.length, 4); q++) {
-        var qLines = postWrapTokens(ctx, filas[q], W - padX * 2 - 104, chkFont);
-        var qH = Math.max(76, qLines.length * 33 + 30);
-        postRoundRect(ctx, padX, y, W - padX * 2, qH, 20);
-        ctx.fillStyle = dark ? 'rgba(255,255,255,0.08)' : '#ffffff';
-        ctx.fill();
-        ctx.strokeStyle = dark ? 'rgba(255,255,255,0.14)' : 'rgba(30,42,68,0.1)';
-        ctx.lineWidth = 2;
-        ctx.stroke();
+        var qLines = postWrapTokens(ctx, filas[q], innerW - 104, chkFont);
+        var qH = Math.max(76, qLines.length * bodyLh + 30);
+        postRoundRect(ctx, padX, y, innerW, qH, 20);
+        ctx.fillStyle = cardBg; ctx.fill();
+        ctx.strokeStyle = cardBd; ctx.lineWidth = 2; ctx.stroke();
         postRoundRect(ctx, padX + 20, y + (qH - 44) / 2, 44, 44, 13);
-        ctx.fillStyle = '#1E2A44';
-        ctx.fill();
-        ctx.font = '900 24px ' + F;
-        ctx.fillStyle = '#F8B028';
-        ctx.textBaseline = 'middle';
-        ctx.textAlign = 'center';
+        ctx.fillStyle = '#1E2A44'; ctx.fill();
+        ctx.font = '900 24px ' + F; ctx.fillStyle = '#F8B028';
+        ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
         ctx.fillText(String(q + 1), padX + 42, y + qH / 2 + 1);
-        ctx.textAlign = 'left';
-        ctx.font = chkFont;
-        ctx.textBaseline = 'top';
-        postDrawTokens(ctx, qLines, padX + 82, y + (qH - qLines.length * 33) / 2 + 2, 33, fg, ac);
+        ctx.textAlign = 'left'; ctx.font = chkFont; ctx.textBaseline = 'top';
+        postDrawTokens(ctx, qLines, padX + 82, y + (qH - qLines.length * bodyLh) / 2 + 2, bodyLh, fg, ac, 0);
         y += qH + 14;
       }
     } else if (postEstado.id === 'chat' && filas.length >= 2) {
-      var chatFont = '700 25px ' + F;
+      var chatFont = '700 ' + bodyFs + 'px ' + F;
       for (var m = 0; m < Math.min(filas.length, 3); m++) {
         var esCon = m % 2 === 1;
-        var bubW = Math.round((W - padX * 2) * 0.86);
+        var bubW = Math.round(innerW * 0.86);
         var bx = esCon ? W - padX - bubW : padX;
         var mLines = postWrapTokens(ctx, filas[m], bubW - 56, chatFont);
-        var bH = Math.max(88, mLines.length * 34 + 44);
+        var bH = Math.max(88, mLines.length * bodyLh + 44);
         postRoundRect(ctx, bx, y, bubW, bH, 24);
-        ctx.fillStyle = esCon ? '#1E2A44' : (dark ? 'rgba(255,255,255,0.12)' : '#ffffff');
-        ctx.fill();
-        ctx.strokeStyle = esCon ? 'rgba(248,176,40,0.4)' : 'rgba(30,42,68,0.12)';
-        ctx.lineWidth = 2;
-        ctx.stroke();
-        ctx.font = chatFont;
-        ctx.textBaseline = 'top';
-        postDrawTokens(ctx, mLines, bx + 28, y + 22, 34, esCon ? '#ffffff' : fg, esCon ? '#F8B028' : ac);
+        ctx.fillStyle = esCon ? '#1E2A44' : cardBg; ctx.fill();
+        ctx.strokeStyle = esCon ? 'rgba(248,176,40,0.4)' : cardBd; ctx.lineWidth = 2; ctx.stroke();
+        ctx.font = chatFont; ctx.textBaseline = 'top';
+        postDrawTokens(ctx, mLines, bx + 28, y + 22, bodyLh, esCon ? '#ffffff' : fg, esCon ? '#F8B028' : ac, 0);
         y += bH + 18;
       }
     } else if ((postEstado.id === 'semaforo' || postEstado.id === 'mito') && filas.length >= 2) {
-      var pal = postEstado.id === 'semaforo' ? ['#16a34a', '#eab308', '#dc2626'] : ['#dc2626', '#16a34a', '#F8B028'];
-      var cardFont = '700 25px ' + F;
+      var dotPal = postEstado.id === 'semaforo' ? ['#16a34a', '#eab308', '#dc2626'] : ['#dc2626', '#16a34a', '#F8B028'];
+      var cardFont = '700 ' + bodyFs + 'px ' + F;
       for (var r = 0; r < Math.min(filas.length, 3); r++) {
-        var rowLines = postWrapTokens(ctx, filas[r], W - padX * 2 - 96, cardFont);
-        var cardH = Math.max(82, rowLines.length * 34 + 34);
-        postRoundRect(ctx, padX, y, W - padX * 2, cardH, 22);
-        ctx.fillStyle = dark ? 'rgba(255,255,255,0.08)' : '#ffffff';
-        ctx.fill();
-        ctx.strokeStyle = dark ? 'rgba(255,255,255,0.14)' : 'rgba(30,42,68,0.1)';
-        ctx.lineWidth = 2;
-        ctx.stroke();
-        ctx.fillStyle = pal[r % pal.length];
+        var rowLines = postWrapTokens(ctx, filas[r], innerW - 96, cardFont);
+        var cardH = Math.max(82, rowLines.length * bodyLh + 34);
+        postRoundRect(ctx, padX, y, innerW, cardH, 22);
+        ctx.fillStyle = cardBg; ctx.fill();
+        ctx.strokeStyle = cardBd; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = dotPal[r % dotPal.length];
         ctx.beginPath(); ctx.arc(padX + 34, y + cardH / 2, 13, 0, Math.PI * 2); ctx.fill();
-        ctx.font = cardFont;
-        ctx.textBaseline = 'top';
-        postDrawTokens(ctx, rowLines, padX + 68, y + (cardH - rowLines.length * 34) / 2 + 2, 34, fg, ac);
+        ctx.font = cardFont; ctx.textBaseline = 'top';
+        postDrawTokens(ctx, rowLines, padX + 68, y + (cardH - rowLines.length * bodyLh) / 2 + 2, bodyLh, fg, ac, 0);
         y += cardH + 16;
       }
     } else {
-      var bodyFont = '600 28px ' + F;
-      var bLines = postWrapTokens(ctx, bajadaRaw, W - padX * 2 - 64, bodyFont);
-      var boxH = Math.max(120, bLines.length * 42 + 56);
-      postRoundRect(ctx, padX, y, W - padX * 2, boxH, 26);
-      ctx.fillStyle = dark ? 'rgba(255,255,255,0.09)' : '#ffffff';
-      ctx.fill();
-      ctx.strokeStyle = dark ? 'rgba(255,255,255,0.16)' : 'rgba(30,42,68,0.1)';
-      ctx.lineWidth = 2;
-      ctx.stroke();
-      ctx.font = bodyFont;
-      ctx.textBaseline = 'top';
-      postDrawTokens(ctx, bLines, padX + 32, y + 28, 42, dark ? '#f1f5f9' : '#1e293b', ac);
+      var boxFs = Math.round(28 * kEsc);
+      var boxLh = Math.round(boxFs * 1.48);
+      var bodyFont = '600 ' + boxFs + 'px ' + F;
+      var bLines = postWrapTokens(ctx, bajadaRaw, innerW - 64, bodyFont);
+      var boxH = Math.max(120, bLines.length * boxLh + 56);
+      postRoundRect(ctx, padX, y, innerW, boxH, 26);
+      ctx.fillStyle = cardBg; ctx.fill();
+      ctx.strokeStyle = cardBd; ctx.lineWidth = 2; ctx.stroke();
+      ctx.font = bodyFont; ctx.textBaseline = 'top';
+      postDrawTokens(ctx, bLines, padX + 32, y + 28, boxLh, dark ? '#f1f5f9' : '#1e293b', ac, centrado ? innerW - 64 : 0);
       y += boxH + 22;
     }
   }
 
-  // Fuente legal + pie orgánico
   var footY = H === 1920 ? H - 220 : H - 96;
   if (postEstado.fuente && postEstado.fuente.trim()) {
     ctx.font = '600 21px ' + F;
     ctx.fillStyle = muted;
     ctx.textBaseline = 'bottom';
-    ctx.fillText(postEstado.fuente.trim(), padX, footY - 22, W - padX * 2);
+    ctx.fillText(postEstado.fuente.trim(), padX, footY - 22, innerW);
   }
   ctx.strokeStyle = dark ? 'rgba(255,255,255,0.18)' : 'rgba(30,42,68,0.12)';
   ctx.lineWidth = 2;
@@ -5254,8 +5240,69 @@ function postValidarPie() {
   }
 }
 
-function postSyncInputs() {
-  if ($('postFondo')) $('postFondo').value = postEstado.fondo;
+function postCargarGuardados() {
+  try {
+    var raw = localStorage.getItem('cda-posts-guardados');
+    postGuardados = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(postGuardados)) postGuardados = [];
+  } catch { postGuardados = []; }
+  postPintarGuardados();
+}
+
+function postPersistirGuardados() {
+  try { localStorage.setItem('cda-posts-guardados', JSON.stringify(postGuardados)); } catch {}
+  try {
+    if (typeof db !== 'undefined' && db) {
+      db.collection('ajustes').doc('posts_guardados').set({lista: postGuardados, actualizado: Date.now()});
+    }
+  } catch {}
+  postPintarGuardados();
+}
+
+function postPintarGuardados() {
+  var box = $('postListaGuardados');
+  var cnt = $('postCountGuardados');
+  if (cnt) cnt.textContent = String(postGuardados.length);
+  if (!box) return;
+  box.innerHTML = '';
+  if (!postGuardados.length) {
+    box.innerHTML = '<div class="small" style="color:var(--muted);padding:6px 0">Todavía no guardas ningún post. Pulsa «Guardar post» para tenerlo a mano aquí.</div>';
+    return;
+  }
+  postGuardados.forEach(function (item) {
+    var pal = POST_PALETAS[item.paleta] || POST_PALETAS.marino;
+    var row = document.createElement('div');
+    row.style.cssText = 'display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;border:1px solid rgba(30,42,68,0.1);background:#fff';
+    var dot = document.createElement('span');
+    dot.style.cssText = 'width:14px;height:14px;border-radius:50%;flex-shrink:0;border:1px solid rgba(0,0,0,0.18);background:' + pal.swatch;
+    var info = document.createElement('div');
+    info.style.cssText = 'flex:1;min-width:0;cursor:pointer';
+    info.innerHTML = '<div style="font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + (item.titulo || 'Sin título').replace(/\*/g, '').replace(/</g, '&lt;') + '</div>'
+      + '<div style="font-size:11px;color:var(--muted)">' + (item.formato || '4:5') + ' · ' + (item.etiqueta || item.id || '') + '</div>';
+    info.addEventListener('click', function () {
+      postEstado = Object.assign({fotoOsc: 62, escala: 'M', alinear: 'left'}, item);
+      postSyncInputs();
+    });
+    var btnDup = document.createElement('button');
+    btnDup.type = 'button'; btnDup.className = 'btn sm ghost'; btnDup.title = 'Duplicar'; btnDup.textContent = '⧉';
+    btnDup.addEventListener('click', function () {
+      var copia = Object.assign({}, item, {docId: 'post_' + Date.now(), guardadoEn: Date.now()});
+      postGuardados.unshift(copia);
+      postPersistirGuardados();
+    });
+    var btnDel = document.createElement('button');
+    btnDel.type = 'button'; btnDel.className = 'btn sm ghost'; btnDel.title = 'Eliminar'; btnDel.textContent = '✕';
+    btnDel.addEventListener('click', function () {
+      postGuardados = postGuardados.filter(function (x) { return x.docId !== item.docId; });
+      postPersistirGuardados();
+    });
+    row.append(dot, info, btnDup, btnDel);
+    box.appendChild(row);
+  });
+}
+
+function postSyncInputs(sinUndo) {
+  if (!sinUndo) postPushUndo();
   if ($('postFormato')) $('postFormato').value = postEstado.formato;
   if ($('postIcono')) $('postIcono').value = postEstado.icono || '';
   if ($('postFotoOsc')) $('postFotoOsc').value = String(postEstado.fotoOsc ?? 62);
@@ -5267,12 +5314,20 @@ function postSyncInputs() {
   if ($('postPie')) $('postPie').value = postEstado.pie;
   if ($('postQuitarFoto')) $('postQuitarFoto').hidden = !postFotoImg;
   if ($('postFotoOscWrap')) $('postFotoOscWrap').hidden = !postFotoImg;
-  var wrap = $('postPresets');
-  if (wrap) {
-    wrap.querySelectorAll('button').forEach(function (b) {
-      b.classList.toggle('primary', b.dataset.preset === postEstado.id);
-    });
-  }
+  if ($('postDeshacer')) $('postDeshacer').disabled = postUndoStack.length < 2;
+  document.querySelectorAll('#postPresets button').forEach(function (b) {
+    b.classList.toggle('primary', b.dataset.preset === postEstado.id);
+  });
+  document.querySelectorAll('#postPaletas button').forEach(function (b) {
+    b.style.outline = b.dataset.paleta === postEstado.paleta ? '2.5px solid #d9480f' : 'none';
+    b.style.outlineOffset = '2px';
+  });
+  document.querySelectorAll('#postEscalas button').forEach(function (b) {
+    b.classList.toggle('primary', b.dataset.escala === (postEstado.escala || 'M'));
+  });
+  document.querySelectorAll('#postAlinear button').forEach(function (b) {
+    b.classList.toggle('primary', b.dataset.alinear === (postEstado.alinear || 'left'));
+  });
   postDibujar();
   postValidarPie();
 }
@@ -5313,6 +5368,19 @@ async function postGenerarIA() {
   }
 }
 
+function postDescargarArchivo(ext) {
+  var cv = $('postCanvas');
+  if (!cv) return;
+  postDibujar();
+  var nombre = (postEstado.titulo || 'post')
+    .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 42) || 'post';
+  var a = document.createElement('a');
+  a.download = 'post-' + postEstado.formato.replace(':', 'x') + '-' + nombre + '.' + ext;
+  a.href = ext === 'jpg' ? cv.toDataURL('image/jpeg', 0.92) : cv.toDataURL('image/png');
+  a.click();
+}
+
 function postRender() {
   if (!postIniciado) {
     postIniciado = true;
@@ -5321,37 +5389,50 @@ function postRender() {
       wrap.innerHTML = '';
       POST_PRESETS.forEach(function (pr) {
         var b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'btn sm';
-        b.dataset.preset = pr.id;
-        b.textContent = pr.nombre;
+        b.type = 'button'; b.className = 'btn sm'; b.dataset.preset = pr.id; b.textContent = pr.nombre;
         b.addEventListener('click', function () {
-          postEstado = Object.assign({fotoOsc: postEstado.fotoOsc ?? 62}, pr);
+          postEstado = Object.assign({fotoOsc: postEstado.fotoOsc ?? 62, escala: postEstado.escala || 'M', alinear: postEstado.alinear || 'left', docId: null}, pr);
           postSyncInputs();
         });
         wrap.appendChild(b);
+      });
+    }
+    var palWrap = $('postPaletas');
+    if (palWrap) {
+      palWrap.innerHTML = '';
+      Object.keys(POST_PALETAS).forEach(function (k) {
+        var p = POST_PALETAS[k];
+        var b = document.createElement('button');
+        b.type = 'button'; b.dataset.paleta = k; b.title = p.nombre;
+        b.style.cssText = 'display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;border:1px solid rgba(30,42,68,0.18);background:#fff;cursor:pointer;font-size:12px;font-weight:600;color:#131f36';
+        b.innerHTML = '<span style="width:14px;height:14px;border-radius:50%;background:' + p.swatch + ';border:1px solid rgba(0,0,0,0.2)"></span>' + p.nombre;
+        b.addEventListener('click', function () { postEstado.paleta = k; postSyncInputs(); });
+        palWrap.appendChild(b);
       });
     }
     var selIc = $('postIcono');
     if (selIc) {
       selIc.innerHTML = '';
       POST_ICONOS.forEach(function (ic) {
-        var opt = document.createElement('option');
-        opt.value = ic.id;
-        opt.textContent = ic.nombre;
-        selIc.appendChild(opt);
+        var opt = document.createElement('option'); opt.value = ic.id; opt.textContent = ic.nombre; selIc.appendChild(opt);
       });
     }
+    document.querySelectorAll('#postEscalas button').forEach(function (b) {
+      b.addEventListener('click', function () { postEstado.escala = b.dataset.escala; postSyncInputs(); });
+    });
+    document.querySelectorAll('#postAlinear button').forEach(function (b) {
+      b.addEventListener('click', function () { postEstado.alinear = b.dataset.alinear; postSyncInputs(); });
+    });
     var bind = function (id, key) {
       var el = $(id);
       if (!el) return;
       el.addEventListener(el.tagName === 'SELECT' ? 'change' : 'input', function (e) {
         postEstado[key] = e.target.value;
+        postPushUndo();
         postDibujar();
         if (key === 'pie') postValidarPie();
       });
     };
-    bind('postFondo', 'fondo');
     bind('postFormato', 'formato');
     bind('postIcono', 'icono');
     bind('postFotoOsc', 'fotoOsc');
@@ -5368,7 +5449,7 @@ function postRender() {
       var reader = new FileReader();
       reader.onload = function (ev) {
         var img = new Image();
-        img.onload = function () { postFotoImg = img; postSyncInputs(); };
+        img.onload = function () { postFotoImg = img; postSyncInputs(true); };
         img.src = ev.target.result;
       };
       reader.readAsDataURL(f);
@@ -5376,22 +5457,47 @@ function postRender() {
     $('postQuitarFoto')?.addEventListener('click', function () {
       postFotoImg = null;
       if ($('postFoto')) $('postFoto').value = '';
-      postSyncInputs();
+      postSyncInputs(true);
     });
     $('postBtnIA')?.addEventListener('click', postGenerarIA);
-
-    $('postDescargar')?.addEventListener('click', function () {
-      var cv = $('postCanvas');
-      if (!cv) return;
-      postDibujar();
-      var nombre = (postEstado.titulo || 'post')
-        .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-        .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 42) || 'post';
-      var a = document.createElement('a');
-      a.download = 'post-' + postEstado.formato.replace(':', 'x') + '-' + nombre + '.png';
-      a.href = cv.toDataURL('image/png');
-      a.click();
+    $('postDeshacer')?.addEventListener('click', postDeshacer);
+    document.addEventListener('keydown', function (e) {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !$('modoPost')?.hidden && document.activeElement?.tagName !== 'TEXTAREA' && document.activeElement?.tagName !== 'INPUT') {
+        e.preventDefault(); postDeshacer();
+      }
     });
+
+    $('postDescargar')?.addEventListener('click', function () { postDescargarArchivo('png'); });
+    $('postDescargarJpg')?.addEventListener('click', function () { postDescargarArchivo('jpg'); });
+    $('postCopiarImg')?.addEventListener('click', function (e) {
+      var cv = $('postCanvas');
+      var btn = e.target;
+      if (!cv || !navigator.clipboard || typeof ClipboardItem === 'undefined') {
+        btn.textContent = 'Usa Descargar PNG'; setTimeout(function () { btn.textContent = '📋 Copiar imagen'; }, 1800);
+        return;
+      }
+      cv.toBlob(function (blob) {
+        if (!blob) return;
+        navigator.clipboard.write([new ClipboardItem({'image/png': blob})]).then(function () {
+          btn.textContent = '✓ Imagen copiada'; setTimeout(function () { btn.textContent = '📋 Copiar imagen'; }, 1800);
+        }).catch(function () {
+          btn.textContent = 'Usa Descargar PNG'; setTimeout(function () { btn.textContent = '📋 Copiar imagen'; }, 1800);
+        });
+      }, 'image/png');
+    });
+
+    $('postGuardar')?.addEventListener('click', function (e) {
+      var id = postEstado.docId || ('post_' + Date.now());
+      postEstado.docId = id;
+      var copia = Object.assign({}, postEstado, {guardadoEn: Date.now()});
+      var idx = postGuardados.findIndex(function (x) { return x.docId === id; });
+      if (idx >= 0) postGuardados[idx] = copia;
+      else postGuardados.unshift(copia);
+      postPersistirGuardados();
+      e.target.textContent = '✓ Guardado';
+      setTimeout(function () { e.target.textContent = '💾 Guardar post'; }, 1500);
+    });
+
     $('postCopiarPie')?.addEventListener('click', function (e) {
       if (typeof fPideAccion === 'function') {
         var err = fPideAccion({pie: postEstado.pie || ''});
@@ -5399,6 +5505,8 @@ function postRender() {
       }
       copiar(postEstado.pie || '', e.target);
     });
+
+    postCargarGuardados();
   }
   postSyncInputs();
 }
