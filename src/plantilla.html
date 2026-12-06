@@ -523,8 +523,15 @@ body.sin-scroll{overflow:hidden}
       <textarea id="inTema" rows="2" placeholder="Ej.: Qué es el flujo de caja, explicado en 40 segundos"></textarea>
     </label>
     <div class="row">
-      <label class="f" for="inColores" style="flex:1">Pizarra
-        <select id="inColores"><option value="marca" selected>Mi marca (naranja)</option><option value="blanca">Blanca con azul</option><option value="verde">Verde de tiza</option></select>
+      <label class="f" for="inColores" style="flex:1">Superficie / Fondo
+        <select id="inColores">
+          <option value="marca" selected>Papel crema (marca)</option>
+          <option value="acrilica">Pizarra acrílica blanca</option>
+          <option value="vidrio">Vidrio acrílico (Glassboard)</option>
+          <option value="verde">Pizarra de tiza verde</option>
+          <option value="negra">Pizarra negra (Blackboard)</option>
+          <option value="kraft">Papel kraft editorial</option>
+        </select>
       </label>
       <label class="f" for="inMano" style="flex:1">Mano y sonido
         <select id="inMano">
@@ -1163,7 +1170,15 @@ const EJEMPLO = {
 
 // ---------- Maquetación (misma lógica que generador/maquetar.mjs) ----------
 // colores de la pizarra: blanca (sugerida), marca o verde (tiza)
-const PALETAS_P = {blanca: {fondo: '#fdfdfb', tinta: '#1d1d1f', acento: '#1e88e5', resaltador: 'rgba(255,224,102,.55)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}, marca: {fondo: '#fffbf0', tinta: '#1E2A44', acento: '#c2410c', resaltador: 'rgba(248,176,40,.42)', postit: '#F8B028', postitTinta: '#1E2A44', postitAcento: '#9a3412'}, verde: {fondo: '#26473c', tinta: '#f3f1e7', acento: '#ffe066', resaltador: 'rgba(255,224,102,.28)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}};
+const PALETAS_P = {
+  blanca: {fondo: '#fcfcfd', tinta: '#181a1f', acento: '#1d4ed8', resaltador: 'rgba(255,224,102,.56)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  acrilica: {fondo: '#fcfcfd', tinta: '#181a1f', acento: '#1d4ed8', resaltador: 'rgba(255,224,102,.56)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  marca: {fondo: '#fffbf0', tinta: '#1E2A44', acento: '#c2410c', resaltador: 'rgba(248,176,40,.44)', postit: '#F8B028', postitTinta: '#1E2A44', postitAcento: '#9a3412'},
+  vidrio: {fondo: '#0d1526', tinta: '#f8fafc', acento: '#fbbf24', resaltador: 'rgba(56,189,248,.28)', postit: '#fef08a', postitTinta: '#0f172a', postitAcento: '#b45309'},
+  verde: {fondo: '#234439', tinta: '#f3f1e7', acento: '#ffe066', resaltador: 'rgba(255,224,102,.26)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  negra: {fondo: '#17191e', tinta: '#f4f4f5', acento: '#facc15', resaltador: 'rgba(250,204,21,.24)', postit: '#ffe680', postitTinta: '#17191e', postitAcento: '#b45309'},
+  kraft: {fondo: '#e8d5b5', tinta: '#1f1a17', acento: '#b91c1c', resaltador: 'rgba(245,158,11,.36)', postit: '#fff7ed', postitTinta: '#1f1a17', postitAcento: '#9a3412'},
+};
 let PALP = PALETAS_P.blanca, INK = PALP.tinta, ACCENT = PALP.acento;
 const W = 1080, MARGEN = 80, ANCHO = W - 2 * MARGEN, ZONA = {top: 230, bottom: 1700}, FPS = 30, TRANS = 16;
 let ESTILOS = {};
@@ -1332,8 +1347,10 @@ const guardarBorrador = () => store.set('cda-borrador', {guion, docId, estado});
 
 // ---------- Render general ----------
 const rebuild = (keepFrame) => {
-  aplicarPaleta(guion.tema); $('inColores').value = guion.tema || 'blanca';
-  const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (guion.tema === 'verde' ? 'tiza_ia' : 'plumon_ia'));
+  const temaNorm = guion.tema === 'blanca' ? 'acrilica' : (guion.tema || 'marca');
+  aplicarPaleta(temaNorm); $('inColores').value = temaNorm;
+  const esTizaSup = temaNorm === 'verde' || temaNorm === 'negra';
+  const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (esTizaSup ? 'tiza_ia' : 'plumon_ia'));
   if ($('inMano')) $('inMano').value = manoSel;
   plan = construir(clone(guion));
   view = pintar($('board'), plan, {hand: true, mano: manoSel});

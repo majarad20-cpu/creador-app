@@ -227,6 +227,97 @@
       "videoUrl": "salida/la-regla-50-30-20.mp4",
       "actualizado": 1796054000127
     },
+    "g_renta-2027-checklist-glassboard": {
+      "titulo": "Renta 2027 en Glassboard: guía visual",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027 en Glassboard: guía visual",
+        "tema": "vidrio",
+        "mano": "plumon_ia",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Así se ordena la Operación Renta dos mil veintisiete en tres pasos visuales.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "RENTA 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "circulo",
+                "texto": "GUÍA VISUAL",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "sparkles",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Primero, revisa tu tasa de impuesto: Pro Pyme General paga doce coma cinco por ciento, mientras el Régimen General catorce A paga veintisiete por ciento.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "TASA IDPC 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "barras",
+                "items": [
+                  {
+                    "etiqueta": "Pro Pyme 14 D N°3",
+                    "valor": 12.5,
+                    "texto": "12,5%"
+                  },
+                  {
+                    "etiqueta": "General 14 A",
+                    "valor": 27,
+                    "texto": "27%"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Segundo, marca este checklist antes de enviar tu Formulario veintidós: declaraciones juradas al veintinueve de marzo, cuadratura del RCV y revisión de retenciones.",
+            "elementos": [
+              {
+                "tipo": "caja",
+                "texto": "CHECKLIST F22",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "DJ 1887 y 1879 al 29 mar",
+                  "Cuadrar ventas y compras RCV",
+                  "Revisar propuesta del SII"
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Renta 2027 ordenada",
+            "",
+            "12,5% Pro Pyme",
+            "29 mar DDJJ · Abr F22"
+          ],
+          "cta": "",
+          "gesto": "presentar",
+          "voz": "Revisar tu régimen, tus declaraciones juradas y tu cuadratura antes de abril te evita observaciones del SII."
+        },
+        "pie": "Resumen visual de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Tasa IDPC Pro Pyme General (art. 14 D N° 3): 12,5% (Ley N° 21.755) vs. 27% en Régimen General (art. 14 A).\n• 29 de marzo de 2027: vencimiento DJ 1887 (sueldos) y DJ 1879 (honorarios).\n• Abril de 2027: declaración Formulario 22 (revisar propuesta SII antes de enviar).\n\nDato: Ley sobre Impuesto a la Renta, Ley N° 21.755 y Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #ProPyme #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-en-glassboard-guia-visual.mp4",
+      "actualizado": 1796596098117
+    },
     "g_renta-2027-fechas-clave-marzo-abril": {
       "titulo": "Renta 2027: fechas clave de marzo y abril",
       "nicho": "contabilidad e impuestos (Chile)",
@@ -13448,6 +13539,21 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_reaccion_mito-todo-con-factura-supermercado"
+      }
+    },
+    "v_renta-2027-en-glassboard-guia-visual": {
+      "tipo": "video",
+      "titulo": "Renta 2027 en Glassboard: guía visual",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796596554971,
+      "video": "salida/renta-2027-en-glassboard-guia-visual.mp4",
+      "portada": "salida/renta-2027-en-glassboard-guia-visual-portada.png",
+      "pie": "Resumen visual de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Tasa IDPC Pro Pyme General (art. 14 D N° 3): 12,5% (Ley N° 21.755) vs. 27% en Régimen General (art. 14 A).\n• 29 de marzo de 2027: vencimiento DJ 1887 (sueldos) y DJ 1879 (honorarios).\n• Abril de 2027: declaración Formulario 22 (revisar propuesta SII antes de enviar).\n\nDato: Ley sobre Impuesto a la Renta, Ley N° 21.755 y Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #ProPyme #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion",
+      "archivo": "renta-2027-en-glassboard-guia-visual.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-checklist-glassboard"
       }
     },
     "v_renta-2027-fechas-clave-de-marzo-y-abril": {

@@ -39,6 +39,7 @@ const datos = [
   `const FUENTES = ${JSON.stringify({hand: b64(raiz + 'public/hand.woff2', 'font/woff2'), caveat: b64(raiz + 'public/caveat.woff2', 'font/woff2')})};`,
   leer(raiz + 'generador/validar-historia.mjs').replace(/^export /m, ''),
   leer(raiz + 'generador/boceto.mjs').replace(/^export /m, ''),
+  leer(raiz + 'generador/mano-alzada.mjs').replace(/^export /m, ''),
   leer(raiz + 'generador/revisar.mjs').replace(/^export /m, ''),
   `const DATOS_VERIF = ${leer(raiz + 'generador/datos-verificados.json')};`,
 ].join('\n');

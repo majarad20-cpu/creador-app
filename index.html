@@ -681,8 +681,15 @@ body.sin-scroll{overflow:hidden}
       <textarea id="inTema" rows="2" placeholder="Ej.: Qué es el flujo de caja, explicado en 40 segundos"></textarea>
     </label>
     <div class="row">
-      <label class="f" for="inColores" style="flex:1">Pizarra
-        <select id="inColores"><option value="marca" selected>Mi marca (naranja)</option><option value="blanca">Blanca con azul</option><option value="verde">Verde de tiza</option></select>
+      <label class="f" for="inColores" style="flex:1">Superficie / Fondo
+        <select id="inColores">
+          <option value="marca" selected>Papel crema (marca)</option>
+          <option value="acrilica">Pizarra acrílica blanca</option>
+          <option value="vidrio">Vidrio acrílico (Glassboard)</option>
+          <option value="verde">Pizarra de tiza verde</option>
+          <option value="negra">Pizarra negra (Blackboard)</option>
+          <option value="kraft">Papel kraft editorial</option>
+        </select>
       </label>
       <label class="f" for="inMano" style="flex:1">Mano y sonido
         <select id="inMano">
@@ -1321,7 +1328,15 @@ const EJEMPLO = {
 
 // ---------- Maquetación (misma lógica que generador/maquetar.mjs) ----------
 // colores de la pizarra: blanca (sugerida), marca o verde (tiza)
-const PALETAS_P = {blanca: {fondo: '#fdfdfb', tinta: '#1d1d1f', acento: '#1e88e5', resaltador: 'rgba(255,224,102,.55)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}, marca: {fondo: '#fffbf0', tinta: '#1E2A44', acento: '#c2410c', resaltador: 'rgba(248,176,40,.42)', postit: '#F8B028', postitTinta: '#1E2A44', postitAcento: '#9a3412'}, verde: {fondo: '#26473c', tinta: '#f3f1e7', acento: '#ffe066', resaltador: 'rgba(255,224,102,.28)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}};
+const PALETAS_P = {
+  blanca: {fondo: '#fcfcfd', tinta: '#181a1f', acento: '#1d4ed8', resaltador: 'rgba(255,224,102,.56)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  acrilica: {fondo: '#fcfcfd', tinta: '#181a1f', acento: '#1d4ed8', resaltador: 'rgba(255,224,102,.56)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  marca: {fondo: '#fffbf0', tinta: '#1E2A44', acento: '#c2410c', resaltador: 'rgba(248,176,40,.44)', postit: '#F8B028', postitTinta: '#1E2A44', postitAcento: '#9a3412'},
+  vidrio: {fondo: '#0d1526', tinta: '#f8fafc', acento: '#fbbf24', resaltador: 'rgba(56,189,248,.28)', postit: '#fef08a', postitTinta: '#0f172a', postitAcento: '#b45309'},
+  verde: {fondo: '#234439', tinta: '#f3f1e7', acento: '#ffe066', resaltador: 'rgba(255,224,102,.26)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'},
+  negra: {fondo: '#17191e', tinta: '#f4f4f5', acento: '#facc15', resaltador: 'rgba(250,204,21,.24)', postit: '#ffe680', postitTinta: '#17191e', postitAcento: '#b45309'},
+  kraft: {fondo: '#e8d5b5', tinta: '#1f1a17', acento: '#b91c1c', resaltador: 'rgba(245,158,11,.36)', postit: '#fff7ed', postitTinta: '#1f1a17', postitAcento: '#9a3412'},
+};
 let PALP = PALETAS_P.blanca, INK = PALP.tinta, ACCENT = PALP.acento;
 const W = 1080, MARGEN = 80, ANCHO = W - 2 * MARGEN, ZONA = {top: 230, bottom: 1700}, FPS = 30, TRANS = 16;
 let ESTILOS = {};
@@ -1490,8 +1505,10 @@ const guardarBorrador = () => store.set('cda-borrador', {guion, docId, estado});
 
 // ---------- Render general ----------
 const rebuild = (keepFrame) => {
-  aplicarPaleta(guion.tema); $('inColores').value = guion.tema || 'blanca';
-  const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (guion.tema === 'verde' ? 'tiza_ia' : 'plumon_ia'));
+  const temaNorm = guion.tema === 'blanca' ? 'acrilica' : (guion.tema || 'marca');
+  aplicarPaleta(temaNorm); $('inColores').value = temaNorm;
+  const esTizaSup = temaNorm === 'verde' || temaNorm === 'negra';
+  const manoSel = guion.mano === 'tiza' ? 'tiza_ia' : (guion.mano || (esTizaSup ? 'tiza_ia' : 'plumon_ia'));
   if ($('inMano')) $('inMano').value = manoSel;
   plan = construir(clone(guion));
   view = pintar($('board'), plan, {hand: true, mano: manoSel});
@@ -2943,6 +2960,137 @@ function vectorizar(gris, w, h, opciones = {}) {
   }
   const r = (v) => Math.round(v * 10) / 10;
   return {ancho: w, alto: h, trazos: orden.map((p) => 'M ' + p.map((q) => `${r(q[0])} ${r(q[1])}`).join(' L '))};
+}
+
+// Fuente vectorial de trazo único (estilo Hershey / mano alzada) con soporte completo para español.
+// Cada carácter se define en una caja de 0..10 (ancho variable) × 0..14 (alto, línea base en y=14, mayúsculas 0..14).
+// Función pura sin imports: funciona tanto en Node (maquetar.mjs) como en el navegador (plantilla.html).
+
+const GLIFOS = {
+  ' ': {w: 5, p: []},
+  'A': {w: 9, p: ['M 0.5 14 L 4.5 0.5 L 8.5 14', 'M 2 9.5 L 7 9.5']},
+  'B': {w: 9, p: ['M 1 0.5 L 1 14', 'M 1 0.5 L 5.5 0.5 Q 8 0.5 8 3.8 Q 8 7 5 7 L 1 7', 'M 1 7 L 5.8 7 Q 8.5 7 8.5 10.5 Q 8.5 14 5.5 14 L 1 14']},
+  'C': {w: 8.5, p: ['M 7.8 2.5 Q 5.5 0 3 1 Q 0.6 3 0.6 7.2 Q 0.6 11.8 3.2 13.5 Q 5.8 14.5 8 12']},
+  'D': {w: 9, p: ['M 1 0.5 L 1 14', 'M 1 0.5 L 4.5 0.5 Q 8.5 1 8.5 7.2 Q 8.5 13.5 4.5 14 L 1 14']},
+  'E': {w: 8, p: ['M 7.2 0.8 L 1 0.8 L 1 13.8 L 7.4 13.8', 'M 1 7.2 L 6.2 7.2']},
+  'F': {w: 7.5, p: ['M 7 0.8 L 1 0.8 L 1 14', 'M 1 7.2 L 5.8 7.2']},
+  'G': {w: 9, p: ['M 8 2.5 Q 5.8 0 3.2 1 Q 0.6 3 0.6 7.2 Q 0.6 12 3.4 13.6 Q 6.4 14.5 8.2 12 L 8.2 7.6 L 5 7.6']},
+  'H': {w: 9, p: ['M 1 0.5 L 1 14', 'M 8 0.5 L 8 14', 'M 1 7.2 L 8 7.2']},
+  'I': {w: 4.5, p: ['M 2.2 0.5 L 2.2 14']},
+  'J': {w: 7.5, p: ['M 6.2 0.5 L 6.2 10.5 Q 6.2 14 3.4 14 Q 1 14 0.8 11.2']},
+  'K': {w: 8.5, p: ['M 1 0.5 L 1 14', 'M 7.8 0.8 L 1.2 7.8', 'M 3.2 5.8 L 8 14']},
+  'L': {w: 7.5, p: ['M 1 0.5 L 1 13.8 L 7.2 13.8']},
+  'M': {w: 10.5, p: ['M 1 14 L 1 0.5 L 5.2 9.5 L 9.5 0.5 L 9.5 14']},
+  'N': {w: 9, p: ['M 1 14 L 1 0.5 L 8 14 L 8 0.5']},
+  'Ñ': {w: 9, p: ['M 1 14 L 1 2.2 L 8 14 L 8 2.2', 'M 2 0.5 Q 3.5 -0.8 4.6 0.2 Q 5.8 1.2 7.2 0']},
+  'O': {w: 9.5, p: ['M 4.8 0.5 Q 0.7 0.8 0.7 7.2 Q 0.7 13.8 4.8 14 Q 8.8 13.8 8.8 7.2 Q 8.8 0.8 4.8 0.5']},
+  'P': {w: 8.5, p: ['M 1 14 L 1 0.5 L 5.2 0.5 Q 8 0.5 8 4 Q 8 7.5 5 7.5 L 1 7.5']},
+  'Q': {w: 9.5, p: ['M 4.8 0.5 Q 0.7 0.8 0.7 7.2 Q 0.7 13.8 4.8 14 Q 8.8 13.8 8.8 7.2 Q 8.8 0.8 4.8 0.5', 'M 5.6 10.6 L 9 14.5']},
+  'R': {w: 9, p: ['M 1 14 L 1 0.5 L 5.2 0.5 Q 8 0.5 8 3.8 Q 8 7.2 5 7.2 L 1 7.2', 'M 4.6 7.2 L 8.2 14']},
+  'S': {w: 8.5, p: ['M 7.5 2.4 Q 5.8 0.3 3.5 0.6 Q 1 1.2 1 3.6 Q 1 6 4.5 7.1 Q 8 8.2 8 10.8 Q 8 13.8 4.4 14 Q 1.6 14 0.7 11.8']},
+  'T': {w: 8.5, p: ['M 0.5 0.8 L 8 0.8', 'M 4.2 0.8 L 4.2 14']},
+  'U': {w: 9, p: ['M 1 0.5 L 1 10 Q 1 14 4.5 14 Q 8 14 8 10 L 8 0.5']},
+  'V': {w: 9, p: ['M 0.7 0.5 L 4.5 14 L 8.3 0.5']},
+  'W': {w: 11.5, p: ['M 0.6 0.5 L 3 14 L 5.8 5 L 8.5 14 L 10.9 0.5']},
+  'X': {w: 8.5, p: ['M 0.8 0.5 L 7.8 14', 'M 7.8 0.5 L 0.8 14']},
+  'Y': {w: 8.5, p: ['M 0.7 0.5 L 4.2 7.4 L 7.8 0.5', 'M 4.2 7.4 L 4.2 14']},
+  'Z': {w: 8.5, p: ['M 0.8 0.8 L 7.8 0.8 L 0.8 13.8 L 7.8 13.8']},
+  'a': {w: 7.5, p: ['M 6.2 6 Q 4 4.5 2 5.8 Q 0.6 7.5 0.8 10.5 Q 1.2 13.8 3.6 13.8 Q 5.6 13.8 6.4 11.2', 'M 6.4 5.5 L 6.4 14']},
+  'b': {w: 7.8, p: ['M 1 0.5 L 1 14', 'M 1 7 Q 3 4.8 5.2 5.6 Q 7.2 6.8 7.2 9.8 Q 7.2 13.5 4.4 13.8 Q 2.2 14 1 12.2']},
+  'c': {w: 7, p: ['M 6.4 6.5 Q 4.8 4.8 2.6 5.6 Q 0.8 7 0.8 9.8 Q 0.8 13 3.2 13.8 Q 5.2 14.2 6.5 12.4']},
+  'd': {w: 7.8, p: ['M 6.6 7 Q 4.8 4.8 2.6 5.6 Q 0.8 6.8 0.8 9.8 Q 0.8 13.5 3.4 13.8 Q 5.4 14 6.6 12', 'M 6.6 0.5 L 6.6 14']},
+  'e': {w: 7.4, p: ['M 1 9.4 L 6.6 9.4 Q 6.8 5.4 3.8 5.2 Q 0.9 5.4 0.9 9.6 Q 0.9 13.6 4.2 13.9 Q 5.8 14 6.6 12.6']},
+  'f': {w: 5.5, p: ['M 5 1.4 Q 3.4 0 2.4 1.6 L 2.4 14', 'M 0.6 6.2 L 4.6 6.2']},
+  'g': {w: 7.8, p: ['M 6.6 6.5 Q 4.8 4.8 2.6 5.6 Q 0.8 6.8 0.8 9.6 Q 0.8 12.8 3.4 13.2 Q 5.4 13.4 6.6 11.5', 'M 6.6 5.4 L 6.6 14.5 Q 6.6 17.5 3.5 17.5 Q 1.6 17.5 1 16']},
+  'h': {w: 7.6, p: ['M 1 0.5 L 1 14', 'M 1 8 Q 2.8 5 4.8 5.4 Q 6.6 6 6.6 8.8 L 6.6 14']},
+  'i': {w: 3.8, p: ['M 1.9 5.6 L 1.9 14', 'M 1.9 2.2 L 1.9 3']},
+  'j': {w: 4.8, p: ['M 3.2 5.6 L 3.2 14.8 Q 3.2 17.4 1.2 17.4', 'M 3.2 2.2 L 3.2 3']},
+  'k': {w: 7.2, p: ['M 1 0.5 L 1 14', 'M 6.4 5.4 L 1.2 10', 'M 2.8 8.6 L 6.6 14']},
+  'l': {w: 3.8, p: ['M 1.9 0.5 L 1.9 14']},
+  'm': {w: 10.5, p: ['M 1 5.4 L 1 14', 'M 1 7.6 Q 2.4 5 4 5.4 Q 5.3 6 5.3 8.4 L 5.3 14', 'M 5.3 7.6 Q 6.8 5 8.4 5.4 Q 9.6 6 9.6 8.4 L 9.6 14']},
+  'n': {w: 7.6, p: ['M 1 5.4 L 1 14', 'M 1 7.8 Q 2.8 5 4.8 5.4 Q 6.6 6 6.6 8.8 L 6.6 14']},
+  'ñ': {w: 7.6, p: ['M 1 5.6 L 1 14', 'M 1 7.8 Q 2.8 5.2 4.8 5.6 Q 6.6 6.2 6.6 8.8 L 6.6 14', 'M 1.4 3 Q 2.8 1.8 3.8 2.8 Q 5 3.6 6.2 2.4']},
+  'o': {w: 7.8, p: ['M 3.9 5.2 Q 0.8 5.6 0.8 9.6 Q 0.8 13.8 3.9 14 Q 7 13.8 7 9.6 Q 7 5.6 3.9 5.2']},
+  'p': {w: 7.8, p: ['M 1 5.4 L 1 17.5', 'M 1 7.4 Q 2.8 5 5 5.6 Q 7 6.6 7 9.6 Q 7 13.2 4.4 13.8 Q 2.2 14 1 12.2']},
+  'q': {w: 7.8, p: ['M 6.6 7.4 Q 4.8 5 2.6 5.6 Q 0.8 6.8 0.8 9.6 Q 0.8 13.2 3.4 13.8 Q 5.4 14 6.6 12', 'M 6.6 5.4 L 6.6 17.5']},
+  'r': {w: 5.8, p: ['M 1 5.4 L 1 14', 'M 1 8.4 Q 2.6 5.2 5.2 5.6']},
+  's': {w: 6.8, p: ['M 6 6.6 Q 4.6 5 2.6 5.4 Q 1 6 1 7.6 Q 1 9 3.6 9.6 Q 6.2 10.2 6.2 12 Q 6.2 13.8 3.4 14 Q 1.4 14 0.7 12.6']},
+  't': {w: 5.5, p: ['M 2.6 1.6 L 2.6 12.2 Q 2.6 14 4.8 13.8', 'M 0.6 5.6 L 4.8 5.6']},
+  'u': {w: 7.6, p: ['M 1 5.4 L 1 11.2 Q 1 14 3.6 14 Q 5.8 14 6.6 11.5', 'M 6.6 5.4 L 6.6 14']},
+  'v': {w: 7.2, p: ['M 0.7 5.4 L 3.6 14 L 6.5 5.4']},
+  'w': {w: 10, p: ['M 0.6 5.4 L 2.6 14 L 5 7.4 L 7.4 14 L 9.4 5.4']},
+  'x': {w: 7, p: ['M 0.8 5.4 L 6.2 14', 'M 6.2 5.4 L 0.8 14']},
+  'y': {w: 7.2, p: ['M 0.8 5.4 L 3.6 13.6', 'M 6.4 5.4 L 2.4 17.4']},
+  'z': {w: 6.8, p: ['M 0.8 5.6 L 6.2 5.6 L 0.8 13.8 L 6.2 13.8']},
+  '0': {w: 8.5, p: ['M 4.2 0.6 Q 0.8 1 0.8 7.2 Q 0.8 13.6 4.2 14 Q 7.7 13.6 7.7 7.2 Q 7.7 1 4.2 0.6']},
+  '1': {w: 6, p: ['M 1.4 3.4 L 3.8 0.8 L 3.8 14']},
+  '2': {w: 8.2, p: ['M 1 3.5 Q 2.2 0.6 4.6 0.6 Q 7.4 0.6 7.4 3.6 Q 7.4 6.5 4.2 9.4 L 0.8 13.8 L 7.6 13.8']},
+  '3': {w: 8, p: ['M 1.2 2 Q 3.4 0.3 5.8 1.2 Q 7.5 2.4 7.2 4.6 Q 6.8 6.6 3.6 6.8 Q 7.5 7.2 7.5 10.6 Q 7.5 13.8 4.2 14 Q 1.8 14 0.8 12.2']},
+  '4': {w: 8.5, p: ['M 6.2 14 L 6.2 0.8 L 0.8 9.8 L 7.8 9.8']},
+  '5': {w: 8, p: ['M 7.2 0.8 L 1.6 0.8 L 1.2 6.4 Q 3.6 5.2 5.8 6.2 Q 7.6 7.4 7.6 10.2 Q 7.6 13.8 4.2 14 Q 1.8 14 0.8 12.2']},
+  '6': {w: 8.2, p: ['M 6.8 1.8 Q 4.8 0.2 2.6 1.8 Q 0.8 4.2 0.8 9.2 Q 0.8 13.8 4.4 14 Q 7.6 13.8 7.6 10.4 Q 7.6 7 4.4 6.8 Q 1.6 6.8 0.9 9.4']},
+  '7': {w: 8, p: ['M 0.8 0.8 L 7.4 0.8 L 2.8 14']},
+  '8': {w: 8.2, p: ['M 4.1 6.8 Q 1.2 5.8 1.2 3.4 Q 1.2 0.6 4.1 0.6 Q 7 0.6 7 3.4 Q 7 5.8 4.1 6.8 Q 0.8 7.8 0.8 10.8 Q 0.8 14 4.1 14 Q 7.4 14 7.4 10.8 Q 7.4 7.8 4.1 6.8']},
+  '9': {w: 8.2, p: ['M 7.2 5.4 Q 6.6 8.2 3.8 8.2 Q 0.8 8 0.8 4.6 Q 0.8 0.8 4.2 0.6 Q 7.4 0.8 7.4 5.6 Q 7.4 12.2 4.4 13.8 Q 2.4 14.4 1.2 13']},
+  '%': {w: 10.5, p: ['M 2.4 1.2 Q 0.8 1.4 0.8 3.2 Q 0.8 5 2.4 5 Q 4 5 4 3.2 Q 4 1.4 2.4 1.2', 'M 8.6 1.2 L 1.8 13.4', 'M 8 9.6 Q 6.4 9.8 6.4 11.6 Q 6.4 13.4 8 13.4 Q 9.6 13.4 9.6 11.6 Q 9.6 9.8 8 9.6']},
+  '$': {w: 8.5, p: ['M 7.2 3 Q 5.6 1.4 3.6 1.6 Q 1.2 2 1.2 4.2 Q 1.2 6.2 4.4 7.1 Q 7.6 8 7.6 10.4 Q 7.6 12.8 4.2 13 Q 1.8 13 1 11.4', 'M 4.3 0 L 4.3 14.8']},
+  '.': {w: 3.4, p: ['M 1.6 13 L 1.8 14']},
+  ',': {w: 3.8, p: ['M 2 13 L 1.2 15.6']},
+  ':': {w: 3.6, p: ['M 1.8 5.2 L 1.8 6.2', 'M 1.8 12.6 L 1.8 13.6']},
+  ';': {w: 3.8, p: ['M 2 5.2 L 2 6.2', 'M 2 12.6 L 1.2 15.4']},
+  '-': {w: 6, p: ['M 1 8.2 L 5 8.2']},
+  '+': {w: 7.4, p: ['M 3.7 4.2 L 3.7 11.6', 'M 0.8 7.9 L 6.6 7.9']},
+  '=': {w: 7.4, p: ['M 0.8 6.2 L 6.6 6.2', 'M 0.8 10 L 6.6 10']},
+  '≠': {w: 7.8, p: ['M 0.8 6.2 L 7 6.2', 'M 0.8 10 L 7 10', 'M 5.8 3.6 L 2 12.6']},
+  '·': {w: 4.4, p: ['M 2.1 7.6 L 2.3 8.4']},
+  '/': {w: 6.2, p: ['M 5.2 0.8 L 1 14']},
+  '(': {w: 4.8, p: ['M 3.8 0.5 Q 1 7.2 3.8 14.2']},
+  ')': {w: 4.8, p: ['M 1 0.5 Q 3.8 7.2 1 14.2']},
+  '°': {w: 5.2, p: ['M 2.6 1.2 Q 1 1.4 1 3 Q 1 4.6 2.6 4.6 Q 4.2 4.6 4.2 3 Q 4.2 1.4 2.6 1.2']},
+  '¿': {w: 7.5, p: ['M 4.2 1.2 L 4.2 2.2', 'M 4.2 4.8 L 4.2 6.6 Q 1.2 7.8 1.2 10.6 Q 1.2 13.8 4 14 Q 6.4 13.8 6.8 11.8']},
+  '?': {w: 7.5, p: ['M 1 3.4 Q 1.8 0.6 4.2 0.6 Q 6.8 0.8 6.8 3.6 Q 6.8 5.8 3.8 7.2 L 3.8 9.6', 'M 3.8 12.8 L 3.8 13.8']},
+  '¡': {w: 3.8, p: ['M 1.9 1.4 L 1.9 2.4', 'M 1.9 5.4 L 1.9 14.4']},
+  '!': {w: 3.8, p: ['M 1.9 0.6 L 1.9 10', 'M 1.9 12.8 L 1.9 13.8']},
+  '‰': {w: 13.5, p: ['M 2.2 1.2 Q 0.8 1.4 0.8 3 Q 0.8 4.6 2.2 4.6 Q 3.6 4.6 3.6 3 Q 3.6 1.4 2.2 1.2', 'M 8.2 1.2 L 1.8 13.4', 'M 7.2 9.8 Q 5.8 10 5.8 11.6 Q 5.8 13.2 7.2 13.2 Q 8.6 13.2 8.6 11.6 Q 8.6 10 7.2 9.8', 'M 11.4 9.8 Q 10 10 10 11.6 Q 10 13.2 11.4 13.2 Q 12.8 13.2 12.8 11.6 Q 12.8 10 11.4 9.8']},
+};
+
+const ACENTOS = {
+  'Á': ['A', 'M 5.8 -1.8 L 3.4 0'], 'É': ['E', 'M 5.4 -1.8 L 3.2 0'], 'Í': ['I', 'M 3.2 -1.8 L 1.4 0'],
+  'Ó': ['O', 'M 6 -1.8 L 3.8 0'], 'Ú': ['U', 'M 5.8 -1.8 L 3.6 0'], 'Ü': ['U', 'M 3 -1.2 L 3 -0.5', 'M 6 -1.2 L 6 -0.5'],
+  'á': ['a', 'M 4.8 2.4 L 2.8 4.2'], 'é': ['e', 'M 4.8 2.4 L 2.8 4.2'], 'í': ['i', 'M 3.2 2.2 L 1.2 4'],
+  'ó': ['o', 'M 5 2.4 L 3 4.2'], 'ú': ['u', 'M 4.8 2.4 L 2.8 4.2'], 'ü': ['u', 'M 2.4 2.8 L 2.4 3.5', 'M 5 2.8 L 5 3.5'],
+};
+
+const shiftPath = (d, dx, dy, s) =>
+  d.replace(/([MLQ])\s*([-\d.]+)\s+([-\d.]+)(?:\s+([-\d.]+)\s+([-\d.]+))?/g, (_, cmd, x1, y1, x2, y2) => {
+    const a = `${(+x1 * s + dx).toFixed(1)} ${(+y1 * s + dy).toFixed(1)}`;
+    if (cmd === 'Q') return `Q ${a} ${(+x2 * s + dx).toFixed(1)} ${(+y2 * s + dy).toFixed(1)}`;
+    return `${cmd} ${a}`;
+  });
+
+// Convierte una línea de texto en un único path SVG centrado horizontalmente en (0, 0) sobre su línea base.
+function textoAManoAlzada(texto, size = 80) {
+  const s = size / 16.5;
+  const kerning = 1.15;
+  const items = [];
+  let ancho = 0;
+  for (const ch of String(texto || '')) {
+    const ac = ACENTOS[ch];
+    const base = ac ? ac[0] : ch;
+    const g = GLIFOS[base] || GLIFOS[base.toUpperCase()] || GLIFOS[' '];
+    items.push({g, ac, x: ancho});
+    ancho += (g.w + kerning) * s;
+  }
+  ancho = Math.max(0, ancho - kerning * s);
+  const ox = -ancho / 2;
+  const oy = -14 * s;
+  const partes = [];
+  for (const it of items) {
+    const x0 = ox + it.x;
+    for (const p of it.g.p) partes.push(shiftPath(p, x0, oy, s));
+    if (it.ac) for (let i = 1; i < it.ac.length; i++) partes.push(shiftPath(it.ac[i], x0, oy, s));
+  }
+  return {d: partes.join(' '), ancho, alto: 14 * s};
 }
 
 // Revisión de datos antes de entregar: busca cifras, tasas, plazos, fechas y normas en los textos de una pieza
