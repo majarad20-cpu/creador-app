@@ -513,27 +513,32 @@ body.sin-scroll{overflow:hidden}
 <main class="app" id="modoPizarra" hidden>
   <!-- Biblioteca + nuevo guion -->
   <section class="panel lib stack" aria-label="Biblioteca">
-    <h2>Nuevo guion con Claude</h2>
+    <h2>Pizarra Pro · Plantillas listas</h2>
+    <div id="pPlantillas" style="display:flex;flex-wrap:wrap;gap:6px">
+      <button type="button" class="btn sm" data-pplantilla="caja">Flujo de caja</button>
+      <button type="button" class="btn sm" data-pplantilla="patente">Patente enero</button>
+      <button type="button" class="btn sm" data-pplantilla="propyme">Pro Pyme 31 dic</button>
+    </div>
     <label class="f" for="inTema">Tema del vídeo
-      <textarea id="inTema" rows="3" placeholder="Ej.: Qué es el flujo de caja, explicado en 40 segundos"></textarea>
+      <textarea id="inTema" rows="2" placeholder="Ej.: Qué es el flujo de caja, explicado en 40 segundos"></textarea>
     </label>
     <div class="row">
-      <label class="f" for="inNicho" style="flex:1">Nicho
-        <select id="inNicho">
-          <option>Relaciones</option><option>Salud</option><option>Finanzas personales</option>
-          <option selected>Contabilidad</option><option>Psicología</option><option>Educación</option><option>Negocios</option><option>Otro</option>
-        </select>
+      <label class="f" for="inColores" style="flex:1">Pizarra
+        <select id="inColores"><option value="marca" selected>Mi marca (naranja)</option><option value="blanca">Blanca con azul</option><option value="verde">Verde de tiza</option></select>
       </label>
-      <label class="f" for="inTono" style="flex:1">Tono
-        <select id="inTono"><option>Cercano</option><option>Emotivo</option><option>Educativo</option><option>Divertido</option><option>Directo</option></select>
+      <label class="f" for="inMano" style="flex:1">Mano y sonido
+        <select id="inMano"><option value="plumon">Tu mano (plumón)</option><option value="cerca">Mano primer plano</option><option value="tiza">Tiza + polvo</option></select>
       </label>
     </div>
-    <label class="f" for="inLargo">Duración
-      <select id="inLargo"><option value="3">Corto · 3 pizarras (~30 s)</option><option value="4" selected>Medio · 4 pizarras (~40 s)</option><option value="5">Largo · 5 pizarras (~50 s)</option></select>
-    </label>
-    <label class="f" for="inColores">Colores de la pizarra
-      <select id="inColores"><option value="blanca">Blanca con azul (sugerida)</option><option value="marca">Mi marca (naranja)</option><option value="verde">Verde de tiza</option></select>
-    </label>
+    <div class="row">
+      <label class="f" for="inLargo" style="flex:1">Duración
+        <select id="inLargo"><option value="3">3 pizarras (~30 s)</option><option value="4" selected>4 pizarras (~40 s)</option><option value="5">5 pizarras (~50 s)</option></select>
+      </label>
+      <label class="f" for="inTono" style="flex:1">Tono
+        <select id="inTono"><option>Cercano</option><option>Educativo</option><option>Directo</option><option>Emotivo</option><option>Divertido</option></select>
+      </label>
+    </div>
+    <select id="inNicho" hidden><option selected>Contabilidad</option></select>
     <details class="doc"><summary>Desde un documento (opcional)</summary>
       <label class="f" for="inDoc">Pega el texto o carga un archivo .txt / .md
         <textarea id="inDoc" rows="4" placeholder="Pega aquí un informe, un artículo, apuntes de clase…"></textarea>
@@ -547,6 +552,7 @@ body.sin-scroll{overflow:hidden}
     </div>
     <div class="gen-progress" id="genProgress" hidden></div>
     <div id="genMsg" hidden></div>
+    <div id="pOrgMsg" hidden></div>
 
     <div id="pVozBox"></div>
     <div id="pMusicaBox"></div>
@@ -1141,7 +1147,7 @@ const EJEMPLO = {
 
 // ---------- Maquetación (misma lógica que generador/maquetar.mjs) ----------
 // colores de la pizarra: blanca (sugerida), marca o verde (tiza)
-const PALETAS_P = {blanca: {fondo: '#fdfdfb', tinta: '#1d1d1f', acento: '#1e88e5', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}, marca: {fondo: '#fffbf0', tinta: '#1a1a1a', acento: '#c2410c', postit: '#F8B028', postitTinta: '#1a1a1a', postitAcento: '#1E2A44'}, verde: {fondo: '#26473c', tinta: '#f3f1e7', acento: '#ffe066', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}};
+const PALETAS_P = {blanca: {fondo: '#fdfdfb', tinta: '#1d1d1f', acento: '#1e88e5', resaltador: 'rgba(255,224,102,.55)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}, marca: {fondo: '#fffbf0', tinta: '#1E2A44', acento: '#c2410c', resaltador: 'rgba(248,176,40,.42)', postit: '#F8B028', postitTinta: '#1E2A44', postitAcento: '#9a3412'}, verde: {fondo: '#26473c', tinta: '#f3f1e7', acento: '#ffe066', resaltador: 'rgba(255,224,102,.28)', postit: '#ffe680', postitTinta: '#1d1d1f', postitAcento: '#0d47a1'}};
 let PALP = PALETAS_P.blanca, INK = PALP.tinta, ACCENT = PALP.acento;
 const W = 1080, MARGEN = 80, ANCHO = W - 2 * MARGEN, ZONA = {top: 230, bottom: 1700}, FPS = 30, TRANS = 16;
 let ESTILOS = {};
@@ -1190,7 +1196,7 @@ const maquetarTramo = (elementos) => {
       b.items.forEach((it, i) => st.push({kind: 'icon', name: it.nombre, x: MARGEN + paso * (i + 0.5), y: y + hh / 2, s: size / 24, color: it.estilo === 'acento' ? ACCENT : INK, frames: 30, gap: i === 0 ? gap : 3})); }
     else if (b.tipo === 'flecha') st.push({kind: 'path', d: 'M 0 -55 C 20 -18 -15 18 0 55 M 0 55 l -18 -26 M 0 55 l 20 -24', x: W / 2, y: y + hh / 2, width: 7, color: INK, frames: 12, gap});
     else { const size = Math.round(b.size * k); b.lineas.forEach((l, li) => { const base = y + size * 1.18 * li + size * 0.95;
-      st.push({kind: 'text', text: l, x: W / 2, y: base, size, color: b.est.color, frames: fTexto(l), gap: li === 0 ? gap : 2});
+      st.push({kind: 'text', text: l, x: W / 2, y: base, size, color: b.est.color, resaltar: Boolean(b.est.sub), frames: fTexto(l), gap: li === 0 ? gap : 2});
       if (b.est.sub && li === b.lineas.length - 1) { const w = Math.min(ANCHO, l.length * size * CHAR_W); st.push({kind: 'path', d: `M ${-w / 2} 0 C ${-w / 4} 10 ${w / 4} -8 ${w / 2} 4`, x: W / 2, y: base + size * 0.28, width: 7, color: ACCENT, frames: 10, gap: 1}); } }); }
     y += hh + GAP * k;
   });
@@ -1234,9 +1240,11 @@ const pintar = (svg, plan, opts = {}) => {
       } else if (s.kind === 'text') {
         const id = 'c' + Math.random().toString(36).slice(2, 9);
         const cp = el('clipPath', {id}, g); const r = el('rect', {x: 0, y: s.y - s.size * 1.1, width: W, height: s.size * 1.5}, cp);
+        const hl = s.resaltar ? el('rect', {x: s.x, y: s.y - s.size * 0.72, width: 0, height: s.size * 0.84, rx: 14, fill: PALP.resaltador}, g) : null;
         const tx = el('text', {x: s.x, y: s.y, 'text-anchor': 'middle', 'font-family': 'Patrick Hand, Caveat, cursive', 'font-size': s.size, fill: s.color, 'clip-path': `url(#${id})`}, g); tx.textContent = s.text;
         let bw = s.text.length * s.size * CHAR_W; try { bw = tx.getComputedTextLength() || bw; } catch {}
-        drawn.push({s, clip: r, left: s.x - bw / 2, bw, ox});
+        if (hl) hl.setAttribute('x', s.x - bw / 2 - 18);
+        drawn.push({s, clip: r, hl, left: s.x - bw / 2, bw, ox});
       } else if (s.kind === 'gesto') {
         const nombres = {presentar: '✋ Tu mano presenta', borrar: '🧽 Tu mano borra la pizarra'};
         const gg = el('g', {opacity: 0}, g);
@@ -1271,6 +1279,7 @@ const aplicar = (view, plan, f) => {
     const b = borrar.find((x) => x.s.scene === d.s.scene && d.s.end <= x.s.start);
     const op = b ? Math.max(0, 1 - (f - b.s.start) / Math.max(1, b.s.end - b.s.start)) : 1;
     (d.paths || []).forEach((pa) => pa.setAttribute('opacity', op)); if (d.clip) d.clip.parentNode.parentNode.querySelector(`[clip-path="url(#${d.clip.parentNode.id})"]`)?.setAttribute('opacity', op);
+    if (d.hl) d.hl.setAttribute('opacity', op);
     const s = d.s; const p = Math.min(1, Math.max(0, (f - s.start) / Math.max(1, s.end - s.start)));
     const active = f >= s.start && f < s.end;
     if (d.paths) {
@@ -1278,6 +1287,7 @@ const aplicar = (view, plan, f) => {
       d.paths.forEach((pa, i) => { const L = d.lens[i]; const take = Math.min(L, Math.max(0, acc)); pa.style.strokeDashoffset = L - take; if (active && acc > 0 && acc <= L) { try { const pt = pa.getPointAtLength(take); tip = s.kind === 'icon' ? {x: d.ox + s.x + (pt.x - 12) * s.s, y: s.y + (pt.y - 12) * s.s} : {x: d.ox + s.x + pt.x * (s.sc || 1), y: s.y + pt.y * (s.sc || 1)}; } catch {} } acc -= L; });
     } else if (d.clip) {
       if (p >= 1) { d.clip.setAttribute('x', -W); d.clip.setAttribute('width', 3 * W); } else { d.clip.setAttribute('x', d.left - 10); d.clip.setAttribute('width', p * (d.bw + 20)); }
+      if (d.hl) d.hl.setAttribute('width', p > 0.05 ? Math.min(1, (p - 0.05) / 0.85) * (d.bw + 36) : 0);
       if (active) tip = {x: d.ox + d.left + p * d.bw, y: s.y - s.size * 0.32 + Math.sin(f * 1.7) * s.size * 0.15};
     } else if (d.note) {
       const drop = Math.min(1, Math.max(0, (f - s.start) / 10)); d.note.style.opacity = f >= s.start ? 1 : 0;
@@ -1305,12 +1315,20 @@ const guardarBorrador = () => store.set('cda-borrador', {guion, docId, estado});
 // ---------- Render general ----------
 const rebuild = (keepFrame) => {
   aplicarPaleta(guion.tema); $('inColores').value = guion.tema || 'blanca';
+  if ($('inMano')) $('inMano').value = guion.mano || (guion.tema === 'verde' ? 'tiza' : 'plumon');
   plan = construir(clone(guion));
   view = pintar($('board'), plan, {hand: true});
   if (!keepFrame) frame = plan.escenas[sel] ? plan.escenas[sel].end - 1 : 0;
   frame = Math.min(frame, plan.total);
   aplicar(view, plan, frame);
   renderFacts(); renderStrip(); renderTime();
+  const om = $('pOrgMsg');
+  if (om && typeof fPideAccion === 'function') {
+    const err = fPideAccion(guion);
+    om.hidden = false;
+    om.className = err ? 'msg err' : 'msg ok';
+    om.textContent = err || '✓ Pizarra orgánica validada (sin llamados a la acción ni 👇).';
+  }
 };
 const renderFacts = () => {
   $('fDur').textContent = Math.round(plan.total / FPS) + ' s';
@@ -1592,7 +1610,7 @@ const guardar = async (nuevoEstado) => {
 const aviso = (t, err) => { const m = $('genMsg'); m.hidden = false; m.className = 'msg' + (err ? ' err' : ' ok'); m.textContent = t; };
 $('btnSave').addEventListener('click', async () => { const b = $('btnSave'); b.disabled = true; if (await guardar()) { b.textContent = 'Guardado ✓'; setTimeout(() => (b.textContent = 'Guardar'), 1600); } b.disabled = false; });
 $('btnOrder').addEventListener('click', async () => { const b = $('btnOrder'); b.disabled = true; if (await guardar('pedido')) aviso('Vídeo pedido. Pídele a Claude en el chat: «Renderiza mis vídeos pedidos».'); b.disabled = false; });
-$('btnNew').addEventListener('click', () => { stop(); guion = {titulo: 'Nuevo vídeo', escenas: [{voz: '', elementos: [{tipo: 'texto', texto: 'Tu gancho aquí', estilo: 'titulo'}]}], cierre: {nota: ['Frase final'], cta: 'Guárdalo', voz: ''}, pie: ''}; docId = null; estado = 'borrador'; videoUrl = null; sel = 0; guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib(); });
+$('btnNew').addEventListener('click', () => { stop(); guion = {titulo: 'Nueva pizarra contable', tema: 'marca', mano: 'plumon', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad', escenas: [{voz: 'Tu idea principal explicada en simple.', elementos: [{tipo: 'texto', texto: 'Tu gancho aquí', estilo: 'titulo'}]}], cierre: {nota: ['Idea clave final', 'para recordar'], cta: '', voz: 'La conclusión clave para tu pyme.'}, pie: ''}; docId = null; estado = 'borrador'; videoUrl = null; sel = 0; guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib(); });
 
 // ---------- Exportar ----------
 const copiar = async (texto, btn) => { try { await navigator.clipboard.writeText(texto); if (btn) { const t = btn.textContent; btn.textContent = 'Copiado ✓'; setTimeout(() => (btn.textContent = t), 1400); } } catch { aviso('No se pudo copiar automáticamente. Selecciona el texto y cópialo a mano.', true); } };
@@ -1603,7 +1621,58 @@ $('btnExport').addEventListener('click', async () => {
   copiar(json, $('btnExport'));
 });
 
-$('inColores').addEventListener('change', (e) => { if (e.target.value === 'blanca') delete guion.tema; else guion.tema = e.target.value; changed(); rebuild(true); });
+$('inColores').addEventListener('change', (e) => {
+  if (e.target.value === 'blanca') delete guion.tema; else guion.tema = e.target.value;
+  if (e.target.value === 'verde' && (!guion.mano || guion.mano === 'plumon')) guion.mano = 'tiza';
+  if (e.target.value !== 'verde' && guion.mano === 'tiza') guion.mano = 'plumon';
+  changed(); rebuild(true);
+});
+if ($('inMano')) $('inMano').addEventListener('change', (e) => {
+  guion.mano = e.target.value;
+  if (e.target.value === 'tiza' && guion.tema !== 'verde') guion.tema = 'verde';
+  changed(); rebuild(true);
+});
+
+const P_PLANTILLAS = {
+  caja: {
+    titulo: 'Flujo de caja vs. Utilidad en tu pyme',
+    tema: 'marca', mano: 'plumon', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
+    escenas: [
+      {voz: 'Vender mucho no siempre significa tener plata en la cuenta.', elementos: [{tipo: 'texto', texto: '¿VENDES BIEN', estilo: 'titulo'}, {tipo: 'texto', texto: 'PERO SIN CAJA?', estilo: 'acento'}, {tipo: 'icono', nombre: 'scale', estilo: 'acento'}]},
+      {voz: 'La utilidad mide lo que facturaste menos tus costos, aunque tu cliente aún no te pague.', elementos: [{tipo: 'texto', texto: 'UTILIDAD', estilo: 'titulo'}, {tipo: 'texto', texto: 'Ventas facturadas - costos', estilo: 'normal'}, {tipo: 'gesto', gesto: 'borrar'}, {tipo: 'texto', texto: 'FLUJO DE CAJA', estilo: 'acento'}, {tipo: 'texto', texto: 'Dinero real que entra y sale hoy', estilo: 'normal'}]},
+      {voz: 'Por eso una empresa rentable puede quedar sin liquidez si vende a sesenta días y paga a quince.', elementos: [{tipo: 'texto', texto: 'COBRAS A 60 DÍAS', estilo: 'titulo'}, {tipo: 'flecha'}, {tipo: 'texto', texto: 'PAGAS A 15 DÍAS', estilo: 'acento'}, {tipo: 'texto', texto: '45 días de brecha de caja', estilo: 'normal'}]},
+    ],
+    cierre: {nota: ['Utilidad ≠ Caja', '', 'El negocio sobrevive', 'con liquidez real'], cta: '', gesto: 'presentar', voz: 'La utilidad muestra si el negocio gana; el flujo de caja muestra si puede pagar a tiempo.'},
+    pie: 'Diferencia clave para cualquier pyme en Chile: utilidad contable vs. flujo de caja.\n\n• Utilidad: resultado devengado (facturas emitidas menos costos y gastos).\n• Flujo de caja: dinero efectivamente ingresado y pagado en tu cuenta bancaria.\n\nDato: en el régimen Pro Pyme General (art. 14 D N° 3 LIR), la base imponible se determina en general por ingresos percibidos menos gastos pagados.\n\n#FlujoDeCaja #PymesChile #ContabilidadChile #GestionFinanciera #CreandoGestion',
+  },
+  patente: {
+    titulo: 'Patente municipal de enero: evita multas',
+    tema: 'blanca', mano: 'cerca', hablante: 'catalina_cl', cuenta: '@creandogestion_contabilidad',
+    escenas: [
+      {voz: 'En enero vence la segunda cuota de la patente municipal de tu pyme.', elementos: [{tipo: 'texto', texto: 'PATENTE', estilo: 'titulo'}, {tipo: 'texto', texto: 'VENCE EN ENERO', estilo: 'acento'}, {tipo: 'icono', nombre: 'calendar', estilo: 'acento'}]},
+      {voz: 'Su valor anual va entre dos coma cinco y cinco por mil del capital propio tributario.', elementos: [{tipo: 'texto', texto: '2,5 a 5 ‰', estilo: 'acento'}, {tipo: 'texto', texto: 'Del capital propio tributario', estilo: 'normal'}, {tipo: 'texto', texto: 'Mínimo 1 UTM anual', estilo: 'pequeno'}]},
+      {voz: 'Se paga al contado o en dos cuotas iguales en julio y enero, según el Decreto Ley tres mil sesenta y tres.', elementos: [{tipo: 'texto', texto: 'JULIO + ENERO', estilo: 'titulo'}, {tipo: 'flecha'}, {tipo: 'texto', texto: '2 CUOTAS IGUALES', estilo: 'acento'}]},
+    ],
+    cierre: {nota: ['Provisiona en diciembre', '', 'y protege tu caja', 'en enero'], cta: '', gesto: 'presentar', voz: 'Provisionar tu patente municipal en diciembre evita apretar tu flujo de caja en enero.'},
+    pie: 'Recordatorio clave para pymes antes de enero: la patente municipal.\n\n• Tasa anual: entre 2,5 y 5 por mil del capital propio tributario (mínimo 1 UTM, máximo 8.000 UTM).\n• Modalidad: al contado o en 2 cuotas iguales en julio y enero.\n\nDato: Decreto Ley N° 3.063 (Ley de Rentas Municipales), arts. 24 y 29.\n\n#PatenteMunicipal #PymesChile #FlujoDeCaja #ContabilidadChile #CreandoGestion',
+  },
+  propyme: {
+    titulo: 'Pro Pyme: pagar en diciembre vs. enero',
+    tema: 'verde', mano: 'tiza', hablante: 'lorenzo', cuenta: '@creandogestion_contabilidad',
+    escenas: [
+      {voz: 'En Pro Pyme General no basta la fecha de la factura: manda cuándo la pagas.', elementos: [{tipo: 'texto', texto: 'PRO PYME', estilo: 'titulo'}, {tipo: 'texto', texto: 'MANDA EL PAGO', estilo: 'acento'}, {tipo: 'icono', nombre: 'calendar', estilo: 'acento'}]},
+      {voz: 'Si pagas el treinta y uno de diciembre rebajas tu base de este año; si pagas en enero pasa al siguiente.', elementos: [{tipo: 'texto', texto: 'PAGADA 31 DIC', estilo: 'acento'}, {tipo: 'texto', texto: 'Rebaja tu renta actual', estilo: 'normal'}, {tipo: 'gesto', gesto: 'borrar'}, {tipo: 'texto', texto: 'PAGADA EN ENERO', estilo: 'titulo'}, {tipo: 'texto', texto: 'Recién entra el próximo año', estilo: 'normal'}]},
+    ],
+    cierre: {nota: ['Revisa tus pagos', 'antes del 31 dic', '', 'Art. 14 D N° 3 LIR'], cta: '', gesto: 'presentar', voz: 'Revisar tus facturas pendientes antes del treinta y uno de diciembre ordena tu Operación Renta.'},
+    pie: 'En Pro Pyme General (art. 14 D N° 3 LIR), la base imponible se calcula como regla general con ingresos percibidos menos gastos efectivamente pagados al 31 de diciembre.\n\nDato: art. 14 D N° 3 de la Ley sobre Impuesto a la Renta; tasa IDPC Pro Pyme General de 12,5% para AT 2027 (Ley N° 21.755).\n\n#ProPyme #OperacionRenta2027 #PymesChile #ContabilidadChile #CreandoGestion',
+  },
+};
+document.querySelectorAll('[data-pplantilla]').forEach((btn) => btn.addEventListener('click', () => {
+  const tpl = P_PLANTILLAS[btn.dataset.pplantilla];
+  if (!tpl) return;
+  stop(); guion = clone(tpl); docId = null; estado = 'borrador'; videoUrl = null; sel = 0;
+  guardarBorrador(); renderHead(); rebuild(); renderInspector(); renderLib();
+}));
 
 // ---------- Arranque ----------
 (async () => {

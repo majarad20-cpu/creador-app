@@ -1,5 +1,105 @@
 {
   "guiones": {
+    "g_flujo-de-caja-vs-utilidad": {
+      "titulo": "Flujo de caja vs. Utilidad en tu pyme",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Flujo de caja vs. Utilidad en tu pyme",
+        "tema": "marca",
+        "mano": "plumon",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Vender mucho no siempre significa tener plata disponible en la cuenta bancaria.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "¿VENDES BIEN",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "PERO SIN CAJA?",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "scale",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "La utilidad mide lo que facturaste menos tus costos, aunque tu cliente todavía no te pague.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "UTILIDAD",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Ventas facturadas - costos",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "gesto",
+                "gesto": "borrar"
+              },
+              {
+                "tipo": "texto",
+                "texto": "FLUJO DE CAJA",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Dinero real que entra y sale hoy",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Por eso una empresa rentable puede quedar sin liquidez si cobra a sesenta días y paga a quince.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "COBRAS A 60 DÍAS",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "flecha"
+              },
+              {
+                "tipo": "texto",
+                "texto": "PAGAS A 15 DÍAS",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "45 días de brecha de caja",
+                "estilo": "normal"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Utilidad ≠ Caja",
+            "",
+            "El negocio sobrevive",
+            "con liquidez real"
+          ],
+          "cta": "",
+          "gesto": "presentar",
+          "voz": "La utilidad muestra si el negocio gana; el flujo de caja muestra si puede pagar a tiempo."
+        },
+        "pie": "Diferencia clave para cualquier pyme en Chile: utilidad contable vs. flujo de caja.\n\n• Utilidad: resultado devengado (facturas emitidas menos costos y gastos).\n• Flujo de caja: dinero efectivamente ingresado y pagado en tu cuenta bancaria.\n\nDato: en el régimen Pro Pyme General (art. 14 D N° 3 LIR), la base imponible se determina en general por ingresos percibidos menos gastos efectivamente pagados.\n\n#FlujoDeCaja #PymesChile #ContabilidadChile #GestionFinanciera #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/flujo-de-caja-vs-utilidad-en-tu-pyme.mp4",
+      "actualizado": 1796591218509
+    },
     "g_regla-50-30-20": {
       "titulo": "La regla 50 30 20",
       "nicho": "contabilidad e impuestos (Chile)",
@@ -12448,6 +12548,21 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_flujo_cierra-tu-mes-en-5-pasos"
+      }
+    },
+    "v_flujo-de-caja-vs-utilidad-en-tu-pyme": {
+      "tipo": "video",
+      "titulo": "Flujo de caja vs. Utilidad en tu pyme",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796591223318,
+      "video": "salida/flujo-de-caja-vs-utilidad-en-tu-pyme.mp4",
+      "portada": "salida/flujo-de-caja-vs-utilidad-en-tu-pyme-portada.png",
+      "pie": "Diferencia clave para cualquier pyme en Chile: utilidad contable vs. flujo de caja.\n\n• Utilidad: resultado devengado (facturas emitidas menos costos y gastos).\n• Flujo de caja: dinero efectivamente ingresado y pagado en tu cuenta bancaria.\n\nDato: en el régimen Pro Pyme General (art. 14 D N° 3 LIR), la base imponible se determina en general por ingresos percibidos menos gastos efectivamente pagados.\n\n#FlujoDeCaja #PymesChile #ContabilidadChile #GestionFinanciera #CreandoGestion",
+      "archivo": "flujo-de-caja-vs-utilidad-en-tu-pyme.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_flujo-de-caja-vs-utilidad"
       }
     },
     "v_flujo-lo-que-pasa-cuando-me-mandas-tus-boletas": {
