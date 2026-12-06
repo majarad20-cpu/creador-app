@@ -494,6 +494,7 @@ body.sin-scroll{overflow:hidden}
   <div class="top-crear" id="barraCrear" hidden>
     <div class="tabs formato-tabs" id="tabsFormato" role="tablist" aria-label="Herramienta de creación">
       <button type="button" role="tab" data-modo="formatos" aria-selected="false">Formatos contables</button>
+      <button type="button" role="tab" data-modo="hyperframes" aria-selected="false">⚡ HyperFrames</button>
       <button type="button" role="tab" data-modo="post" aria-selected="false">Post (imagen)</button>
       <button type="button" role="tab" data-modo="carrusel" aria-selected="false">Carrusel</button>
       <button type="button" role="tab" data-modo="video" aria-selected="false">Vídeo animado</button>
@@ -734,6 +735,49 @@ body.sin-scroll{overflow:hidden}
       <button type="button" role="tab" data-tab="cierre" aria-selected="false">Cierre</button>
     </div>
     <div id="hInspector" class="stack"></div>
+  </section>
+</main>
+
+<main class="app" id="modoHyper" hidden>
+  <section class="panel lib stack" aria-label="Plantillas HyperFrames">
+    <h2>⚡ Motor HyperFrames</h2>
+    <p class="small" style="margin:0;color:var(--muted)">Reels dinámicos de 20–35 s con rebotes 3D, contadores, sello con golpe, karaoke y 12 SFX sincronizados.</p>
+    <div id="hfPresets" class="row" style="flex-wrap:wrap;gap:6px"></div>
+    <label class="f">Voz chilena
+      <div class="row" style="flex-wrap:nowrap">
+        <select id="hfVoz">
+          <option value="lorenzo">Lorenzo (hombre chileno natural)</option>
+          <option value="catalina_cl">Catalina CL (mujer chilena natural)</option>
+        </select>
+        <button class="btn sm btn-escuchar" id="hfBtnVoz" type="button">▶ Escuchar</button>
+      </div>
+    </label>
+    <label class="f">Música de fondo
+      <select id="hfMusica">
+        <option value="animada">Animada (sugerida)</option>
+        <option value="suave">Suave</option>
+        <option value="tension">Tensión / Alerta</option>
+        <option value="reflexiva">Reflexiva</option>
+      </select>
+    </label>
+    <div id="hfEditorEsc" class="stack" style="gap:8px"></div>
+  </section>
+
+  <section class="panel stage stack" aria-label="Vista previa HyperFrames" style="align-items:center;justify-content:center">
+    <div id="hfPhone" style="width:290px;height:515px;border-radius:26px;overflow:hidden;border:6px solid #131f36;box-shadow:0 20px 48px rgba(15,23,42,0.22)"></div>
+    <div id="hfNavEsc" class="row" style="justify-content:center;flex-wrap:wrap;gap:6px;margin-top:10px"></div>
+    <div class="row" style="justify-content:center;gap:8px;margin-top:6px">
+      <button class="btn" id="hfPlay" type="button">▶ Reproducir</button>
+      <button class="btn primary" id="hfCopiarPedido" type="button">⚡ Copiar pedido HyperFrames</button>
+    </div>
+  </section>
+
+  <section class="panel editor stack" aria-label="Texto de publicación HyperFrames">
+    <h2>Texto de publicación</h2>
+    <p class="small" style="margin:0;color:var(--muted)">Cierra con el dato y su fuente legal, sin llamados a la acción ni 👇.</p>
+    <textarea id="hfPie" rows="11" style="width:100%"></textarea>
+    <div id="hfAviso" class="msg" hidden></div>
+    <button class="btn" id="hfCopiarPie" type="button">Copiar texto</button>
   </section>
 </main>
 

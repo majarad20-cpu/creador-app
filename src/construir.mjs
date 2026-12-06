@@ -40,6 +40,7 @@ const extra = `<script>${seguro(leer(dir + 'historieta.js'))}</script>\n<script>
 ${seguro(leer(dir + 'plan.js'))}
 ${seguro(leer(dir + 'galeria.js'))}
 ${seguro(leer(dir + 'post.js'))}
+${seguro(leer(dir + 'hyperframes.js'))}
 ${seguro(leer(dir + 'videos.js'))}\n</script>\n`;
 const fin = out.lastIndexOf('</script>') + '</script>'.length;
 out = out.slice(0, fin) + '\n' + extra + out.slice(fin);

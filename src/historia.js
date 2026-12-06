@@ -41,7 +41,8 @@ const ponerModo = (m) => {
   if ($('barraCrear')) $('barraCrear').hidden = m === 'videos';
   $('modoPizarra').hidden = m !== 'pizarra'; $('modoHistoria').hidden = m !== 'carrusel' && m !== 'video'; $('modoFormatos').hidden = m !== 'formatos';
   if ($('modoPost')) $('modoPost').hidden = m !== 'post';
-  $('modoVideos').hidden = m !== 'videos'; $('topActions').hidden = m === 'videos' || m === 'post'; $('saltos').hidden = m === 'videos';
+  if ($('modoHyper')) $('modoHyper').hidden = m !== 'hyperframes';
+  $('modoVideos').hidden = m !== 'videos'; $('topActions').hidden = m === 'videos' || m === 'post' || m === 'hyperframes'; $('saltos').hidden = m === 'videos';
   $('btnOrder').textContent = m === 'carrusel' ? 'Pedir láminas' : 'Pedir vídeo';
   if (m === 'carrusel' || m === 'video') {
     if (hFormato !== m) { hFormato = m; hStop(); hT = m === 'video' ? 1.2 : 0; }
@@ -52,6 +53,7 @@ const ponerModo = (m) => {
   else hStop();
   if (m === 'formatos') fRender(); else fStop();
   if (m === 'post' && typeof postRender === 'function') postRender();
+  if (m === 'hyperframes' && typeof hfRender === 'function') hfRender(); else if (typeof hfStop === 'function') hfStop();
   if (m === 'videos' && typeof vRender === 'function') vRender();
 };
 document.querySelectorAll('#tabsFormato button').forEach((b) => b.addEventListener('click', () => ponerModo(b.dataset.modo)));
