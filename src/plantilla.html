@@ -601,24 +601,45 @@ body.sin-scroll{overflow:hidden}
 
 <main class="app" id="modoHistoria" hidden>
   <section class="panel lib stack" aria-label="Historias">
-    <h2>Nueva historia con Claude</h2>
-    <label class="f" for="hTema">De qué trata
-      <textarea id="hTema" rows="3" placeholder="Ej.: Vendía mucho y nunca le alcanzaba la plata"></textarea>
+    <h2>Nueva historia contable</h2>
+    <label class="f" for="hTema">De qué trata la historia
+      <textarea id="hTema" rows="3" placeholder="Ej.: Compró en diciembre para bajar su Renta, pero pagó en enero"></textarea>
     </label>
-    <details class="doc"><summary>Desde un documento (opcional)</summary>
-      <label class="f" for="hDoc">Pega el texto o carga un archivo .txt / .md
-        <textarea id="hDoc" rows="4" placeholder="Claude lo convertirá en una historia con personajes"></textarea>
-      </label>
-      <input type="file" id="hDocFile" accept=".txt,.md,text/plain,text/markdown" aria-label="Cargar archivo de texto">
-      <p class="note">Para un PDF, copia y pega su texto, o pásamelo en el chat.</p>
-    </details>
     <label class="f" for="hEstilo">Estilo visual
-      <select id="hEstilo"><option value="comic">Cómic ilustrado (personajes)</option><option value="tipografico">Tipográfico (frases grandes)</option><option value="chat">Historia en chat</option><option value="tinta">Bosquejo a tinta</option><option value="cuaderno">Apuntes de cuaderno</option><option value="monigotes">Monigotes</option><option value="tiza">Tiza en pizarra</option><option value="plano">Vector plano moderno</option><option value="acuarela">Acuarela</option><option value="iso">Isométrico 3D</option><option value="grano">Vector grano</option><option value="vintage">Vintage editorial</option><option value="memphis">Neo-Memphis</option><option value="chibi">Chibi (caricatura)</option><option value="marca">Creando Gestión (mi marca)</option><option value="boceto">Boceto a lápiz</option><option value="marcador">Marcador grueso</option><option value="crayon">Crayón infantil</option><option value="manga">Manga</option><option value="titeres">Teatro de títeres</option><option value="papercut">Paper cut</option><option value="glass">Glassmorphism</option></select>
+      <select id="hEstilo">
+        <optgroup label="Recomendados para Creando Gestión">
+          <option value="marca">Creando Gestión (mi marca)</option>
+          <option value="plano">Vector plano moderno</option>
+          <option value="grano">Vector grano editorial</option>
+          <option value="papercut">Paper cut (capas)</option>
+          <option value="iso">Isométrico 3D</option>
+          <option value="cuaderno">Apuntes de cuaderno</option>
+          <option value="comic">Cómic ilustrado (personajes)</option>
+        </optgroup>
+        <optgroup label="Solo carrusel" id="hOptSoloCarr">
+          <option value="tipografico">Tipográfico (frases grandes)</option>
+          <option value="chat">Historia en chat</option>
+        </optgroup>
+        <optgroup label="Otros estilos ilustrativos">
+          <option value="tinta">Bosquejo a tinta</option>
+          <option value="acuarela">Acuarela</option>
+          <option value="vintage">Vintage editorial</option>
+          <option value="glass">Glassmorphism</option>
+          <option value="boceto">Boceto a lápiz</option>
+          <option value="marcador">Marcador grueso</option>
+          <option value="tiza">Tiza en pizarra</option>
+          <option value="monigotes">Monigotes</option>
+          <option value="memphis">Neo-Memphis</option>
+          <option value="chibi">Chibi (caricatura)</option>
+          <option value="manga">Manga</option>
+          <option value="crayon">Crayón</option>
+          <option value="titeres">Teatro de títeres</option>
+        </optgroup>
+      </select>
     </label>
-    <label class="f" for="hDibujo">Dibujo de las personas
-      <select id="hDibujo"><option value="">Automático (según el estilo)</option><option value="personaje">El de cada personaje</option><option value="clasico">Clásico</option><option value="estilizado">Estilizado</option><option value="corporativo">Plano corporativo</option><option value="semirealista">Semi-realista</option><option value="ojazos">Ojos grandes (cartoon moderno)</option><option value="manguera">Años 30 (brazos de goma)</option><option value="linea">Línea continua</option></select>
+    <label class="f" for="hDibujo">Diseño de personajes
+      <select id="hDibujo"><option value="">Automático (según el estilo)</option><option value="corporativo">Plano corporativo (moderno)</option><option value="semirealista">Semi-realista (oficina)</option><option value="estilizado">Estilizado editorial</option><option value="ojazos">Cartoon moderno (ojos grandes)</option><option value="clasico">Clásico ilustrado</option><option value="linea">Línea continua minimalista</option><option value="manguera">Retro años 30</option><option value="personaje">El de cada personaje</option></select>
     </label>
-    <label class="note voz-toggle" for="hPagina"><input type="checkbox" id="hPagina"> Página de cómic: 4 viñetas por lámina (solo carrusel)</label>
     <label class="f" for="hNarrador">Voz que narra (vídeo)
       <div class="row" style="flex-wrap:nowrap">
         <select id="hNarrador"><option value="lorenzo">Lorenzo (hombre chileno natural · rápida)</option><option value="catalina_cl">Catalina CL (mujer chilena natural · rápida)</option><option value="manuel">Manuel (tu voz real clonada)</option><option value="catalina">Catalina (mujer, voz real clonada)</option><option value="gonzalo">Gonzalo (hombre neutro)</option><option value="salome">Salomé (mujer neutra)</option><option value="sofia">Sofía (mujer chilena diseñada)</option><option value="dora">Dora</option><option value="alex">Alex</option><option value="santa">Santa</option><option value="tomas">Tomás</option><option value="sofia_anterior">Sofía anterior</option></select>
@@ -626,32 +647,43 @@ body.sin-scroll{overflow:hidden}
       </div>
       <span class="voz-nota" id="hVozNota" hidden></span>
     </label>
-    <div id="hMusicaBox"></div>
-    <div id="hRevision"></div>
-    <label class="f" for="hSubtitulos">Subtítulos (vídeo)
-      <select id="hSubtitulos"><option value="manuscrito">Manuscritos con resaltado (sugeridos)</option><option value="limpio">Limpios en mayúsculas</option><option value="ninguno">Sin subtítulos</option></select>
-    </label>
-    <label class="f" for="hPlantilla">Plantilla
-      <select id="hPlantilla"></select>
-    </label>
-    <p class="note" id="hPlantillaInfo"></p>
     <div class="row">
-      <label class="f" for="hNicho" style="flex:1">Nicho
-        <select id="hNicho"><option>Relaciones</option><option>Familia</option><option>Salud</option><option>Finanzas personales</option><option selected>Contabilidad</option><option>Psicología</option><option>Educación</option><option>Negocios</option><option>Otro</option></select>
-      </label>
-      <label class="f" for="hTono" style="flex:1">Tono
-        <select id="hTono"><option>Emotivo</option><option>Cercano</option><option>Educativo</option><option>Divertido</option><option>Directo</option></select>
-      </label>
-    </div>
-    <label class="f" for="hVinetas">Viñetas
-      <select id="hVinetas"><option value="5">5 · corta</option><option value="7" selected>7 · media</option><option value="9">9 · larga</option></select>
-    </label>
-    <div class="row">
-      <button class="btn primary" id="hBtnGen" type="button" style="flex:1">Escribir historia</button>
+      <button class="btn primary" id="hBtnGen" type="button" style="flex:1">✨ Escribir historia</button>
       <button class="btn" id="hBtnStop" type="button" hidden>Detener</button>
     </div>
     <div class="gen-progress" id="hProgress" hidden></div>
     <div id="hMsg" hidden></div>
+    <div id="hRevision"></div>
+    <div id="hPaginaWrap">
+      <label class="note voz-toggle" for="hPagina"><input type="checkbox" id="hPagina"> Página de cómic: 4 viñetas por lámina (solo carrusel)</label>
+    </div>
+    <details class="doc"><summary>Ajustes avanzados (música, subtítulos, tono, documento…)</summary>
+      <div class="stack" style="gap:8px;margin-top:8px">
+        <div id="hMusicaBox"></div>
+        <label class="f" for="hSubtitulos">Subtítulos (vídeo)
+          <select id="hSubtitulos"><option value="manuscrito">Manuscritos con resaltado (sugeridos)</option><option value="limpio">Limpios en mayúsculas</option><option value="ninguno">Sin subtítulos</option></select>
+        </label>
+        <label class="f" for="hPlantilla">Estructura narrativa
+          <select id="hPlantilla"></select>
+        </label>
+        <p class="note" id="hPlantillaInfo"></p>
+        <div class="row">
+          <label class="f" for="hNicho" style="flex:1">Tema
+            <select id="hNicho"><option selected>Contabilidad</option><option>Finanzas personales</option><option>Negocios</option><option>Educación</option><option>Otro</option></select>
+          </label>
+          <label class="f" for="hTono" style="flex:1">Tono
+            <select id="hTono"><option>Cercano</option><option selected>Educativo</option><option>Directo</option><option>Divertido</option><option>Emotivo</option></select>
+          </label>
+        </div>
+        <label class="f" for="hVinetas">Escenas / viñetas
+          <select id="hVinetas"><option value="5">5 · corta (~35 s)</option><option value="7" selected>7 · media (~50 s)</option><option value="9">9 · larga (~65 s)</option></select>
+        </label>
+        <label class="f" for="hDoc">Desde un documento .txt / .md (opcional)
+          <textarea id="hDoc" rows="3" placeholder="Pega aquí un texto o norma para convertirlo en historia"></textarea>
+        </label>
+        <input type="file" id="hDocFile" accept=".txt,.md,text/plain,text/markdown" aria-label="Cargar archivo de texto">
+      </div>
+    </details>
     <h2 style="margin-top:10px">Mis historias</h2>
     <div class="lib-list" id="hLib"><div class="empty">Cargando tus historias…</div></div>
     <button class="btn ghost sm" id="hBtnNew" type="button">+ Historia en blanco</button>

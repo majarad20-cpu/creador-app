@@ -43,7 +43,12 @@ const ponerModo = (m) => {
   if ($('modoPost')) $('modoPost').hidden = m !== 'post';
   $('modoVideos').hidden = m !== 'videos'; $('topActions').hidden = m === 'videos' || m === 'post'; $('saltos').hidden = m === 'videos';
   $('btnOrder').textContent = m === 'carrusel' ? 'Pedir láminas' : 'Pedir vídeo';
-  if (m === 'carrusel' || m === 'video') { if (hFormato !== m) { hFormato = m; hStop(); hT = 0; } hRender(); }
+  if (m === 'carrusel' || m === 'video') {
+    if (hFormato !== m) { hFormato = m; hStop(); hT = m === 'video' ? 1.2 : 0; }
+    if ($('hPaginaWrap')) $('hPaginaWrap').hidden = m === 'video';
+    if ($('hOptSoloCarr')) $('hOptSoloCarr').hidden = m === 'video';
+    hRender();
+  }
   else hStop();
   if (m === 'formatos') fRender(); else fStop();
   if (m === 'post' && typeof postRender === 'function') postRender();
@@ -280,18 +285,29 @@ const inspPersonajes = (box) => {
 };
 const inspCierre = (box) => {
   const c = hist.cierre;
-  box.append(h('h2', {}, 'Lámina final'),
-    campo('Lección (*palabra* = resaltada)', 'cLec', c.leccion, (e) => { c.leccion = e.target.value; hChanged(true); }, 3),
-    campo('Llamada a la acción', 'cCta2', c.cta, (e) => { c.cta = e.target.value; hChanged(true); }),
-    campo('Voz del cierre (vídeo)', 'cVoz2', c.voz, (e) => { c.voz = e.target.value; hChanged(true); }, 3),
-    campo('Tu cuenta (aparece al final)', 'cCuenta', hist.cuenta, (e) => { hist.cuenta = e.target.value || undefined; hCuenta = e.target.value; store.set('cda-cuenta', hCuenta); hChanged(true); }),
-    h('h2', {style: 'margin:10px 0 0'}, 'Pie de publicación'),
-    Object.assign(h('textarea', {rows: 5, 'aria-label': 'Pie de publicación', oninput: (e) => { hist.pie = e.target.value; hChanged(true); }}), {value: hist.pie || ''}),
-    h('div', {class: 'row'}, h('button', {class: 'btn sm', type: 'button', onclick: (e) => copiar(hist.pie || '', e.target)}, 'Copiar pie')));
+  const aviso = h('div', {class: 'msg', hidden: ''});
+  const validarOrg = () => {
+    if (typeof fPideAccion !== 'function') return;
+    const err = fPideAccion({cierre: {leccion: c.leccion, voz: c.voz}, pie: hist.pie || ''});
+    aviso.hidden = false;
+    aviso.className = err ? 'msg err' : 'msg ok';
+    aviso.textContent = err || '✓ Cierre y texto orgánicos validados (sin llamados a la acción ni 👇).';
+  };
+  box.append(h('h2', {}, 'Cierre orgánico'),
+    h('p', {class: 'note', style: 'margin:0'}, 'Muestra logo, idea clave, tarjeta «+ Seguir → ✓ Siguiendo» y Guardar/Compartir. La voz cierra solo con la conclusión.'),
+    campo('Idea clave (*palabra* = resaltada)', 'cLec', c.leccion, (e) => { c.leccion = e.target.value; hChanged(true); }, 3),
+    campo('Bajada bajo la tarjeta (opcional)', 'cProm', c.promesa ?? 'Contabilidad, impuestos y gestión pyme, explicados simple', (e) => { c.promesa = e.target.value; hChanged(true); }),
+    campo('Voz del cierre (conclusión, sin pedir acciones)', 'cVoz2', c.voz, (e) => { c.voz = e.target.value; hChanged(true); validarOrg(); }, 3),
+    campo('Tu cuenta (aparece en la tarjeta)', 'cCuenta', hist.cuenta, (e) => { hist.cuenta = e.target.value || undefined; hCuenta = e.target.value; store.set('cda-cuenta', hCuenta); hChanged(true); }),
+    h('h2', {style: 'margin:10px 0 0'}, 'Texto de publicación'),
+    Object.assign(h('textarea', {rows: 5, 'aria-label': 'Texto de publicación', oninput: (e) => { hist.pie = e.target.value; hChanged(true); validarOrg(); }}), {value: hist.pie || ''}),
+    aviso,
+    h('div', {class: 'row'}, h('button', {class: 'btn sm', type: 'button', onclick: (e) => copiar(hist.pie || '', e.target)}, 'Copiar texto')));
+  validarOrg();
 };
 
 // ---------- estilo visual ----------
-$('hNarrador').addEventListener('change', (e) => { if (e.target.value === 'manuel') delete hist.narrador; else hist.narrador = e.target.value; hVideoUrl = null; hChanged(); });
+$('hNarrador').addEventListener('change', (e) => { hist.narrador = e.target.value; hVideoUrl = null; hChanged(); });
 $('hSubtitulos').addEventListener('change', (e) => { if (e.target.value === 'manuscrito') delete hist.subtitulos; else hist.subtitulos = e.target.value; hVideoUrl = null; hChanged(); });
 $('hPagina').addEventListener('change', (e) => { if (e.target.checked) hist.pagina = true; else delete hist.pagina; hSel = 0; hChanged(); });
 $('hDibujo').addEventListener('change', (e) => { const v = e.target.value; if (v) hist.dibujo = v; else delete hist.dibujo; hChanged(); });
