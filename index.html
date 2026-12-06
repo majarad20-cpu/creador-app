@@ -1395,7 +1395,7 @@ const maquetarTramo = (elementos) => {
 const vozSeg = (t) => words(t) / 2.6 + 0.4;
 const construir = (g) => {
   const escenas = (g.escenas || []).map((e) => ({strokes: maquetarEscena(e), voz: e.voz || ''}));
-  if (g.cierre) { const nota = (g.cierre.nota || []).slice(0, 7); escenas.push({cierre: true, voz: g.cierre.voz || '', strokes: [{kind: 'note', lines: nota, frames: Math.max(45, nota.join('').length * 1.4 | 0), gap: 2}, ...(g.cierre.cta ? [{kind: 'text', text: g.cierre.cta, x: 540, y: 1560, size: 66, color: ACCENT, frames: fTexto(g.cierre.cta), gap: 8}] : []), ...(GESTOS_WB.includes(g.cierre.gesto) ? [{kind: 'gesto', gesto: g.cierre.gesto, frames: 40, gap: 4}] : [])]}); }
+  if (g.cierre) { const nota = (g.cierre.nota || []).slice(0, 7); escenas.push({cierre: true, voz: g.cierre.voz || '', strokes: [{kind: 'note', lines: nota, frames: Math.max(45, nota.join('').length * 1.4 | 0), gap: 2}, ...(g.cierre.cta ? [{kind: 'text', text: g.cierre.cta, x: 540, y: 1560, size: 66, color: ACCENT, frames: fTexto(g.cierre.cta), gap: 8}] : [])]}); }
   let t = 0; const out = [];
   escenas.forEach((sc, si) => {
     if (si > 0) t += TRANS;

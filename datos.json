@@ -309,14 +309,101 @@
             "29 mar DDJJ · Abr F22"
           ],
           "cta": "",
-          "gesto": "presentar",
           "voz": "Revisar tu régimen, tus declaraciones juradas y tu cuadratura antes de abril te evita observaciones del SII."
         },
         "pie": "Resumen visual de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Tasa IDPC Pro Pyme General (art. 14 D N° 3): 12,5% (Ley N° 21.755) vs. 27% en Régimen General (art. 14 A).\n• 29 de marzo de 2027: vencimiento DJ 1887 (sueldos) y DJ 1879 (honorarios).\n• Abril de 2027: declaración Formulario 22 (revisar propuesta SII antes de enviar).\n\nDato: Ley sobre Impuesto a la Renta, Ley N° 21.755 y Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #ProPyme #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion"
       },
       "estado": "listo",
       "videoUrl": "salida/renta-2027-en-glassboard-guia-visual.mp4",
-      "actualizado": 1796596098117
+      "actualizado": 1796597357724
+    },
+    "g_renta-2027-errores-f22-acrilica": {
+      "titulo": "Renta 2027: 3 errores que te observan el F22",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: 3 errores que te observan el F22",
+        "tema": "acrilica",
+        "mano": "plumon_ia",
+        "hablante": "catalina_cl",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "En la Operación Renta dos mil veintisiete hay tres errores muy frecuentes que hacen que el SII observe tu Formulario veintidós.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "3 ERRORES F22",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "circulo",
+                "texto": "RENTA 2027",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "triangle-alert",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Primero, aceptar la propuesta automática sin cuadrar tus ventas del Registro de Compras y Ventas. Segundo, declarar tarde o con errores las Declaraciones Juradas mil ochocientos ochenta y siete y mil ochocientos setenta y nueve.",
+            "elementos": [
+              {
+                "tipo": "caja",
+                "texto": "EVITA OBSERVACIONES",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Cuadra tus ventas con el RCV",
+                  "Envía DJ 1887 y 1879 al 29 mar",
+                  "Respalda cada gasto del negocio"
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Y tercero, mezclar gastos personales con los de la empresa: en fiscalización esos gastos se rechazan y encarecen tu impuesto.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "GASTO PERSONAL",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "flecha_curva"
+              },
+              {
+                "tipo": "caja",
+                "texto": "GASTO RECHAZADO",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Separa cuentas personales y pyme",
+                "estilo": "normal"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Revisa antes de enviar",
+            "",
+            "DDJJ + RCV + respaldos",
+            "F22 sin observaciones"
+          ],
+          "cta": "",
+          "voz": "Cuadrar tus declaraciones juradas, tu registro de ventas y tus respaldos antes de abril mantiene limpio tu Formulario veintidós."
+        },
+        "pie": "3 errores frecuentes que generan observaciones del SII en la Operación Renta 2027 (AT 2027):\n\n1. Aceptar la propuesta del F22 sin cuadrar el Registro de Compras y Ventas (RCV).\n2. Presentar fuera de plazo o con diferencias las DJ 1887 (sueldos) y DJ 1879 (honorarios), que vencen el 29 de marzo de 2027.\n3. Incluir gastos personales sin respaldo o sin relación con el giro de la empresa.\n\nDato: calendario de DDJJ AT 2027 en Res. Ex. SII N° 135 de 2026 y normas de gastos rechazados del art. 21 LIR.\n\n#OperacionRenta2027 #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-3-errores-que-te-observan-el-f22.mp4",
+      "actualizado": 1796597383051
     },
     "g_renta-2027-fechas-clave-marzo-abril": {
       "titulo": "Renta 2027: fechas clave de marzo y abril",
@@ -413,6 +500,184 @@
       "estado": "listo",
       "videoUrl": "salida/renta-2027-fechas-clave-de-marzo-y-abril.mp4",
       "actualizado": 1796593584352
+    },
+    "g_renta-2027-incentivo-ahorro-14e-tiza": {
+      "titulo": "Renta 2027: rebaja hasta 50% con 14 E",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: rebaja hasta 50% con 14 E",
+        "tema": "verde",
+        "mano": "tiza_ia",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Si tu pyme reinvierte sus utilidades, el incentivo al ahorro del artículo catorce letra E puede bajar fuerte tu impuesto en la Renta dos mil veintisiete.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "INCENTIVO 14 E",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "circulo",
+                "texto": "HASTA 50%",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "piggy-bank",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Las empresas en Pro Pyme General o Régimen General con ingresos promedio de hasta cien mil UF pueden deducir hasta el cincuenta por ciento de la renta líquida que quede invertida en la empresa, con tope de cinco mil UF.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "BASE IMPONIBLE",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "barras",
+                "items": [
+                  {
+                    "etiqueta": "Sin 14 E",
+                    "valor": 100,
+                    "texto": "100% RLI"
+                  },
+                  {
+                    "etiqueta": "Con 14 E",
+                    "valor": 50,
+                    "texto": "50% RLI"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Para aprovecharlo, debes ejercer el beneficio dentro del plazo legal al presentar tu Formulario veintidós de abril.",
+            "elementos": [
+              {
+                "tipo": "caja",
+                "texto": "TOPE 5.000 UF",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Empresas 14 D N°3 o 14 A",
+                  "Utilidades reinvertidas en pyme",
+                  "Ejercer en F22 dentro de plazo"
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Art. 14 letra E LIR",
+            "",
+            "Deduce hasta 50% RLI",
+            "Tope 5.000 UF en F22"
+          ],
+          "cta": "",
+          "voz": "Evaluar el incentivo al ahorro del artículo catorce letra E antes de cerrar tu Renta puede mejorar mucho la liquidez de tu empresa."
+        },
+        "pie": "Beneficio tributario clave para la Operación Renta 2027: incentivo al ahorro del art. 14 letra E de la LIR.\n\n• Aplica a empresas en régimen 14 D N° 3 (Pro Pyme General) y 14 A con ingresos promedio anuales de hasta 100.000 UF en los 3 ejercicios anteriores.\n• Permite deducir hasta el 50% de la Renta Líquida Imponible (RLI) que se mantenga invertida en la empresa, con tope anual de 5.000 UF.\n• Debe ejercerse en el Formulario 22 dentro del plazo legal.\n\nDato: artículo 14 letra E de la Ley sobre Impuesto a la Renta (D.L. N° 824).\n\n#OperacionRenta2027 #IncentivoAlAhorro #Art14E #ProPyme #PymesChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-rebaja-hasta-50-con-14-e.mp4",
+      "actualizado": 1796597389652
+    },
+    "g_renta-2027-libro-caja-kraft": {
+      "titulo": "Renta 2027: libro de caja obligatorio",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: libro de caja obligatorio",
+        "tema": "kraft",
+        "mano": "editorial_ia",
+        "hablante": "catalina_cl",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Si tu pyme está en Pro Pyme Transparente o lleva contabilidad simplificada, el Libro de Caja es la base de tu Operación Renta dos mil veintisiete.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "LIBRO DE CAJA",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "caja",
+                "texto": "OBLIGATORIO SII",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "book-open",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Es un registro diario y cronológico de todos los ingresos y egresos reales, incluyendo movimientos bancarios. Y ojo: separa cuánto afecta la base imponible, sin incluir IVA ni préstamos.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "QUÉ REGISTRA",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Ingresos y egresos diarios",
+                  "Factura cobrada: neto sin IVA",
+                  "Préstamo recibido: $0 en base"
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "No llevarlo al día expone a tu empresa a multas del artículo noventa y siete número siete del Código Tributario y complica cuadrar tu Formulario veintidós.",
+            "elementos": [
+              {
+                "tipo": "circulo",
+                "texto": "ART. 97 N°7 CT",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "flecha_curva"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Llévalo al día mes a mes",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Res. Ex. SII N° 14 (Anexo 4)",
+                "estilo": "pequeno"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Libro de Caja al día",
+            "",
+            "14 D N°8 y 14 D N°3",
+            "Base limpia para F22"
+          ],
+          "cta": "",
+          "voz": "Mantener tu Libro de Caja cuadrado cada mes hace que tu Operación Renta salga rápida y sin sorpresas."
+        },
+        "pie": "Lo esencial del Libro de Caja para la Operación Renta 2027 (AT 2027):\n\n• Obligatorio para Pro Pyme Transparente (art. 14 D N° 8) y Pro Pyme General (art. 14 D N° 3) con contabilidad simplificada.\n• Registra de forma diaria y cronológica ingresos y egresos (incluyendo cuentas bancarias), separando el monto que afecta la base imponible (factura cobrada: neto sin IVA; préstamo: $0).\n• Su incumplimiento está sancionado en el art. 97 N° 7 del Código Tributario.\n\nDato: Resolución Exenta SII N° 14 de 2021 (Anexo 4) y art. 97 N° 7 del Código Tributario.\n\n#LibroDeCaja #OperacionRenta2027 #ProPyme #SII #PymesChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-libro-de-caja-obligatorio.mp4",
+      "actualizado": 1796597390228
     },
     "g_renta-2027-que-se-declara-en-abril": {
       "titulo": "Operación Renta 2027: ¿qué se declara?",
@@ -13541,12 +13806,27 @@
         "id": "p_reaccion_mito-todo-con-factura-supermercado"
       }
     },
+    "v_renta-2027-3-errores-que-te-observan-el-f22": {
+      "tipo": "video",
+      "titulo": "Renta 2027: 3 errores que te observan el F22",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796598250696,
+      "video": "salida/renta-2027-3-errores-que-te-observan-el-f22.mp4",
+      "portada": "salida/renta-2027-3-errores-que-te-observan-el-f22-portada.png",
+      "pie": "3 errores frecuentes que generan observaciones del SII en la Operación Renta 2027 (AT 2027):\n\n1. Aceptar la propuesta del F22 sin cuadrar el Registro de Compras y Ventas (RCV).\n2. Presentar fuera de plazo o con diferencias las DJ 1887 (sueldos) y DJ 1879 (honorarios), que vencen el 29 de marzo de 2027.\n3. Incluir gastos personales sin respaldo o sin relación con el giro de la empresa.\n\nDato: calendario de DDJJ AT 2027 en Res. Ex. SII N° 135 de 2026 y normas de gastos rechazados del art. 21 LIR.\n\n#OperacionRenta2027 #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion",
+      "archivo": "renta-2027-3-errores-que-te-observan-el-f22.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-errores-f22-acrilica"
+      }
+    },
     "v_renta-2027-en-glassboard-guia-visual": {
       "tipo": "video",
       "titulo": "Renta 2027 en Glassboard: guía visual",
       "formato": "pizarra",
       "renovado": true,
-      "fecha": 1796596554971,
+      "fecha": 1796597802832,
       "video": "salida/renta-2027-en-glassboard-guia-visual.mp4",
       "portada": "salida/renta-2027-en-glassboard-guia-visual-portada.png",
       "pie": "Resumen visual de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Tasa IDPC Pro Pyme General (art. 14 D N° 3): 12,5% (Ley N° 21.755) vs. 27% en Régimen General (art. 14 A).\n• 29 de marzo de 2027: vencimiento DJ 1887 (sueldos) y DJ 1879 (honorarios).\n• Abril de 2027: declaración Formulario 22 (revisar propuesta SII antes de enviar).\n\nDato: Ley sobre Impuesto a la Renta, Ley N° 21.755 y Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #ProPyme #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion",
@@ -13569,6 +13849,36 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-fechas-clave-marzo-abril"
+      }
+    },
+    "v_renta-2027-libro-de-caja-obligatorio": {
+      "tipo": "video",
+      "titulo": "Renta 2027: libro de caja obligatorio",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796599112493,
+      "video": "salida/renta-2027-libro-de-caja-obligatorio.mp4",
+      "portada": "salida/renta-2027-libro-de-caja-obligatorio-portada.png",
+      "pie": "Lo esencial del Libro de Caja para la Operación Renta 2027 (AT 2027):\n\n• Obligatorio para Pro Pyme Transparente (art. 14 D N° 8) y Pro Pyme General (art. 14 D N° 3) con contabilidad simplificada.\n• Registra de forma diaria y cronológica ingresos y egresos (incluyendo cuentas bancarias), separando el monto que afecta la base imponible (factura cobrada: neto sin IVA; préstamo: $0).\n• Su incumplimiento está sancionado en el art. 97 N° 7 del Código Tributario.\n\nDato: Resolución Exenta SII N° 14 de 2021 (Anexo 4) y art. 97 N° 7 del Código Tributario.\n\n#LibroDeCaja #OperacionRenta2027 #ProPyme #SII #PymesChile #CreandoGestion",
+      "archivo": "renta-2027-libro-de-caja-obligatorio.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-libro-caja-kraft"
+      }
+    },
+    "v_renta-2027-rebaja-hasta-50-con-14-e": {
+      "tipo": "video",
+      "titulo": "Renta 2027: rebaja hasta 50% con 14 E",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796598665346,
+      "video": "salida/renta-2027-rebaja-hasta-50-con-14-e.mp4",
+      "portada": "salida/renta-2027-rebaja-hasta-50-con-14-e-portada.png",
+      "pie": "Beneficio tributario clave para la Operación Renta 2027: incentivo al ahorro del art. 14 letra E de la LIR.\n\n• Aplica a empresas en régimen 14 D N° 3 (Pro Pyme General) y 14 A con ingresos promedio anuales de hasta 100.000 UF en los 3 ejercicios anteriores.\n• Permite deducir hasta el 50% de la Renta Líquida Imponible (RLI) que se mantenga invertida en la empresa, con tope anual de 5.000 UF.\n• Debe ejercerse en el Formulario 22 dentro del plazo legal.\n\nDato: artículo 14 letra E de la Ley sobre Impuesto a la Renta (D.L. N° 824).\n\n#OperacionRenta2027 #IncentivoAlAhorro #Art14E #ProPyme #PymesChile #CreandoGestion",
+      "archivo": "renta-2027-rebaja-hasta-50-con-14-e.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-incentivo-ahorro-14e-tiza"
       }
     },
     "v_renta-2027-tasa-12-5-para-pro-pyme": {
