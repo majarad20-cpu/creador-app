@@ -226,6 +226,291 @@
       "estado": "listo",
       "videoUrl": "salida/la-regla-50-30-20.mp4",
       "actualizado": 1796054000127
+    },
+    "g_renta-2027-fechas-clave-marzo-abril": {
+      "titulo": "Renta 2027: fechas clave de marzo y abril",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: fechas clave de marzo y abril",
+        "tema": "blanca",
+        "mano": "plumon_ia",
+        "hablante": "catalina_cl",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Para la Operación Renta dos mil veintisiete hay dos meses clave en tu calendario: marzo y abril.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "FECHAS CLAVE",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "RENTA 2027",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "calendar",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "En marzo vencen las Declaraciones Juradas. Las más comunes para pymes, sueldos mil ochocientos ochenta y siete y honorarios mil ochocientos setenta y nueve, vencen el veintinueve de marzo de dos mil veintisiete.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "29 DE MARZO",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "DJ 1887 · Sueldos",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "texto",
+                "texto": "DJ 1879 · Honorarios",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Res. Ex. SII N° 135",
+                "estilo": "pequeno"
+              }
+            ]
+          },
+          {
+            "voz": "Y en abril presentas tu Formulario veintidós. Nunca aceptes la propuesta automática del SII sin cuadrar tus ingresos, boletas y créditos primero.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "ABRIL 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "flecha"
+              },
+              {
+                "tipo": "texto",
+                "texto": "FORMULARIO 22",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Cuadra antes de enviar",
+                "estilo": "normal"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "29 mar: DJ 1887 y 1879",
+            "Abril: Formulario 22",
+            "",
+            "Planificar evita multas"
+          ],
+          "cta": "",
+          "gesto": "presentar",
+          "voz": "Anotar el veintinueve de marzo y revisar tu propuesta en abril te evita multas y observaciones."
+        },
+        "pie": "Fechas base de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• 29 de marzo de 2027: vencen la DJ 1887 (sueldos) y la DJ 1879 (retenciones de honorarios).\n• Abril de 2027: declaración del Formulario 22 (F22) de empresas y personas.\n\nDato: vencimientos de Declaraciones Juradas AT 2027 fijados en la Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #DJ1887 #DJ1879 #F22 #SII #PymesChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-fechas-clave-de-marzo-y-abril.mp4",
+      "actualizado": 1796593584352
+    },
+    "g_renta-2027-que-se-declara-en-abril": {
+      "titulo": "Operación Renta 2027: ¿qué se declara?",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Operación Renta 2027: ¿qué se declara?",
+        "tema": "marca",
+        "mano": "plumon_ia",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "La Operación Renta dos mil veintisiete es el cierre tributario de todo lo que pasó en tu negocio durante dos mil veintiséis.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "RENTA 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "DECLARA TU 2026",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "calendar",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Se presenta en abril mediante el Formulario veintidós del SII, donde informas tus ingresos, gastos e impuestos del año comercial dos mil veintiséis.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "FORMULARIO 22",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Ingresos - Gastos = Base",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Empresas y personas en Chile",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Antes de abril, en marzo se envían las Declaraciones Juradas, que alimentan la propuesta del SII. Si algo falta ahí, el F veintidós llega con errores.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "MARZO: DDJJ",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "flecha"
+              },
+              {
+                "tipo": "texto",
+                "texto": "ABRIL: F22",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Revisa antes de aceptar",
+                "estilo": "normal"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Renta 2027 =",
+            "tu año comercial 2026",
+            "",
+            "Ordena hoy",
+            "para declarar tranquilo"
+          ],
+          "cta": "",
+          "gesto": "presentar",
+          "voz": "Entender que la Renta dos mil veintisiete resume tu año dos mil veintiséis te permite prepararte con calma."
+        },
+        "pie": "Lo básico de la Operación Renta 2027 (AT 2027) en Chile:\n\n• Se declara en abril de 2027 mediante el Formulario 22 (F22) del SII.\n• Resume los ingresos, gastos y resultado del año comercial 2026 (1 de enero al 31 de diciembre de 2026).\n• En marzo se presentan las Declaraciones Juradas (DDJJ) que alimentan la propuesta del SII.\n\nDato: Ley sobre Impuesto a la Renta (D.L. N° 824) y calendario de DDJJ AT 2027 fijado en Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #Renta2027 #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/operacion-renta-2027-que-se-declara.mp4",
+      "actualizado": 1796593577427
+    },
+    "g_renta-2027-tasa-impuesto-pymes-12-5": {
+      "titulo": "Renta 2027: tasa 12,5% para Pro Pyme",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: tasa 12,5% para Pro Pyme",
+        "tema": "marca",
+        "mano": "plumon_ia",
+        "hablante": "lorenzo",
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "En la Operación Renta dos mil veintisiete, la tasa de impuesto de tu empresa depende directamente de su régimen tributario.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "IMPUESTO PYME",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "RENTA 2027",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "icono",
+                "nombre": "percent",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Si estás en Pro Pyme General, artículo catorce D número tres, tu tasa de Impuesto de Primera Categoría para el Año Tributario dos mil veintisiete es doce coma cinco por ciento gracias a la Ley veintiún mil setecientos cincuenta y cinco.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "PRO PYME 14 D N°3",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "12,5% IDPC",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Rebaja transitoria Ley 21.755",
+                "estilo": "pequeno"
+              }
+            ]
+          },
+          {
+            "voz": "En cambio, el Régimen General catorce A paga veintisiete por ciento, y en Pro Pyme Transparente catorce D número ocho la empresa no paga primera categoría y tributan directo los dueños.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "14 A · GENERAL",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "texto",
+                "texto": "27% IDPC",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "flecha"
+              },
+              {
+                "tipo": "texto",
+                "texto": "14 D N°8 · TRANSPARENTE",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Tributan directo los dueños",
+                "estilo": "normal"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "14 D N°3: 12,5%",
+            "14 A: 27%",
+            "14 D N°8: dueños",
+            "",
+            "Revisa tu régimen SII"
+          ],
+          "cta": "",
+          "gesto": "presentar",
+          "voz": "Conocer tu régimen tributario te permite proyectar el impuesto exacto antes de llegar a abril."
+        },
+        "pie": "Tasas de Impuesto de Primera Categoría (IDPC) para la Operación Renta 2027 (año comercial 2026):\n\n• Pro Pyme General (art. 14 D N° 3): 12,5% (rebaja transitoria Ley N° 21.755).\n• Régimen General Semi Integrado (art. 14 A): 27%.\n• Pro Pyme Transparente (art. 14 D N° 8): la empresa queda liberada de IDPC y tributan directamente los propietarios.\n\nDato: Ley sobre Impuesto a la Renta (art. 14 A, 14 D N° 3 y 14 D N° 8) y Ley N° 21.755.\n\n#OperacionRenta2027 #ProPyme #IDPC #SII #PymesChile #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-tasa-12-5-para-pro-pyme.mp4",
+      "actualizado": 1796593584904
     }
   },
   "historias": {
@@ -12925,6 +13210,21 @@
         "id": "p_noticiero_noticias-de-noviembre-2026"
       }
     },
+    "v_operacion-renta-2027-que-se-declara": {
+      "tipo": "video",
+      "titulo": "Operación Renta 2027: ¿qué se declara?",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796593994773,
+      "video": "salida/operacion-renta-2027-que-se-declara.mp4",
+      "portada": "salida/operacion-renta-2027-que-se-declara-portada.png",
+      "pie": "Lo básico de la Operación Renta 2027 (AT 2027) en Chile:\n\n• Se declara en abril de 2027 mediante el Formulario 22 (F22) del SII.\n• Resume los ingresos, gastos y resultado del año comercial 2026 (1 de enero al 31 de diciembre de 2026).\n• En marzo se presentan las Declaraciones Juradas (DDJJ) que alimentan la propuesta del SII.\n\nDato: Ley sobre Impuesto a la Renta (D.L. N° 824) y calendario de DDJJ AT 2027 fijado en Res. Ex. SII N° 135 de 2026.\n\n#OperacionRenta2027 #Renta2027 #F22 #SII #PymesChile #ContabilidadChile #CreandoGestion",
+      "archivo": "operacion-renta-2027-que-se-declara.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-que-se-declara-en-abril"
+      }
+    },
     "v_perdidas-errores-que-cuestan-plata": {
       "tipo": "video",
       "titulo": "Errores que cuestan plata",
@@ -13148,6 +13448,36 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_reaccion_mito-todo-con-factura-supermercado"
+      }
+    },
+    "v_renta-2027-fechas-clave-de-marzo-y-abril": {
+      "tipo": "video",
+      "titulo": "Renta 2027: fechas clave de marzo y abril",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796594574610,
+      "video": "salida/renta-2027-fechas-clave-de-marzo-y-abril.mp4",
+      "portada": "salida/renta-2027-fechas-clave-de-marzo-y-abril-portada.png",
+      "pie": "Fechas base de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• 29 de marzo de 2027: vencen la DJ 1887 (sueldos) y la DJ 1879 (retenciones de honorarios).\n• Abril de 2027: declaración del Formulario 22 (F22) de empresas y personas.\n\nDato: vencimientos de Declaraciones Juradas AT 2027 fijados en la Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #DJ1887 #DJ1879 #F22 #SII #PymesChile #CreandoGestion",
+      "archivo": "renta-2027-fechas-clave-de-marzo-y-abril.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-fechas-clave-marzo-abril"
+      }
+    },
+    "v_renta-2027-tasa-12-5-para-pro-pyme": {
+      "tipo": "video",
+      "titulo": "Renta 2027: tasa 12,5% para Pro Pyme",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796595016072,
+      "video": "salida/renta-2027-tasa-12-5-para-pro-pyme.mp4",
+      "portada": "salida/renta-2027-tasa-12-5-para-pro-pyme-portada.png",
+      "pie": "Tasas de Impuesto de Primera Categoría (IDPC) para la Operación Renta 2027 (año comercial 2026):\n\n• Pro Pyme General (art. 14 D N° 3): 12,5% (rebaja transitoria Ley N° 21.755).\n• Régimen General Semi Integrado (art. 14 A): 27%.\n• Pro Pyme Transparente (art. 14 D N° 8): la empresa queda liberada de IDPC y tributan directamente los propietarios.\n\nDato: Ley sobre Impuesto a la Renta (art. 14 A, 14 D N° 3 y 14 D N° 8) y Ley N° 21.755.\n\n#OperacionRenta2027 #ProPyme #IDPC #SII #PymesChile #ContabilidadChile #CreandoGestion",
+      "archivo": "renta-2027-tasa-12-5-para-pro-pyme.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-tasa-impuesto-pymes-12-5"
       }
     },
     "v_rutina-tu-contabilidad-en-tres-ritmos": {
