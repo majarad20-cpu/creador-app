@@ -1,7 +1,8 @@
-// Cierre orgánico: la voz y el texto de publicación nunca piden nada.
+// Cierre orgánico: la voz nunca pide nada; el pie permite Síguenos/Guárdalo/Compártelo/Escríbenos.
 // Misma regla que fPideAccion en interfaz/formatos.js (la app); aquí la usa generar.mjs antes de renderizar.
-// Los íconos de Compartir y Guardar en pantalla sí están permitidos (no pasan por aquí).
-export const PIDE_ACCION = /(^|[^a-záéíóúñü])(s[ií]guenos|sigue a|gu[aá]rdal[oa]s?|guarda este|comp[aá]rte(lo|la|los|las)?|com[eé]nta(lo|la|nos|me)?|en los comentarios|dale like|me gusta)(?![a-záéíóúñü])/i;
+// Los botones «Síguenos» (verde), «Guardar» y «Compartir» en pantalla sí están permitidos (no pasan por aquí).
+export const PIDE_ACCION = /(^|[^a-záéíóúñü])(s[ií]guenos|sigue a|gu[aá]rdal[oa]s?|guarda est[eao]|comp[aá]rte(lo|la|los|las)?|comparte con|com[eé]nta(lo|la|nos|me)?|en (?:los )?comentarios|dale like|me gusta|escr[ií]beme|escr[ií]benos|cu[eé]ntame|cu[eé]ntanos|etiqueta a|d[eé]jal[oa] en|d[eé]janos|env[ií]aselo|m[aá]ndaselo)(?![a-záéíóúñü])/i;
+export const PIDE_ACCION_PIE = /(^|[^a-záéíóúñü])(escr[ií]beme|com[eé]nta(lo|la|nos|me)?|en (?:los )?comentarios|cu[eé]ntame|cu[eé]ntanos|d[eé]jal[oa] en)(?![a-záéíóúñü])/i;
 
 export const textosVoz = (d) => {
   const out = [];
@@ -22,12 +23,12 @@ export const pideAccion = (d) => {
   if (!d || typeof d !== 'object') return null;
   for (const [donde, txt] of textosVoz(d)) {
     const m = txt.match(PIDE_ACCION);
-    if (m) return `La voz (${donde || 'texto'}) pide una acción: «${m[2]}». El cierre es orgánico: termina con la conclusión, sin pedir que sigan, guarden, compartan ni comenten.`;
+    if (m) return `La voz (${donde || 'texto'}) pide una acción: «${m[2]}». La voz termina con la conclusión, sin pedir que sigan, guarden, compartan, comenten ni escriban.`;
   }
   if (typeof d.pie === 'string') {
-    const m = d.pie.match(PIDE_ACCION);
-    if (m) return `El texto de publicación pide una acción: «${m[2]}». Termínalo con el dato y su fuente legal, sin pedir comentarios, guardados ni compartidos.`;
-    if (d.pie.includes('👇')) return 'El texto de publicación tiene 👇. Termínalo con el dato y su fuente legal, sin invitar a comentar.';
+    const m = d.pie.match(PIDE_ACCION_PIE);
+    if (m) return `El texto de publicación contiene «${m[2]}». Usa «Escríbenos» (en plural) y evita invitaciones a comentar.`;
+    if (d.pie.includes('👇')) return 'El texto de publicación tiene 👇. Quita las invitaciones a comentar y termina con «¿Dudas con tu caso? Escríbenos.»';
   }
   return null;
 };
