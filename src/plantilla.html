@@ -1483,7 +1483,13 @@ const elementoRow = (e, it, i) => {
   } else if (it.tipo === 'doodle') {
     kind = 'Doodle IA (trazo a mano)';
     const sd = h('select', {'aria-label': 'Doodle', onchange: (ev) => { it.nombre = ev.target.value; changed(); }});
-    for (const [k, dd] of Object.entries(DOODLES || {})) sd.append(h('option', {value: k}, dd.nombre || k));
+    const grupos = {};
+    for (const [k, dd] of Object.entries(DOODLES || {})) { const c = dd.cat || 'General'; (grupos[c] ||= []).push([k, dd]); }
+    for (const [cat, items] of Object.entries(grupos)) {
+      const og = h('optgroup', {label: cat});
+      for (const [k, dd] of items) og.append(h('option', {value: k}, dd.nombre || k));
+      sd.append(og);
+    }
     sd.value = it.nombre || 'contador';
     body.append(sd, estiloSel([['normal', 'Tinta'], ['acento', 'Acento']]));
   } else if (it.tipo === 'icono') {
