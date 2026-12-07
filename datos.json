@@ -105,6 +105,11 @@
       "nicho": "contabilidad e impuestos (Chile)",
       "guion": {
         "titulo": "La regla 50 30 20",
+        "tema": "acrilica",
+        "mano": "solo_plumon_ia",
+        "caligrafia": "tecnica",
+        "hablante": "lorenzo",
+        "subtitulos": true,
         "escenas": [
           {
             "voz": "¿Cobras y a fin de mes no sabes dónde se fue tu dinero? Hay una regla muy simple que lo cambia todo.",
@@ -120,12 +125,8 @@
                 "estilo": "acento"
               },
               {
-                "tipo": "icono",
-                "nombre": "wallet"
-              },
-              {
-                "tipo": "icono",
-                "nombre": "circle-help",
+                "tipo": "doodle",
+                "nombre": "sobre_sueldo",
                 "estilo": "acento"
               }
             ]
@@ -193,8 +194,8 @@
                 "estilo": "acento"
               },
               {
-                "tipo": "icono",
-                "nombre": "piggy-bank",
+                "tipo": "doodle",
+                "nombre": "alcancia",
                 "estilo": "acento"
               },
               {
@@ -13095,7 +13096,7 @@
       "renovado": false,
       "fecha": 1795895754893,
       "video": "salida/adivina-adivina-la-cifra.mp4",
-      "portada": null,
+      "portada": "salida/adivina-adivina-la-cifra-portada.png",
       "pie": "IVA en Chile: 19%.\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #ahorro #finanzas #emprendedores",
       "archivo": "adivina-adivina-la-cifra.mp4",
       "docOrigen": {
@@ -13352,7 +13353,7 @@
       "renovado": false,
       "fecha": 1795895755421,
       "video": "salida/bingo-bingo-del-emprendedor.mp4",
-      "portada": null,
+      "portada": "salida/bingo-bingo-del-emprendedor-portada.png",
       "pie": "#emprendedores #contabilidad #pymes\n\n¿Dudas con tu caso? Escríbenos.",
       "archivo": "bingo-bingo-del-emprendedor.mp4",
       "docOrigen": {
@@ -14080,7 +14081,7 @@
       "renovado": false,
       "fecha": 1795895758229,
       "video": "salida/la-regla-50-30-20.mp4",
-      "portada": null,
+      "portada": "salida/la-regla-50-30-20-portada.png",
       "pie": "La regla 50/30/20 para que tu sueldo te alcance 💸\n\n¿Dudas con tu caso? Escríbenos.\n\n#finanzaspersonales #ahorro #dinero #educacionfinanciera #presupuesto #tipsdedinero",
       "archivo": "la-regla-50-30-20.mp4",
       "docOrigen": {
@@ -14096,7 +14097,7 @@
       "renovado": false,
       "fecha": 1795895758381,
       "video": "salida/la-retencion-no-es-plata-perdida.mp4",
-      "portada": null,
+      "portada": "salida/la-retencion-no-es-plata-perdida-portada.png",
       "pie": "¿Sabías que la retención de tus boletas de honorarios no es plata perdida? 🧾 En 2026 es de 15,25% y con ella se pagan tus cotizaciones; lo que sobra se cruza con tu impuesto en la Operación Renta y puede terminar en devolución.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #SII #boletadehonorarios #operacionrenta #impuestoschile #emprendedoreschile #finanzaspersonales",
       "archivo": "la-retencion-no-es-plata-perdida.mp4",
       "docOrigen": {
@@ -14233,7 +14234,7 @@
       "renovado": false,
       "fecha": 1795895759561,
       "video": "salida/los-libros-del-abuelo.mp4",
-      "portada": null,
+      "portada": "salida/los-libros-del-abuelo-portada.png",
       "pie": "Nunca abrí esos libros… hasta que fue tarde 💔\n\n¿Dudas con tu caso? Escríbenos.\n\n#historiasreales #abuelos #familia #reflexion #storytelling #amor",
       "archivo": "los-libros-del-abuelo.mp4",
       "docOrigen": {
@@ -14263,7 +14264,7 @@
       "renovado": false,
       "fecha": 1795895759913,
       "video": "salida/niveles-donde-guardar-los-respaldos-de-tu-negocio.mp4",
-      "portada": null,
+      "portada": "salida/niveles-donde-guardar-los-respaldos-de-tu-negocio-portada.png",
       "pie": "Ordenar tus respaldos te ahorra tiempo, multas y dolores de cabeza a fin de mes.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidad #emprendedores #pymes #chile",
       "archivo": "niveles-donde-guardar-los-respaldos-de-tu-negocio.mp4",
       "docOrigen": {
