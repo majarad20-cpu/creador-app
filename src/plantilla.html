@@ -1126,6 +1126,7 @@ body.sin-scroll{overflow:hidden}
 <script>
 // ---------- Datos embebidos ----------
 const ICONS = /*ICONS*/{};
+const DOODLES = /*DOODLES*/{};
 const HAND = "__HAND__";
 const MANOS_IA = /*MANOS_IA*/{};
 const manoPreviewCfg = (id) => {
@@ -1209,12 +1210,13 @@ const bloques = (els) => {
     else if (e.tipo === 'texto' && (e.texto || '').trim()) { const est = ESTILOS[e.estilo] || ESTILOS.normal; const t = e.texto.trim(); const base = t.length <= 4 ? est.size * 2.1 : t.length <= 8 ? est.size * 1.35 : est.size; const {size, lineas} = envolver(t, Math.round(base)); out.push({tipo: 'texto', est, size, lineas}); }
     else if (e.tipo === 'flecha') out.push({tipo: 'flecha'});
     else if (e.tipo === 'gesto' && GESTOS_WB.includes(e.gesto)) out.push({tipo: 'gesto', gesto: e.gesto});
+    else if (e.tipo === 'doodle' && DOODLES[e.nombre]) { const dd = DOODLES[e.nombre]; out.push({tipo: 'imagen', el: {ancho: dd.ancho, alto: dd.alto, trazos: dd.trazos, estilo: e.estilo || 'normal', esDoodle: true}}); }
     else if (e.tipo === 'imagen' && e.trazos?.length) out.push({tipo: 'imagen', el: e});
   }
   return out;
 };
 const GESTOS_WB = ['presentar', 'borrar'];
-const alto = (b) => b.tipo === 'gesto' ? 0 : b.tipo === 'imagen' ? b.el.alto * Math.min(ANCHO / b.el.ancho, 760 / b.el.alto) + 20 : b.tipo === 'iconos' ? (b.items.length === 1 ? 380 : b.items.length === 2 ? 320 : 260) : b.tipo === 'flecha' ? 130 : b.lineas.length * b.size * 1.18 + (b.est.sub ? 30 : 0);
+const alto = (b) => b.tipo === 'gesto' ? 0 : b.tipo === 'imagen' ? (b.el.esDoodle ? 520 : b.el.alto * Math.min(ANCHO / b.el.ancho, 760 / b.el.alto) + 20) : b.tipo === 'iconos' ? (b.items.length === 1 ? 380 : b.items.length === 2 ? 320 : 260) : b.tipo === 'flecha' ? 130 : b.lineas.length * b.size * 1.18 + (b.est.sub ? 30 : 0);
 const maquetarEscena = (esc) => {
   const tramos = [[]];
   for (const e of esc.elementos || []) { if (e.tipo === 'gesto' && e.gesto === 'borrar') tramos.push([e], []); else tramos[tramos.length - 1].push(e); }
@@ -1423,7 +1425,8 @@ const renderInspector = () => {
     box.append(h('h2', {style: 'margin:6px 0 0'}, 'Lo que dibuja la mano'), list,
       h('div', {class: 'row'},
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'texto', texto: 'Texto', estilo: 'normal'}); changed(); }}, '+ Texto'),
-        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'icono', nombre: 'lightbulb'}); changed(); }}, '+ Dibujo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'doodle', nombre: 'contador', estilo: 'normal'}); changed(); }}, '+ Doodle IA'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'icono', nombre: 'lightbulb'}); changed(); }}, '+ Ícono'),
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'flecha'}); changed(); }}, '+ Flecha'),
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'caja', texto: 'DATO CLAVE', estilo: 'acento'}); changed(); }}, '+ Caja'),
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'circulo', texto: '29 MARZO', estilo: 'acento'}); changed(); }}, '+ Círculo'),
@@ -1477,8 +1480,14 @@ const elementoRow = (e, it, i) => {
     const mini = el('svg', {viewBox: `0 0 ${it.ancho} ${it.alto}`, width: 64, height: 64, style: 'background:#fff;border-radius:6px;border:1px solid var(--line)'});
     for (const d of it.trazos || []) el('path', {d, fill: 'none', stroke: '#1d1d1f', 'stroke-width': Math.max(1, it.ancho / 90)}, mini);
     body.append(mini, h('span', {class: 'note'}, `${(it.trazos || []).length} trazos · ${it.nombre || 'imagen'}`), estiloSel([['', 'Negro'], ['acento', 'Azul']]));
+  } else if (it.tipo === 'doodle') {
+    kind = 'Doodle IA (trazo a mano)';
+    const sd = h('select', {'aria-label': 'Doodle', onchange: (ev) => { it.nombre = ev.target.value; changed(); }});
+    for (const [k, dd] of Object.entries(DOODLES || {})) sd.append(h('option', {value: k}, dd.nombre || k));
+    sd.value = it.nombre || 'contador';
+    body.append(sd, estiloSel([['normal', 'Tinta'], ['acento', 'Acento']]));
   } else if (it.tipo === 'icono') {
-    kind = 'Dibujo';
+    kind = 'Ícono';
     body.append(h('button', {class: 'icon-btn', type: 'button', onclick: () => abrirPicker((n) => { it.nombre = n; changed(); })}, iconSvg(it.nombre), it.nombre),
       estiloSel([['', 'Negro'], ['acento', 'Azul']]));
   }

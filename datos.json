@@ -317,6 +317,85 @@
       "videoUrl": "salida/renta-2027-en-glassboard-guia-visual.mp4",
       "actualizado": 1796597357724
     },
+    "g_renta-2027-doodles-contables": {
+      "titulo": "Renta 2027 sin estrés: del desorden al control",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027 sin estrés: del desorden al control",
+        "tema": "marca",
+        "mano": "plumon_ia",
+        "caligrafia": "editorial",
+        "hablante": "lorenzo",
+        "subtitulos": true,
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Cuando llega abril, muchas pymes se ahogan entre boletas, facturas y dudas con el SII.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "¿ESTRESADO EN ABRIL?",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "estres",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "La solución empieza antes: revisa tus facturas con lupa y ordena tus declaraciones juradas con tu contador antes del veintinueve de marzo.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "REVISA CON LUPA",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "factura",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "texto",
+                "texto": "DJ 1887 y 1879 al 29 mar",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Así pasas de improvisar a tener tu pyme protegida, con caja clara y lista para crecer en dos mil veintisiete.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "PYME EN CONTROL",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "crecimiento",
+                "estilo": "acento"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Orden antes de marzo",
+            "",
+            "Renta 2027 limpia",
+            "y pyme protegida"
+          ],
+          "cta": "",
+          "voz": "Preparar tus respaldos y declaraciones juradas antes de marzo cambia por completo tu Operación Renta."
+        },
+        "pie": "Cómo evitar el estrés en la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Revisa tus facturas y gastos respaldados en tu Registro de Compras y Ventas (RCV).\n• Presenta a tiempo tus Declaraciones Juradas (DJ 1887 sueldos y DJ 1879 honorarios vencen el 29 de marzo de 2027).\n• Cuadra tu propuesta antes de enviar el Formulario 22 en abril.\n\nDato: calendario de DDJJ AT 2027 en Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #PymesChile #SII #F22 #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-sin-estres-del-desorden-al-control.mp4",
+      "actualizado": 1796619032852
+    },
     "g_renta-2027-errores-f22-acrilica": {
       "titulo": "Renta 2027: 3 errores que te observan el F22",
       "nicho": "contabilidad e impuestos (Chile)",
@@ -14090,6 +14169,21 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-incentivo-ahorro-14e-tiza"
+      }
+    },
+    "v_renta-2027-sin-estres-del-desorden-al-control": {
+      "tipo": "video",
+      "titulo": "Renta 2027 sin estrés: del desorden al control",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796619352077,
+      "video": "salida/renta-2027-sin-estres-del-desorden-al-control.mp4",
+      "portada": "salida/renta-2027-sin-estres-del-desorden-al-control-portada.png",
+      "pie": "Cómo evitar el estrés en la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• Revisa tus facturas y gastos respaldados en tu Registro de Compras y Ventas (RCV).\n• Presenta a tiempo tus Declaraciones Juradas (DJ 1887 sueldos y DJ 1879 honorarios vencen el 29 de marzo de 2027).\n• Cuadra tu propuesta antes de enviar el Formulario 22 en abril.\n\nDato: calendario de DDJJ AT 2027 en Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n#OperacionRenta2027 #PymesChile #SII #F22 #ContabilidadChile #CreandoGestion",
+      "archivo": "renta-2027-sin-estres-del-desorden-al-control.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-doodles-contables"
       }
     },
     "v_renta-2027-tasa-12-5-para-pro-pyme": {

@@ -16,6 +16,7 @@ const MANOS_IA = {
 };
 let out = leer(dir + 'plantilla.html')
   .replace('/*ICONS*/{}', leer(dir + 'iconos.json'))
+  .replace('/*DOODLES*/{}', fs.existsSync(raiz + 'generador/doodles.json') ? leer(raiz + 'generador/doodles.json') : '{}')
   .replace('"__HAND__"', JSON.stringify(b64(dir + 'mano.webp', 'image/webp')))
   .replace('/*MANOS_IA*/{}', JSON.stringify(MANOS_IA));
 
