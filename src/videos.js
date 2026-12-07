@@ -866,6 +866,33 @@ function vRender() {
     return;
   }
 
+  // Modo "Más recientes" (últimos videos y carruseles primero)
+  if (vAgrupar === 'recientes') {
+    const ordenados = [...baseFiltrada].sort((a, b) => (b.data().fecha || 0) - (a.data().fecha || 0));
+    if (rail) {
+      rail.replaceChildren(
+        h('div', {class: 'bib-cats-t'}, 'Orden cronológico'),
+        h('button', {class: 'bib-cat-btn', type: 'button', 'aria-current': 'true'},
+          h('span', {}, 'Más recientes primero'),
+          h('span', {class: 'bib-cat-n'}, String(ordenados.length))
+        )
+      );
+    }
+    cont.replaceChildren(
+      h('section', {class: 'bib-sec'},
+        h('div', {class: 'bib-sec-head'},
+          h('div', {},
+            h('h3', {class: 'bib-sec-t'}, 'Más recientes'),
+            h('p', {class: 'bib-sec-sub'}, 'Tus últimos videos y carruseles creados o renovados, ordenados del más nuevo al más antiguo.')
+          ),
+          h('span', {class: 'bib-sec-count'}, `${ordenados.length} piezas`)
+        ),
+        h('div', {class: 'v-grid'}, ...ordenados.map((d) => vTarjeta(d, true)))
+      )
+    );
+    return;
+  }
+
   // Modo "Solo series"
   if (vAgrupar === 'series') {
     const gruposSerie = vArmarSeries(baseFiltrada, false);

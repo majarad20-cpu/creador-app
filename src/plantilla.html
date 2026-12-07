@@ -917,6 +917,7 @@ body.sin-scroll{overflow:hidden}
       <div class="bib-seg-group">
         <span class="bib-seg-label">Ordenar:</span>
         <div class="bib-seg" id="vAgrupar" role="group" aria-label="Cómo agrupar">
+          <button type="button" data-agrupar="recientes" aria-pressed="false">Más recientes</button>
           <button type="button" data-agrupar="tema" aria-pressed="true">Por tema contable</button>
           <button type="button" data-agrupar="formato" aria-pressed="false">Por tipo de formato</button>
           <button type="button" data-agrupar="series" aria-pressed="false">Solo series</button>
@@ -1424,7 +1425,17 @@ const renderInspector = () => {
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'texto', texto: 'Texto', estilo: 'normal'}); changed(); }}, '+ Texto'),
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'icono', nombre: 'lightbulb'}); changed(); }}, '+ Dibujo'),
         h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'flecha'}); changed(); }}, '+ Flecha'),
-        GESTOS_WB.length ? h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'gesto', gesto: GESTOS_WB[0]}); changed(); }}, '+ Gesto') : null,
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'caja', texto: 'DATO CLAVE', estilo: 'acento'}); changed(); }}, '+ Caja'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'circulo', texto: '29 MARZO', estilo: 'acento'}); changed(); }}, '+ Círculo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'globo', texto: '"¿Cómo funciona esto en mi pyme?"', estilo: 'acento'}); changed(); }}, '+ Globo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'dos_columnas', izq: {titulo: 'MITO', items: ['Idea común 1', 'Idea común 2']}, der: {titulo: 'VERDAD', items: ['Regla real 1', 'Regla real 2']}}); changed(); }}, '+ 2 Cols'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'linea_tiempo', hitos: [{fecha: 'DIC', texto: 'Cierre'}, {fecha: '29 MAR', texto: 'DDJJ'}, {fecha: 'ABR', texto: 'F22'}]}); changed(); }}, '+ Línea tiempo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'mapa_mental', centro: 'PRO PYME', ramas: ['Rama 1', 'Rama 2', 'Rama 3']}); changed(); }}, '+ Mapa mental'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'semaforo_pizarra', luces: [{luz: 'verde', texto: 'Aceptado'}, {luz: 'amarillo', texto: 'Revisar'}, {luz: 'rojo', texto: 'Rechazado'}]}); changed(); }}, '+ Semáforo'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'escalera', pasos: ['Paso 1', 'Paso 2', 'Paso 3']}); changed(); }}, '+ Escalera'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'barras', items: [{etiqueta: '14 D N°3', valor: 12.5, texto: '12,5%'}, {etiqueta: '14 A', valor: 27, texto: '27%'}]}); changed(); }}, '+ Barras'),
+        h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'checklist', items: ['Punto 1', 'Punto 2', 'Punto 3']}); changed(); }}, '+ Checklist'),
+        GESTOS_WB.length ? h('button', {class: 'btn sm', type: 'button', onclick: () => { e.elementos.push({tipo: 'gesto', gesto: 'borrar'}); changed(); }}, '+ Borrar') : null,
         h('button', {class: 'btn sm', type: 'button', onclick: () => elegirImagen(e)}, '+ Imagen a boceto')),
       h('p', {class: 'note', id: 'imgMsg'}),
       h('button', {class: 'btn', type: 'button', id: 'btnRegen', onclick: regenerarPizarra, hidden: sample ? null : ''}, '↻ Reescribir esta pizarra con Claude'),
