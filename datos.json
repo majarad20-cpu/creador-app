@@ -484,6 +484,181 @@
       "videoUrl": "salida/renta-2027-3-errores-que-te-observan-el-f22.mp4",
       "actualizado": 1796597383051
     },
+    "g_renta-2027-errores-observaciones-f22": {
+      "titulo": "Renta 2027: los 5 cruces que hacen que el SII observe tu F22",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: los 5 cruces que hacen que el SII observe tu F22",
+        "tema": "acrilica",
+        "mano": "solo_plumon_ia",
+        "caligrafia": "tecnica",
+        "hablante": "lorenzo",
+        "subtitulos": true,
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Que el S I I observe tu Formulario veintidós en la Operación Renta dos mil veintisiete puede retener tu devolución por meses o terminar en giros con multas e intereses. Mira los cinco cruces exactos que revisa el sistema.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "5 CRUCES DEL SII EN F22",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "fiscalizacion_sii",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Evita observaciones en 2027",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Cruce uno: tus doce Formularios veintinueve versus tus ingresos anuales. Si la suma del Registro de Compras y Ventas de dos mil veintiséis no cuadra con lo que declaras en el Formulario veintidós, se enciende la alerta de inmediato.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "1. F29 VS. INGRESOS F22",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "f29_iva",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "flecha_curva"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "credito_debito_iva",
+                "estilo": "acento"
+              }
+            ]
+          },
+          {
+            "voz": "Cruce dos: notas de crédito y facturas impagas. Si anulaste una venta o si en Pro Pyme emitiste una factura en diciembre que te pagaron recién en enero, revisa bien el corte para no tributar por plata que aún no entra.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "2. NOTAS DE CRÉDITO",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "nota_credito",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "caja",
+                "texto": "Pro Pyme tributa por ingresos percibidos"
+              }
+            ]
+          },
+          {
+            "voz": "Cruce tres: activos fijos y depreciación. En Pro Pyme catorce D tres puedes depreciar instantáneamente equipos pagados en el año, mientras en el régimen general se deprecia por vida útil; pero siempre deben ser bienes del giro y facturados a la empresa.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "3. ACTIVOS Y DEPRECIACIÓN",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "depreciacion_activo",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "dos_columnas",
+                "izq": "Pro Pyme 14D3: instantánea",
+                "der": "General 14A: por vida útil"
+              }
+            ]
+          },
+          {
+            "voz": "Cruce cuatro: mezclar cuentas personales con la pyme. Usa una cuenta exclusiva para el negocio y documenta cualquier préstamo de socio; los gastos personales cargados a la sociedad se exponen a un impuesto único del cuarenta por ciento.",
+            "elementos": [
+              {
+                "tipo": "doodle",
+                "nombre": "tarjetas_separadas",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "semaforo_pizarra",
+                "luces": [
+                  {
+                    "luz": "verde",
+                    "texto": "Cuenta bancaria exclusiva pyme"
+                  },
+                  {
+                    "luz": "amarillo",
+                    "texto": "Préstamo socio documentado"
+                  },
+                  {
+                    "luz": "rojo",
+                    "texto": "Gastos personales = 40% art. 21"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Cruce cinco: declaraciones juradas fuera de plazo o descuadradas. El S I I cruza en bloque tu dieciocho ochenta y siete de sueldos, tu dieciocho setenta y nueve de honorarios, tus bancos y tus créditos de P P M.",
+            "elementos": [
+              {
+                "tipo": "mapa_mental",
+                "centro": "CRUCES SII",
+                "ramas": [
+                  "DJ 1887 y 1879",
+                  "12 F29 y RCV",
+                  "Bancos y PPM"
+                ]
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "cuentas_por_cobrar",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Antes de enviar tu Formulario veintidós en abril, haz este chequeo final: cuadra tus doce F veintinueve, separa gastos personales y revisa tu carpeta tributaria en mayo por si aparece cualquier aviso.",
+            "elementos": [
+              {
+                "tipo": "doodle",
+                "nombre": "punto_equilibrio",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Cuadra 12 F29 con tu balance",
+                  "Separa gastos personales",
+                  "Revisa observaciones en mayo"
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Blindaje F22 · AT 2027",
+            "",
+            "5 cruces revisados antes de abril",
+            "= Cero sorpresas con el SII"
+          ],
+          "cta": "",
+          "voz": "Anticipar estos cinco cruces antes de declarar es la forma más segura de pasar una Operación Renta dos mil veintisiete sin observaciones."
+        },
+        "pie": "Los 5 cruces que más generan observaciones del SII en el Formulario 22 (Operación Renta 2027):\n\n1. F29 y RCV 2026 vs. ingresos declarados en F22.\n2. Notas de crédito y corte de facturas percibidas vs. impagas al 31/12/2026 (Pro Pyme 14 D N° 3).\n3. Activos fijos y depreciación instantánea vs. vida útil.\n4. Gastos personales mezclados en la sociedad (riesgo de gasto rechazado art. 21 LIR, 40%).\n5. Declaraciones Juradas (DJ 1887, DJ 1879, retiros) fuera de plazo o descuadradas.\n\n#OperacionRenta2027 #F22 #SII #ObservacionesSII #PymesChile #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "borrador",
+      "videoUrl": null,
+      "actualizado": 1796620691690
+    },
     "g_renta-2027-fechas-clave-marzo-abril": {
       "titulo": "Renta 2027: fechas clave de marzo y abril",
       "nicho": "contabilidad e impuestos (Chile)",
@@ -579,6 +754,180 @@
       "estado": "listo",
       "videoUrl": "salida/renta-2027-fechas-clave-de-marzo-y-abril.mp4",
       "actualizado": 1796593584352
+    },
+    "g_renta-2027-guia-completa-paso-a-paso": {
+      "titulo": "Operación Renta 2027: guía completa paso a paso para tu pyme",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Operación Renta 2027: guía completa paso a paso para tu pyme",
+        "tema": "acrilica",
+        "mano": "plumon_ia",
+        "caligrafia": "plumon",
+        "hablante": "lorenzo",
+        "subtitulos": true,
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "La Operación Renta dos mil veintisiete no parte en abril: es el cierre completo de todo lo que vendiste, gastaste y declaraste durante el año comercial dos mil veintiséis.",
+            "elementos": [
+              {
+                "tipo": "circulo",
+                "texto": "RENTA 2027"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "f22_renta",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Cierre año comercial 2026",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Primero, mira el calendario real: en enero y febrero cierras tu contabilidad; en marzo vencen las declaraciones juradas clave, como la dieciocho ochenta y siete de sueldos y la dieciocho setenta y nueve de honorarios el veintinueve de marzo; en abril envías el Formulario veintidós; y en mayo llegan devoluciones o pagos.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "CALENDARIO AT 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "linea_tiempo",
+                "hitos": [
+                  "Ene-Feb: Cierre",
+                  "29 Mar: DDJJ",
+                  "Abril: F22",
+                  "Mayo: Resultado"
+                ]
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "calendario_alerta",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Segundo paso: arma tu respaldo contable. Ya sea con balance de ocho columnas o libro de caja Pro Pyme, debes conciliar tus bancos al treinta y uno de diciembre, cuadrar los doce Formularios veintinueve con el Registro de Compras y Ventas y revisar tu inventario.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "RESPALDO CONTABLE",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "balance_general",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Conciliar bancos al 31 dic",
+                  "Cuadrar 12 F29 con RCV",
+                  "Validar inventario y activos"
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Tercero: revisa tus Pagos Provisionales Mensuales. Todo el P P M que pagaste mes a mes en dos mil veintiséis, más las retenciones de honorarios, actúan como un abono directo contra tu impuesto anual.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "TUS ABONOS PPM",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "ppm_ahorro",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "caja",
+                "texto": "PPM 2026 = Crédito en tu F22"
+              }
+            ]
+          },
+          {
+            "voz": "Cuarto: calcula tu impuesto según régimen. En la Renta dos mil veintisiete, las pymes en Pro Pyme General pagan una tasa rebajada de doce coma cinco por ciento, frente al veintisiete por ciento del régimen general, y además pueden aplicar el incentivo al ahorro del artículo catorce E si reinvierten utilidades.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "TASA IDPC AT 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "barras",
+                "barras": [
+                  {
+                    "etiqueta": "Pro Pyme 14D3",
+                    "valor": 12.5
+                  },
+                  {
+                    "etiqueta": "General 14A",
+                    "valor": 27
+                  }
+                ]
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "estado_resultados",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Quinto: nunca aceptes la propuesta del S I I sin revisar. El servicio cruza tus declaraciones juradas, tus facturas y tus cuentas en segundos; una sola diferencia te deja el Formulario veintidós observado.",
+            "elementos": [
+              {
+                "tipo": "doodle",
+                "nombre": "fiscalizacion_sii",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "globo",
+                "texto": "Revisa cada código antes de enviar tu F22"
+              }
+            ]
+          },
+          {
+            "voz": "En resumen, sigue esta escalera: cierra bien dos mil veintiséis, presenta tus declaraciones juradas en marzo y revisa tu Formulario veintidós con respaldo en mano.",
+            "elementos": [
+              {
+                "tipo": "escalera",
+                "pasos": [
+                  "Cierra 2026",
+                  "Envía DDJJ",
+                  "Revisa F22"
+                ]
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "carpeta_tributaria",
+                "estilo": "acento"
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Operación Renta 2027",
+            "",
+            "Cierre 2026 + DDJJ al día",
+            "= F22 sin observaciones"
+          ],
+          "cta": "",
+          "voz": "Planificar tu Operación Renta con orden y respaldo te permite aprovechar tus beneficios tributarios y evitar multas en abril."
+        },
+        "pie": "Guía paso a paso de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n1. Cierre contable 2026 (enero-febrero): conciliación bancaria al 31/12/2026, cuadratura de 12 F29 con RCV e inventario.\n2. Declaraciones Juradas (marzo): DJ 1887 (sueldos) y DJ 1879 (honorarios) vencen el 29 de marzo de 2027 (Res. Ex. SII N° 135/2026).\n3. PPM y créditos: todo lo pagado mes a mes en 2026 rebaja tu impuesto anual en el F22.\n4. Tasa IDPC AT 2027: 12,5% transitorio para Pro Pyme General (Ley N° 21.755) vs. 27% régimen 14 A, más incentivo al ahorro art. 14 E.\n5. Revisión del F22 en abril antes de enviar para evitar observaciones.\n\n#OperacionRenta2027 #PymesChile #SII #F22 #ProPyme #ContabilidadChile #CreandoGestion"
+      },
+      "estado": "borrador",
+      "videoUrl": null,
+      "actualizado": 1796620679369
     },
     "g_renta-2027-incentivo-ahorro-14e-tiza": {
       "titulo": "Renta 2027: rebaja hasta 50% con 14 E",
@@ -1030,6 +1379,158 @@
       "estado": "listo",
       "videoUrl": "salida/operacion-renta-2027-que-se-declara.mp4",
       "actualizado": 1796593577427
+    },
+    "g_renta-2027-remuneraciones-honorarios-previred": {
+      "titulo": "Renta 2027: sueldos, honorarios y Previred en tu F22",
+      "nicho": "contabilidad e impuestos (Chile)",
+      "guion": {
+        "titulo": "Renta 2027: sueldos, honorarios y Previred en tu F22",
+        "tema": "marca",
+        "mano": "editorial_ia",
+        "caligrafia": "editorial",
+        "hablante": "catalina_cl",
+        "subtitulos": true,
+        "cuenta": "@creandogestion_contabilidad",
+        "escenas": [
+          {
+            "voz": "Si tienes trabajadores, pagas honorarios o te pagas sueldo como dueño, tu área laboral pesa muchísimo en la Operación Renta dos mil veintisiete y puede hacerte ahorrar o perder dinero en impuestos.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "LABORAL Y RENTA 2027",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "sueldo_empresarial",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Sueldos · Honorarios · Previred",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Primer punto clave: el Libro de Remuneraciones Electrónico de Mi D T. Si tienes cinco o más trabajadores, todo lo declarado mes a mes en dos mil veintiséis debe cuadrar peso a peso con tu Declaración Jurada dieciocho ochenta y siete antes del veintinueve de marzo.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "LRE MI DT + DJ 1887",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "lre_mi_dt",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "caja",
+                "texto": "Cuadratura exacta al 29 de marzo"
+              }
+            ]
+          },
+          {
+            "voz": "Segundo: Previred y el pago de cotizaciones. Mira este semáforo: en verde, cotizaciones pagadas en plazo y con gasto aceptado; en amarillo, cotizaciones declaradas y no pagadas al cierre del año; y en rojo, pagos informales sin contrato ni respaldo, que el S I I rechaza de inmediato.",
+            "elementos": [
+              {
+                "tipo": "doodle",
+                "nombre": "previred_cotizaciones",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "semaforo_pizarra",
+                "luces": [
+                  {
+                    "luz": "verde",
+                    "texto": "Cotizaciones pagadas en plazo"
+                  },
+                  {
+                    "luz": "amarillo",
+                    "texto": "Declaradas y no pagadas al 31 dic"
+                  },
+                  {
+                    "luz": "rojo",
+                    "texto": "Pagos informales sin respaldo"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "voz": "Tercero: el sueldo empresarial. Si trabajas efectivamente en tu sociedad, asignarte un sueldo razonable de mercado con cotizaciones al día te permite rebajar ese gasto en la empresa, a diferencia de sacar retiros sin planificar.",
+            "elementos": [
+              {
+                "tipo": "doodle",
+                "nombre": "sobre_sueldo",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "dos_columnas",
+                "izq": "Sueldo empresarial: gasto aceptado",
+                "der": "Retiros: tributan sobre utilidad"
+              }
+            ]
+          },
+          {
+            "voz": "Cuarto: boletas de honorarios. Todas las boletas que recibiste durante dos mil veintiséis, con su retención mensual pagada en el Formulario veintinueve, deben informarse en la Declaración Jurada dieciocho setenta y nueve antes del veintinueve de marzo.",
+            "elementos": [
+              {
+                "tipo": "circulo",
+                "texto": "DJ 1879 · 29 MAR"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "boleta_honorarios",
+                "estilo": "acento"
+              },
+              {
+                "tipo": "texto",
+                "texto": "Retenciones cuadradas con F29",
+                "estilo": "normal"
+              }
+            ]
+          },
+          {
+            "voz": "Quinto: respaldos laborales en carpeta. Antes de enviar tu Formulario veintidós, verifica que tengas finiquitos ratificados, gratificaciones pagadas y licencias médicas bien descontadas en tus liquidaciones.",
+            "elementos": [
+              {
+                "tipo": "texto",
+                "texto": "CARPETA LABORAL AL DÍA",
+                "estilo": "titulo"
+              },
+              {
+                "tipo": "doodle",
+                "nombre": "finiquito_despido",
+                "estilo": "normal"
+              },
+              {
+                "tipo": "checklist",
+                "items": [
+                  "Finiquitos ratificados",
+                  "Gratificaciones respaldadas",
+                  "Licencias médicas rebajadas"
+                ]
+              }
+            ]
+          }
+        ],
+        "cierre": {
+          "nota": [
+            "Laboral + Tributario",
+            "",
+            "LRE, Previred y DDJJ al día",
+            "= Gastos aceptados en F22"
+          ],
+          "cta": "",
+          "voz": "Cuando tu contabilidad laboral y tus declaraciones juradas conversan entre sí, tu Operación Renta pasa limpia y tus gastos quedan blindados."
+        },
+        "pie": "Cómo impactan remuneraciones, boletas de honorarios y Previred en la Operación Renta 2027 (AT 2027):\n\n• LRE (Mi DT) y DJ 1887 (sueldos): deben cuadrar exactamente antes del 29 de marzo de 2027.\n• Previred (AFP, Salud, AFC, Mutual): mantener cotizaciones pagadas respalda la deducción del gasto.\n• Sueldo empresarial (art. 31 N° 6 LIR): gasto aceptado si el socio trabaja efectivamente y el monto es razonable de mercado.\n• DJ 1879 (honorarios): informa todas las boletas y retenciones 2026 declaradas en tus F29 (vence el 29 de marzo de 2027).\n\n#OperacionRenta2027 #LaboralChile #Previred #SueldoEmpresarial #DJ1887 #DJ1879 #CreandoGestion"
+      },
+      "estado": "listo",
+      "videoUrl": "salida/renta-2027-sueldos-honorarios-y-previred-en-tu-f22.mp4",
+      "actualizado": 1796620691218
     },
     "g_renta-2027-tasa-impuesto-pymes-12-5": {
       "titulo": "Renta 2027: tasa 12,5% para Pro Pyme",
@@ -13826,6 +14327,17 @@
         "id": "p_noticiero_noticias-de-noviembre-2026"
       }
     },
+    "v_operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme": {
+      "tipo": "video",
+      "titulo": "Operacion renta 2027 guia completa paso a paso para tu pyme",
+      "formato": "",
+      "renovado": false,
+      "fecha": 1796621927027,
+      "video": "salida/operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme.mp4",
+      "portada": null,
+      "pie": "Guía paso a paso de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n1. Cierre contable 2026 (enero-febrero): conciliación bancaria al 31/12/2026, cuadratura de 12 F29 con RCV e inventario.\n2. Declaraciones Juradas (marzo): DJ 1887 (sueldos) y DJ 1879 (honorarios) vencen el 29 de marzo de 2027 (Res. Ex. SII N° 135/2026).\n3. PPM y créditos: todo lo pagado mes a mes en 2026 rebaja tu impuesto anual en el F22.\n4. Tasa IDPC AT 2027: 12,5% transitorio para Pro Pyme General (Ley N° 21.755) vs. 27% régimen 14 A, más incentivo al ahorro art. 14 E.\n5. Revisión del F22 en abril antes de enviar para evitar observaciones.\n\n#OperacionRenta2027 #PymesChile #SII #F22 #ProPyme #ContabilidadChile #CreandoGestion",
+      "archivo": "operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme.mp4"
+    },
     "v_operacion-renta-2027-que-se-declara": {
       "tipo": "video",
       "titulo": "Operación Renta 2027: ¿qué se declara?",
@@ -14141,6 +14653,17 @@
         "id": "g_renta-2027-libro-caja-kraft"
       }
     },
+    "v_renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22": {
+      "tipo": "video",
+      "titulo": "Renta 2027 los 5 cruces que hacen que el sii observe tu f22",
+      "formato": "",
+      "renovado": false,
+      "fecha": 1796623375298,
+      "video": "salida/renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22.mp4",
+      "portada": null,
+      "pie": "Los 5 cruces que más generan observaciones del SII en el Formulario 22 (Operación Renta 2027):\n\n1. F29 y RCV 2026 vs. ingresos declarados en F22.\n2. Notas de crédito y corte de facturas percibidas vs. impagas al 31/12/2026 (Pro Pyme 14 D N° 3).\n3. Activos fijos y depreciación instantánea vs. vida útil.\n4. Gastos personales mezclados en la sociedad (riesgo de gasto rechazado art. 21 LIR, 40%).\n5. Declaraciones Juradas (DJ 1887, DJ 1879, retiros) fuera de plazo o descuadradas.\n\n#OperacionRenta2027 #F22 #SII #ObservacionesSII #PymesChile #ContabilidadChile #CreandoGestion",
+      "archivo": "renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22.mp4"
+    },
     "v_renta-2027-mito-vs-verdad-para-pymes": {
       "tipo": "video",
       "titulo": "Renta 2027: Mito vs. Verdad para pymes",
@@ -14184,6 +14707,21 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-doodles-contables"
+      }
+    },
+    "v_renta-2027-sueldos-honorarios-y-previred-en-tu-f22": {
+      "tipo": "video",
+      "titulo": "Renta 2027: sueldos, honorarios y Previred en tu F22",
+      "formato": "pizarra",
+      "renovado": true,
+      "fecha": 1796622664634,
+      "video": "salida/renta-2027-sueldos-honorarios-y-previred-en-tu-f22.mp4",
+      "portada": null,
+      "pie": "Cómo impactan remuneraciones, boletas de honorarios y Previred en la Operación Renta 2027 (AT 2027):\n\n• LRE (Mi DT) y DJ 1887 (sueldos): deben cuadrar exactamente antes del 29 de marzo de 2027.\n• Previred (AFP, Salud, AFC, Mutual): mantener cotizaciones pagadas respalda la deducción del gasto.\n• Sueldo empresarial (art. 31 N° 6 LIR): gasto aceptado si el socio trabaja efectivamente y el monto es razonable de mercado.\n• DJ 1879 (honorarios): informa todas las boletas y retenciones 2026 declaradas en tus F29 (vence el 29 de marzo de 2027).\n\n#OperacionRenta2027 #LaboralChile #Previred #SueldoEmpresarial #DJ1887 #DJ1879 #CreandoGestion",
+      "archivo": "renta-2027-sueldos-honorarios-y-previred-en-tu-f22.mp4",
+      "docOrigen": {
+        "col": "guiones",
+        "id": "g_renta-2027-remuneraciones-honorarios-previred"
       }
     },
     "v_renta-2027-tasa-12-5-para-pro-pyme": {
