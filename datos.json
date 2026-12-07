@@ -7527,7 +7527,7 @@
           "de": "Consulta frecuente de emprendedores"
         },
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "suave",
@@ -7537,7 +7537,7 @@
           "dato": "VENTAS $0 = DECLARAR IGUAL",
           "texto": "«No vendí nada este mes… *¿igual declaro el F29?*»",
           "voz": "Esta es una de las dudas que más se repite todos los meses: si tu pyme vendió cero pesos, ¿igual hay que declarar el F29?",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "message-circle"
         },
         "escenas": [
@@ -7595,7 +7595,7 @@
           "modo": "organico",
           "promesa": "Síguenos y déjanos tu duda contable en los comentarios",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Aunque vendas cero, tu F29 nunca se salta."
         },
         "pie": "«Este mes no vendí nada, ¿igual tengo que presentar el F29?»\n\n• Sí: todo contribuyente afecto a IVA debe presentar su Formulario 29 mensualmente mientras mantenga su giro activo.\n• Si no hubo ventas, compras ni impuestos que enterar, se declara «Sin Movimiento» en sii.cl.\n• Plazo especial por internet para F29 sin movimiento: hasta el día 28 del mes siguiente.\n• No declarar genera multas y bloqueos operativos ante el SII.\n\nFuente: SII (calendario y preguntas frecuentes de IVA / Formulario 29).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Formulario29 #SinMovimiento #SIIChile #PymesChile #CreandoGestion"
@@ -7910,7 +7910,7 @@
         "periodo": "Renta 2027",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -7919,7 +7919,7 @@
           "dato": "6 PASOS DEL F22",
           "texto": "¿Qué hay dentro del *F22 de tu empresa*? Véamoslo con números.",
           "voz": "¿Qué hay realmente dentro del Formulario veintidós de tu empresa en abril? Te lo muestro en seis pasos con números reales de ejemplo.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "file-text"
         },
         "escenas": [
@@ -7935,7 +7935,7 @@
             "sfx": [
               {
                 "son": "monedas",
-                "en": 1,
+                "en": 1.0,
                 "vol": 0.35
               }
             ],
@@ -8030,7 +8030,7 @@
           "modo": "organico",
           "promesa": "Síguenos para preparar tu Operación Renta 2027 sin sorpresas",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "El F22 no se improvisa en abril: se construye todo el año."
         },
         "pie": "El F22 de tu empresa en Pro Pyme General, explicado en 6 pasos claros:\n\n1. Ingresos percibidos (lo cobrado en el año): $60.000.000\n2. Menos gastos pagados con respaldo legal: −$48.000.000\n3. Igual a tu Base Imponible: $12.000.000\n4. Impuesto de Primera Categoría (12,5% en Renta 2027, Ley 21.755): $1.500.000\n5. Menos los PPM pagados en tus F29 del año: −$900.000\n6. Resultado en abril: pagas $600.000 (o recibes devolución si tus PPM fueron mayores).\n\nEsquema simplificado con cifras ficticias de ejemplo; no reemplaza el formulario oficial. Fuente: SII (Operación Renta y Ley N° 21.755).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Formulario22 #OperacionRenta2027 #ProPyme #ContabilidadChile #CreandoGestion"
@@ -8048,7 +8048,7 @@
         "periodo": "Mes de ejemplo",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "gancho": {
@@ -8248,7 +8248,7 @@
         "titulo": "Pro Pyme *Transparente*: así llega a tu bolsillo",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -8257,7 +8257,7 @@
           "dato": "0% EMPRESA · 100% SOCIO",
           "texto": "Si la empresa *no paga impuesto*, ¿quién paga en abril?",
           "voz": "En el régimen Pro Pyme Transparente la empresa no paga impuesto de Primera Categoría. ¿Entonces quién paga? Sigamos la plata escalón por escalón.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "eye"
         },
         "escenas": [
@@ -8321,7 +8321,7 @@
           "modo": "organico",
           "promesa": "Síguenos: comparamos regímenes reales para que elijas bien",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "En Transparente la empresa no paga, pero tributas tú el mismo año en tu declaración personal."
         },
         "pie": "Así viaja la utilidad desde tu empresa hasta tu declaración personal en Pro Pyme Transparente (art. 14 D N°8 LIR):\n\n1. Ingresos percibidos del año: $40.000.000\n2. Menos gastos pagados con respaldo: −$28.000.000\n3. Base imponible de la empresa: $12.000.000\n4. Impuesto de Primera Categoría en la empresa: $0 (liberada)\n5. Se asigna el mismo año al Global Complementario de los dueños según su participación, hayan retirado o no el dinero, traspasándoles los PPM pagados por la sociedad.\n\nCifras ficticias de ejemplo. Fuente: SII (regímenes tributarios Pro Pyme Transparente). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#ProPymeTransparente #14DN8 #GlobalComplementario #PymesChile #CreandoGestion"
