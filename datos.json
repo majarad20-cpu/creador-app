@@ -8446,7 +8446,7 @@
       "datos": {
         "titulo": "Contabilidad *completa vs. simplificada*",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "suave",
@@ -8483,7 +8483,7 @@
           "dato": "COMPLETA VS. CAJA",
           "texto": "¿Sabes qué *tipo de contabilidad* lleva hoy tu empresa?",
           "voz": "Muchos dueños de pyme no saben si su empresa lleva contabilidad completa o simplificada. Pongámoslas frente a frente.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "book-open"
         },
         "escenas": [
@@ -8553,7 +8553,7 @@
           "modo": "organico",
           "promesa": "Síguenos: ordenamos la contabilidad de tu empresa para crecer",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "La contabilidad no es solo para cumplir con el SII: es para tomar buenas decisiones."
         },
         "pie": "Contabilidad completa vs. contabilidad simplificada: ¿cuál le conviene a tu pyme? 🔍\n\n• Contabilidad completa: libros Diario, Mayor, Inventarios y Balances, y Caja. Entrega Balance General y Estado de Resultados (fundamental para licitaciones y evaluación bancaria).\n• Contabilidad simplificada: libro de caja cronológico más el Registro de Compras y Ventas.\n\nSegún tu régimen tributario:\n• Régimen General (14 A): siempre completa.\n• Pro Pyme General (14 D N°3): completa por defecto, con opción de solicitar simplificada.\n• Pro Pyme Transparente (14 D N°8): liberada de completa (usa libro de caja + RCV, aunque puede optar por completa).\n\nFuente: SII (regímenes tributarios y Res. Ex. N° 14 de 2021).\n\n¿Dudas con tu caso? Escríbenos.\n\n#ContabilidadCompleta #ProPyme #GestionFinanciera #PymesChile #CreandoGestion"
@@ -8569,7 +8569,7 @@
         "titulo": "Calcula *tu boleta de honorarios*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "celdas": [
@@ -8596,7 +8596,7 @@
           "dato": "RETENCIÓN 15,25%",
           "texto": "Cómo calcular tu *boleta de honorarios* sin perder plata.",
           "voz": "¿Pactaste quinientos mil pesos por un trabajo y no sabes por cuánto emitir la boleta? Veamos las tres fórmulas exactas.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "calculator"
         },
         "escenas": [
@@ -8651,7 +8651,7 @@
           "modo": "organico",
           "promesa": "Síguenos: cálculos tributarios al día para independientes y pymes",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Acuérdate siempre de aclarar si tu tarifa es bruta o líquida."
         },
         "pie": "Las dos formas de calcular tu boleta de honorarios en 2026 (retención de 15,25%):\n\n• Si pactaste $500.000 brutos:\n  − Retención 15,25%: $76.250\n  = Recibes líquido: $423.750\n\n• Si pactaste $500.000 líquidos en tu bolsillo:\n  ÷ Factor 2026 (1 − 0,1525 = 0,8475)\n  = Debes emitir la boleta por $589.971 brutos.\n\nOjo: desde el 1 de enero de 2027 la retención sube a 16% (Ley 21.133), por lo que el divisor pasará a ser 0,84. Fuente: SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #HonorariosChile #IndependientesChile #ContabilidadChile #CreandoGestion"
@@ -8868,7 +8868,8 @@
           "cta": "Síguenos",
           "voz": "Pro Pyme General: una tasa baja para la empresa, y los dueños pagan solo cuando retiran."
         },
-        "pie": "Régimen Pro Pyme General (art. 14 D N°3 de la Ley sobre Impuesto a la Renta), al detalle 📘\n\n1️⃣ Requisitos: ingresos promedio de hasta 75.000 UF en los últimos 3 años (se puede exceder una vez, nunca más de 85.000 UF en un año); capital inicial de hasta 85.000 UF.\n2️⃣ Base: ingresos percibidos − gastos pagados. Sin corrección monetaria; depreciación instantánea; existencias pagadas como gasto.\n3️⃣ Impuesto de Primera Categoría: 12,5% en la Renta 2027 (Ley 21.755), menos los PPM del año.\n4️⃣ Dueños: tributan al retirar, con 100% de crédito.\n\nNúmeros de ejemplo (ficticios). Fuente: SII (regímenes tributarios y preguntas frecuentes). Cada caso tiene detalles propios: consúltalo antes de decidir.\n\n¿Dudas con tu caso? Escríbenos.\n\n#ProPyme #14D #RegimenTributario #pymes #contabilidad #Renta2027"
+        "pie": "Régimen Pro Pyme General (art. 14 D N°3 de la Ley sobre Impuesto a la Renta), al detalle 📘\n\n1️⃣ Requisitos: ingresos promedio de hasta 75.000 UF en los últimos 3 años (se puede exceder una vez, nunca más de 85.000 UF en un año); capital inicial de hasta 85.000 UF.\n2️⃣ Base: ingresos percibidos − gastos pagados. Sin corrección monetaria; depreciación instantánea; existencias pagadas como gasto.\n3️⃣ Impuesto de Primera Categoría: 12,5% en la Renta 2027 (Ley 21.755), menos los PPM del año.\n4️⃣ Dueños: tributan al retirar, con 100% de crédito.\n\nNúmeros de ejemplo (ficticios). Fuente: SII (regímenes tributarios y preguntas frecuentes). Cada caso tiene detalles propios: consúltalo antes de decidir.\n\n¿Dudas con tu caso? Escríbenos.\n\n#ProPyme #14D #RegimenTributario #pymes #contabilidad #Renta2027",
+        "hablante": "lorenzo"
       },
       "estado": "listo",
       "videoUrl": "salida/libro-regimen-pro-pyme-general.mp4",
@@ -8883,7 +8884,7 @@
         "articulo": "Art. 9°",
         "fuente": "Código del Trabajo, art. 9 (bcn.cl) · Dirección del Trabajo",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "suave",
@@ -8893,7 +8894,7 @@
           "dato": "PLAZO: 15 DÍAS",
           "texto": "Contrataste a alguien en tu pyme: *¿cuántos días tienes para firmar?*",
           "voz": "Si entró un trabajador nuevo a tu pyme, no dejes el contrato para después. Mira el plazo exacto y la multa que fija el artículo nueve del Código del Trabajo.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "scale"
         },
         "escenas": [
@@ -8929,7 +8930,7 @@
           "modo": "organico",
           "promesa": "Síguenos: normas laborales y tributarias explicadas en simple",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Firmar el contrato dentro de plazo protege al trabajador y protege a tu negocio."
         },
         "pie": "¿Contrataste personal en tu pyme? Ojo con los plazos del artículo 9° del Código del Trabajo:\n\n• Regla general: 15 días desde la incorporación del trabajador.\n• Contratos por obra, faena o de duración menor a 30 días: 5 días.\n• Sanción por no escriturar a tiempo: multa de 1 a 5 UTM, además del riesgo de que se presuman como ciertas las condiciones declaradas por el trabajador.\n\nRecuerda también registrar el contrato electrónico en el portal de la Dirección del Trabajo dentro del plazo legal.\n\nFuente: Código del Trabajo, art. 9° (bcn.cl y dt.gob.cl). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#CodigoDelTrabajo #GestionLaboral #ContratosChile #PymesChile #CreandoGestion"
@@ -9038,7 +9039,7 @@
         "sitio": "sii.cl",
         "organismo": "SII · pantalla esquemática de ejemplo",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "suave",
@@ -9048,7 +9049,7 @@
           "dato": "EN 5 PASOS",
           "texto": "Cómo sacar tu *Clave Tributaria* desde casa y sin filas.",
           "voz": "¿Necesitas iniciar actividades, emitir boletas o revisar tus impuestos? Así sacas tu Clave Tributaria desde tu casa en cinco pasos.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "key-round"
         },
         "escenas": [
@@ -9151,7 +9152,7 @@
           "modo": "organico",
           "promesa": "Síguenos: tutoriales claros del SII para emprendedores en Chile",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Tu Clave Tributaria es tu firma digital frente al SII: cuídala siempre."
         },
         "pie": "Cómo obtener tu Clave Tributaria por internet en 5 pasos rápidos:\n\n1. Entra a sii.cl → Mi SII → Solicitar Clave, escribe tu RUT y acepta la cláusula.\n2. Ingresa el número de documento de tu cédula vigente.\n3. Define tu clave y un correo electrónico activo.\n4. Ingresa el código de verificación enviado a tu correo.\n5. Confirma el formulario y recibe el aviso de activación.\n\nPantallas esquemáticas e ilustrativas con datos ficticios. Fuente: SII (guía de obtención de Clave Tributaria para personas naturales).\n\n¿Dudas con tu caso? Escríbenos.\n\n#ClaveTributaria #SIIChile #TramitesEnLinea #EmprendedoresChile #CreandoGestion"
@@ -9180,7 +9181,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -9189,24 +9190,27 @@
           "dato": "SUELDO FIJO VS. RETIROS",
           "texto": "Hoy en el estudio: *¿cuánto me pago a mí mismo?*",
           "voz": "Bienvenidos al estudio de Creando Gestión. Hoy respondemos la pregunta que todo dueño de pyme se hace.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "mic"
         },
         "escenas": [
           {
             "tema": "Tu sueldo",
             "voz": "Catalina, tengo una pyme funcionando. ¿Cuánto me debería pagar a mí mismo cada mes?",
-            "vozExtra": "Primero separa tu sueldo de las ganancias del negocio. Define un monto fijo que la empresa pueda pagar todos los meses, incluso en los meses lentos."
+            "vozExtra": "Primero separa tu sueldo de las ganancias del negocio. Define un monto fijo que la empresa pueda pagar todos los meses, incluso en los meses lentos.",
+            "hablanteExtra": "catalina_cl"
           },
           {
             "tema": "Los meses buenos",
             "voz": "¿Y si un mes nos va muy bien y sobra plata en la cuenta?",
-            "vozExtra": "Déjala primero en la empresa como colchón de capital de trabajo. Recién cuando tengas varios meses cubiertos, evalúas retiros."
+            "vozExtra": "Déjala primero en la empresa como colchón de capital de trabajo. Recién cuando tengas varios meses cubiertos, evalúas retiros.",
+            "hablanteExtra": "catalina_cl"
           },
           {
             "tema": "Cómo se registra",
             "voz": "¿Y cómo se respalda eso en la contabilidad sin tener problemas con el SII?",
-            "vozExtra": "Con sueldo empresarial formal cotizado o como retiro tributario registrado, nunca sacando transferencias sueltas sin respaldo."
+            "vozExtra": "Con sueldo empresarial formal cotizado o como retiro tributario registrado, nunca sacando transferencias sueltas sin respaldo.",
+            "hablanteExtra": "catalina_cl"
           }
         ],
         "cierre": {
@@ -9214,7 +9218,7 @@
           "modo": "organico",
           "promesa": "Síguenos para ordenar tu sueldo empresarial y la caja de tu negocio",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Págate un sueldo ordenado y deja crecer el colchón de tu empresa."
         },
         "pie": "Contenido educativo general; cada tipo de empresa tiene su forma tributaria de registrarlo.\n\n¿Dudas con tu caso? Escríbenos.\n\n#podcast #sueldoempresarial #emprendedores #pymes #CreandoGestion"
@@ -9241,7 +9245,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -9250,17 +9254,19 @@
           "dato": "VENTAS EN EFECTIVO",
           "texto": "Llegó un audio de un cliente. *Escuchemos*.",
           "voz": "Llegó un audio de un cliente con una duda muy frecuente sobre pagos en efectivo. Escuchemos.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "message-circle"
         },
         "escenas": [
           {
             "voz": "Hola, una consulta rápida: me pagaron una factura en efectivo. ¿Igual tengo que registrarla?",
-            "vozExtra": "Sí. Toda venta se registra y tributa igual, la paguen como la paguen. Guarda siempre el comprobante del ingreso."
+            "vozExtra": "Sí. Toda venta se registra y tributa igual, la paguen como la paguen. Guarda siempre el comprobante del ingreso.",
+            "hablanteExtra": "catalina_cl"
           },
           {
             "voz": "Ya, ¿y qué pasa con el IVA de esa factura?",
-            "vozExtra": "Igual que siempre: se declara en el F29 del mes en que emitiste la factura, aunque te la paguen después."
+            "vozExtra": "Igual que siempre: se declara en el F29 del mes en que emitiste la factura, aunque te la paguen después.",
+            "hablanteExtra": "catalina_cl"
           }
         ],
         "cierre": {
@@ -9268,7 +9274,7 @@
           "modo": "organico",
           "promesa": "Síguenos: respondemos las consultas reales del día a día pyme",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Te paguen en efectivo, transferencia o tarjeta, la venta se declara igual."
         },
         "pie": "Contenido educativo general; revisa siempre tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidad #iva #emprendedores #pymes #CreandoGestion"
@@ -9286,13 +9292,13 @@
         "a": {
           "nombre": "Catalina",
           "rol": "Conductora",
-          "voz": "catalina_cl",
+          "voz": "lorenzo",
           "genero": "mujer"
         },
         "b": {
           "nombre": "Lorenzo",
           "rol": "Contador",
-          "voz": "lorenzo",
+          "voz": "catalina_cl",
           "genero": "hombre"
         },
         "cuenta": "@creandogestion_contabilidad",
@@ -9306,7 +9312,7 @@
           "dato": "3 CAMBIOS QUE DEBES SABER",
           "texto": "Las noticias del SII que *sí afectan* a tu negocio.",
           "voz": "Bienvenidos al boletín de Creando Gestión. Estas son tres reglas vigentes que afectan directamente a tu pyme.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "newspaper"
         },
         "escenas": [
@@ -9314,19 +9320,22 @@
             "titular": "SII fija nuevas exigencias para guías de despacho",
             "dato": "Res. 144",
             "voz": "El SII publicó la Resolución Exenta ciento cuarenta y cuatro, con nuevas exigencias para guías de despacho y facturas de traslado.",
-            "vozExtra": "Así es. Deben indicar origen, destino, chofer, RUT del transportista y patente del vehículo."
+            "vozExtra": "Así es. Deben indicar origen, destino, chofer, RUT del transportista y patente del vehículo.",
+            "hablanteExtra": "catalina_cl"
           },
           {
             "titular": "Plazo: informa tu modelo de transporte",
             "dato": "31/01/2027",
             "voz": "¿Y qué tienen que hacer las empresas que mueven mercadería?",
-            "vozExtra": "Informar al SII su modelo de transporte a más tardar el treinta y uno de enero de 2027."
+            "vozExtra": "Informar al SII su modelo de transporte a más tardar el treinta y uno de enero de 2027.",
+            "hablanteExtra": "catalina_cl"
           },
           {
             "titular": "Honorarios: retención sube a 16% en 2027",
             "dato": "15,25% → 16%",
             "voz": "Y para quienes emiten o reciben boletas de honorarios, ojo con el cambio de tasa.",
-            "vozExtra": "La retención de 2026 es quince coma veinticinco por ciento, y desde enero de 2027 sube a dieciséis por ciento."
+            "vozExtra": "La retención de 2026 es quince coma veinticinco por ciento, y desde enero de 2027 sube a dieciséis por ciento.",
+            "hablanteExtra": "catalina_cl"
           }
         ],
         "cierre": {
