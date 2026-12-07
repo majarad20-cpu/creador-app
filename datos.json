@@ -5718,7 +5718,7 @@
         "titulo": "¿Ves *el error*?",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "documento": {
@@ -5753,7 +5753,7 @@
           "dato": "2 ERRORES OCULTOS",
           "texto": "Este documento tiene *dos errores*. ¿Los pillas a tiempo?",
           "voz": "Atención: este detalle de venta esconde dos errores clásicos. ¿Los encuentras antes de que termine la cuenta regresiva?",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "search"
         },
         "escenas": [
@@ -5762,7 +5762,7 @@
             "correcto": "$19.000",
             "explicacion": "El 19% de $100.000 es $19.000, no $21.000. El total correcto es $119.000.",
             "voz": "Primer desafío: revisa bien los montos. Tienes cinco segundos.",
-            "hablanteExtra": "lorenzo",
+            "hablanteExtra": "catalina_cl",
             "vozExtra": "Ahí estaba: el IVA en Chile es diecinueve por ciento. Sobre cien mil netos son diecinueve mil, y el total es ciento diecinueve mil."
           },
           {
@@ -5770,7 +5770,7 @@
             "correcto": "28-02-2026",
             "explicacion": "Febrero no tiene 31 días: revisar la fecha evita rechazos y notas de crédito.",
             "voz": "Vamos por el segundo error. Mira arriba con calma.",
-            "hablanteExtra": "lorenzo",
+            "hablanteExtra": "catalina_cl",
             "vozExtra": "La fecha era imposible: febrero de 2026 llegó hasta el día veintiocho. Siempre revisa antes de emitir."
           }
         ],
@@ -5779,7 +5779,7 @@
           "modo": "organico",
           "promesa": "Síguenos: ejercicios prácticos y tips reales para tu pyme",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Revisar diez segundos antes te ahorra notas de crédito y dolores de cabeza."
         },
         "pie": "¿Encontraste los 2 errores antes del pitido? 👀\n\n1. El IVA en Chile es 19% (D.L. N° 825): sobre $100.000 netos corresponde $19.000 de IVA y $119.000 en total.\n2. La fecha 31-02-2026 no existe.\n\nRevisar montos, RUT y fechas antes de emitir evita anulaciones y notas de crédito innecesarias.\n\nDocumento esquemático de ejemplo con datos ficticios.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Facturacion #IVAChile #PymesChile #ContabilidadChile #CreandoGestion"
@@ -5868,7 +5868,7 @@
         "titulo": "Anatomía de *una factura*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "documento": {
@@ -5907,7 +5907,7 @@
           "dato": "6 PARTES CLAVE",
           "texto": "Lo que tienes que revisar en *cada factura* de tu negocio.",
           "voz": "Toda factura tiene seis partes clave que todo dueño de pyme en Chile debe saber leer. Vamos una por una.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "file-text"
         },
         "escenas": [
@@ -5968,7 +5968,7 @@
           "modo": "organico",
           "promesa": "Síguenos: facturación, IVA y gestión contable en simple",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Si entiendes tu factura, cuidas tu IVA y tu caja."
         },
         "pie": "Las 6 partes que siempre debes mirar al emitir o recibir una factura en tu pyme:\n\n1. RUT emisor: quién vende.\n2. Folio: número único y correlativo ante el SII.\n3. RUT receptor: revisa siempre que sea el RUT de tu empresa (y que la compra sea del giro) para aprovechar el crédito fiscal.\n4. Monto neto: tu ingreso real sin impuesto.\n5. IVA (19%): impuesto que recaudas y declaras en el F29.\n6. Total: neto + IVA que paga el cliente.\n\nDocumento esquemático de ejemplo con datos ficticios. Fuente: SII (facturación electrónica y D.L. N° 825).\n\n¿Dudas con tu caso? Escríbenos.\n\n#FacturaElectronica #IVAChile #ContabilidadChile #PymesChile #CreandoGestion"
@@ -6231,7 +6231,7 @@
         "titulo": "Ficha del régimen: *Pro Pyme Transparente*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "documento": {
@@ -6274,7 +6274,7 @@
           "dato": "$0 EN LA EMPRESA",
           "texto": "Régimen 2 de 3: *Pro Pyme Transparente*, en una ficha.",
           "voz": "Régimen dos de tres: el Pro Pyme Transparente, artículo catorce D número ocho. Aquí la empresa no paga Primera Categoría: mira cómo funciona.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "eye"
         },
         "escenas": [
@@ -6333,7 +6333,7 @@
           "modo": "organico",
           "promesa": "Síguenos para cerrar la serie con el Régimen General 14 A",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Transparente: la empresa no paga, pero tributas tú el mismo año."
         },
         "pie": "Ficha 2 de 3 · Régimen Pro Pyme Transparente (art. 14 D N°8 LIR) 📋\n\n• Para quién: pymes (hasta 75.000 UF promedio) cuyos dueños son contribuyentes de impuestos finales, como personas naturales.\n• Impuesto de la empresa: liberada del Impuesto de Primera Categoría.\n• Base imponible: ingresos percibidos − gastos pagados; sin corrección monetaria ni inventarios.\n• Contabilidad: liberada de la completa; lleva Registro de Compras y Ventas y libro de caja (puede optar por completa).\n• Registros RRE: liberada.\n• Dueños: tributan por todo el resultado anual según su participación, lo retiren o no; los PPM de la empresa se traspasan a los dueños.\n\nFuente: SII (regímenes tributarios Operación Renta y Res. Ex. N° 14 de 2021). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#ProPymeTransparente #14DN8 #RegimenTributario #PymesChile #CreandoGestion",
@@ -6355,7 +6355,7 @@
         "titulo": "Errores que *cuestan plata*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "rotulo": "Total perdido",
@@ -6940,7 +6940,7 @@
         "titulo": "En vez de esto, *haz esto*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "gancho": {
@@ -7179,7 +7179,7 @@
         "caso": "Caso N° 027",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -7401,7 +7401,7 @@
           "vigencia": "Vigente 01/11/2026"
         },
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "suave",
@@ -7411,7 +7411,7 @@
           "dato": "3 CLAVES EN 30 SEG.",
           "texto": "La *Resolución 144* de guías de despacho, resumida al grano.",
           "voz": "¿Tienes treinta segundos? Aquí tienes las tres claves exactas de la Resolución ciento cuarenta y cuatro del SII sobre traslado de mercadería.",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "icono": "landmark"
         },
         "escenas": [
@@ -7457,7 +7457,7 @@
           "modo": "organico",
           "promesa": "Síguenos: fichas rápidas cada vez que cambia una norma del SII",
           "cta": "Síguenos",
-          "hablante": "catalina_cl",
+          "hablante": "lorenzo",
           "voz": "Si tu negocio despacha productos, revisa hoy mismo tu facturador."
         },
         "pie": "Ficha exprés: Resolución Exenta SII N° 144 (23-10-2026) en 3 puntos clave:\n\n1. Datos obligatorios: origen, destino, chofer, RUT del transportista y patente.\n2. Trazabilidad: una guía por traslado y por vehículo.\n3. Declaración en sii.cl: informar el modelo de transporte hasta el 31 de enero de 2027.\n\nFuente: SII (Resolución Exenta N° 144 de 2026 en sii.cl).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Resolucion144 #GuiasDeDespacho #SIIChile #PymesChile #CreandoGestion"
