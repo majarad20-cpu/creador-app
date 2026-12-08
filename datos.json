@@ -9371,7 +9371,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "gancho": {
@@ -9411,7 +9411,8 @@
           "hablante": "catalina_cl",
           "voz": "Antes de creer lo que dicen por ahí, consulta con criterio."
         },
-        "pie": "Respuestas generales; cada caso tributario puede tener matices.\n\n¿Dudas con tu caso? Escríbenos.\n\n#emprendedores #contabilidad #mitos #pymes #CreandoGestion"
+        "pie": "Respuestas generales; cada caso tributario puede tener matices.\n\n¿Dudas con tu caso? Escríbenos.\n\n#emprendedores #contabilidad #mitos #pymes #CreandoGestion",
+        "hablanteExtra": "catalina_cl"
       },
       "estado": "listo",
       "videoUrl": "salida/debate-emprendedor-vs-contadora.mp4",
@@ -9437,7 +9438,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "animada",
         "gancho": {
@@ -9471,7 +9472,8 @@
           "hablante": "catalina_cl",
           "voz": "Ordena tus respaldos mes a mes, no en diciembre."
         },
-        "pie": "#contabilidad #emprendedores #pymes #CreandoGestion\n\n¿Dudas con tu caso? Escríbenos."
+        "pie": "#contabilidad #emprendedores #pymes #CreandoGestion\n\n¿Dudas con tu caso? Escríbenos.",
+        "hablanteExtra": "catalina_cl"
       },
       "estado": "listo",
       "videoUrl": "salida/sketch-cuando-el-cliente-trae-las-boletas.mp4",
@@ -9498,7 +9500,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -9543,7 +9545,8 @@
           "hablante": "catalina_cl",
           "voz": "Activo es igual a pasivo más patrimonio."
         },
-        "pie": "La ecuación contable explicada en 30 segundos\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidad #balance #pymes #estudiantes #CreandoGestion"
+        "pie": "La ecuación contable explicada en 30 segundos\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidad #balance #pymes #estudiantes #CreandoGestion",
+        "hablanteExtra": "catalina_cl"
       },
       "estado": "listo",
       "videoUrl": "salida/clase-profe-por-que-el-balance-siempre-cuadra.mp4",
@@ -9573,7 +9576,7 @@
         },
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -9631,7 +9634,8 @@
           "hablante": "catalina_cl",
           "voz": "El IVA que pagas es tu débito menos tu crédito."
         },
-        "pie": "Débito menos crédito: así se calcula tu IVA del mes.\n\nPlazos del F29 según sii.cl (día 12, o día 20 si eres facturador electrónico y declaras y pagas por internet). Ejemplo con montos ilustrativos.\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #f29 #pymes #emprendedores #CreandoGestion"
+        "pie": "Débito menos crédito: así se calcula tu IVA del mes.\n\nPlazos del F29 según sii.cl (día 12, o día 20 si eres facturador electrónico y declaras y pagas por internet). Ejemplo con montos ilustrativos.\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #f29 #pymes #emprendedores #CreandoGestion",
+        "hablanteExtra": "catalina_cl"
       },
       "estado": "listo",
       "videoUrl": "salida/consulta-cuanto-iva-pago-este-mes.mp4",
@@ -9813,7 +9817,8 @@
           "hablante": "lorenzo",
           "voz": "Ojo con el plazo: debes marcarlo al declarar tu Formulario veintidós."
         },
-        "pie": "¿Tu empresa tuvo utilidades y las dejaste reinvertidas en el negocio?\n\nCon el incentivo al ahorro (art. 14 letra E de la LIR), las empresas acogidas a Pro Pyme General (14 D N° 3) o Régimen General (14 A), con ingresos promedio anuales de hasta 100.000 UF, pueden rebajar hasta un 50% de la Renta Líquida Imponible que se mantenga invertida en la empresa (con tope de 5.000 UF):\n\n• Renta líquida del ejercicio: $30.000.000\n• Retiros del año: $0 (queda $30.000.000 invertido)\n• Rebaja 50% art. 14 letra E: −$15.000.000\n• Base imponible final: $15.000.000\n• IDPC de 12,5% (AT 2027): $1.875.000 (en vez de $3.750.000 sin el beneficio)\n\nImportante: la opción debe ejercerse dentro del plazo legal al presentar el F22 (código 1432 en Pro Pyme General); fuera de plazo caduca por ese año.\n\nValentina es un caso ficticio con cifras de ejemplo. Fuente: SII (Regímenes Tributarios, art. 14 letra E LIR, Res. Ex. SII N° 172 de 2020 y Ley N° 21.755). Contenido educativo y general; revisa tu situación particular en sii.cl.\n\n¿Dudas con tu caso? Escríbenos.\n\n#IncentivoAlAhorro #ProPyme #OperacionRenta2027 #ContabilidadChile #CreandoGestion"
+        "pie": "¿Tu empresa tuvo utilidades y las dejaste reinvertidas en el negocio?\n\nCon el incentivo al ahorro (art. 14 letra E de la LIR), las empresas acogidas a Pro Pyme General (14 D N° 3) o Régimen General (14 A), con ingresos promedio anuales de hasta 100.000 UF, pueden rebajar hasta un 50% de la Renta Líquida Imponible que se mantenga invertida en la empresa (con tope de 5.000 UF):\n\n• Renta líquida del ejercicio: $30.000.000\n• Retiros del año: $0 (queda $30.000.000 invertido)\n• Rebaja 50% art. 14 letra E: −$15.000.000\n• Base imponible final: $15.000.000\n• IDPC de 12,5% (AT 2027): $1.875.000 (en vez de $3.750.000 sin el beneficio)\n\nImportante: la opción debe ejercerse dentro del plazo legal al presentar el F22 (código 1432 en Pro Pyme General); fuera de plazo caduca por ese año.\n\nValentina es un caso ficticio con cifras de ejemplo. Fuente: SII (Regímenes Tributarios, art. 14 letra E LIR, Res. Ex. SII N° 172 de 2020 y Ley N° 21.755). Contenido educativo y general; revisa tu situación particular en sii.cl.\n\n¿Dudas con tu caso? Escríbenos.\n\n#IncentivoAlAhorro #ProPyme #OperacionRenta2027 #ContabilidadChile #CreandoGestion",
+        "hablanteExtra": "catalina_cl"
       },
       "estado": "listo",
       "videoUrl": "salida/consulta-no-retiraste-la-ganancia-paga-la-mitad.mp4",
@@ -10409,7 +10414,7 @@
         "titulo": "Tu Renta 2027 *empieza hoy*",
         "cuenta": "@creandogestion_contabilidad",
         "tema": "marca",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "edicion": "dinamica",
         "musica": "suave",
         "gancho": {
@@ -10469,7 +10474,7 @@
             "sfx": [
               {
                 "son": "calculadora",
-                "en": 1,
+                "en": 1.0,
                 "vol": 0.35
               }
             ],
@@ -10541,7 +10546,7 @@
             "sfx": [
               {
                 "son": "sello",
-                "en": 3,
+                "en": 3.0,
                 "vol": 0.45
               }
             ],
@@ -10671,7 +10676,7 @@
         "portal": "portal-honorarios.ejemplo / emitir-boleta",
         "subtitulo": "Esquema educativo de ejemplo · retención 2027",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "musica": "suave",
         "capitulos": [
@@ -11029,7 +11034,7 @@
       "datos": {
         "titulo": "Facturaste $5.000.000: *¿cuánto queda de verdad?*",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "animada",
