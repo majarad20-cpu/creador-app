@@ -11164,7 +11164,7 @@
       "datos": {
         "titulo": "Test rápido: *¿cuánto sabes de tu pyme?*",
         "cuenta": "@creandogestion_contabilidad",
-        "hablante": "catalina_cl",
+        "hablante": "lorenzo",
         "tema": "marca",
         "edicion": "dinamica",
         "musica": "animada",
@@ -11185,7 +11185,7 @@
             ],
             "correcta": 1,
             "explicacion": "Si eres afecto a IVA, debes presentarlo sin movimiento dentro del plazo para evitar multas.",
-            "segundos": 2,
+            "segundos": 2.0,
             "voz": "Uno: si un mes no vendiste nada, ¿igual declaras el formulario veintinueve?",
             "vozExtra": "Correcto: la B. Se declara igual sin movimiento para no ganar multa."
           },
@@ -11197,7 +11197,7 @@
             ],
             "correcta": 0,
             "explicacion": "Para usar el crédito fiscal necesitas factura electrónica emitida al RUT de tu negocio.",
-            "segundos": 2,
+            "segundos": 2.0,
             "voz": "Dos: ¿una boleta común te sirve para rebajar IVA en tu empresa?",
             "vozExtra": "La A: necesitas factura emitida al RUT de la pyme y que sea del giro."
           },
@@ -11209,13 +11209,13 @@
             ],
             "correcta": 1,
             "explicacion": "Pasados 8 días corridos sin reclamar en el SII, queda aceptada irrevocablemente.",
-            "segundos": 2,
+            "segundos": 2.0,
             "voz": "Y tres: si te emiten una factura a crédito y no la revisas, ¿cuándo queda aceptada?",
             "vozExtra": "La B: pasados ocho días corridos queda aceptada sola en el registro."
           }
         ],
         "cierre": {
-          "leccion": "¿Acertaste las 3? *Conoce tus números*.",
+          "leccion": "¿Acertaste las 3? *Cuéntanos en comentarios*.",
           "cta": "Síguenos",
           "modo": "organico",
           "promesa": "Síguenos para dominar los números e impuestos de tu negocio en simple",
@@ -12162,7 +12162,8 @@
           "cta": "Síguenos",
           "voz": "El sistema tributario no es un laberinto: es un mapa. Y cuando lo conoces, tomas mejores decisiones."
         },
-        "pie": "El sistema tributario chileno, completo 🇨🇱\n\n👥 Los actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n📈 RENTA\n• Primera Categoría (empresas): 27% régimen general · 12,5% Pro Pyme General (Renta 2027). Ley de Reconstrucción: baja a 23% hacia la Renta 2030.\n• Impuesto Único de Segunda Categoría (trabajadores con contrato y pensionados): mensual y progresivo; exento hasta 13,5 UTM.\n• Honorarios (también Segunda Categoría, pero sin impuesto único): retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): anual; exento hasta 13,5 UTA; tasa máxima 40%.\n• Adicional (no residentes): 35% tasa general.\n\n🧾 IVA: 19%, débito − crédito, F29 mensual (día 12 o 20).\n⛽ Específicos: combustibles, tabacos, bebidas, suntuarios.\n✍️ Timbres y Estampillas: 0,066% por mes, máximo 0,8%.\n🏠 Contribuciones: sobre el avalúo fiscal, 4 cuotas.\n🎁 Herencias y donaciones: 1% a 25%, con recargos según parentesco.\n🏪 Patente municipal: valor anual; al contado o en 2 cuotas (julio y enero).\n\nResumen general con fines educativos. Fuentes: SII (sii.cl, SII Educa, Guía Práctica Renta 2026, Circular N°42 de 2026) y Ley de Rentas Municipales (D.L. 3.063).\n\n💾 Guárdalo y compártelo.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Impuestos #SII #Chile #contabilidad #pymes #educacionfinanciera"
+        "pie": "El sistema tributario chileno, completo 🇨🇱\n\n👥 Los actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n📈 RENTA\n• Primera Categoría (empresas): 27% régimen general · 12,5% Pro Pyme General (Renta 2027). Ley de Reconstrucción: baja a 23% hacia la Renta 2030.\n• Impuesto Único de Segunda Categoría (trabajadores con contrato y pensionados): mensual y progresivo; exento hasta 13,5 UTM.\n• Honorarios (también Segunda Categoría, pero sin impuesto único): retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): anual; exento hasta 13,5 UTA; tasa máxima 40%.\n• Adicional (no residentes): 35% tasa general.\n\n🧾 IVA: 19%, débito − crédito, F29 mensual (día 12 o 20).\n⛽ Específicos: combustibles, tabacos, bebidas, suntuarios.\n✍️ Timbres y Estampillas: 0,066% por mes, máximo 0,8%.\n🏠 Contribuciones: sobre el avalúo fiscal, 4 cuotas.\n🎁 Herencias y donaciones: 1% a 25%, con recargos según parentesco.\n🏪 Patente municipal: valor anual; al contado o en 2 cuotas (julio y enero).\n\nResumen general con fines educativos. Fuentes: SII (sii.cl, SII Educa, Guía Práctica Renta 2026, Circular N°42 de 2026) y Ley de Rentas Municipales (D.L. 3.063).\n\n💾 Guárdalo y compártelo.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Impuestos #SII #Chile #contabilidad #pymes #educacionfinanciera",
+        "hablante": "lorenzo"
       },
       "estado": "listo",
       "videoUrl": "salida/el-sistema-tributario-chileno-completo.mp4",
