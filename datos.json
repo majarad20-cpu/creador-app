@@ -6050,8 +6050,8 @@
           },
           {
             "linea": 2,
-            "texto": "Tributa sobre ingresos percibidos o devengados, con corrección monetaria. Gastos rechazados: hasta 40%.",
-            "voz": "La base incluye lo devengado, aunque no lo hayas cobrado, con corrección monetaria. Y ojo: los gastos rechazados pueden pagar cuarenta por ciento."
+            "texto": "Tributa sobre ingresos percibidos o devengados, con corrección monetaria. Gastos rechazados: tributan con recargo (art. 21 LIR).",
+            "voz": "La base incluye lo devengado, aunque no lo hayas cobrado, con corrección monetaria. Y ojo: los gastos rechazados que benefician al dueño pagan sus impuestos personales con un recargo de diez por ciento; el impuesto único de cuarenta por ciento aplica a relacionados o a gastos que no se pueden acreditar."
           },
           {
             "linea": 3,
@@ -6089,7 +6089,7 @@
           "hablante": "lorenzo",
           "voz": "Más tasa, base devengada y crédito parcial."
         },
-        "pie": "Ficha 3 de 3 · Régimen General o Semi Integrado (art. 14 A LIR) 📋\n\n• Para quién: cualquier empresa; obligatorio para las que no califican como Pro Pyme.\n• Impuesto de la empresa: 27% en la Operación Renta 2027.\n• Base imponible: ingresos percibidos o devengados, con corrección monetaria; gastos rechazados afectos al art. 21 con impuesto único de 40%.\n• Contabilidad: siempre completa (Diario, Mayor, Inventarios y Balances, Caja).\n• Registros RRE: RAI, DDAN, REX y SAC (el SAC es siempre obligatorio).\n• Dueños: tributan al retirar, imputando el 65% del crédito por IDPC (el 35% se restituye).\n\nFuente: SII (regímenes tributarios Operación Renta). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Regimen14A #SemiIntegrado #OperacionRenta2027 #ContabilidadChile #CreandoGestion",
+        "pie": "Ficha 3 de 3 · Régimen General o Semi Integrado (art. 14 A LIR) 📋\n\n• Para quién: cualquier empresa; obligatorio para las que no califican como Pro Pyme.\n• Impuesto de la empresa: 27% en la Operación Renta 2027.\n• Base imponible: ingresos percibidos o devengados, con corrección monetaria; gastos rechazados: si benefician al dueño, impuestos personales con recargo de 10 %; impuesto único de 40 % si benefician a relacionados o no se acreditan (art. 21 LIR; Circular SII 53/2020).\n• Contabilidad: siempre completa (Diario, Mayor, Inventarios y Balances, Caja).\n• Registros RRE: RAI, DDAN, REX y SAC (el SAC es siempre obligatorio).\n• Dueños: tributan al retirar, imputando el 65% del crédito por IDPC (el 35% se restituye).\n\nFuente: SII (regímenes tributarios Operación Renta). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Regimen14A #SemiIntegrado #OperacionRenta2027 #ContabilidadChile #CreandoGestion",
         "serie": {
           "nombre": "Regímenes tributarios",
           "total": 3,
@@ -7481,7 +7481,7 @@
           "fecha": "2 de octubre de 2026",
           "organismo": "SII",
           "materia": "Fija plazos de vencimiento para la presentación de las Declaraciones Juradas del Año Tributario 2027.",
-          "vigencia": "Vigencia: rige para el proceso de Operación Renta del Año Tributario 2",
+          "vigencia": "Vigencia: Operación Renta Año Tributario 2027",
           "fuente": "SII, Resolución Exenta N° 135 (2 de octubre de 2026)"
         },
         "gancho": {
@@ -7491,19 +7491,19 @@
         },
         "escenas": [
           {
-            "clave": "MATERIA: Fija plazos de vencimiento para la presentación de las Declaraciones Juradas del Año T",
+            "clave": "MATERIA: Fija plazos de vencimiento para la presentación de las Declaraciones Juradas del Año Tributario 2027.",
             "icono": "file-text",
             "voz": "Punto uno: MATERIA: Fija plazos de vencimiento para la presentación de las Declaraciones Juradas del Año Tributario 2027."
           },
           {
-            "clave": "Las Declaraciones Juradas 1887 sobre sueldos y 1879 sobre honorarios vencen el 29 de marzo de 2",
+            "clave": "Las Declaraciones Juradas 1887 sobre sueldos y 1879 sobre honorarios vencen el 29 de marzo de 2027.",
             "icono": "users",
             "voz": "Punto dos: Las Declaraciones Juradas 1887 sobre sueldos y 1879 sobre honorarios vencen el 29 de marzo de 2027."
           },
           {
-            "clave": "Vigencia: rige para el proceso de Operación Renta del Año Tributario 2027 conforme a sii.cl/nor",
+            "clave": "Vigencia: rige para el proceso de Operación Renta del Año Tributario 2027 conforme a sii.cl.",
             "icono": "calendar",
-            "voz": "Punto tres: Vigencia: rige para el proceso de Operación Renta del Año Tributario 2027 conforme a sii.cl/normativa_legislacion/resoluciones/2026/reso135.pdf."
+            "voz": "Punto tres: Vigencia: rige para el proceso de Operación Renta del Año Tributario 2027 conforme a sii.cl."
           }
         ],
         "cierre": {
@@ -13172,7 +13172,7 @@
       "fecha": 1796188569758,
       "video": "salida/anatomia-ficha-del-regimen-general-14-a.mp4",
       "portada": "salida/anatomia-ficha-del-regimen-general-14-a-portada.png",
-      "pie": "Ficha 3 de 3 · Régimen General o Semi Integrado (art. 14 A LIR) 📋\n\n• Para quién: cualquier empresa; obligatorio para las que no califican como Pro Pyme.\n• Impuesto de la empresa: 27% en la Operación Renta 2027.\n• Base imponible: ingresos percibidos o devengados, con corrección monetaria; gastos rechazados afectos al art. 21 con impuesto único de 40%.\n• Contabilidad: siempre completa (Diario, Mayor, Inventarios y Balances, Caja).\n• Registros RRE: RAI, DDAN, REX y SAC (el SAC es siempre obligatorio).\n• Dueños: tributan al retirar, imputando el 65% del crédito por IDPC (el 35% se restituye).\n\nFuente: SII (regímenes tributarios Operación Renta). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Regimen14A #SemiIntegrado #OperacionRenta2027 #ContabilidadChile #CreandoGestion",
+      "pie": "Ficha 3 de 3 · Régimen General o Semi Integrado (art. 14 A LIR) 📋\n\n• Para quién: cualquier empresa; obligatorio para las que no califican como Pro Pyme.\n• Impuesto de la empresa: 27% en la Operación Renta 2027.\n• Base imponible: ingresos percibidos o devengados, con corrección monetaria; gastos rechazados: si benefician al dueño, impuestos personales con recargo de 10 %; impuesto único de 40 % si benefician a relacionados o no se acreditan (art. 21 LIR; Circular SII 53/2020).\n• Contabilidad: siempre completa (Diario, Mayor, Inventarios y Balances, Caja).\n• Registros RRE: RAI, DDAN, REX y SAC (el SAC es siempre obligatorio).\n• Dueños: tributan al retirar, imputando el 65% del crédito por IDPC (el 35% se restituye).\n\nFuente: SII (regímenes tributarios Operación Renta). Contenido educativo general.\n\n¿Dudas con tu caso? Escríbenos.\n\n#Regimen14A #SemiIntegrado #OperacionRenta2027 #ContabilidadChile #CreandoGestion",
       "archivo": "anatomia-ficha-del-regimen-general-14-a.mp4",
       "serie": {
         "nombre": "Regímenes tributarios",
