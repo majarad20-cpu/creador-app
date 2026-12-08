@@ -7935,7 +7935,7 @@
             "sfx": [
               {
                 "son": "monedas",
-                "en": 1.0,
+                "en": 1,
                 "vol": 0.35
               }
             ],
@@ -10474,7 +10474,7 @@
             "sfx": [
               {
                 "son": "calculadora",
-                "en": 1.0,
+                "en": 1,
                 "vol": 0.35
               }
             ],
@@ -10546,7 +10546,7 @@
             "sfx": [
               {
                 "son": "sello",
-                "en": 3.0,
+                "en": 3,
                 "vol": 0.45
               }
             ],
@@ -11185,7 +11185,7 @@
             ],
             "correcta": 1,
             "explicacion": "Si eres afecto a IVA, debes presentarlo sin movimiento dentro del plazo para evitar multas.",
-            "segundos": 2.0,
+            "segundos": 2,
             "voz": "Uno: si un mes no vendiste nada, ¿igual declaras el formulario veintinueve?",
             "vozExtra": "Correcto: la B. Se declara igual sin movimiento para no ganar multa."
           },
@@ -11197,7 +11197,7 @@
             ],
             "correcta": 0,
             "explicacion": "Para usar el crédito fiscal necesitas factura electrónica emitida al RUT de tu negocio.",
-            "segundos": 2.0,
+            "segundos": 2,
             "voz": "Dos: ¿una boleta común te sirve para rebajar IVA en tu empresa?",
             "vozExtra": "La A: necesitas factura emitida al RUT de la pyme y que sea del giro."
           },
@@ -11209,7 +11209,7 @@
             ],
             "correcta": 1,
             "explicacion": "Pasados 8 días corridos sin reclamar en el SII, queda aceptada irrevocablemente.",
-            "segundos": 2.0,
+            "segundos": 2,
             "voz": "Y tres: si te emiten una factura a crédito y no la revisas, ¿cuándo queda aceptada?",
             "vozExtra": "La B: pasados ocho días corridos queda aceptada sola en el registro."
           }
@@ -13430,14 +13430,14 @@
     },
     "v_calculadora-boletas-de-honorarios-2027-sube-al-16": {
       "tipo": "video",
-      "titulo": "Boletas de honorarios 2027: sube al 16%",
-      "formato": "calculadora",
+      "titulo": "Retención de honorarios 2027: sube a 16 %",
+      "formato": "antesdespues",
       "renovado": true,
-      "fecha": 1796582500647,
-      "video": "salida/calculadora-boletas-de-honorarios-2027-sube-al-16.mp4",
-      "portada": "salida/calculadora-boletas-de-honorarios-2027-sube-al-16-portada.png",
-      "pie": "Cambio clave desde el 1 de enero de 2027 para quienes emiten boletas de honorarios en Chile:\n\n• Tasa 2026: 15,25% → por $1.000.000 bruto recibes $847.500 líquidos (ejemplo).\n• Tasa 2027: 16% → por $1.000.000 bruto recibes $840.000 líquidos.\n• Fórmula 2027 para llegar a un monto líquido: divide el líquido deseado por 0,84 ($1.000.000 ÷ 0,84 = $1.190.476 bruto).\n\nContenido educativo y general; montos de ejemplo.\n\nDato: la escala gradual de retención de boletas de honorarios fija 15,25% en 2026, 16% en 2027 y 17% en 2028 (Ley N° 21.133, SII).\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #Retencion2027 #SII #IndependientesChile #CreandoGestion",
-      "archivo": "calculadora-boletas-de-honorarios-2027-sube-al-16.mp4",
+      "fecha": 1796740498435,
+      "video": "salida/antesdespues-retencion-de-honorarios-2027-sube-a-16.mp4",
+      "portada": "salida/antesdespues-retencion-de-honorarios-2027-sube-a-16-portada.png",
+      "pie": "Retención de boletas de honorarios: así cambia desde el 1 de enero de 2027:\n\n• 2026: 15,25 % → en una boleta de $1.000.000 recibes $847.500 líquidos.\n• Desde el 01-01-2027: 16 % → en la misma boleta de $1.000.000 recibes $840.000 líquidos.\n• Desde 2028: 17 %.\n\nGuárdalo para ajustar tus cotizaciones y presupuestos de 2027.\n\nDato: alza gradual de retención de 2da Categoría (Ley 21.133, art. 5° transitorio).\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #Honorarios2027 #SIIChile #Ley21133 #CreandoGestion",
+      "archivo": "antesdespues-retencion-de-honorarios-2027-sube-a-16.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_calculadora_retencion-honorarios-16-en-2027"
@@ -13944,14 +13944,14 @@
     },
     "v_ficha-la-res-144-en-3-claves": {
       "tipo": "video",
-      "titulo": "La Res. 144 en 3 claves",
+      "titulo": "Guías de despacho: lo que cambió",
       "formato": "ficha",
       "renovado": true,
-      "fecha": 1796219803436,
-      "video": "salida/ficha-la-res-144-en-3-claves.mp4",
-      "portada": "salida/ficha-la-res-144-en-3-claves-portada.png",
-      "pie": "Ficha exprés: Resolución Exenta SII N° 144 (23-10-2026) en 3 puntos clave:\n\n1. Datos obligatorios: origen, destino, chofer, RUT del transportista y patente.\n2. Trazabilidad: una guía por traslado y por vehículo.\n3. Declaración en sii.cl: informar el modelo de transporte hasta el 31 de enero de 2027.\n\nFuente: SII (Resolución Exenta N° 144 de 2026 en sii.cl).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Resolucion144 #GuiasDeDespacho #SIIChile #PymesChile #CreandoGestion",
-      "archivo": "ficha-la-res-144-en-3-claves.mp4",
+      "fecha": 1796740496435,
+      "video": "salida/ficha-guias-de-despacho-lo-que-cambio.mp4",
+      "portada": "salida/ficha-guias-de-despacho-lo-que-cambio-portada.png",
+      "pie": "Guías de despacho — lo que cambió con la Res. Ex. SII N° 144 (clave para traslados de fruta a los packing e insumos agrícolas en O'Higgins):\n\n1. Datos obligatorios: origen y destino, chofer (nombre y cédula), RUT del transportista, patente y detalle de los bienes.\n2. Emisión: una guía por traslado, por vehículo y por día. Trasladar sin guía se sanciona (art. 97 N° 17 del Código Tributario).\n3. Modelo de transporte: se informa al SII a más tardar el 31 de enero; si no se informa, se presume autogestionado.\n\nGuárdalo para revisar tus despachos.\n\nDato: exigencias de guías de despacho vigentes desde el 01-11-2026 (Res. Ex. SII N° 144 del 23-10-2026; art. 97 N° 17 CT).\n\n¿Dudas con tu caso? Escríbenos.\n\n#GuiasDeDespacho #Resolucion144 #OHiggins #AgroChile #CreandoGestion",
+      "archivo": "ficha-guias-de-despacho-lo-que-cambio.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_ficha_res-144-en-3-claves"
@@ -14420,14 +14420,14 @@
     },
     "v_planilla-calcula-tu-boleta-de-honorarios": {
       "tipo": "video",
-      "titulo": "Calcula tu boleta de honorarios",
-      "formato": "planilla",
+      "titulo": "Te pago 500 lucas: ¿brutas o líquidas?",
+      "formato": "calculadora",
       "renovado": true,
-      "fecha": 1796190376422,
-      "video": "salida/planilla-calcula-tu-boleta-de-honorarios.mp4",
-      "portada": "salida/planilla-calcula-tu-boleta-de-honorarios-portada.png",
-      "pie": "Las dos formas de calcular tu boleta de honorarios en 2026 (retención de 15,25%):\n\n• Si pactaste $500.000 brutos:\n  − Retención 15,25%: $76.250\n  = Recibes líquido: $423.750\n\n• Si pactaste $500.000 líquidos en tu bolsillo:\n  ÷ Factor 2026 (1 − 0,1525 = 0,8475)\n  = Debes emitir la boleta por $589.971 brutos.\n\nOjo: desde el 1 de enero de 2027 la retención sube a 16% (Ley 21.133), por lo que el divisor pasará a ser 0,84. Fuente: SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #HonorariosChile #IndependientesChile #ContabilidadChile #CreandoGestion",
-      "archivo": "planilla-calcula-tu-boleta-de-honorarios.mp4",
+      "fecha": 1796740495435,
+      "video": "salida/calculadora-te-pago-500-lucas-brutas-o-liquidas.mp4",
+      "portada": "salida/calculadora-te-pago-500-lucas-brutas-o-liquidas-portada.png",
+      "pie": "«Te pago 500 lucas»: antes de cerrar un precio con boleta de honorarios, aclara siempre si es bruto o líquido.\n\nPara recibir $500.000 líquidos:\n• 2026 (15,25 %): $500.000 ÷ 0,8475 = boleta de $589.971 (retención $89.971).\n• 2027 (16 %): $500.000 ÷ 0,84 = boleta de $595.238.\n• Desde 2028 (17 %): boleta de $602.410.\n\nLa retención paga primero las cotizaciones del trabajador independiente y el resto va a impuesto o devolución. Guárdalo para tu próximo presupuesto.\n\nDato: retención de boletas de honorarios de 15,25 % en 2026, 16 % en 2027 y 17 % desde 2028 (SII, Retención de 2da Categoría).\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #BrutoVsLiquido #IndependientesChile #SII #CreandoGestion",
+      "archivo": "calculadora-te-pago-500-lucas-brutas-o-liquidas.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_planilla_calcula-tu-boleta-de-honorarios"
@@ -14600,14 +14600,14 @@
     },
     "v_reaccion-factura-de-supermercado-con-el-rut-de-la-pyme": {
       "tipo": "video",
-      "titulo": "¿Factura de supermercado con el RUT de la pyme?",
-      "formato": "reaccion",
+      "titulo": "Gastos de la casa en la pyme: ¿sí o no?",
+      "formato": "semaforo",
       "renovado": true,
-      "fecha": 1795972560666,
-      "video": "salida/reaccion-factura-de-supermercado-con-el-rut-de-la-pyme.mp4",
-      "portada": "salida/reaccion-factura-de-supermercado-con-el-rut-de-la-pyme-portada.png",
-      "pie": "«Pido factura con el RUT de la empresa en el súper para pagar menos IVA».\n\nPor qué sale caro:\n• IVA (D.L. 825): las compras de consumo personal o ajenas al giro no dan derecho a crédito fiscal del 19% (y los supermercados solo deben emitir boleta en consumo personal).\n• Renta (artículo 21 LIR): en régimen 14 A o sociedades afectas, los gastos rechazados pueden gravarse con impuesto único de 40% o tributar en los dueños con recargo de 10%.\n\nFuente: SII (D.L. 825 y preguntas frecuentes sobre gastos rechazados artículo 21 LIR). Contenido educativo y general; revisa tu situación particular en sii.cl.\n\n¿Dudas con tu caso? Escríbenos.\n\n#GastosRechazados #IVAChile #PymesChile #ContabilidadChile #EmprendedoresChile",
-      "archivo": "reaccion-factura-de-supermercado-con-el-rut-de-la-pyme.mp4",
+      "fecha": 1796740497435,
+      "video": "salida/semaforo-gastos-de-la-casa-en-la-pyme-si-o-no.mp4",
+      "portada": "salida/semaforo-gastos-de-la-casa-en-la-pyme-si-o-no-portada.png",
+      "pie": "Gastos de la casa en la pyme: ¿qué acepta el SII y qué se rechaza?\n\n• Luz verde (aceptado): gastos con aptitud de generar renta y relacionados con el giro. Ejemplo: cena de Navidad para todo el personal con monto razonable.\n• Luz roja — compras personales del dueño: se rechazan y tributan en sus impuestos personales con recargo de 10 %.\n• Luz roja — relacionados o sin respaldo: el impuesto único de 40 % aplica cuando benefician a relacionados o no se pueden acreditar.\n\nGuárdalo para revisar tus gastos de diciembre.\n\nDato: requisitos de gasto aceptado y tributación de gastos rechazados (art. 31 y art. 21 LIR; Circular SII 53/2020).\n\n¿Dudas con tu caso? Escríbenos.\n\n#GastosRechazados #Art21LIR #Circular53 #ContabilidadChile #CreandoGestion",
+      "archivo": "semaforo-gastos-de-la-casa-en-la-pyme-si-o-no.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_reaccion_mito-todo-con-factura-supermercado"
@@ -14645,14 +14645,14 @@
     },
     "v_renta-2027-fechas-clave-de-marzo-y-abril": {
       "tipo": "video",
-      "titulo": "Renta 2027: fechas clave de marzo y abril",
-      "formato": "pizarra",
+      "titulo": "Operación Renta 2027: las fechas que vienen",
+      "formato": "calendario",
       "renovado": true,
-      "fecha": 1796594574610,
-      "video": "salida/renta-2027-fechas-clave-de-marzo-y-abril.mp4",
-      "portada": "salida/renta-2027-fechas-clave-de-marzo-y-abril-portada.png",
-      "pie": "Fechas base de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n• 29 de marzo de 2027: vencen la DJ 1887 (sueldos) y la DJ 1879 (retenciones de honorarios).\n• Abril de 2027: declaración del Formulario 22 (F22) de empresas y personas.\n\nDato: vencimientos de Declaraciones Juradas AT 2027 fijados en la Resolución Exenta SII N° 135, de 2 de octubre de 2026.\n\n¿Dudas con tu caso? Escríbenos.\n\n#OperacionRenta2027 #DJ1887 #DJ1879 #F22 #SII #PymesChile #CreandoGestion",
-      "archivo": "renta-2027-fechas-clave-de-marzo-y-abril.mp4",
+      "fecha": 1796740499435,
+      "video": "salida/calendario-operacion-renta-2027-las-fechas-que-vienen.mp4",
+      "portada": "salida/calendario-operacion-renta-2027-las-fechas-que-vienen-portada.png",
+      "pie": "Operación Renta AT 2027: las fechas y datos clave que vienen (se declaran rentas del año comercial 2026):\n\n• Lunes 29 de marzo de 2027: vencen DJ 1887 (sueldos) y DJ 1879 (honorarios), según Res. Ex. SII 135/2026.\n• Jueves 1 de abril de 2027 (fecha esperada; el SII la confirma en marzo): inicio del Formulario 22.\n• Pro Pyme General: tasa de IDPC de 12,5 % (Circular SII 53/2025).\n\nGuárdalo para planificar el cierre de 2026 con tiempo.\n\nDato: calendario de DJ y tasa Pro Pyme AT 2027 (Res. Ex. SII 135/2026 y Circular SII 53/2025).\n\n¿Dudas con tu caso? Escríbenos.\n\n#OperacionRenta2027 #RentaAT2027 #DJ1887 #ProPyme #SIIChile #CreandoGestion",
+      "archivo": "calendario-operacion-renta-2027-las-fechas-que-vienen.mp4",
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-fechas-clave-marzo-abril"
@@ -14962,14 +14962,14 @@
     },
     "v_tramite-clave-tributaria-en-la-oficina": {
       "tipo": "video",
-      "titulo": "Clave Tributaria: en la oficina",
+      "titulo": "Clave Tributaria: el código provisorio dura 48 horas",
       "formato": "tramite",
       "renovado": true,
-      "fecha": 1796218842935,
-      "video": "salida/tramite-clave-tributaria-en-la-oficina.mp4",
-      "portada": "salida/tramite-clave-tributaria-en-la-oficina-portada.png",
-      "pie": "Qué hacer cuando necesitas obtener tu Clave Tributaria presencialmente en el SII:\n\n1. Lleva tu cédula de identidad vigente (si es para representante legal de empresa, revisa los poderes acreditados).\n2. Saca turno en Asistencia al Contribuyente.\n3. Solicita tu código provisorio.\n4. Ingresa a sii.cl y crea tu clave definitiva dentro de las 48 horas siguientes (pasado ese plazo el código caduca).\n\nIlustración esquemática. Fuente: SII (obtención de Clave Tributaria).\n\n¿Dudas con tu caso? Escríbenos.\n\n#ClaveTributaria #SIIChile #TramitesPymes #EmprendedoresChile #CreandoGestion",
-      "archivo": "tramite-clave-tributaria-en-la-oficina.mp4",
+      "fecha": 1796740500435,
+      "video": "salida/tramite-clave-tributaria-el-codigo-provisorio-dura-48-hora.mp4",
+      "portada": "salida/tramite-clave-tributaria-el-codigo-provisorio-dura-48-hora-portada.png",
+      "pie": "Clave Tributaria del SII: lo que debes saber del código provisorio:\n\n• La clave se obtiene en sii.cl con tu cédula de identidad vigente.\n• Si no puedes en línea, en una oficina del SII pides un código provisorio que dura 48 horas.\n• Si vence, tendrás que pedir uno nuevo.\n• El SII avisa por correo cada vez que se otorga el código provisorio o se cambia la clave.\n\nCrea tu clave el mismo día que recibes el código. Guárdalo para tenerlo a mano.\n\nDato: obtención de Clave Tributaria y código provisorio de 48 horas (SII).\n\n¿Dudas con tu caso? Escríbenos.\n\n#ClaveTributaria #SIIChile #TramitesPymes #EmprendedoresChile #CreandoGestion",
+      "archivo": "tramite-clave-tributaria-el-codigo-provisorio-dura-48-hora.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_tramite_clave-tributaria-en-la-oficina"
@@ -15349,6 +15349,72 @@
         "col": "historias",
         "id": "h_vendia-mucho-y-perdia-plata"
       }
+    },
+    "v_plazo-donar-en-vida-a-mitad-de-impuesto": {
+      "tipo": "video",
+      "titulo": "Donar en vida a mitad de impuesto",
+      "formato": "plazo",
+      "renovado": true,
+      "fecha": 1796740501435,
+      "video": "salida/plazo-donar-en-vida-a-mitad-de-impuesto.mp4",
+      "portada": "salida/plazo-donar-en-vida-a-mitad-de-impuesto-portada.png",
+      "pie": "Por un año, el impuesto a las donaciones en vida tiene una rebaja de 50 %:\n\n• Vigencia: escrituras desde el 01-12-2026 hasta el 01-12-2027, ambas fechas inclusive.\n• Beneficiarios: hijos y descendientes, cónyuge o conviviente civil, padres y ascendientes (si el donante no tiene ninguno, a cualquier persona).\n• Requisitos: hasta el 50 % del patrimonio del donante, una sola escritura por donante y sin insinuación judicial.\n• Ejemplo: donar acciones por $200 millones a una hija → impuesto aproximado baja de $5,26 millones a $2,63 millones.\n\nLa donación afecta la herencia de todos: se revisa también con un abogado. Guárdalo para revisarlo en familia.\n\nDato: rebaja transitoria de 50 % al Impuesto a las Donaciones (Ley 21.850; Circular SII 47 del 04-12-2026).\n\n¿Dudas con tu caso? Escríbenos.\n\n#DonacionesEnVida #Ley21850 #ImpuestoHerenciasYDonaciones #SII #CreandoGestion",
+      "archivo": "plazo-donar-en-vida-a-mitad-de-impuesto.mp4"
+    },
+    "v_sipero-aguinaldo-de-navidad-es-obligatorio": {
+      "tipo": "video",
+      "titulo": "Aguinaldo de Navidad: ¿es obligatorio?",
+      "formato": "sipero",
+      "renovado": true,
+      "fecha": 1796740502435,
+      "video": "salida/sipero-aguinaldo-de-navidad-es-obligatorio.mp4",
+      "portada": "salida/sipero-aguinaldo-de-navidad-es-obligatorio-portada.png",
+      "pie": "Aguinaldo de Navidad en el sector privado: ¿es obligatorio?\n\n• Regla general: ninguna ley obliga a pagarlo.\n• Excepciones: es obligatorio si está pactado en el contrato individual o colectivo, o si se ha pagado de forma reiterada (cláusula tácita, revisar caso a caso).\n• Liquidación: cuando se paga, es remuneración imponible y tributable.\n• Honorarios: quien emite boleta de honorarios no es trabajador dependiente.\n\nGuárdalo para revisar las liquidaciones de diciembre.\n\nDato: calificación de bonos y aguinaldos como remuneración (Código del Trabajo, arts. 41 y 42; consulta Dirección del Trabajo sobre bonos).\n\n¿Dudas con tu caso? Escríbenos.\n\n#AguinaldoDeNavidad #RemuneracionesChile #CodigoDelTrabajo #PymesChile #CreandoGestion",
+      "archivo": "sipero-aguinaldo-de-navidad-es-obligatorio.mp4"
+    },
+    "v_calendario-el-25-de-diciembre-el-comercio-cierra": {
+      "tipo": "video",
+      "titulo": "El 25 de diciembre el comercio cierra",
+      "formato": "calendario",
+      "renovado": true,
+      "fecha": 1796740503435,
+      "video": "salida/calendario-el-25-de-diciembre-el-comercio-cierra.mp4",
+      "portada": "salida/calendario-el-25-de-diciembre-el-comercio-cierra-portada.png",
+      "pie": "Feriado obligatorio e irrenunciable del comercio (25 de diciembre y 1 de enero):\n\n• Horario de descanso Navidad 2026 (DT): desde las 20:00 del jueves 24 hasta las 06:00 del sábado 26 de diciembre de 2026.\n• Pueden abrir: negocios atendidos solo por sus dueños o familiares directos.\n• Rubros exceptuados: restaurantes, cines, farmacias de turno, combustibles, entre otros.\n\nGuárdalo para planificar los turnos de tu equipo.\n\nDato: feriados obligatorios e irrenunciables para trabajadores del comercio (Ley 19.973; Dirección del Trabajo).\n\n¿Dudas con tu caso? Escríbenos.\n\n#FeriadoIrrenunciable #ComercioChile #Ley19973 #DireccionDelTrabajo #CreandoGestion",
+      "archivo": "calendario-el-25-de-diciembre-el-comercio-cierra.mp4"
+    },
+    "v_comparar-pagarse-como-dueno-sueldo-retiro-o-boleta": {
+      "tipo": "video",
+      "titulo": "Pagarse como dueño: sueldo, retiro o boleta",
+      "formato": "comparar",
+      "renovado": true,
+      "fecha": 1796740504435,
+      "video": "salida/comparar-pagarse-como-dueno-sueldo-retiro-o-boleta.mp4",
+      "portada": "salida/comparar-pagarse-como-dueno-sueldo-retiro-o-boleta-portada.png",
+      "pie": "Pagarse como dueño en Chile: los 3 caminos formales y sus reglas:\n\n1. Sueldo empresarial: es gasto aceptado si hay trabajo efectivo, impuesto único retenido, cotizaciones pagadas y monto de mercado. El socio con facultades de administración no cotiza seguro de cesantía.\n2. Retiro: no es gasto para la empresa y tributa en el Impuesto Global Complementario.\n3. Boleta a la propia SpA: exige servicio real, necesario y a precio razonable, con retención de 15,25 %.\n\nAtención: sacar plata sin respaldo puede terminar como gasto rechazado con recargo de 10 %. Guárdalo para ordenar cómo te pagas.\n\nDato: art. 31 N° 6 inc. 3° LIR (sueldo empresarial), IGC (retiros), Circular SII 53/2020 (boleta a propia SpA), Retención de 2da Categoría (15,25 %) y art. 21 LIR (gasto rechazado con recargo de 10 %).\n\n¿Dudas con tu caso? Escríbenos.\n\n#SueldoEmpresarial #RetiroDeUtilidades #DueñoDePyme #ContabilidadChile #CreandoGestion",
+      "archivo": "comparar-pagarse-como-dueno-sueldo-retiro-o-boleta.mp4"
+    },
+    "v_plazo-65-anos-o-mas-exencion-total-de-contribuciones": {
+      "tipo": "video",
+      "titulo": "65 años o más: exención total de contribuciones",
+      "formato": "plazo",
+      "renovado": true,
+      "fecha": 1796740505435,
+      "video": "salida/plazo-65-anos-o-mas-exencion-total-de-contribuciones.mp4",
+      "portada": "salida/plazo-65-anos-o-mas-exencion-total-de-contribuciones-portada.png",
+      "pie": "Exención del 100 % de las contribuciones de la vivienda principal para personas naturales de 65 años o más, desde el 01-01-2027:\n\n• Requisitos clave: tener un solo inmueble habitacional en el país, que sea tu residencia habitual, y estar al día en el aseo municipal y en las contribuciones del año anterior.\n• Cómo se pide: es voluntaria; se solicita con una declaración jurada al SII la primera vez y luego se renueva sola.\n• Plazo: presentarla hasta el 31-12-2026 para que rija en 2027 (si se presenta en 2027, rige desde 2028). No hay devolución de años anteriores.\n• Ojo: es distinta del beneficio para el adulto mayor de la Ley 20.732, que es una rebaja de las cuotas y no una exención.\n\nGuárdalo o compártelo con quien le sirva.\n\nDato: exención del 100 % de contribuciones de vivienda principal para personas naturales de 65 años o más (Ley 21.850 y Circular SII 45 de 2026).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Contribuciones #AdultoMayor #BienesRaices #Ley21850 #SII #CreandoGestion",
+      "archivo": "plazo-65-anos-o-mas-exencion-total-de-contribuciones.mp4"
+    },
+    "v_escalera-empresa-sin-movimiento-dormida-o-cerrada": {
+      "tipo": "video",
+      "titulo": "Empresa sin movimiento: ¿dormida o cerrada?",
+      "formato": "escalera",
+      "renovado": true,
+      "fecha": 1796740506435,
+      "video": "salida/escalera-empresa-sin-movimiento-dormida-o-cerrada.mp4",
+      "portada": "salida/escalera-empresa-sin-movimiento-dormida-o-cerrada-portada.png",
+      "pie": "Empresa sin movimiento: ¿dejarla dormida o cerrarla?\n\n• Si sigue activa: debes declarar el F29 cada mes aunque sea sin movimiento (art. 65 inc. 2 DL 825).\n• Para cerrarla: término de giro con el formulario 2121 dentro de los 2 meses siguientes al cese (art. 69 CT).\n• Antes de presentar: último F29, anular folios no usados, deuda cero en la TGR y balance de cierre.\n• Impuesto final según régimen: 35 % en 14 D3 con opción de reliquidar en los socios; en 14 D8 el resultado se asigna a los socios.\n\nGuárdalo si tienes una sociedad sin movimiento.\n\nDato: declaración de F29 sin movimiento (art. 65 inc. 2 DL 825) y término de giro F2121 (art. 69 CT; SII).\n\n¿Dudas con tu caso? Escríbenos.\n\n#TerminoDeGiro #Formulario2121 #F29SinMovimiento #PymesChile #CreandoGestion",
+      "archivo": "escalera-empresa-sin-movimiento-dormida-o-cerrada.mp4"
     }
   },
   "ajustes": {},
