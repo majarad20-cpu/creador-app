@@ -187,6 +187,8 @@ input.title-in:hover, input.title-in:focus { border-color: var(--line); backgrou
 @media (max-width: 760px) { .formato-tabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; min-width: 0; } }
 .phone.story { background: #fffdf8; }
 .phone.story.carr { aspect-ratio: 4 / 5; border-radius: 14px; }
+.carred-phone { width: 340px; height: 425px; border-radius: 14px; overflow: hidden; position: relative; background: #fef0c7; box-shadow: var(--shadow), 0 0 0 8px var(--ink); margin: 8px; flex-shrink: 0; }
+.carred-frame { width: 1080px; height: 1350px; border: 0; transform: scale(0.314815); transform-origin: top left; display: block; pointer-events: none; }
 .hview { position: absolute; inset: 0; }
 .phone.story .badge { top: auto; bottom: 10px; right: 10px; left: auto; }
 .thumb.carr svg, .thumb.carr .tv { aspect-ratio: 4 / 5; }
@@ -628,6 +630,25 @@ body.sin-scroll{overflow:hidden}
 
 <main class="app" id="modoHistoria" hidden>
   <section class="panel lib stack" aria-label="Historias">
+    <div id="carrPlantillasBox" class="stack" style="gap:8px;padding:10px;border-radius:12px;background:rgba(30,42,68,0.05);border:1px solid rgba(30,42,68,0.12)" hidden>
+      <div class="stack" style="gap:4px">
+        <span class="small" style="font-weight:800;color:var(--ink)">Estilo de carrusel</span>
+        <div id="carrEstiloSwitch" class="row" style="gap:4px;flex-wrap:wrap">
+          <button type="button" class="btn sm primary" data-cestilo="clasico">Clásico</button>
+          <button type="button" class="btn sm" data-cestilo="tipografico">Tipográfico</button>
+          <button type="button" class="btn sm" data-cestilo="manuscrita">Manuscrito</button>
+        </div>
+      </div>
+      <label class="f" for="carrPlantillaSel" style="margin:0;font-weight:700">Plantillas (Catálogo Creando Gestión)
+        <select id="carrPlantillaSel"></select>
+      </label>
+      <p class="small" style="margin:0;color:var(--muted)">Elige una de las 20 recetas (10 clásicas + 5 tipográficas + 5 manuscritas), o vuelve a «Historia ilustrada».</p>
+      <div id="carrManSoportesBox" class="stack" style="gap:4px;padding-top:6px;border-top:1px solid rgba(30,42,68,0.12)" hidden>
+        <span class="small" style="font-weight:800;color:var(--ink)">Soporte de esta lámina (31 papeles y fondos)</span>
+        <div id="carrManSoportesGrid" style="max-height:360px;overflow:auto;padding-right:2px"></div>
+      </div>
+    </div>
+    <div id="hControlesHistoria" class="stack">
     <h2>Nueva historia contable</h2>
     <label class="f" for="hTema">De qué trata la historia
       <textarea id="hTema" rows="3" placeholder="Ej.: Compró en diciembre para bajar su Renta, pero pagó en enero"></textarea>
@@ -635,6 +656,7 @@ body.sin-scroll{overflow:hidden}
     <label class="f" for="hEstilo">Estilo visual
       <select id="hEstilo">
         <optgroup label="Recomendados para Creando Gestión">
+          <option value="ilustrado-calido">Ilustrado cálido (Creando Gestión)</option>
           <option value="marca">Creando Gestión (mi marca)</option>
           <option value="plano">Vector plano moderno</option>
           <option value="grano">Vector grano editorial</option>
@@ -714,9 +736,10 @@ body.sin-scroll{overflow:hidden}
     <h2 style="margin-top:10px">Mis historias</h2>
     <div class="lib-list" id="hLib"><div class="empty">Cargando tus historias…</div></div>
     <button class="btn ghost sm" id="hBtnNew" type="button">+ Historia en blanco</button>
+    </div>
   </section>
 
-  <section class="stage" aria-label="Vista previa de la historia">
+  <section class="stage" id="hStageHistoria" aria-label="Vista previa de la historia">
     <div class="panel stack">
       <div class="stage-head">
         <input class="title-in" id="hTitulo" type="text" aria-label="Título de la historia" value="">
@@ -754,13 +777,56 @@ body.sin-scroll{overflow:hidden}
     </div>
   </section>
 
-  <section class="panel stack" aria-label="Editor de historia">
+  <section class="panel stack" id="hInspHistoria" aria-label="Editor de historia">
     <div class="tabs" role="tablist" aria-label="Qué editar">
       <button type="button" role="tab" data-tab="vineta" aria-selected="true">Viñeta</button>
       <button type="button" role="tab" data-tab="personajes" aria-selected="false">Personajes</button>
       <button type="button" role="tab" data-tab="cierre" aria-selected="false">Cierre</button>
     </div>
     <div id="hInspector" class="stack"></div>
+  </section>
+
+  <section class="stage" id="carrEdStage" aria-label="Vista previa de plantilla de carrusel" hidden>
+    <div class="panel stack">
+      <div class="stage-head">
+        <input class="title-in" id="carrEdTitulo" type="text" aria-label="Título del carrusel" value="">
+        <span class="chip ejemplo">Plantilla editorial</span>
+      </div>
+      <div class="player">
+        <div class="carred-phone">
+          <iframe id="carrEdFrame" class="carred-frame" title="Vista previa lámina editorial" sandbox="allow-same-origin allow-scripts"></iframe>
+          <div class="badge" id="carrEdBadge" style="position:absolute;bottom:10px;right:10px;font-family:var(--f-mono);font-size:11px;background:rgba(20,25,32,.75);color:#fff;padding:3px 7px;border-radius:6px">1 / 1</div>
+        </div>
+        <div class="controls">
+          <div class="row">
+            <button class="btn" id="carrEdPrev" type="button" aria-label="Lámina anterior">◀</button>
+            <span class="time" id="carrEdNum">Lámina 1 de 1</span>
+            <button class="btn" id="carrEdNext" type="button" aria-label="Lámina siguiente">▶</button>
+          </div>
+          <div class="facts">
+            <div class="fact"><b id="carrEdFactLam">0</b><span>láminas 1080×1350</span></div>
+            <div class="fact"><b id="carrEdFactTipo">—</b><span>tipo actual</span></div>
+          </div>
+          <div class="row" style="flex-wrap:wrap;gap:6px">
+            <button class="btn primary sm" id="carrEdExportBtn" type="button">⬇ Exportar JSON</button>
+            <button class="btn sm" id="carrEdCopyBtn" type="button">📋 Copiar JSON</button>
+          </div>
+          <p class="note">Vista previa exacta del motor <code>carrusel-editorial.mjs</code> (1080×1350). Edita cualquier texto a la derecha y exporta el JSON para renderizar las láminas PNG.</p>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Láminas de la plantilla</h2>
+      <div id="carrEdStrip" class="row" style="flex-wrap:wrap;gap:6px"></div>
+    </div>
+  </section>
+
+  <section class="panel stack" id="carrEdInsp" aria-label="Editor de lámina editorial" hidden>
+    <div class="tabs" role="tablist" aria-label="Qué editar">
+      <button type="button" role="tab" data-cetab="lamina" aria-selected="true">Lámina</button>
+      <button type="button" role="tab" data-cetab="pie" aria-selected="false">Publicación</button>
+    </div>
+    <div id="carrEdInspector" class="stack"></div>
   </section>
 </main>
 
@@ -819,6 +885,12 @@ body.sin-scroll{overflow:hidden}
       </label>
       <button class="btn sm primary" id="postBtnIA" type="button">✨ Redactar post con IA</button>
       <div id="postIAMsg" class="msg" hidden></div>
+    </div>
+    <div class="stack" style="gap:6px;padding:10px;border-radius:12px;background:rgba(248,176,40,0.12);border:1px solid rgba(217,72,15,0.22)">
+      <label class="f" for="postPlantillaCatalogo" style="margin:0;font-weight:700">Plantillas (6 posts del catálogo)
+        <select id="postPlantillaCatalogo"></select>
+      </label>
+      <p class="small" style="margin:0;color:var(--muted)">Elige una plantilla del catálogo para cargar el diseño y textos de ejemplo editables.</p>
     </div>
     <div id="postPresets" class="row" style="flex-wrap:wrap;gap:6px"></div>
     <div class="stack" style="gap:6px">

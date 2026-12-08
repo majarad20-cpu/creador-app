@@ -48,6 +48,13 @@ const ponerModo = (m) => {
     if (hFormato !== m) { hFormato = m; hStop(); hT = m === 'video' ? 1.2 : 0; }
     if ($('hPaginaWrap')) $('hPaginaWrap').hidden = m === 'video';
     if ($('hOptSoloCarr')) $('hOptSoloCarr').hidden = m === 'video';
+    if ($('carrPlantillasBox')) $('carrPlantillasBox').hidden = m !== 'carrusel';
+    if (typeof carrEdInit === 'function') carrEdInit();
+    if (m === 'video' && typeof carrEdToggleUI === 'function') carrEdToggleUI(false);
+    else if (m === 'carrusel' && typeof carrEdToggleUI === 'function') {
+      carrEdToggleUI(typeof carrEdActivo !== 'undefined' && carrEdActivo);
+      if (typeof carrEdActivo !== 'undefined' && carrEdActivo && typeof carrEdRender === 'function') carrEdRender();
+    }
     hRender();
   }
   else hStop();

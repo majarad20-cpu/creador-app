@@ -9,6 +9,8 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync} from 'node:child_process';
 import {pideAccion} from './organico.mjs';
+import {htmlTipografico} from './tipografico.mjs';
+import {htmlManuscrita} from './manuscrita.mjs';
 
 const CHROME = [
   process.env.REMOTION_CHROME,
@@ -213,6 +215,48 @@ const CSS_BASE = `
   .bub.con { align-self: flex-end; background: #1E2A44; color: #ffffff; border-bottom-right-radius: 8px; }
   .bub-who { font-size: 18px; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase; margin-bottom: 8px; opacity: 0.72; }
   .bub.con .bub-who { color: #F8B028; opacity: 1; }
+  /* ===== Plantillas nuevas (propuesta Claude) ===== */
+  .duo { display: flex; flex-direction: column; gap: 22px; }
+  .duo-card { border-radius: 28px; padding: 30px 34px; background: #ffffff; box-shadow: 0 16px 36px rgba(30,42,68,0.09); border: 2.5px solid rgba(30,42,68,0.1); }
+  .duo-card.no { border-color: #dc2626; background: #fff6f5; }
+  .duo-card.si { border-color: #16a34a; background: #f3fbf5; }
+  .duo-tag { display: inline-flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 900; letter-spacing: 1.4px; text-transform: uppercase; padding: 8px 20px; border-radius: 999px; margin-bottom: 16px; color: #ffffff; }
+  .duo-card.no .duo-tag { background: #dc2626; }
+  .duo-card.si .duo-tag { background: #16a34a; }
+  .duo-txt { font-size: 32px; font-weight: 800; line-height: 1.28; color: #131f36; }
+  .duo-sub { font-size: 24px; font-weight: 600; color: #475569; margin-top: 10px; line-height: 1.35; }
+  .hero-num { font-size: 190px; font-weight: 900; letter-spacing: -6px; line-height: 0.95; color: #d9480f; font-variant-numeric: tabular-nums; }
+  .slide.dark .hero-num { color: #F8B028; }
+  .hero-unit { font-size: 44px; font-weight: 900; color: #131f36; margin-top: 14px; line-height: 1.15; }
+  .slide.dark .hero-unit { color: #ffffff; }
+  .fuente { display: inline-flex; margin-top: 28px; font-size: 21px; font-weight: 800; letter-spacing: 0.6px; color: #1E2A44; background: rgba(30,42,68,0.08); padding: 10px 20px; border-radius: 14px; }
+  .slide.dark .fuente { color: #F8B028; background: rgba(248,176,40,0.14); }
+  .qa-q { font-size: 54px; font-weight: 900; line-height: 1.12; letter-spacing: -1px; color: #131f36; }
+  .qa-q::before { content: '¿'; color: #d9480f; }
+  .qa-a { margin-top: 30px; background: #1E2A44; color: #ffffff; border-radius: 28px; padding: 34px 38px; font-size: 31px; font-weight: 700; line-height: 1.35; }
+  .qa-a b { color: #F8B028; }
+  .cal { display: flex; gap: 34px; align-items: center; }
+  .cal-hoja { width: 300px; flex-shrink: 0; border-radius: 30px; overflow: hidden; background: #ffffff; box-shadow: 0 22px 48px rgba(30,42,68,0.16); text-align: center; }
+  .cal-mes { background: #d9480f; color: #ffffff; font-size: 34px; font-weight: 900; letter-spacing: 3px; padding: 18px 0; text-transform: uppercase; }
+  .cal-dia { font-size: 150px; font-weight: 900; color: #131f36; line-height: 1.1; padding: 10px 0 4px; }
+  .cal-sem { font-size: 26px; font-weight: 800; color: #475569; padding-bottom: 22px; text-transform: uppercase; letter-spacing: 1.5px; }
+  .cal-que { font-size: 38px; font-weight: 900; line-height: 1.2; color: #131f36; }
+  .cal-det { font-size: 26px; font-weight: 600; color: #475569; margin-top: 14px; line-height: 1.35; }
+  .tl { position: relative; display: flex; flex-direction: column; gap: 24px; padding-left: 8px; }
+  .tl::before { content: ''; position: absolute; left: 39px; top: 30px; bottom: 30px; width: 5px; background: rgba(217,72,15,0.3); border-radius: 4px; }
+  .tl-row { position: relative; display: flex; gap: 26px; align-items: flex-start; }
+  .tl-num { width: 64px; height: 64px; border-radius: 50%; background: #d9480f; color: #ffffff; font-weight: 900; font-size: 30px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 6px solid #fef0c7; position: relative; z-index: 1; }
+  .tl-box { background: #ffffff; border-radius: 22px; padding: 20px 26px; flex: 1; box-shadow: 0 10px 26px rgba(30,42,68,0.07); }
+  .cita-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .cita-marca { font-size: 200px; line-height: 0.6; color: #F8B028; font-weight: 900; height: 100px; }
+  .cita-txt { font-size: 62px; font-weight: 900; line-height: 1.14; letter-spacing: -1.2px; }
+  .cita-autor { margin-top: 30px; font-size: 26px; font-weight: 800; color: #475569; letter-spacing: 0.5px; }
+  .slide.dark .cita-autor { color: #cbd5e1; }
+  .def-palabra { font-size: 84px; font-weight: 900; letter-spacing: -2px; color: #131f36; line-height: 1; }
+  .def-tipo { font-size: 24px; font-weight: 800; color: #d9480f; letter-spacing: 1.4px; text-transform: uppercase; margin: 16px 0 26px; }
+  .def-txt { font-size: 34px; font-weight: 700; line-height: 1.36; color: #1e293b; }
+  .def-ej { margin-top: 28px; border-left: 8px solid #F8B028; background: #ffffff; border-radius: 0 22px 22px 0; padding: 22px 28px; font-size: 27px; font-weight: 700; color: #334155; line-height: 1.35; }
+  .tips-n { font-size: 150px; font-weight: 900; color: #F8B028; line-height: 0.9; letter-spacing: -4px; }
   /* Cierre orgánico */
   .cierre-wrap {
     flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
@@ -363,6 +407,99 @@ function renderCuerpo(l, idx) {
     `;
   }
 
+  // ===== Plantillas nuevas (propuesta Claude) =====
+  if (l.tipo === 'mito' || l.tipo === 'asisi') {
+    const esMito = l.tipo === 'mito';
+    const tagNo = esMito ? '✗ Mito' : '✗ Así no';
+    const tagSi = esMito ? '✓ Realidad' : '✓ Así sí';
+    return `
+      <div class="h2">${em(l.titulo)}</div>
+      <div class="duo">
+        <div class="duo-card no"><div class="duo-tag">${tagNo}</div><div class="duo-txt">${em(l.no)}</div>${l.noDetalle ? `<div class="duo-sub">${esc(l.noDetalle)}</div>` : ''}</div>
+        <div class="duo-card si"><div class="duo-tag">${tagSi}</div><div class="duo-txt">${em(l.si)}</div>${l.siDetalle ? `<div class="duo-sub">${esc(l.siDetalle)}</div>` : ''}</div>
+      </div>
+      ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}
+    `;
+  }
+
+  if (l.tipo === 'dato') {
+    return `
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+        ${l.antes ? `<div class="lead" style="font-size:34px;font-weight:800;margin-bottom:18px">${em(l.antes)}</div>` : ''}
+        <div class="hero-num">${esc(l.numero)}</div>
+        <div class="hero-unit">${em(l.unidad, '#d9480f')}</div>
+        ${l.texto ? `<div class="lead" style="margin-top:26px;max-width:880px">${em(l.texto)}</div>` : ''}
+        ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}
+      </div>
+    `;
+  }
+
+  if (l.tipo === 'pregunta') {
+    return `
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+        <div class="qa-q">${esc(l.pregunta)}</div>
+        <div class="qa-a">${esc(l.respuesta).replace(/\*([^*]+)\*/g, '<b>$1</b>')}</div>
+        ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}
+      </div>
+    `;
+  }
+
+  if (l.tipo === 'fecha') {
+    return `
+      <div class="h2">${em(l.titulo)}</div>
+      <div class="cal">
+        <div class="cal-hoja"><div class="cal-mes">${esc(l.mes)}</div><div class="cal-dia">${esc(l.dia)}</div><div class="cal-sem">${esc(l.semana || '')}</div></div>
+        <div><div class="cal-que">${em(l.que)}</div>${l.detalle ? `<div class="cal-det">${em(l.detalle)}</div>` : ''}</div>
+      </div>
+      ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}
+    `;
+  }
+
+  if (l.tipo === 'pasos') {
+    return `
+      <div class="h2">${em(l.titulo)}</div>
+      <div class="tl">
+        ${(l.items || []).map((it, j) => `
+          <div class="tl-row"><div class="tl-num">${j + 1}</div>
+            <div class="tl-box"><div class="item-t">${esc(it.titulo)}</div>${it.detalle ? `<div class="item-d">${esc(it.detalle)}</div>` : ''}</div>
+          </div>`).join('')}
+      </div>
+      ${l.nota ? `<div class="nota-pie">${esc(l.nota)}</div>` : ''}
+    `;
+  }
+
+  if (l.tipo === 'cita') {
+    return `
+      <div class="cita-wrap">
+        <div class="cita-marca">“</div>
+        <div class="cita-txt">${em(l.texto, '#F8B028')}</div>
+        ${l.autor ? `<div class="cita-autor">— ${esc(l.autor)}</div>` : ''}
+      </div>
+    `;
+  }
+
+  if (l.tipo === 'definicion') {
+    return `
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+        <div class="def-palabra">${esc(l.palabra)}</div>
+        <div class="def-tipo">${esc(l.categoria || 'Glosario contable')}</div>
+        <div class="def-txt">${em(l.texto)}</div>
+        ${l.ejemplo ? `<div class="def-ej">${em(l.ejemplo)}</div>` : ''}
+      </div>
+    `;
+  }
+
+  if (l.tipo === 'tip') {
+    return `
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+        <div class="tips-n">${String(l.n).padStart(2, '0')}</div>
+        <div class="h2" style="margin-top:20px">${em(l.titulo)}</div>
+        <div class="lead">${em(l.texto)}</div>
+        ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}
+      </div>
+    `;
+  }
+
   if (l.tipo === 'chat') {
     return `
       <div class="h2">${em(l.titulo)}</div>
@@ -392,7 +529,7 @@ function renderCuerpo(l, idx) {
               <div style="font-weight:700;font-size:22px;color:#475569;margin-top:4px">Contabilidad, impuestos y caja pyme</div>
             </div>
           </div>
-          <div class="btn-sig">✓ Siguiendo</div>
+          <div class="btn-sig">Síguenos</div>
         </div>
         ${bajada ? `<div style="margin-top:26px;max-width:800px;font-weight:700;font-size:29px;line-height:1.28;color:#1e293b">${esc(bajada)}</div>` : ''}
         <div class="org-pills">
@@ -409,7 +546,7 @@ function renderCuerpo(l, idx) {
 function htmlLamina(l, idx) {
   const esPortada = l.tipo === 'portada';
   const esCierre = l.tipo === 'cierre';
-  const dark = esPortada && l.fondo !== 'claro';
+  const dark = (esPortada && l.fondo !== 'claro') || l.fondo === 'oscuro';
   const pct = Math.round(((idx + 1) / total) * 100);
   const numStr = `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
   const cue = l.siguiente || (idx < total - 1 ? 'Desliza →' : '');
@@ -455,7 +592,14 @@ try {
   for (let i = 0; i < total; i++) {
     const fHtml = path.join(tmpDir, `lamina-${i + 1}.html`);
     const fPng = path.join(dirOut, `lamina-${i + 1}.png`);
-    fs.writeFileSync(fHtml, htmlLamina(laminas[i], i), 'utf8');
+    const lam = laminas[i];
+    const estilo = lam.estilo || d.estilo;
+    const html = estilo === 'tipografico'
+      ? htmlTipografico(lam, i, total, {cuenta, categoria, serie: d.serie, logoUri})
+      : estilo === 'manuscrita'
+        ? htmlManuscrita(lam, i, total, {cuenta, serie: d.serie, soporte: d.soporte, logoUri})
+        : htmlLamina(lam, i);
+    fs.writeFileSync(fHtml, html, 'utf8');
     execFileSync(
       CHROME,
       [
@@ -463,6 +607,7 @@ try {
         '--disable-gpu',
         '--no-sandbox',
         '--hide-scrollbars',
+        '--virtual-time-budget=4000',
         '--window-size=1080,1350',
         `--screenshot=${path.resolve(fPng)}`,
         `file://${fHtml}`,

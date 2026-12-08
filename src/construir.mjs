@@ -28,6 +28,17 @@ const datos = [
   `const OPC = ${JSON.stringify(OPCIONES)};`,
   `const REGLAS_ESTILO = ${JSON.stringify(REGLAS_ESTILO)};`,
   `window.LOGO_MARCA = ${JSON.stringify(b64(raiz + 'public/marca/logo.png', 'image/png'))};`,
+  `window.FUENTES_TIPO = ${JSON.stringify({anton: fs.existsSync(raiz + 'public/marca/fuentes/Anton-latin.woff2') ? b64(raiz + 'public/marca/fuentes/Anton-latin.woff2', 'font/woff2') : '', jakarta: fs.existsSync(raiz + 'public/marca/fuentes/PlusJakarta-latin.woff2') ? b64(raiz + 'public/marca/fuentes/PlusJakarta-latin.woff2', 'font/woff2') : ''})};`,
+  `window.FUENTES_MAN = ${JSON.stringify({
+    caveat: fs.existsSync(raiz + 'public/marca/fuentes/Caveat-latin.woff2') ? b64(raiz + 'public/marca/fuentes/Caveat-latin.woff2', 'font/woff2') : '',
+    kalam: fs.existsSync(raiz + 'public/marca/fuentes/Kalam700-latin.woff2') ? b64(raiz + 'public/marca/fuentes/Kalam700-latin.woff2', 'font/woff2') : '',
+    marker: fs.existsSync(raiz + 'public/marca/fuentes/PermanentMarker-latin.woff2') ? b64(raiz + 'public/marca/fuentes/PermanentMarker-latin.woff2', 'font/woff2') : '',
+    patrick: fs.existsSync(raiz + 'public/marca/fuentes/PatrickHand-latin.woff2') ? b64(raiz + 'public/marca/fuentes/PatrickHand-latin.woff2', 'font/woff2') : '',
+    courier400: fs.existsSync(raiz + 'public/marca/fuentes/CourierPrime400-latin.woff2') ? b64(raiz + 'public/marca/fuentes/CourierPrime400-latin.woff2', 'font/woff2') : '',
+    courier700: fs.existsSync(raiz + 'public/marca/fuentes/CourierPrime700-latin.woff2') ? b64(raiz + 'public/marca/fuentes/CourierPrime700-latin.woff2', 'font/woff2') : '',
+    playfair: fs.existsSync(raiz + 'public/marca/fuentes/Playfair-latin.woff2') ? b64(raiz + 'public/marca/fuentes/Playfair-latin.woff2', 'font/woff2') : '',
+  })};`,
+  `window.FONDOS_MAN = ${JSON.stringify(fs.existsSync(dir + 'fondos-manuscrita') ? Object.fromEntries(fs.readdirSync(dir + 'fondos-manuscrita').filter((f) => f.endsWith('.webp')).map((f) => [f.slice(0, -5), b64(dir + 'fondos-manuscrita/' + f, 'image/webp')])) : {})};`,
   `window.FUENTES_EXTRA = ${JSON.stringify({titular: b64(raiz + 'public/fonts/titular.woff2', 'font/woff2'), texto: b64(raiz + 'public/fonts/texto.woff2', 'font/woff2'), textoBold: b64(raiz + 'public/fonts/texto-bold.woff2', 'font/woff2'), pixel: b64(raiz + 'public/fonts/pixel.woff2', 'font/woff2'), marca900: b64(raiz + 'public/fonts/marca-900.woff2', 'font/woff2'), marca600: b64(raiz + 'public/fonts/marca-600.woff2', 'font/woff2')})};`,
   `const FORMATOS_F = ${JSON.stringify(Object.fromEntries(Object.entries(FORMATOS).map(([k, v]) => [k, {nombre: v.nombre, ejemplo: v.ejemplo, reglas: v.reglas, temas: v.temas}])))};`,
   `const PUBLICO_F = ${JSON.stringify(PUBLICO)};`,
@@ -48,6 +59,8 @@ const datos = [
 const extra = `<script>${seguro(leer(dir + 'historieta.js'))}</script>\n<script>\n${seguro(datos)}\n${seguro(leer(dir + 'historia.js'))}\n${seguro(leer(dir + 'formatos.js'))}
 ${seguro(leer(dir + 'plan.js'))}
 ${seguro(leer(dir + 'galeria.js'))}
+${seguro(leer(dir + 'manuscrita-preview.js'))}
+${seguro(leer(dir + 'plantillas-editorial.js'))}
 ${seguro(leer(dir + 'post.js'))}
 ${seguro(leer(dir + 'hyperframes.js'))}
 ${seguro(leer(dir + 'videos.js'))}\n</script>\n`;
