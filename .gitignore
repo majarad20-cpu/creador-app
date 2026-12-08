@@ -1,0 +1,5 @@
+# Privacidad: nunca publicar ni versionar carpetas privadas o fotos de referencia personales
+privado/
+**/privado/
+referencias-privadas/
+**/referencias-privadas/
