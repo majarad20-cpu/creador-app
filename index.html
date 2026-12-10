@@ -4487,7 +4487,7 @@ const revisarPieza = (obj, verificados = []) => {
     ['tasa', /\b(?:tasa|multa|inter[eé]s|retenci[oó]n|recargo)\b[^.]{0,40}\d+(?:[.,]\d+)?/gi],
   ];
   const IGNORAR = new Set(['cuenta', 'tema', 'icono', 'color', 'archivo', 'src', 'id', 'voz_id', 'hablante', 'hablanteExtra', 'musica', 'estilo', 'dibujo', 'molde', 'nivel', 'veredicto', 'tipo', 'pose', 'expresion', 'lugar', 'palabra']);
-  const vs = verificados.map((v) => ({...v, re: new RegExp(v.dato, 'i'), ctx: new RegExp(v.contexto, 'i')}));
+  const vs = verificados.map((v) => ({...v, re: new RegExp(`(?<![\\d.,])(?:${v.dato})(?![\\d.,])`, 'i'), ctx: new RegExp(v.contexto, 'i')}));
   const textos = [];
   const recorrer = (x, ruta) => {
     if (typeof x === 'string') { if (!/^#[0-9a-f]{3,8}$/i.test(x)) textos.push([ruta, x]); return; }
@@ -4495,25 +4495,27 @@ const revisarPieza = (obj, verificados = []) => {
     if (x && typeof x === 'object') for (const k of Object.keys(x)) if (!IGNORAR.has(k)) recorrer(x[k], ruta ? `${ruta}.${k}` : k);
   };
   recorrer(obj, '');
-  const todo = textos.map(([, t]) => t).join(' ');
   // un porcentaje solo se revisa si la pieza habla de impuestos, tasas o cotizaciones (no la regla 50/30/20 de un presupuesto)
   const TRIB = /\b(iva|impuesto|tributari|tasa|retenci|ppm|multa|inter[eé]s|cotizaci|afp|isapre|fonasa|seguro de cesant|renta|f29|f22|honorario|sii|tesorer|reajuste|uf|utm)/i;
   const pendientes = [], ok = new Map(), vistos = new Set();
   for (const [ruta, t] of textos) {
     const limpio = t.replace(/\*/g, '');
-    for (const frase of limpio.split(/(?<=[.!?¿¡\n])\s+/)) {
-      if (/\[VERIFICAR\]/i.test(frase)) { const k = 'V|' + frase; if (!vistos.has(k)) { vistos.add(k); pendientes.push({tipo: 'marcado', dato: '[VERIFICAR]', frase: frase.trim().slice(0, 160), ruta}); } }
-      for (const [tipo, re] of PATRONES) {
-        for (const m of frase.matchAll(re)) {
-          const dato = m[0].trim();
-          { const f = dato.match(/^(\d{1,2})[-/](\d{1,2})[-/]\d{2,4}$/); if (f && (+f[1] > 31 || +f[2] > 12 || +f[1] < 1 || +f[2] < 1)) continue; } // 50/30/20 no es una fecha
-          if (tipo === 'tasa' && /%|por ciento/i.test(dato) && !TRIB.test(frase) && !TRIB.test(limpio)) continue;
-          if (/^(?:\D*\s)?(?:19|20)\d{2}$/.test(dato) || (tipo === 'tasa' && !/%|por ciento/i.test(dato) && /\b(?:19|20)\d{2}\b\D*$/.test(dato))) continue; // un año no es una tasa
-          const v = vs.find((v) => v.re.test(dato) && v.ctx.test(todo));
-          const k = (v ? 'ok|' + v.id : 'p|' + dato.toLowerCase()) + '|' + frase.toLowerCase();
-          if (vistos.has(k)) continue; vistos.add(k);
-          if (v) ok.set(v.id, {dato, texto: v.texto, fuente: v.fuente});
-          else pendientes.push({tipo, dato, frase: frase.trim().slice(0, 160), ruta});
+    for (const linea of limpio.split(/\n+/)) {
+      for (const frase of linea.split(/(?<=[.!?¿¡])\s+/)) {
+        if (/\[VERIFICAR\]/i.test(frase)) { const k = 'V|' + frase; if (!vistos.has(k)) { vistos.add(k); pendientes.push({tipo: 'marcado', dato: '[VERIFICAR]', frase: frase.trim().slice(0, 160), ruta}); } }
+        for (const [tipo, re] of PATRONES) {
+          for (const m of frase.matchAll(re)) {
+            const dato = m[0].trim();
+            { const f = dato.match(/^(\d{1,2})[-/](\d{1,2})[-/]\d{2,4}$/); if (f && (+f[1] > 31 || +f[2] > 12 || +f[1] < 1 || +f[2] < 1)) continue; } // 50/30/20 no es una fecha
+            if (tipo === 'tasa' && /%|por ciento/i.test(dato) && !TRIB.test(frase) && !TRIB.test(linea)) continue;
+            if (/^(?:\D*\s)?(?:19|20)\d{2}$/.test(dato) || (tipo === 'tasa' && !/%|por ciento/i.test(dato) && /\b(?:19|20)\d{2}\b\D*$/.test(dato))) continue; // un año no es una tasa
+            const ctxLocal = frase.length < 36 ? linea : frase;
+            const v = vs.find((v) => v.re.test(dato) && v.ctx.test(ctxLocal));
+            const k = (v ? 'ok|' + v.id : 'p|' + dato.toLowerCase()) + '|' + frase.toLowerCase();
+            if (vistos.has(k)) continue; vistos.add(k);
+            if (v) ok.set(v.id, {dato, texto: v.texto, fuente: v.fuente});
+            else pendientes.push({tipo, dato, frase: frase.trim().slice(0, 160), ruta});
+          }
         }
       }
     }
@@ -4666,8 +4668,8 @@ const DATOS_VERIF = [
     "texto": "Régimen 14 A: los gastos rechazados (art. 21 LIR) se afectan con impuesto único de 40% o tributan en impuestos finales incrementados en 10%.",
     "fuente": "sii.cl/preguntas_frecuentes/declaracion_renta/001_140_8809.htm",
     "verificado": "2026-11-16",
-    "dato": "(?:tasa de )?40\\s?%?|cuarenta por ciento|(?:recargo de )?10\\s?%?|art[ií]culo\\s*21\\b|art\\.\\s*21\\b",
-    "contexto": "rechazad|art[ií]culo 21|art\\. 21|21 LIR|castigo|renta|impuesto"
+    "dato": "(?:tasa de )?40\\s?%|cuarenta por ciento|(?:recargo de )?10\\s?%|art[ií]culo\\s*21\\b|art\\.\\s*21\\b",
+    "contexto": "rechazad|art[ií]culo 21|art\\. 21|21 LIR|castigo|recargo"
   },
   {
     "id": "rre-registros",
@@ -4691,7 +4693,7 @@ const DATOS_VERIF = [
     "fuente": "sii.cl/valores_y_fechas/impuesto_2da_categoria/impuesto2026.htm; Circular SII N°42 de 2026",
     "verificado": "2026-11-25",
     "dato": "13[,.]5 UTM|trece coma cinco UTM|982\\.827",
-    "contexto": "segunda categor|exent|trabajador|sueldo|UTM"
+    "contexto": "segunda categor|impuesto [uú]nico|iusc|exent|trabajador|sueldo|tramo"
   },
   {
     "id": "igc-exento",
