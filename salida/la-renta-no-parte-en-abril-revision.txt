@@ -1,0 +1,14 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (9):
+- [plazo] hasta el 30 — «Empresario individual: 1947/1948 con el F22 · 14 A: DJ 1926 hasta el 30 de junio»
+- [fecha] 30 de junio — «Empresario individual: 1947/1948 con el F22 · 14 A: DJ 1926 hasta el 30 de junio»
+- [fecha] 1 de abril — «Luego viene el F22: se espera desde el 1 de abril y con pago vence el 30.»
+- [tasa] multa y puede dejar observado el F22 — «Ojo: una DJ atrasada tiene multa y puede dejar observado el F22 de trabajadores o socios.»
+- [monto legal] 1 UTM — «1 UTM a 1 UTA»
+- [monto legal] 1 UTA — «1 UTM a 1 UTA»
+- [fecha] 24 de marzo — «Las que más tocan a una pyme:
+• 24 de marzo: DJ 1835 (bienes raíces arrendados).»
+- [fecha] 30 de abril — «Formulario 22: se espera desde el 1 de abril (el SII confirma la fecha en marzo) y vence el 30 de abril si tienes que pagar.»
+- [tasa] multa de 1 UTM a 1 — «Una DJ atrasada tiene multa de 1 UTM a 1 UTA y puede dejar observado el F22 de tus trabajadores o socios.»
+
+Verificados:
+- 29 de marzo: AT 2027: las DJ 1887 (sueldos) y 1879 (honorarios) vencen el 29 de marzo de 2027 (Res. Ex. SII N°135 de 2026). (sii.cl/normativa_legislacion/resoluciones/2026/reso135.pdf)

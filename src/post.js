@@ -310,7 +310,7 @@ function postDibujar() {
     ctx.fillText('@creandogestion_contabilidad', padX, fY + 46);
     ctx.font = '700 22px ' + F;
     ctx.fillStyle = muted;
-    var accT = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
+    var accT = 'Guardar   ·   Compartir';
     ctx.fillText(accT, W - padX - ctx.measureText(accT).width, fY + 46);
     return;
   }
@@ -466,7 +466,7 @@ function postDibujar() {
 
   ctx.font = '700 22px ' + F;
   ctx.fillStyle = muted;
-  var accTxt = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
+  var accTxt = 'Guardar   ·   Compartir';
   ctx.fillText(accTxt, W - padX - ctx.measureText(accTxt).width, footY + 46);
 }
 

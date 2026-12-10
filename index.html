@@ -9131,10 +9131,6 @@ function carrEdHtmlDoc(data, idx) {
       (!esCierre ? '<div class="foot"><div class="cuenta">' + CARR_ED_IG_SVG + '<span>' + carrEdEsc(cuenta) + '</span></div>' + (cue ? '<div class="cue">' + carrEdEsc(cue) + '</div>' : '') + '</div>' : '') +
       '</div></body></html>';
   }
-  if (data.hechoConIa !== false && l.tipo !== 'cierre') {
-    var iaBadge = '<div style="position:absolute;right:56px;bottom:14px;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;font-size:16px;font-weight:700;letter-spacing:.03em;opacity:.55;pointer-events:none;z-index:40">Hecho con IA</div>';
-    html = html.replace('</body>', iaBadge + '</body>');
-  }
   return typeof kanvaConElementos === 'function' ? kanvaConElementos(html, l, idx, total, data) : html;
 }
 
@@ -10129,7 +10125,7 @@ function postDibujar() {
     ctx.fillText('@creandogestion_contabilidad', padX, fY + 46);
     ctx.font = '700 22px ' + F;
     ctx.fillStyle = muted;
-    var accT = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
+    var accT = 'Guardar   ·   Compartir';
     ctx.fillText(accT, W - padX - ctx.measureText(accT).width, fY + 46);
     return;
   }
@@ -10285,7 +10281,7 @@ function postDibujar() {
 
   ctx.font = '700 22px ' + F;
   ctx.fillStyle = muted;
-  var accTxt = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
+  var accTxt = 'Guardar   ·   Compartir';
   ctx.fillText(accTxt, W - padX - ctx.measureText(accTxt).width, footY + 46);
 }
 

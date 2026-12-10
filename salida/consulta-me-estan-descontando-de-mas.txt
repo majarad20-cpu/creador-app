@@ -1,0 +1,29 @@
+¿Te ha pasado que miras tu liquidación y sientes que te descontaron de más? Así se calcula una liquidación de sueldo, línea por línea (caso ficticio, diciembre de 2026):
+
+Haberes imponibles
+• Sueldo base: $950.000
+• 10 horas extra (jornada 42 h, recargo 50 %): $79.167
+• Bono por metas: $50.000
+• Gratificación (25 %, con tope mensual de $219.115): $219.115
+= Total imponible: $1.298.282
+
+Haberes no imponibles
+• Colación $60.000 + movilización $40.000 = $100.000 (no pagan cotizaciones ni impuesto)
+
+Descuentos
+• AFP 11,27 % (10 % + comisión de la AFP del ejemplo): −$146.316
+• Fonasa 7 %: −$90.880
+• Seguro de cesantía 0,6 % (contrato indefinido): −$7.790
+• Impuesto único (base $1.053.296; exento hasta $982.827 en diciembre): −$2.819
+
+Líquido a pagar: $1.150.477. La diferencia ($247.805) es previsión e impuesto.
+
+Tu empleador paga aparte el 2,4 % del seguro de cesantía y el 3,5 % de la reforma de pensiones.
+
+Fuente: Código del Trabajo (arts. 30, 32, 41, 42 y 50), DL 3.500, Ley 19.728, Ley 21.735, LIR (arts. 42 N° 1 y 43), tabla SII de diciembre 2026 e indicadores Previred. Guárdalo para tu próxima liquidación.
+
+Información general; tu caso puede tener particularidades.
+
+¿Dudas con tu caso? Escríbenos.
+
+#liquidaciondesueldo #remuneraciones #trabajadores #recursoshumanos #pymeschile #contadorchile

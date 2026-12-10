@@ -1082,10 +1082,6 @@ function carrEdHtmlDoc(data, idx) {
       (!esCierre ? '<div class="foot"><div class="cuenta">' + CARR_ED_IG_SVG + '<span>' + carrEdEsc(cuenta) + '</span></div>' + (cue ? '<div class="cue">' + carrEdEsc(cue) + '</div>' : '') + '</div>' : '') +
       '</div></body></html>';
   }
-  if (data.hechoConIa !== false && l.tipo !== 'cierre') {
-    var iaBadge = '<div style="position:absolute;right:56px;bottom:14px;font-family:\'Plus Jakarta Sans\',system-ui,sans-serif;font-size:16px;font-weight:700;letter-spacing:.03em;opacity:.55;pointer-events:none;z-index:40">Hecho con IA</div>';
-    html = html.replace('</body>', iaBadge + '</body>');
-  }
   return typeof kanvaConElementos === 'function' ? kanvaConElementos(html, l, idx, total, data) : html;
 }
 

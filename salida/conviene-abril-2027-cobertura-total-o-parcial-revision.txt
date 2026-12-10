@@ -1,0 +1,10 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (5):
+- [tasa] 80 % — «Renta imponible (80 %)»
+- [tasa] cien por ciento — «Desde la Renta 2028 ya no hay opción: todos cotizan sobre el cien por ciento.»
+- [tasa] 90 % — «• Parcial: sobre el 90 %.»
+- [fecha] 1 de julio de 2027 — «• Período cubierto: del 1 de julio de 2027 al 30 de junio de 2028.»
+- [fecha] 30 de junio de 2028 — «• Período cubierto: del 1 de julio de 2027 al 30 de junio de 2028.»
+
+Verificados:
+- 100 %: Régimen 14 A: los gastos rechazados (art. 21 LIR) se afectan con impuesto único de 40% o tributan en impuestos finales incrementados en 10%. (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_8809.htm)
+- Ley 21.133: Retención honorarios: 14,5% 2025, 15,25% 2026, 16% 2027, 17% 2028 (Ley 21.133). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_7297.htm)

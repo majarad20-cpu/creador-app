@@ -1,0 +1,31 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (15):
+- [norma] Ley 21.830 — «42 CdT · ingreso mínimo $553.553 (Ley 21.830)»
+- [monto legal] Tope: 4,75 × $553 — «Tope: 4,75 × $553.553 ÷ 12 = $219.115»
+- [monto legal] tope 4,75 — «50 CdT · tope 4,75 ingresos mínimos al año»
+- [tasa] diez por ciento — «AFP: diez por ciento va a tu cuenta, más la comisión de tu AFP.»
+- [tasa] siete por ciento — «Fonasa, siete por ciento: noventa mil ochocientos ochenta.»
+- [tasa] cero coma seis por ciento — «Y seguro de cesantía, cero coma seis por ciento porque tu contrato es indefinido: siete mil setecientos noventa.»
+- [tasa] 7 % — «Fonasa (7 %)»
+- [tasa] 0,6 % — «Seguro de cesantía (0,6 %)»
+- [norma] Ley 19.728 — «Cotización de salud 7 % · Ley 19.728 (seguro de cesantía)»
+- [tasa] cuatro por ciento — «Lo pasaste, así que pagas el cuatro por ciento menos una rebaja: dos mil ochocientos diecinueve.»
+- [tasa] 2,4 % — «Seguro de cesantía (2,4 %)»
+- [norma] Ley 21.735 — «Ley 19.728 · Ley 21.735»
+- [tasa] 50 % — «Haberes imponibles
+• Sueldo base: $950.000
+• 10 horas extra (jornada 42 h, recargo 50 %): $79.167
+• Bono por metas: $50.000
+• Gratificación (25 %, con tope mens»
+- [monto legal] tope mensual de $219 — «Haberes imponibles
+• Sueldo base: $950.000
+• 10 horas extra (jornada 42 h, recargo 50 %): $79.167
+• Bono por metas: $50.000
+• Gratificación (25 %, con tope mens»
+- [tasa] 3,5 % — «Tu empleador paga aparte el 2,4 % del seguro de cesantía y el 3,5 % de la reforma de pensiones.»
+
+Verificados:
+- 11,27 %: IDPC régimen general (art. 14 A): 27% para el AT 2027 (año comercial 2026). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_4708.htm)
+- 13,5 UTM: Código del Trabajo, art. 9: el contrato de trabajo debe constar por escrito en los plazos que indica; si no, el empleador puede ser multado con 1 a 5 UTM. (bcn.cl)
+- 25 %: Herencias y donaciones: tasas 1% a 25% (tramos hasta 80 UTA y sobre 1.200 UTA), recargo 20%/40% según parentesco (Ley 16.271). (sii.cl/preguntas_frecuentes/herencias/001_160_0332.htm)
+- recargo 50 %): $79.167: Retención honorarios: 14,5% 2025, 15,25% 2026, 16% 2027, 17% 2028 (Ley 21.133). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_7297.htm)
+- 10 %: Régimen 14 A: los gastos rechazados (art. 21 LIR) se afectan con impuesto único de 40% o tributan en impuestos finales incrementados en 10%. (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_8809.htm)
