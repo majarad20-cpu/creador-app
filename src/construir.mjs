@@ -38,6 +38,12 @@ const datos = [
     courier700: fs.existsSync(raiz + 'public/marca/fuentes/CourierPrime700-latin.woff2') ? b64(raiz + 'public/marca/fuentes/CourierPrime700-latin.woff2', 'font/woff2') : '',
     playfair: fs.existsSync(raiz + 'public/marca/fuentes/Playfair-latin.woff2') ? b64(raiz + 'public/marca/fuentes/Playfair-latin.woff2', 'font/woff2') : '',
   })};`,
+  `window.FUENTES_FA = ${JSON.stringify({
+    s: fs.existsSync(raiz + 'public/marca/fuentes/FA6-solid.woff2') ? b64(raiz + 'public/marca/fuentes/FA6-solid.woff2', 'font/woff2') : '',
+    r: fs.existsSync(raiz + 'public/marca/fuentes/FA6-regular.woff2') ? b64(raiz + 'public/marca/fuentes/FA6-regular.woff2', 'font/woff2') : '',
+    b: fs.existsSync(raiz + 'public/marca/fuentes/FA6-brands.woff2') ? b64(raiz + 'public/marca/fuentes/FA6-brands.woff2', 'font/woff2') : '',
+  })};`,
+  `window.FA_ICONOS = ${fs.existsSync(raiz + 'generador/fa-iconos.json') ? leer(raiz + 'generador/fa-iconos.json') : '{"s":{},"r":{},"b":{}}'};`,
   `window.FONDOS_MAN = ${JSON.stringify(fs.existsSync(dir + 'fondos-manuscrita') ? Object.fromEntries(fs.readdirSync(dir + 'fondos-manuscrita').filter((f) => f.endsWith('.webp')).map((f) => [f.slice(0, -5), b64(dir + 'fondos-manuscrita/' + f, 'image/webp')])) : {})};`,
   `window.FUENTES_EXTRA = ${JSON.stringify({titular: b64(raiz + 'public/fonts/titular.woff2', 'font/woff2'), texto: b64(raiz + 'public/fonts/texto.woff2', 'font/woff2'), textoBold: b64(raiz + 'public/fonts/texto-bold.woff2', 'font/woff2'), pixel: b64(raiz + 'public/fonts/pixel.woff2', 'font/woff2'), marca900: b64(raiz + 'public/fonts/marca-900.woff2', 'font/woff2'), marca600: b64(raiz + 'public/fonts/marca-600.woff2', 'font/woff2')})};`,
   `const FORMATOS_F = ${JSON.stringify(Object.fromEntries(Object.entries(FORMATOS).map(([k, v]) => [k, {nombre: v.nombre, ejemplo: v.ejemplo, reglas: v.reglas, temas: v.temas}])))};`,
@@ -60,6 +66,7 @@ const extra = `<script>${seguro(leer(dir + 'historieta.js'))}</script>\n<script>
 ${seguro(leer(dir + 'plan.js'))}
 ${seguro(leer(dir + 'galeria.js'))}
 ${seguro(leer(dir + 'manuscrita-preview.js'))}
+${seguro(leer(dir + 'elementos-kanva.js'))}
 ${seguro(leer(dir + 'plantillas-editorial.js'))}
 ${seguro(leer(dir + 'post.js'))}
 ${seguro(leer(dir + 'hyperframes.js'))}

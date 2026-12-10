@@ -824,6 +824,7 @@ body.sin-scroll{overflow:hidden}
   <section class="panel stack" id="carrEdInsp" aria-label="Editor de lámina editorial" hidden>
     <div class="tabs" role="tablist" aria-label="Qué editar">
       <button type="button" role="tab" data-cetab="lamina" aria-selected="true">Lámina</button>
+      <button type="button" role="tab" data-cetab="elementos" aria-selected="false">Elementos</button>
       <button type="button" role="tab" data-cetab="pie" aria-selected="false">Publicación</button>
     </div>
     <div id="carrEdInspector" class="stack"></div>
@@ -868,6 +869,7 @@ body.sin-scroll{overflow:hidden}
     <h2>Texto de publicación</h2>
     <p class="small" style="margin:0;color:var(--muted)">Cierra con el dato y su fuente legal, sin llamados a la acción ni 👇.</p>
     <textarea id="hfPie" rows="11" style="width:100%"></textarea>
+    <label class="note voz-toggle" for="hfHechoIa"><input type="checkbox" id="hfHechoIa" checked> Etiqueta «Hecho con IA»</label>
     <div id="hfAviso" class="msg" hidden></div>
     <button class="btn" id="hfCopiarPie" type="button">Copiar texto</button>
   </section>
@@ -966,6 +968,7 @@ body.sin-scroll{overflow:hidden}
     <h2>Texto de publicación</h2>
     <p class="small" style="margin:0;color:var(--muted)">Cierra con el dato y su fuente legal, sin llamados a la acción ni 👇.</p>
     <textarea id="postPie" rows="9" style="width:100%"></textarea>
+    <label class="note voz-toggle" for="postHechoIa"><input type="checkbox" id="postHechoIa" checked> Etiqueta «Hecho con IA»</label>
     <div id="postPieAviso" class="msg" hidden></div>
     <button class="btn" id="postCopiarPie" type="button">Copiar texto</button>
     <hr style="border:none;border-top:1px solid rgba(30,42,68,0.1);margin:6px 0">

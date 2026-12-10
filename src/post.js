@@ -95,7 +95,7 @@ var POST_PRESETS = [
   },
 ];
 
-var postEstado = Object.assign({fotoOsc: 62, escala: 'M', alinear: 'left', docId: null}, POST_PRESETS[0]);
+var postEstado = Object.assign({fotoOsc: 62, escala: 'M', alinear: 'left', hechoConIa: true, docId: null}, POST_PRESETS[0]);
 var postLogoImg = null;
 var postFotoImg = null;
 var postIniciado = false;
@@ -310,7 +310,7 @@ function postDibujar() {
     ctx.fillText('@creandogestion_contabilidad', padX, fY + 46);
     ctx.font = '700 22px ' + F;
     ctx.fillStyle = muted;
-    var accT = 'Guardar   ·   Compartir';
+    var accT = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
     ctx.fillText(accT, W - padX - ctx.measureText(accT).width, fY + 46);
     return;
   }
@@ -466,7 +466,7 @@ function postDibujar() {
 
   ctx.font = '700 22px ' + F;
   ctx.fillStyle = muted;
-  var accTxt = 'Guardar   ·   Compartir';
+  var accTxt = (postEstado.hechoConIa !== false ? 'Hecho con IA   ·   ' : '') + 'Guardar   ·   Compartir';
   ctx.fillText(accTxt, W - padX - ctx.measureText(accTxt).width, footY + 46);
 }
 
@@ -764,6 +764,7 @@ function postSyncInputs(sinUndo) {
   if ($('postBajada')) $('postBajada').value = postEstado.bajada;
   if ($('postFuente')) $('postFuente').value = postEstado.fuente;
   if ($('postPie')) $('postPie').value = postEstado.pie;
+  if ($('postHechoIa')) $('postHechoIa').checked = postEstado.hechoConIa !== false;
   if ($('postQuitarFoto')) $('postQuitarFoto').hidden = !postFotoImg;
   if ($('postFotoOscWrap')) $('postFotoOscWrap').hidden = !postFotoImg;
   if ($('postDeshacer')) $('postDeshacer').disabled = postUndoStack.length < 2;
@@ -913,6 +914,11 @@ function postRender() {
     bind('postBajada', 'bajada');
     bind('postFuente', 'fuente');
     bind('postPie', 'pie');
+    $('postHechoIa')?.addEventListener('change', function (e) {
+      postEstado.hechoConIa = !!e.target.checked;
+      postPushUndo();
+      postDibujar();
+    });
 
     $('postFoto')?.addEventListener('change', function (e) {
       var f = e.target.files && e.target.files[0];

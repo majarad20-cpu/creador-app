@@ -11,6 +11,7 @@ import {execFileSync} from 'node:child_process';
 import {pideAccion} from './organico.mjs';
 import {htmlTipografico} from './tipografico.mjs';
 import {htmlManuscrita} from './manuscrita.mjs';
+import {conElementos} from './elementos.mjs';
 
 const CHROME = [
   process.env.REMOTION_CHROME,
@@ -63,6 +64,21 @@ const logoPath = path.resolve('public/marca/logo.png');
 const logoUri = fs.existsSync(logoPath)
   ? `data:image/png;base64,${fs.readFileSync(logoPath).toString('base64')}`
   : '';
+
+// ===== Elementos tomados de KANVA: íconos (Font Awesome 6 sólido), insignias y variantes =====
+const faPath = path.resolve('public/marca/fuentes/FA6-solid.woff2');
+const FA_FONT = fs.existsSync(faPath) ? `@font-face{font-family:'FA6';font-weight:900;src:url(data:font/woff2;base64,${fs.readFileSync(faPath).toString('base64')}) format('woff2')}` : '';
+const FA_CODES = (() => { try { return JSON.parse(fs.readFileSync(path.resolve('generador/fa-codigos.json'), 'utf8')); } catch { return {}; } })();
+const ico = (n, extra = '') => (FA_CODES[n] ? `<span class="fa" ${extra}>&#x${FA_CODES[n]};</span>` : '');
+const INSIGNIAS = {
+  alerta: {i: 'triangle-exclamation', t: 'Alerta SII', bg: '#DC2626', fg: '#FFFFFF'},
+  propyme: {i: 'star', t: 'Pro Pyme', bg: '#F8B028', fg: '#131f36'},
+  dato: {i: 'lightbulb', t: 'Dato clave', bg: '#1E2A44', fg: '#FCC03C'},
+  laboral: {i: 'briefcase', t: 'Laboral', bg: '#0f766e', fg: '#FFFFFF'},
+  plazo: {i: 'calendar-day', t: 'Plazo', bg: '#d9480f', fg: '#FFFFFF'},
+};
+const insignia = (k) => { const b = INSIGNIAS[k]; return b ? `<div style="margin-bottom:22px"><span class="insig" style="background:${b.bg};color:${b.fg}">${ico(b.i)} ${b.t}</span></div>` : ''; };
+const numOf = (v) => typeof v === 'number' ? v : parseFloat(String(v ?? '').replace(/\./g, '').replace(',', '.').replace(/[^0-9.\-]/g, '')) || 0;
 
 const cuenta = d.cuenta || '@creandogestion_contabilidad';
 const categoria = d.categoria || 'CONTABILIDAD CHILE';
@@ -257,6 +273,78 @@ const CSS_BASE = `
   .def-txt { font-size: 34px; font-weight: 700; line-height: 1.36; color: #1e293b; }
   .def-ej { margin-top: 28px; border-left: 8px solid #F8B028; background: #ffffff; border-radius: 0 22px 22px 0; padding: 22px 28px; font-size: 27px; font-weight: 700; color: #334155; line-height: 1.35; }
   .tips-n { font-size: 150px; font-weight: 900; color: #F8B028; line-height: 0.9; letter-spacing: -4px; }
+
+  ${FA_FONT}
+  .fa{font-family:'FA6';font-weight:900;font-style:normal;line-height:1;display:inline-block}
+  .insig{display:inline-flex;align-items:center;gap:12px;font-weight:900;font-size:24px;letter-spacing:1px;text-transform:uppercase;padding:10px 22px;border-radius:999px;box-shadow:0 8px 18px rgba(0,0,0,.12)}
+  .tile{width:120px;height:120px;border-radius:30px;background:#1E2A44;color:#F8B028;display:flex;align-items:center;justify-content:center;font-size:58px;box-shadow:0 14px 30px rgba(30,42,68,.22);margin-bottom:30px}
+  .slide.dark .tile{background:#F8B028;color:#131f36}
+  /* Variantes decorativas (KANVA) */
+  .v-banda{position:absolute;left:0;right:0;top:0;height:150px;background:#1E2A44;z-index:1}
+  .slide.dark .v-banda{background:#F8B028}
+  .v-lateral{position:absolute;left:0;top:0;bottom:0;width:34px;background:#F8B028;z-index:1}
+  .v-marco{position:absolute;inset:18px;border:14px solid #1E2A44;border-radius:28px;z-index:1;pointer-events:none}
+  .slide.dark .v-marco{border-color:#F8B028}
+  .v-geo1{position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:#F8B028;opacity:.9;z-index:1}
+  .v-geo2{position:absolute;left:-60px;bottom:120px;width:180px;height:180px;background:#d9480f;transform:rotate(18deg);border-radius:28px;opacity:.85;z-index:1}
+  .v-geo3{position:absolute;right:120px;bottom:-70px;width:160px;height:160px;border-radius:50%;border:22px solid #1E2A44;opacity:.25;z-index:1}
+  .v-num{position:absolute;right:30px;bottom:60px;font-size:520px;font-weight:900;line-height:.8;color:#1E2A44;opacity:.07;z-index:1;letter-spacing:-20px}
+  .slide.dark .v-num{color:#F8B028;opacity:.12}
+  .v-degradado{position:absolute;inset:0;background:linear-gradient(160deg,rgba(248,176,40,.35),rgba(217,72,15,.12) 50%,transparent 75%);z-index:0}
+  .slide.v-banda-on .top .pill{background:rgba(255,255,255,.14);color:#F8B028;border-color:rgba(248,176,40,.4)}
+  .slide.v-banda-on .top .prog{color:#cbd5e1}
+  /* Íconos en grilla */
+  .ico-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:8px}
+  .ico-grid.c3{grid-template-columns:1fr 1fr 1fr}
+  .ico-cell{background:#fff;border-radius:28px;padding:40px 26px;text-align:center;box-shadow:0 12px 28px rgba(30,42,68,.08);border:2px solid rgba(30,42,68,.08)}
+  .ico-cell .fa{font-size:84px;color:#d9480f;margin-bottom:16px}
+  .ico-cell .t{font-size:33px;font-weight:800;line-height:1.25;color:#131f36}
+  .ico-cell .d{font-size:24px;font-weight:600;line-height:1.3;color:#475569;margin-top:6px}
+  /* Gráfico de barras */
+  .bars{display:flex;flex-direction:column;gap:22px;margin-top:10px}
+  .bar-row{display:grid;grid-template-columns:200px 1fr 190px;align-items:center;gap:18px}
+  .bar-lab{font-size:32px;font-weight:800;text-align:right;color:#131f36}
+  .bar-track{height:70px;border-radius:14px;background:rgba(30,42,68,.08);overflow:hidden}
+  .bar-fill{height:100%;border-radius:14px;background:#1E2A44;opacity:.8}
+  .bar-fill.max{background:#d9480f;opacity:1}
+  .bar-val{font-size:34px;font-weight:900;color:#131f36}
+  .slide.dark .bar-lab,.slide.dark .bar-val{color:#fff}
+  .slide.dark .bar-track{background:rgba(255,255,255,.12)}
+  .slide.dark .bar-fill{background:#94A3B8}
+  .slide.dark .bar-fill.max{background:#F8B028}
+  /* Medidor */
+  .meter-top{display:flex;justify-content:space-between;align-items:flex-end;margin:10px 0 18px}
+  .meter-lvl{font-size:32px;font-weight:900;letter-spacing:1px}
+  .meter-pct{font-size:90px;font-weight:900;line-height:1}
+  .meter-track{height:58px;border-radius:30px;background:rgba(30,42,68,.1);border:2px solid rgba(30,42,68,.12);overflow:hidden}
+  .meter-fill{height:100%;border-radius:30px}
+  .meter-lbls{display:flex;justify-content:space-between;font-size:25px;font-weight:800;letter-spacing:2px;opacity:.6;margin-top:12px}
+  /* Línea de tiempo */
+  .tline{position:relative;display:flex;flex-direction:column;gap:22px;padding-left:40px;margin-top:10px}
+  .tline::before{content:'';position:absolute;left:14px;top:12px;bottom:12px;width:5px;background:#F8B028;border-radius:3px}
+  .tl-it{position:relative;background:#fff;border-radius:22px;padding:20px 26px;box-shadow:0 10px 24px rgba(30,42,68,.07)}
+  .tl-it::before{content:'';position:absolute;left:-36px;top:26px;width:22px;height:22px;border-radius:50%;background:#d9480f;border:5px solid #fef0c7}
+  .tl-f{font-size:25px;font-weight:900;letter-spacing:1.5px;color:#d9480f;text-transform:uppercase}
+  .tl-q{font-size:33px;font-weight:700;color:#131f36;margin-top:4px;line-height:1.3}
+  /* Cálculo */
+  .calc{background:#fff;border-radius:28px;padding:26px 34px;box-shadow:0 16px 36px rgba(30,42,68,.1);border:2px solid rgba(30,42,68,.08)}
+  .calc-r{display:flex;justify-content:space-between;gap:20px;font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px dashed #e2e8f0;color:#131f36}
+  .calc-r .op{display:inline-block;width:44px;font-weight:900;color:#d9480f}
+  .calc-r.tot{border-bottom:none;border-top:4px solid #1E2A44;margin-top:8px;padding-top:20px;font-size:46px;font-weight:900}
+  .calc-r.tot .v{color:#d9480f}
+  /* Quiz */
+  .quiz{display:flex;flex-direction:column;gap:18px;margin-top:8px}
+  .qopt{display:flex;align-items:center;gap:24px;background:#fff;border-radius:26px;padding:28px 30px;font-size:35px;font-weight:800;color:#131f36;border:3px solid rgba(30,42,68,.1);box-shadow:0 10px 24px rgba(30,42,68,.06)}
+  .qopt .l{width:58px;height:58px;border-radius:50%;background:#1E2A44;color:#F8B028;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:28px;flex-shrink:0}
+  .qopt.ok{border-color:#16a34a;background:#f0fdf4}
+  .qopt.ok .l{background:#16a34a;color:#fff}
+  .qopt.no{opacity:.45}
+  /* Mini caso */
+  .caso{display:flex;flex-direction:column;gap:18px}
+  .caso-it{display:grid;grid-template-columns:200px 1fr;border-radius:24px;overflow:hidden;box-shadow:0 12px 28px rgba(30,42,68,.08)}
+  .caso-e{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;font-weight:900;font-size:23px;letter-spacing:1.5px;color:#fff;text-transform:uppercase;padding:16px}
+  .caso-e .fa{font-size:40px}
+  .caso-t{background:#fff;padding:30px 30px;font-size:32px;font-weight:700;line-height:1.35;color:#131f36}
   /* Cierre orgánico */
   .cierre-wrap {
     flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
@@ -287,6 +375,61 @@ const MARCADOR_SVG = `<svg width="28" height="28" viewBox="0 0 24 24" fill="none
 const AVION_SVG = `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></svg>`;
 
 function renderCuerpo(l, idx) {
+  const cab = `${insignia(l.insignia)}${l.icono ? `<div class="tile">${ico(l.icono)}</div>` : ''}`;
+  if (l.tipo === 'iconos') {
+    const it = l.items || [];
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="ico-grid ${it.length > 4 && it.length % 3 === 0 ? 'c3' : ''}">${it.map((x) => `<div class="ico-cell">${ico(x.icono)}<div class="t">${em(x.texto || x.t)}</div>${x.detalle ? `<div class="d">${em(x.detalle)}</div>` : ''}</div>`).join('')}</div>
+      ${l.nota ? `<div class="nota-pie">${em(l.nota)}</div>` : ''}${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'grafico') {
+    const rows = (l.items || []).map((r) => [r[0], r[1], numOf(r[2] ?? r[1])]);
+    const max = Math.max(1, ...rows.map((r) => r[2]));
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="bars">${rows.map((r) => `<div class="bar-row"><div class="bar-lab">${esc(r[0])}</div><div class="bar-track"><div class="bar-fill ${r[2] === max ? 'max' : ''}" style="width:${Math.max(3, (100 * r[2]) / max)}%"></div></div><div class="bar-val">${esc(r[1])}</div></div>`).join('')}</div>
+      ${l.texto ? `<div class="lead" style="margin-top:28px">${em(l.texto)}</div>` : ''}${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'medidor') {
+    const pct = Math.min(100, Math.max(0, numOf(l.valor)));
+    const col = pct < 40 ? '#16A34A' : pct < 70 ? '#F8B028' : '#DC2626';
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="meter-top"><div class="meter-lvl" style="color:${col}">${esc(l.nivel || '')}</div><div class="meter-pct" style="color:${col}">${pct}%</div></div>
+      <div class="meter-track"><div class="meter-fill" style="width:${Math.max(6, pct)}%;background:${col}"></div></div>
+      <div class="meter-lbls"><span>BAJO</span><span>MEDIO</span><span>ALTO</span></div>
+      ${l.texto ? `<div class="lead" style="margin-top:30px">${em(l.texto)}</div>` : ''}${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'linea') {
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="tline">${(l.items || []).map((x) => `<div class="tl-it"><div class="tl-f">${esc(x[0])}</div><div class="tl-q">${em(x[1])}</div></div>`).join('')}</div>
+      ${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'calculo') {
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="calc">${(l.items || []).map((x) => `<div class="calc-r"><span><span class="op">${esc(x[0])}</span>${esc(x[1])}</span><span>${esc(x[2])}</span></div>`).join('')}
+      ${l.total ? `<div class="calc-r tot"><span>${esc(l.total[0])}</span><span class="v">${esc(l.total[1])}</span></div>` : ''}</div>
+      ${l.texto ? `<div class="nota-pie">${em(l.texto)}</div>` : ''}${l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'quiz' || l.tipo === 'quizrespuesta') {
+    const resp = l.tipo === 'quizrespuesta';
+    return `${cab}${resp ? `<div style="margin-bottom:18px"><span class="insig" style="background:#16a34a;color:#fff">${ico('square-check')} Respuesta</span></div>` : `<div style="margin-bottom:18px"><span class="insig" style="background:#1E2A44;color:#F8B028">${ico('circle-question')} Quiz</span></div>`}
+      <div class="h2">${em(l.pregunta)}</div>
+      <div class="quiz">${(l.opciones || []).map((o, j) => `<div class="qopt ${resp ? (j === l.correcta ? 'ok' : 'no') : ''}"><span class="l">${resp && j === l.correcta ? ico('check') : 'ABCD'[j]}</span><span>${em(o)}</span></div>`).join('')}</div>
+      ${resp && l.explicacion ? `<div class="lead" style="margin-top:26px">${em(l.explicacion)}</div>` : ''}${!resp && l.texto ? `<div class="nota-pie">${em(l.texto)}</div>` : ''}${resp && l.fuente ? `<div><span class="fuente">Fuente: ${esc(l.fuente)}</span></div>` : ''}`;
+  }
+  if (l.tipo === 'caso') {
+    const cols = ['#64748b', '#DC2626', '#16a34a', '#1E2A44'];
+    const icos = ['user', 'triangle-exclamation', 'circle-check', 'flag-checkered'];
+    return `${cab}<div class="h2">${em(l.titulo)}</div>
+      <div class="caso">${(l.etapas || []).map((x, j) => `<div class="caso-it"><div class="caso-e" style="background:${x.color || cols[j % 4]}">${ico(x.icono || icos[j % 4])}${esc(x.etapa)}</div><div class="caso-t">${em(x.texto)}</div></div>`).join('')}</div>
+      ${l.nota ? `<div class="nota-pie">${em(l.nota)}</div>` : ''}`;
+  }
+  const base = renderCuerpoBase(l, idx);
+  if (!cab) return base;
+  if (l.tipo === 'portada') return base.replace('<div class="h1"', cab + '<div class="h1"');
+  return base.replace(/^\s*/, cab);
+}
+
+function renderCuerpoBase(l, idx) {
   if (l.tipo === 'portada') {
     const dark = l.fondo !== 'claro';
     return `
@@ -555,8 +698,9 @@ function htmlLamina(l, idx) {
 <html lang="es">
 <head><meta charset="utf-8"><style>${CSS_BASE}</style></head>
 <body>
-  <div class="slide ${dark ? 'dark' : ''}">
+  <div class="slide ${dark ? 'dark' : ''} ${l.variante === 'banda' ? 'v-banda-on' : ''}">
     <div class="dots"></div>
+    ${l.variante === 'banda' ? '<div class="v-banda"></div>' : ''}${l.variante === 'lateral' ? '<div class="v-lateral"></div>' : ''}${l.variante === 'marco' ? '<div class="v-marco"></div>' : ''}${l.variante === 'geometrico' ? '<div class="v-geo1"></div><div class="v-geo2"></div><div class="v-geo3"></div>' : ''}${l.variante === 'degradado' ? '<div class="v-degradado"></div>' : ''}${l.marca ? `<div class="v-num">${esc(l.marca)}</div>` : ''}
     ${!esCierre ? `
       <div class="top">
         <span class="pill">${esc(l.etiquetaTop || categoria)}</span>
@@ -599,7 +743,7 @@ try {
       : estilo === 'manuscrita'
         ? htmlManuscrita(lam, i, total, {cuenta, serie: d.serie, soporte: d.soporte, logoUri})
         : htmlLamina(lam, i);
-    fs.writeFileSync(fHtml, html, 'utf8');
+    fs.writeFileSync(fHtml, conElementos(html, lam, i, total, d), 'utf8');
     execFileSync(
       CHROME,
       [
