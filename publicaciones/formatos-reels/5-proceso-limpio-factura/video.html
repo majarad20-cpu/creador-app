@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(120% 80% at 50% 0%,#fffaf0 0%,#fdf0d2 60%,#f9e3b0 100%);color:#111;font-family:T}
+#blob{position:absolute;inset:0}
+#step{position:absolute;left:70px;right:70px;top:80px;height:110px}
+#pill{position:absolute;left:70px;top:240px;font-family:M;font-weight:900;font-size:26px;letter-spacing:2px;color:#8a5a00;background:#fff;border:3px solid #e8cf94;border-radius:999px;padding:10px 22px}
+#hl{position:absolute;left:70px;right:70px;top:310px;font-family:M;font-weight:900;font-size:86px;line-height:1.04;letter-spacing:-1px}
+#hl .w{display:inline-block;margin-right:.22em}
+.c{color:#c47f00}
+#sub{position:absolute;left:70px;right:70px;top:540px;font-family:T;font-weight:700;font-size:36px;line-height:1.35;color:#57534e}
+#card{position:absolute;left:70px;right:70px;top:650px;min-height:300px;background:#fff;border:2px solid #ecd9a8;border-radius:30px;box-shadow:0 24px 60px rgba(138,90,0,.16);padding:34px 38px}
+.ch{display:flex;align-items:center;justify-content:space-between;font-family:M;font-weight:900;font-size:24px;letter-spacing:1.5px;color:#8a5a00;padding-bottom:18px;border-bottom:2px solid #f3e6c4}
+.rw{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:2px solid #f6eedb;font-family:T;font-weight:700;font-size:36px}
+.rw b{font-family:M;font-weight:900;font-size:40px}
+.rw.hi{background:#fef3c7;margin:0 -18px;padding:20px 18px;border-radius:16px;border:none}
+.cod{display:inline-block;font-family:M;font-weight:900;font-size:22px;color:#8a5a00;background:#fef3c7;border-radius:8px;padding:3px 10px;margin-right:14px}
+.tag{display:inline-block;font-family:M;font-weight:900;font-size:24px;border-radius:999px;padding:8px 18px}
+#nota{position:absolute;left:70px;right:70px;top:1290px;display:flex;align-items:center;gap:18px;font-family:T;font-weight:700;font-size:32px;line-height:1.3;color:#3d2a06;background:rgba(255,255,255,.7);border-radius:22px;padding:20px 26px;border:2px dashed #e8cf94}
+#nota i{font-style:normal;font-family:FA;font-size:36px;color:#c47f00}
+#norma{position:absolute;left:50px;right:50px;top:1760px;text-align:center;font-family:T;font-weight:700;font-size:25px;color:rgba(17,17,17,.55)}
+#cuenta{position:absolute;left:0;right:0;top:1830px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.45)}
+#cierre{position:absolute;inset:0;opacity:0;background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%)}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:#fff;border:4px solid #111;font-family:T;font-weight:700;font-size:30px;color:#111}
+</style></head>
+<body>
+<div id="main">
+ <div id="blob"></div>
+ <svg id="step" width="940" height="110" viewBox="0 0 940 110"></svg>
+ <div id="pill"></div>
+ <div id="hl"></div>
+ <div id="sub"></div>
+ <div id="card"></div>
+ <div id="nota"></div>
+ <div id="norma"></div>
+ <div id="cuenta">@creandogestion_contabilidad · ejemplo ficticio</div>
+</div>
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1;color:#111">CADA FACTURA DEJA HUELLA: <span style="color:#8a5a00">EN EL F29 Y EN LA RENTA.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1040px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px;color:#111">¿Dudas con tu caso? <span style="color:#8a5a00">Escríbenos</span></div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x));
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const ap=(t,a,d=0.4)=>{const k=ease(cl((t-a)/d));return `opacity:${k};transform:translateY(${(1-k)*26}px)`;};
+const pp=(t,a)=>t<a?'opacity:0;display:inline-block':`display:inline-block;transform:scale(${back((t-a)/0.35)})`;
+const SC=[
+ {t0:0,d:3.4,pill:'',hl:'El viaje de|<c>una factura</c>',sub:'Desde que vendes hasta tu Operación Renta, en 5 paradas.',norma:'',nota:''},
+ {t0:3.4,d:4.4,pill:'PASO 1 · EMITES',hl:'Vendes y emites la|<c>factura electrónica</c>',norma:'IVA 19 %: art. 14 DL 825 · ejemplo ficticio',nota:['&#xf0ac;','Queda informada al SII en el momento.']},
+ {t0:7.8,d:4.4,pill:'PASO 2 · SE REGISTRA',hl:'Aparece sola en tu|<c>registro de ventas</c>',norma:'Registro de Compras y Ventas: Res. Ex. SII N° 68 de 2017',nota:['&#xf46d;','No la digitas: el registro se alimenta de tus documentos electrónicos.']},
+ {t0:12.2,d:4.6,pill:'PASO 3 · PROPUESTA F29',hl:'El SII la suma a tu|<c>propuesta de F29</c>',norma:'PPM: art. 84 LIR · Pro Pyme General: tasa rebajada (Ley 21.755, Circ. SII 53/2025)',nota:['&#xf06e;','La propuesta se revisa siempre antes de enviarla.']},
+ {t0:16.8,d:4.4,pill:'PASO 4 · PAGAS',hl:'Pagas al mes siguiente|<c>hasta el día 20</c>',norma:'Art. 64 DL 825 · DS Hacienda 1.001 de 2006 · si no cumples, día 12',nota:['&#xf058;','Día 20 si eres facturador electrónico y declaras en sii.cl.']},
+ {t0:21.2,d:4.6,pill:'PASO 5 · OPERACIÓN RENTA',hl:'En abril, tus PPM|<c>vuelven a aparecer</c>',norma:'PPM: pagos a cuenta del impuesto anual (art. 84 LIR) · F22 en abril',nota:['&#xf3d1;','Los PPM que pagaste en el año se descuentan en tu F22.']},
+ {t0:25.8,d:3.6,pill:'RESUMEN',hl:'Una factura,|<c>cinco paradas</c>',norma:'',nota:''},
+];
+const TC=29.4, TOTAL=TC+3.8;
+const PASOS=['Factura','Registro','F29','Pago','Renta'];
+function hlHTML(s,t,t0){let i=0;return s.split('|').map(line=>{const c=line.startsWith('<c>');const tx=line.replace(/<\/?c>/g,'');return '<div>'+tx.split(' ').map(w=>{const a=t0+0.15+i*0.07;i++;const k=ease(cl((t-a)/0.4));return `<span class="w${c?' c':''}" style="opacity:${k};transform:translateY(${(1-k)*40}px)">${w}</span>`}).join('')+'</div>'}).join('');}
+function stepper(t,idx){
+ let s='';const x0=75,x1=865,n=5,dx=(x1-x0)/(n-1);
+ s+=`<line x1="${x0}" y1="36" x2="${x1}" y2="36" stroke="#ecd9a8" stroke-width="8" stroke-linecap="round"/>`;
+ const sc=SC[idx];const prog=idx<1?0:(idx>=6?4:(idx-1)+ease(cl((t-sc.t0)/0.6))*0);
+ const target=idx<1?0:Math.min(4,idx-1);const k=idx<1?0:ease(cl((t-sc.t0)/0.7));const pv=Math.max(0,target-1);const pos=idx>=6?4:pv+(target-pv)*k;
+ if(idx>=1) s+=`<line x1="${x0}" y1="36" x2="${x0+dx*pos}" y2="36" stroke="#F8B028" stroke-width="8" stroke-linecap="round"/>`;
+ for(let i=0;i<n;i++){const x=x0+i*dx;const done=idx>=1&&i<=pos+0.01;const cur=idx>=1&&idx<6&&i===target;
+  s+=`<circle cx="${x}" cy="36" r="${cur?24:18}" fill="${done?'#F8B028':'#fff'}" stroke="${done?'#c47f00':'#e2c98a'}" stroke-width="5"/>`;
+  if(done&&!cur) s+=`<text x="${x}" y="45" text-anchor="middle" font-family="M" font-weight="900" font-size="22" fill="#111">✓</text>`;
+  s+=`<text x="${x}" y="96" text-anchor="middle" font-family="M" font-weight="900" font-size="24" fill="${cur?'#111':'#a8926a'}">${PASOS[i]}</text>`;}
+ return s;
+}
+function card(t,i,t0){const l=t-t0;
+ if(i===0){return `<div style="text-align:center;padding:20px 0"><div style="${ap(t,t0+1.0)}"><span style="font-family:FA;font-size:120px;color:#c47f00">&#xf543;</span></div><div style="font-family:M;font-weight:900;font-size:33px;margin-top:20px;${ap(t,t0+1.3)}">Factura → Registro → F29 → Pago → Renta</div></div>`;}
+ if(i===1){return `<div class="ch" style="${ap(t,t0+0.5)}"><span>FACTURA ELECTRÓNICA N° 1520</span><span>${l>2.6?`<span class="tag" style="background:#dcfce7;color:#15803d;${pp(t,t0+2.6)}">✓ EMITIDA</span>`:''}</span></div>
+  <div style="font-family:T;font-weight:700;font-size:28px;color:#78716c;padding-top:14px;${ap(t,t0+0.7)}">Cliente: Comercial Cachapoal Ltda.</div>
+  <div class="rw" style="${ap(t,t0+1.0)}"><span>Neto</span><b>$1.000.000</b></div>
+  <div class="rw" style="${ap(t,t0+1.4)}"><span>IVA 19 %</span><b>$190.000</b></div>
+  <div class="rw hi" style="${ap(t,t0+1.8)}"><span style="font-family:M;font-weight:900">Total</span><b>$1.190.000</b></div>`;}
+ if(i===2){const rows=[['Factura 1518','$350.000',0.6],['Factura 1519','$820.000',0.8]];
+  return `<div class="ch" style="${ap(t,t0+0.4)}"><span>REGISTRO DE VENTAS · DICIEMBRE</span><span>3 DOC.</span></div>`+rows.map(([a,b,d])=>`<div class="rw" style="color:#a8a29e;${ap(t,t0+d)}"><span>${a}</span><b style="color:#a8a29e">${b}</b></div>`).join('')+
+  `<div class="rw hi" style="${ap(t,t0+1.4,0.5)};${l>1.4&&l<2.4?'box-shadow:0 0 0 4px #F8B028':''}"><span><span class="tag" style="background:#F8B028;margin-right:14px">NUEVA</span>Factura 1520</span><b>$1.190.000</b></div>
+  <div style="font-family:T;font-weight:700;font-size:28px;color:#8a5a00;padding-top:16px;${ap(t,t0+2.2)}">IVA de esta factura: $190.000</div>`;}
+ if(i===3){return `<div class="ch" style="${ap(t,t0+0.4)}"><span>PROPUESTA F29 · DICIEMBRE</span><span>APORTE DE ESTA FACTURA</span></div>
+  <div class="rw" style="${ap(t,t0+0.9)}"><span><span class="cod">538</span>Débito fiscal</span><b>$190.000</b></div>
+  <div class="rw" style="${ap(t,t0+1.4)}"><span><span class="cod">563</span>Base PPM (neto)</span><b>$1.000.000</b></div>
+  <div class="rw" style="${ap(t,t0+1.9)}"><span><span class="cod">115</span>Tasa PPM</span><b>0,125 %</b></div>
+  <div class="rw hi" style="${ap(t,t0+2.4)}"><span><span class="cod" style="background:#fff">62</span>PPM</span><b>$1.250</b></div>`;}
+ if(i===4){const k=back((l-0.7)/0.45);
+  return `<div style="display:flex;gap:40px;align-items:center">
+   <div style="width:270px;flex-shrink:0;border:3px solid #ecd9a8;border-radius:26px;overflow:hidden;text-align:center;transform:scale(${l>0.7?k:0.01})"><div style="background:#F8B028;font-family:M;font-weight:900;font-size:26px;padding:10px">ENERO</div><div style="font-family:M;font-weight:900;font-size:140px;line-height:1.1">20</div></div>
+   <div style="flex:1"><div class="rw" style="${ap(t,t0+1.3)}"><span>IVA</span><b style="font-size:30px">$190.000 − tu crédito</b></div><div class="rw" style="border:none;${ap(t,t0+1.8)}"><span>PPM</span><b>$1.250</b></div>
+   <div style="${ap(t,t0+2.4)}"><span class="tag" style="background:#dcfce7;color:#15803d">✓ F29 PAGADO</span></div></div></div>`;}
+ if(i===5){const M=['E','F','M','A','M','J','J','A','S','O','N','D'];
+  return `<div class="ch" style="${ap(t,t0+0.3)}"><span>PPM PAGADOS EN EL AÑO</span><span>12 MESES</span></div>
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:14px;padding:22px 0">${M.map((m,j)=>{const a=t0+0.6+j*0.12;const on=t>=a;return `<div style="text-align:center;border-radius:16px;padding:12px 0;font-family:M;font-weight:900;font-size:30px;background:${on?'#fef3c7':'#faf6ec'};border:3px solid ${on?'#F8B028':'#eee3c8'};${pp(t,a)};display:block">${m}<div style="font-size:18px;color:#8a5a00;margin-top:2px">PPM</div></div>`}).join('')}</div>
+  <div style="text-align:center;font-family:FA;font-size:44px;color:#c47f00;${ap(t,t0+2.2)}">&#xf063;</div>
+  <div class="rw hi" style="margin-top:12px;${ap(t,t0+2.5)}"><span style="font-family:M;font-weight:900">F22 · abril</span><b style="font-size:30px">− PPM del año</b></div>`;}
+ if(i===6){const N=[['&#xf543;','Factura','La emites'],['&#xf46d;','Registro','Aparece sola'],['&#xf1ec;','F29','Mes a mes'],['&#xf058;','Pago','Hasta el día 20'],['&#xf3d1;','F22','Una vez al año']];
+  return N.map(([ic,a,b],j)=>{const at=t0+0.3+j*0.35;return `<div style="display:flex;align-items:center;gap:26px;${ap(t,at)}"><div style="width:96px;height:96px;border-radius:24px;background:#fef3c7;border:3px solid #F8B028;display:flex;align-items:center;justify-content:center;font-family:FA;font-size:44px;color:#8a5a00">${ic}</div><div><div style="font-family:M;font-weight:900;font-size:44px">${a}</div><div style="font-family:T;font-weight:700;font-size:28px;color:#78716c">${b}</div></div></div>${j<4?`<div style="width:3px;height:22px;background:#F8B028;margin:6px 0 6px 47px;${ap(t,at+0.15)}"></div>`:''}`}).join('');}
+ return '';}
+window.render=t=>{
+ const a=50+18*Math.sin(t*0.5),b=25+12*Math.cos(t*0.4);
+ $('#blob').style.background=`radial-gradient(40% 25% at ${a}% ${b}%,rgba(248,176,40,.22),rgba(248,176,40,0) 70%),radial-gradient(45% 30% at ${100-a}% ${80-b/3}%,rgba(255,211,107,.28),rgba(255,211,107,0) 70%)`;
+ const c=$('#cierre'),m=$('#main');const cOn=t>=TC;c.style.opacity=cOn?cl((t-TC)/0.4):0;m.style.opacity=cOn?1-cl((t-TC)/0.4):1;
+ if(cOn){const cc=t-TC,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;if(cc>0.5)return;}
+ let i=0;for(let k=0;k<SC.length;k++) if(t>=SC[k].t0) i=k;
+ const sc=SC[i],l=t-sc.t0;const out=cl((t-(sc.t0+sc.d-0.3))/0.3);const fade=i<SC.length-1?1-out:1;
+ $('#step').innerHTML=stepper(t,i);$('#step').style.opacity=i===0?cl((t-2.4)/0.5)*0.6:1;
+ $('#pill').textContent=sc.pill;$('#pill').style.cssText=sc.pill?`opacity:${ease(cl(l/0.3))*fade};transform:translateX(${(1-ease(cl(l/0.3)))*-30}px)`:'opacity:0';
+ $('#hl').innerHTML=hlHTML(sc.hl,t,sc.t0);$('#hl').style.opacity=fade;$('#hl').style.top=i===0?'560px':'310px';$('#hl').style.fontSize=i===0?'120px':'86px';
+ $('#sub').innerHTML=sc.sub||'';$('#sub').style.cssText=sc.sub?`top:860px;${ap(t,sc.t0+0.9)}`:'opacity:0';
+ $('#card').innerHTML=card(t,i,sc.t0);
+ const ck=ease(cl((l-0.2)/0.5));$('#card').style.opacity=ck*fade;$('#card').style.transform=`translateY(${(1-ck)*60}px)`;$('#card').style.top=i===0?'1050px':'650px';
+ if(i===0){$('#card').style.background='transparent';$('#card').style.boxShadow='none';$('#card').style.border='none';}else{$('#card').style.background='#fff';$('#card').style.boxShadow='0 24px 60px rgba(138,90,0,.16)';$('#card').style.border='2px solid #ecd9a8';}
+ if(sc.nota){$('#nota').innerHTML=`<i>${sc.nota[0]}</i><span>${sc.nota[1]}</span>`;const nk=ease(cl((l-2.6)/0.4));$('#nota').style.opacity=nk*fade;$('#nota').style.transform=`translateY(${(1-nk)*20}px)`;}else $('#nota').style.opacity=0;
+ $('#norma').textContent=sc.norma;$('#norma').style.opacity=sc.norma?cl((l-0.4)/0.4)*fade:0;
+};
+window.TOTAL=TOTAL;window.ST={};window.TC=TC;
+render(0);
+</script>
+</body></html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:M;src:url(a/marca-600.woff2);font-weight:600}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%);font-family:T;color:#111}
+#hdr{position:absolute;left:60px;right:60px;top:70px}
+#hdr h1{font-family:M;font-weight:900;font-size:58px;line-height:1.05}
+.barra{margin-top:20px;height:8px;border-radius:8px;background:rgba(17,17,17,.12);overflow:hidden}
+.barra i{display:block;height:100%;width:0;background:#c47f00}
+#card{position:absolute;left:60px;right:60px;top:250px;height:760px;background:#fff;border-radius:30px;box-shadow:0 22px 50px rgba(17,17,17,.12);overflow:hidden}
+.chead{display:flex;align-items:center;gap:16px;padding:22px 30px;border-bottom:2px solid #eee}
+.chead .t1{font-family:M;font-weight:900;font-size:34px}
+.chead .t2{font-family:T;font-weight:700;font-size:22px;color:#8a5a00}
+.chead .ej{margin-left:auto;font-family:M;font-weight:900;font-size:18px;letter-spacing:2px;color:#999}
+.bloque{font-family:M;font-weight:900;font-size:26px;letter-spacing:1.5px;color:#fff;background:#111;padding:12px 30px}
+.rows{padding:10px 30px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-bottom:2px dashed #e5e5e5}
+.row .c{font-family:T;font-weight:700;font-size:36px}
+.row .m{font-family:M;font-weight:900;font-size:40px;white-space:nowrap}
+.row .calc{display:block;font-family:T;font-weight:700;font-size:25px;color:#666;margin-top:6px}
+.row.tot{background:#fef3c7;margin:0 -30px;padding:18px 30px;border-bottom:none}
+.row.tot .m{color:#8a5a00}
+.neg{color:#b91c1c}
+.ok{color:#15803d}
+.paso{display:flex;align-items:center;gap:18px;font-family:M;font-weight:900;font-size:38px;padding:18px 0;border-bottom:2px dashed #e5e5e5}
+.paso .n{width:52px;height:52px;border-radius:50%;background:#16a34a;color:#fff;font-size:28px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tach{text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:#dc2626;color:#999}
+#escena{position:absolute;left:60px;right:60px;top:1035px;height:420px;border-radius:30px;background:#efe2c4;overflow:hidden}
+#escena .lugar{position:absolute;top:16px;left:0;right:0;text-align:center;font-family:M;font-weight:900;font-size:22px;letter-spacing:2px;color:#5b4520}
+#bubble{position:absolute;left:60px;right:60px;top:1475px;min-height:190px;background:#fff;border-radius:26px;border-left:12px solid #111;padding:22px 30px;box-shadow:0 14px 34px rgba(17,17,17,.12)}
+#bubble .who{font-family:M;font-weight:900;font-size:24px;letter-spacing:1.5px}
+#bubble .txt{font-family:T;font-weight:700;font-size:38px;line-height:1.28;margin-top:8px}
+#norma{position:absolute;left:50px;right:50px;top:1700px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.62)}
+#cuenta{position:absolute;left:60px;top:1800px;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.55)}
+/* gancho */
+#gancho{position:absolute;inset:0;opacity:0}
+.gcard{position:absolute;left:60px;right:60px;top:300px;background:#fff;border-radius:34px;padding:44px 46px;box-shadow:0 22px 50px rgba(17,17,17,.15);border-top:14px solid #F8B028}
+.pill{display:inline-block;font-family:M;font-weight:900;font-size:26px;padding:10px 22px;border-radius:999px;background:#fee2e2;color:#b91c1c;letter-spacing:1.5px}
+.hl{background:#F8B028;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* cierre */
+#cierre{position:absolute;inset:0;opacity:0}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:rgba(255,255,255,.92);border:2px solid rgba(17,17,17,.18);font-family:T;font-weight:700;font-size:30px}
+.fade{opacity:0}
+</style></head>
+<body>
+<div id="main">
+  <div id="hdr"><h1>¿Me están descontando de más?</h1><div class="barra"><i id="bar"></i></div></div>
+  <div id="card"><div class="chead"><span style="font-family:FA;font-size:34px;color:#c47f00">&#xf1ec;</span><div><div class="t1">LIQUIDACIÓN DE SUELDO</div><div class="t2">Supermercados XZ · dic. 2026 (caso ficticio)</div></div><div class="ej">EJEMPLO</div></div><div id="cbody"></div></div>
+  <div id="escena"><div class="lugar">&#x1F4CD; RECURSOS HUMANOS · SUPERMERCADOS XZ</div><svg id="svg" width="960" height="420" viewBox="0 0 960 420"></svg></div>
+  <div id="bubble"><div class="who" id="who"></div><div class="txt" id="txt"></div></div>
+  <div id="norma"></div>
+  <div id="cuenta">@creandogestion_contabilidad</div>
+</div>
+
+<div id="gancho">
+  <div style="position:absolute;left:0;right:0;top:90px;text-align:center"><img src="a/logo.png" style="height:110px"></div>
+  <div class="gcard">
+    <div class="pill">● LIQUIDACIÓN DE SUELDO</div>
+    <div style="font-family:M;font-weight:900;font-size:86px;line-height:1.04;margin-top:30px">¡¿ME ESTÁN <span class="hl">DESCONTANDO DE MÁS</span>?!</div>
+    <div style="font-family:M;font-weight:900;font-size:40px;line-height:1.2;margin-top:28px;color:#1a1a1a">Trabajé todo el mes, con horas extra… ¡y domingos!</div>
+    <div style="display:inline-block;margin-top:28px;background:#fef3c7;border:3px solid #F8B028;border-radius:16px;padding:12px 22px;font-family:M;font-weight:900;font-size:32px;color:#b91c1c">$891.949 → $743.307 · ¿$148.642?</div>
+  </div>
+  <svg id="svgG" style="position:absolute;left:60px;top:1150px" width="960" height="420" viewBox="0 0 960 420"></svg>
+</div>
+
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1">TU LIQUIDACIÓN NO ES UN MISTERIO: <span style="color:#8a5a00">SON SUMAS Y RESTAS CON LEY.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1000px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px">¿Dudas con tu caso? Escríbenos</div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+
+<script>
+const B='Bárbara', J='Javier (RRHH)';
+const $=s=>document.querySelector(s);
+const fmt=n=>'$'+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+// escenas: t0, dur, bloque, rows/pasos, bubbles [{w,txt,at}], norma, enojada
+const S=[
+ {t0:10.34,d:18.51,bloque:'',rows:[{c:'Total haberes',m:'$891.949',at:0.53},{c:'Líquido recibido',m:'$743.307',at:1.59},{c:'¿Dónde quedaron?',m:'$148.642',cls:'neg',at:2.64,tot:1}],
+  bub:[{"w": J, "txt": "Siéntate, Bárbara. Te la explico línea por línea y vas a ver dónde está cada peso.", "at": 0.25}, {"w": B, "txt": "Dice que gané $891.949 y me llegaron $743.307. ¿Dónde quedaron $148.642?", "at": 6.82}],norma:'',enojada:1},
+ {t0:28.85,d:8.2,bloque:'HABERES IMPONIBLES',rows:[{c:'Días trabajados',m:'30 (mes completo)',at:0.27},{c:'Sueldo base',m:'$578.000',calc:'Contrato indefinido · jornada 42 h · 30 días',at:1.09}],
+  bub:[{"w": J, "txt": "Trabajaste el mes completo, 30 días: te corresponde tu sueldo base entero, $578.000.", "at": 0.25}],norma:'Art. 42 CdT · ingreso mínimo $553.553 (Ley 21.830)'},
+ {t0:37.05,d:25.56,bloque:'CÁLCULO · 10 HORAS EXTRA = $48.167',pasos:[['1','578.000 ÷ 30 = $19.267 por día',1.53],['2','× 28 días (4 semanas) = $539.467',5.11],['3','÷ 168 horas (4 × 42) = $3.211 la hora',8.69],['4','× 1,5 (recargo 50 %) = $4.817',12.27],['5','× 10 horas = $48.167',15.85]],
+  bub:[{"w": J, "txt": "A ver, calculemos tus horas extra. Hiciste 10 en días normales.", "at": 0.25}, {"w": J, "txt": "Tu hora normal vale $3.211. Con el recargo del 50 %, cada hora extra vale $4.817. Por 10 horas: $48.167.", "at": 5.93}],norma:'Art. 32 CdT · fórmula DT, jornada 42 h (factor 0,0083333)'},
+ {t0:62.61,d:13.64,bloque:'DOMINGOS · RECARGO 30 %',pasos:[['1','14 horas normales en domingo: ya vienen en tu sueldo',0.76],['2','Recargo: 30 % de $3.211 = $963 por hora',3.94],['3','$963 × 14 horas = $13.487',6.97]],
+  bub:[{"w": B, "txt": "¿Y los domingos que trabajé?", "at": 0.25}, {"w": J, "txt": "Tus 14 horas normales de domingo ya están en el sueldo. La ley te suma un 30 % extra por cada una: $13.487.", "at": 2.83}],norma:'Art. 38 inc. 2° CdT · Ley 20.823 · DT, Ord. 2611/39'},
+ {t0:76.25,d:14.58,bloque:'HORAS EXTRA EN DOMINGO',pasos:[['1','Hora con recargo de domingo: $3.211 × 1,3',0.91],['2','Más el 50 % de hora extra: × 1,5 = $6.262',4.38],['3','$6.262 × 3 horas = $18.785',8.02]],
+  bub:[{"w": J, "txt": "Tus 3 horas extra del domingo llevan los dos recargos: 30 % del domingo y 50 % de hora extra. En total, $18.785.", "at": 0.25}],norma:'Arts. 38 y 32 CdT · DT, Ord. 5559 de 2017'},
+ {t0:90.83,d:12.1,bloque:'GRATIFICACIÓN',rows:[{c:'Sueldo + extras + domingos',m:'$658.439',at:0.57},{c:'25 % gratificación',m:'$164.610',at:1.99},{c:'Tope mensual',m:'$219.115',calc:'4,75 × $553.553 ÷ 12 · no lo pasa ✓',at:3.42},{c:'Gratificación del mes',m:'$164.610',at:5.13,tot:1}],
+  bub:[{"w": B, "txt": "¿Y la gratificación?", "at": 0.25}, {"w": J, "txt": "Es el 25 % de lo que ganaste: $164.610. No pasa el tope, así que se paga completa.", "at": 2.62}],norma:'Art. 50 CdT · tope 4,75 ingresos mínimos al año'},
+ {t0:102.93,d:8.56,bloque:'HABERES IMPONIBLES',rows:[{c:'Sueldo base',m:'$578.000',at:0.0},{c:'10 horas extra',m:'$48.167',at:0.26},{c:'Recargo domingo (14 h)',m:'$13.487',at:0.53},{c:'3 horas extra domingo',m:'$18.785',at:0.79},{c:'Gratificación',m:'$164.610',at:1.05},{c:'Total imponible',m:'$823.049',at:1.84,tot:1}],
+  bub:[{"w": J, "txt": "Total imponible: $823.049. Sobre ese monto se calculan los descuentos.", "at": 0.25}],norma:'Arts. 41 y 42 CdT'},
+ {t0:111.49,d:10.26,bloque:'HABERES NO IMPONIBLES',rows:[{c:'Asignación de pérdida de caja',m:'$41.500',at:0.47},{c:'Movilización',m:'$27.400',at:1.26},{c:'Total haberes',m:'$891.949',calc:'$823.049 imponible + $68.900 no imponible',at:2.53,tot:1}],
+  bub:[{"w": J, "txt": "Pérdida de caja y movilización suman $68.900. No son sueldo: no pagan cotizaciones.", "at": 0.25}],norma:'Art. 41 inc. 2° CdT'},
+ {t0:121.75,d:23.16,bloque:'DESCUENTOS PREVISIONALES',rows:[{c:'AFP Uno (10,46 %)',m:'−$86.091',cls:'neg',calc:'10 % a tu cuenta + 0,46 % comisión',at:4.12},{c:'Fonasa (7 %)',m:'−$57.613',cls:'neg',at:7.72},{c:'Seguro de cesantía (0,6 %)',m:'−$4.938',cls:'neg',calc:'Contrato indefinido',at:10.81},{c:'Total previsión',m:'−$148.642',cls:'neg',at:14.41,tot:1}],
+  bub:[{"w": B, "txt": "Ya, ¿y los descuentos?", "at": 0.25}, {"w": J, "txt": "AFP Uno, Fonasa y seguro de cesantía, sobre tu imponible: $148.642 en total.", "at": 2.98}],norma:'DL 3.500 · Ley 19.728 · indicadores Previred dic. 2026'},
+ {t0:144.92,d:6.45,bloque:'¿ADÓNDE VAN LOS $148.642?',icons:1,
+  bub:[{"w": J, "txt": "Esa plata no se pierde: va a tu pensión, a tu salud y a tu seguro si quedas sin trabajo.", "at": 0.25}],norma:''},
+ {t0:151.36,d:10.36,bloque:'',liquido:1,
+  bub:[{"w": J, "txt": "$891.949 menos $148.642 de previsión: tu líquido es $743.307. Ahí están tus pesos.", "at": 0.25}],norma:''},
+ {t0:161.72,d:5.13,bloque:'',liquido:1,
+  bub:[{"w": B, "txt": "Ahora sí entiendo. No me descontaron de más.", "at": 0.25}],norma:''}
+];
+const T_G=10.34, T_C=166.85, TOTAL=174.43;
+// monigote
+function persona(x,y,color,mujer,enojada,brazo,habla){
+  const pel=mujer?'#7a4424':'#1f1a17';
+  let s=`<g transform="translate(${x} ${y})">`;
+  if(mujer) s+=`<path d="M -36 -250 Q -44 -292 0 -280 Q 44 -292 36 -250 L 46 -176 Q 0 -164 -46 -176 Z" fill="${pel}"/>`;
+  s+= mujer?`<path d="M -34 -205 Q 0 -214 34 -205 L 62 -92 Q 0 -80 -62 -92 Z" fill="${color}"/>`:`<rect x="-46" y="-205" width="92" height="120" rx="40" fill="${color}"/>`;
+  const b=brazo;
+  s+=`<path d="M ${mujer?32:40} -192 Q ${70+b*10} ${-150-b*40} ${58+b*20} ${-115-b*50}" stroke="${color}" stroke-width="${mujer?16:20}" stroke-linecap="round" fill="none"/>`;
+  s+=`<path d="M ${mujer?-32:-40} -192 Q -62 -150 -54 -112" stroke="${color}" stroke-width="${mujer?16:20}" stroke-linecap="round" fill="none"/>`;
+  s+=`<circle cx="0" cy="-238" r="34" fill="#e0b48f"/>`;
+  if(mujer) s+=`<path d="M -36 -236 Q -36 -280 0 -276 Q 36 -280 36 -236 Q 18 -262 -10 -258 Q -24 -250 -36 -236 Z" fill="${pel}"/>`;
+  else s+=`<path d="M -35 -240 Q -36 -280 0 -276 Q 36 -280 35 -240 Q 26 -262 0 -262 Q -26 -262 -35 -240 Z" fill="${pel}"/>`;
+  s+=`<circle cx="-11" cy="-236" r="3.5" fill="#1f1a17"/><circle cx="11" cy="-236" r="3.5" fill="#1f1a17"/>`;
+  if(enojada){ s+=`<path d="M -18 -248 L -5 -243 M 18 -248 L 5 -243" stroke="#1f1a17" stroke-width="4" stroke-linecap="round"/><g stroke="#dc2626" stroke-width="5.5" stroke-linecap="round"><path d="M 40 -280 L 54 -296 M 50 -266 L 68 -274 M 26 -288 L 34 -306"/></g><path d="M -9 -218 Q 0 -224 9 -218" stroke="#1f1a17" stroke-width="3.5" fill="none" stroke-linecap="round"/>`; }
+  else s+=`<path d="M -9 ${-221+habla*2} Q 0 ${-214+habla*5} 9 ${-221+habla*2}" stroke="#1f1a17" stroke-width="3.5" fill="none" stroke-linecap="round"/>`;
+  return s+'</g>';
+}
+function oficina(t,enojada,quien,shake){
+  const hb=quien?Math.abs(Math.sin(t*14)):0;
+  let s=`<g transform="translate(${shake} 0)">`;
+  s+=`<rect x="0" y="300" width="960" height="120" fill="#d8c59c"/>`;
+  s+=persona(250,345,'#c2410c',true,enojada,enojada?0.95+Math.sin(t*14)*0.15:0.2,quien==='B'?hb:0);
+  s+=persona(710,345,'#1E2A44',false,false,quien==='J'?0.35+0.1*Math.sin(t*6):0.15,quien==='J'?hb:0);
+  s+=`<rect x="140" y="262" width="680" height="22" rx="8" fill="#78350f"/><rect x="175" y="284" width="18" height="110" fill="#78350f"/><rect x="767" y="284" width="18" height="110" fill="#78350f"/>`;
+  s+=`<rect x="420" y="214" width="120" height="48" rx="6" fill="#cbd5e1"/><rect x="330" y="252" width="80" height="10" rx="2" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>`;
+  s+=`<text x="250" y="408" text-anchor="middle" font-family="T" font-weight="700" font-size="26" fill="#3f2d14">Bárbara</text><text x="710" y="408" text-anchor="middle" font-family="T" font-weight="700" font-size="26" fill="#3f2d14">Javier (RRHH)</text>`;
+  return s+'</g>';
+}
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x));
+let lastScene=-1;
+function cardHTML(sc,lt){
+  let h='';
+  if(sc.bloque) h+=`<div class="bloque">${sc.bloque}</div>`;
+  if(sc.rows){h+='<div class="rows">';for(const r of sc.rows){const k=ease(cl((lt-r.at)/0.35));h+=`<div class="row${r.tot?' tot':''}" style="opacity:${k};transform:translateY(${(1-k)*16}px)"><span class="c">${r.c}${r.calc?`<span class="calc">${r.calc}</span>`:''}</span><span class="m ${r.cls||''}">${r.m}</span></div>`;}h+='</div>';}
+  if(sc.pasos){h+='<div class="rows">';for(const [n,tx,at] of sc.pasos){const k=ease(cl((lt-at)/0.35));h+=`<div class="paso" style="opacity:${k};transform:translateY(${(1-k)*16}px)"><span class="n">${n}</span><span>${tx}</span></div>`;}h+='</div>';}
+  if(sc.icons){const it=[['&#xf4d3;','Pensión','AFP $86.091'],['&#xf21e;','Salud','Fonasa $57.613'],['&#xf0e9;','Cesantía','Seguro $4.938']];h+='<div style="display:flex;justify-content:space-around;padding:70px 20px">';it.forEach(([i,a,b],q)=>{const k=ease(cl((lt-0.4-q*0.5)/0.35));h+=`<div style="text-align:center;opacity:${k}"><div style="width:150px;height:150px;border-radius:50%;background:#111;display:flex;align-items:center;justify-content:center;margin:0 auto"><span style="font-family:FA;font-size:70px;color:#F8B028">${i}</span></div><div style="font-family:M;font-weight:900;font-size:40px;margin-top:22px">${a}</div><div style="font-family:T;font-weight:700;font-size:30px;color:#555;margin-top:6px">${b}</div></div>`});h+='</div>';}
+  if(sc.liquido){const k=ease(cl((lt-0.2)/0.4));h+=`<div style="padding:60px 40px;opacity:${k}"><div style="background:#16a34a;color:#fff;border-radius:24px;padding:34px 36px;display:flex;align-items:center;justify-content:space-between"><span style="font-family:M;font-weight:900;font-size:40px"><span style="font-family:FA">&#xf058;</span> LÍQUIDO A PAGAR</span><span style="font-family:M;font-weight:900;font-size:64px">$743.307</span></div><div style="margin-top:34px;background:#fef3c7;border:3px solid #F8B028;border-radius:20px;padding:26px;text-align:center"><div style="font-family:M;font-weight:900;font-size:40px">Diferencia: $148.642</div><div style="font-family:T;font-weight:700;font-size:30px;color:#8a5a00;margin-top:10px">AFP $86.091 + Fonasa $57.613 + cesantía $4.938</div></div></div>`;}
+  return h;
+}
+window.render=t=>{
+  const g=$('#gancho'),m=$('#main'),c=$('#cierre');
+  // gancho
+  const gOn=t<T_G; g.style.opacity=gOn?Math.min(1,cl((T_G-t)/0.3)):0;
+  const sh=t<0.4?Math.sin(t*70)*(1-t/0.4)*12:0;
+  $('#svgG').innerHTML=oficina(t,true,'B',sh);
+  // cierre
+  const cOn=t>=T_C; c.style.opacity=cOn?cl((t-T_C)/0.35):0;
+  m.style.opacity=(!gOn&&!cOn)?1:0;
+  if(cOn){const cc=t-T_C,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;}
+  if(gOn||cOn) return;
+  $('#bar').style.width=(cl((t-T_G)/(T_C-T_G))*100)+'%';
+  let i=S.length-1; for(let k=0;k<S.length;k++){if(t<S[k].t0+S[k].d){i=k;break;}}
+  const sc=S[i],lt=t-sc.t0;
+  $('#cbody').innerHTML=cardHTML(sc,lt);
+  let bb=sc.bub[0]; for(const b of sc.bub) if(lt>=b.at) bb=b;
+  const kb=ease(cl((lt-bb.at)/0.3));
+  $('#who').textContent=bb.w.toUpperCase(); $('#who').style.color=bb.w===B?'#c2410c':'#1E2A44';
+  $('#bubble').style.borderLeftColor=bb.w===B?'#c2410c':'#1E2A44';
+  $('#txt').textContent=bb.txt; $('#bubble').style.opacity=kb; $('#bubble').style.transform=`translateY(${(1-kb)*14}px)`;
+  $('#norma').textContent=sc.norma; $('#norma').style.opacity=sc.norma?cl((lt-0.3)/0.4):0;
+  const enojada=!!sc.enojada && bb.w===B;
+  $('#svg').innerHTML=oficina(t,enojada,bb.w===B?'B':'J',0);
+};
+window.TOTAL=TOTAL; window.SCENES=S.map(s=>s.t0);
+render(0);
+</script>
+</body></html>

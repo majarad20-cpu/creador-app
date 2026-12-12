@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%);color:#111;font-family:T}
+.mono{font-family:'JetBrains Mono','DejaVu Sans Mono',monospace}
+#h{position:absolute;left:0;right:0;top:80px;text-align:center}
+#h h1{font-family:M;font-weight:900;font-size:76px;letter-spacing:2px}
+#h p{font-family:T;font-weight:700;font-size:32px;color:#8a5a00;margin-top:8px}
+#cont{position:absolute;left:60px;right:60px;top:250px;display:flex;gap:18px;justify-content:center}
+.cn{flex:1;background:#fff;border:4px solid #111;border-radius:18px;padding:12px 16px;box-shadow:0 6px 0 #111}
+.cn .l{font-family:M;font-weight:900;font-size:22px;letter-spacing:1px;color:#8a5a00}
+.cn .v{font-family:M;font-weight:900;font-size:44px;margin-top:2px}
+.cn .l .cod{float:right;color:#111;border:2px solid #111;border-radius:6px;padding:0 6px;font-size:18px}
+#chart{position:absolute;left:0;top:390px}
+#code{position:absolute;left:60px;right:60px;top:1050px;background:#fffdf6;border:4px solid #111;border-radius:22px;overflow:hidden;box-shadow:0 10px 0 #111}
+#code .bar{display:flex;align-items:center;gap:10px;padding:12px 20px;background:#fef3c7;border-bottom:3px solid #111}
+#code .bar i{width:16px;height:16px;border-radius:50%;display:inline-block;border:2px solid #111}
+#code .bar b{margin-left:10px;font-size:22px;background:#fff;border:2px solid #111;border-radius:8px;padding:2px 10px}
+.ln{display:flex;font-size:31px;line-height:1.55;padding:0 20px;white-space:pre;position:relative}
+.ln .n{width:44px;color:#b9a77a}
+.ln.on{background:rgba(248,176,40,.38)}
+.ln.on:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:#c47f00}
+.kw{color:#9a3412;font-weight:700}.vr{color:#1d4ed8}.nm{color:#15803d}.cm{color:#a8a29e}
+#vars{display:flex;justify-content:space-between;padding:12px 24px;border-top:3px dashed #e5d5a8;font-size:26px;color:#57534e}
+#estado{position:absolute;left:0;right:0;top:1640px;text-align:center;font-family:M;font-weight:900;font-size:34px;letter-spacing:4px;color:#8a5a00}
+#sello{position:absolute;left:100px;right:100px;top:1615px;opacity:0}
+#norma{position:absolute;left:50px;right:50px;top:1790px;text-align:center;font-family:T;font-weight:700;font-size:25px;color:rgba(17,17,17,.55)}
+#cuenta{position:absolute;left:0;right:0;top:1840px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.45)}
+#cierre{position:absolute;inset:0;opacity:0;background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%)}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:#fff;border:4px solid #111;font-family:T;font-weight:700;font-size:30px;color:#111}
+</style></head>
+<body>
+<div id="main">
+ <div id="h"><h1>CÁLCULO DEL IVA</h1><p>Así se procesa cada documento del mes en tu F29</p></div>
+ <div id="cont">
+  <div class="cn"><div class="l">DÉBITO <span class="cod">538</span></div><div class="v" id="vd">$0</div></div>
+  <div class="cn"><div class="l">CRÉDITO <span class="cod">537</span></div><div class="v" id="vc">$0</div></div>
+  <div class="cn" style="flex:.7"><div class="l">DOCUMENTOS</div><div class="v" id="vn">0 / 8</div></div>
+ </div>
+ <svg id="chart" width="1080" height="640" viewBox="0 0 1080 640"></svg>
+ <div id="code" class="mono">
+  <div class="bar"><i></i><i></i><i></i><b>f29_iva.txt</b></div>
+  <div id="lns"></div>
+  <div id="vars"></div>
+ </div>
+ <div id="estado" class="mono">INICIANDO CÁLCULO</div>
+ <div id="sello"><div style="background:#fff;border:6px solid #16a34a;border-radius:26px;padding:20px 34px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 10px 0 #15803d">
+  <div><div style="font-family:M;font-weight:900;font-size:40px;color:#15803d">IVA A PAGAR</div><div class="mono" style="font-size:24px;color:#57534e;margin-top:4px">código 89 · débito − crédito</div></div>
+  <div style="font-family:M;font-weight:900;font-size:88px;color:#15803d">$15.200</div></div></div>
+ <div id="norma">Ejemplo ficticio · arts. 20 y 23 DL 825 · tasa 19 % · sin PPM ni retenciones</div>
+ <div id="cuenta">@creandogestion_contabilidad</div>
+</div>
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1;color:#111">DOCUMENTO POR DOCUMENTO, <span style="color:#8a5a00">ASÍ SE ARMA TU F29.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1040px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px;color:#111">¿Dudas con tu caso? <span style="color:#8a5a00">Escríbenos</span></div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x));
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const fmt=n=>'$'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+// documentos: tipo V venta, C compra del giro, A activo fijo, N no deducible
+const D=[['V','Venta',120000],['C','Mercadería',80000],['V','Venta',50000],['A','Notebook',300000],['V','Venta',200000],['N','Gasto personal',40000],['V','Venta',150000],['C','Insumos',60000]];
+const CODE=[
+ ['<span class="kw">para cada</span> documento <span class="kw">del</span> mes:'],
+ ['    iva = neto × <span class="nm">19 %</span>'],
+ ['    <span class="kw">si</span> es venta:'],
+ ['        <span class="vr">débito</span> += iva'],
+ ['    <span class="kw">si</span> es compra del giro o activo fijo:'],
+ ['        <span class="vr">crédito</span> += iva'],
+ ['    <span class="kw">si</span> no es deducible:'],
+ ['        <span class="cm">// no se usa como crédito</span>'],
+ ['<span class="vr">iva_a_pagar</span> = débito − crédito'],
+];
+const T0=1.6, DT=2.25; // inicio y duración por documento
+const TF=T0+D.length*DT; // línea final
+const TC=TF+3.6, TOTAL=TC+3.8;
+// sub-pasos de cada documento: [t relativo, línea]
+function pasos(tp){const s=[[0,0],[0.45,1]];if(tp==='V'){s.push([0.95,2],[1.4,3]);}else if(tp==='N'){s.push([0.95,2],[1.2,4],[1.45,6],[1.7,7]);}else{s.push([0.95,2],[1.2,4],[1.45,5]);}return s;}
+function estado(t){
+ let deb=0,cre=0,n=0,cur=-1,line=-1,sub=0,applied=[];
+ for(let i=0;i<D.length;i++){const a=T0+i*DT;if(t<a)break;cur=i;const lt=t-a;
+  const ps=pasos(D[i][0]);for(const [r,l] of ps) if(lt>=r) line=l;
+  const done=lt>=ps[ps.length-1][0]+0.1;
+  if(done){n=i+1;const iva=D[i][2]*0.19;if(D[i][0]==='V')deb+=iva;else if(D[i][0]!=='N')cre+=iva;}
+  applied[i]=done;}
+ if(t>=TF){line=8;cur=-1;}
+ return {deb,cre,n,cur,line,applied};
+}
+function chart(t,st){
+ const n=D.length,bw=96,gap=24,x0=(1080-(n*bw+(n-1)*gap))/2,base=500,maxH=290;
+ let s=`<line x1="40" y1="${base+2}" x2="1040" y2="${base+2}" stroke="#111" stroke-width="4"/>`;
+ for(let i=0;i<n;i++){const [tp,nom,v]=D[i];const x=x0+i*(bw+gap),h=v/300000*maxH,y=base-h;
+  let fill='#f5ead0',stroke='#111',col='#111';
+  const isCur=i===st.cur&&!st.applied[i];
+  if(isCur){fill='#F8B028';}
+  else if(st.applied[i]){fill=tp==='V'?'#86efac':(tp==='N'?'#fca5a5':'#93c5fd');}
+  if(t>=TF){fill=tp==='V'?'#86efac':(tp==='N'?'#fca5a5':'#93c5fd');}
+  let lift=0;if(st.applied[i]){const d=t-(T0+i*DT+pasos(tp).slice(-1)[0][0]+0.1);if(d<0.35)lift=Math.sin(d/0.35*Math.PI)*16;}
+  s+=`<rect x="${x}" y="${y-lift}" width="${bw}" height="${h}" rx="12" fill="${fill}" stroke="${stroke}" stroke-width="4"/>`;
+  if(tp==='N'&&(st.applied[i]||t>=TF)) s+=`<line x1="${x+10}" y1="${y-lift+10}" x2="${x+bw-10}" y2="${y-lift+h-10}" stroke="#b91c1c" stroke-width="6" stroke-linecap="round"/>`;
+  s+=`<text x="${x+bw/2}" y="${y-lift+h-14}" text-anchor="middle" font-family="M" font-weight="900" font-size="26" fill="${col}">${Math.round(v/1000)}</text>`;
+  const tag=tp==='V'?'VENTA':(tp==='A'?'ACT. FIJO':(tp==='N'?'NO DED.':'COMPRA'));
+  s+=`<text x="${x+bw/2}" y="${base+40}" text-anchor="middle" font-family="M" font-weight="900" font-size="${tag.length>6?17:20}" fill="#3d2a06">${tag}</text>`;
+  s+=`<text x="${x+bw/2}" y="${base+68}" text-anchor="middle" font-family="T" font-weight="700" font-size="18" fill="#78716c">${nom.length>10?nom.slice(0,9)+'.':nom}</text>`;}
+ // corchete sobre el actual
+ if(st.cur>=0){const lt=t-(T0+st.cur*DT);const px=x0+st.cur*(bw+gap)+bw/2;const pv=st.cur>0?x0+(st.cur-1)*(bw+gap)+bw/2:px;const k=ease(cl(lt/0.35));const cx=pv+(px-pv)*k;
+  const h=D[st.cur][2]/300000*maxH;const top=base-h-70;
+  s+=`<path d="M ${cx-bw/2-6} ${top+34} L ${cx-bw/2-6} ${top+14} L ${cx+bw/2+6} ${top+14} L ${cx+bw/2+6} ${top+34}" fill="none" stroke="#c47f00" stroke-width="6"/><line x1="${cx}" y1="${top+14}" x2="${cx}" y2="${top-6}" stroke="#c47f00" stroke-width="6"/>`;
+  if(lt>=0.45){const iv=D[st.cur][2]*0.19;const kk=back((lt-0.45)/0.3);s+=`<g transform="translate(${cx} ${top-40}) scale(${kk})"><rect x="-110" y="-34" width="220" height="56" rx="14" fill="#111"/><text y="6" text-anchor="middle" font-family="JetBrains Mono,monospace" font-weight="700" font-size="28" fill="#F8B028">IVA ${fmt(iv)}</text></g>`;}}
+ s+=`<text x="40" y="${base+110}" font-family="T" font-weight="700" font-size="22" fill="#78716c">Montos netos en miles de pesos</text>`;
+ return s;
+}
+let lastPulse={};
+window.render=t=>{
+ const c=$('#cierre'),m=$('#main');const cOn=t>=TC;c.style.opacity=cOn?cl((t-TC)/0.4):0;m.style.opacity=cOn?1-cl((t-TC)/0.4):1;
+ if(cOn){const cc=t-TC,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;if(cc>0.5)return;}
+ const st=estado(t);
+ $('#vd').textContent=fmt(st.deb);$('#vc').textContent=fmt(st.cre);$('#vn').textContent=st.n+' / 8';
+ $('#chart').innerHTML=chart(t,st);
+ $('#lns').innerHTML=CODE.map((l,i)=>{const m=l[0].match(/^ */)[0].length;return `<div class="ln${i===st.line?' on':''}"><span class="n">${i+1}</span><span style="margin-left:${m*0.6}em">${l[0].trimStart()}</span></div>`}).join('');
+ const cd=st.cur>=0?D[st.cur]:null;
+ $('#vars').innerHTML=cd?`<span>doc = ${st.cur+1}</span><span>neto = ${fmt(cd[2])}</span><span>iva = ${t-(T0+st.cur*DT)>=0.45?fmt(cd[2]*0.19):'…'}</span>`:(t>=TF?`<span>débito = ${fmt(98800)}</span><span>crédito = ${fmt(83600)}</span>`:`<span>doc = –</span><span>neto = –</span><span>iva = –</span>`);
+ const es=$('#estado');
+ if(t<T0){es.textContent='INICIANDO CÁLCULO'+'.'.repeat(Math.floor(t*3)%4);es.style.opacity=1;}
+ else if(t<TF){es.textContent=`PROCESANDO DOCUMENTO ${st.cur+1} DE 8`;es.style.opacity=1;}
+ else es.style.opacity=1-cl((t-TF-0.4)/0.3);
+ const sk=t>=TF+0.6?back((t-TF-0.6)/0.4):0;$('#sello').style.opacity=cl((t-TF-0.6)/0.2);$('#sello').style.transform=`scale(${Math.max(0.01,sk)})`;
+ // pulso en contadores al sumar
+ ['vd','vc'].forEach(id=>{$('#'+id).style.transform='scale(1)';});
+ for(let i=0;i<D.length;i++){const tp=D[i][0];if(tp==='N')continue;const at=T0+i*DT+pasos(tp).slice(-1)[0][0]+0.1;const d=t-at;if(d>=0&&d<0.3){$('#'+(tp==='V'?'vd':'vc')).style.transform=`scale(${1+0.15*Math.sin(d/0.3*Math.PI)})`;$('#'+(tp==='V'?'vd':'vc')).style.color='#15803d';}else{}}
+ if(!(t>=0)) return;
+ ['vd','vc'].forEach(id=>{const e=$('#'+id);if(e.style.transform==='scale(1)')e.style.color='#111';});
+ $('#h').style.opacity=cl(t/0.4);
+};
+window.TOTAL=TOTAL;window.ST={};window.TC=TC;
+render(0);
+</script>
+</body></html>

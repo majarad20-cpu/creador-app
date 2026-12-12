@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fdf1d6}
+#bg{position:absolute;inset:0}
+#lines{position:absolute;inset:0}
+#stage{position:absolute;inset:0;perspective:1600px;perspective-origin:50% 45%}
+.L{position:absolute;inset:0;transform-style:preserve-3d;opacity:0}
+.orb{position:absolute;width:420px;height:420px;border-radius:50%;left:330px;top:620px;
+ box-shadow:0 0 0 6px rgba(255,255,255,.85),0 0 90px 30px rgba(248,176,40,.55),0 30px 60px rgba(138,90,0,.35);overflow:hidden}
+.orb .c{position:absolute;inset:-10%;border-radius:50%}
+.orb .h{position:absolute;inset:0;border-radius:50%;background:radial-gradient(60% 50% at 35% 28%,rgba(255,255,255,.85),rgba(255,255,255,0) 60%),radial-gradient(80% 80% at 70% 80%,rgba(138,90,0,.35),rgba(0,0,0,0) 70%)}
+.glass{position:absolute;background:rgba(255,255,255,.58);backdrop-filter:blur(18px);border:3px solid rgba(255,255,255,.95);border-radius:36px;
+ box-shadow:0 0 0 2px rgba(248,176,40,.55),0 0 60px rgba(248,176,40,.45),0 30px 70px rgba(138,90,0,.22)}
+.big{position:absolute;left:60px;right:60px;text-align:center;font-family:M;font-weight:900;color:#111;line-height:1.05}
+.amb{background:linear-gradient(90deg,#b36b00,#F8B028 50%,#c47f00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(248,176,40,.55))}
+.band{position:absolute;left:-60px;right:-60px;height:220px;top:850px;background:linear-gradient(90deg,rgba(248,176,40,0),#F8B028 18%,#ffd36b 50%,#F8B028 82%,rgba(248,176,40,0));box-shadow:0 0 80px rgba(248,176,40,.8);display:flex;align-items:center;justify-content:center;font-family:M;font-weight:900;font-size:120px;letter-spacing:6px;color:#111}
+.row{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:2px solid rgba(138,90,0,.18);font-family:T;font-weight:700;font-size:42px;color:#222}
+.row b{font-family:M;font-weight:900;font-size:46px;color:#111}
+.chip{font-family:M;font-weight:900;font-size:26px;letter-spacing:1.5px;color:#8a5a00}
+.pills{position:absolute;left:90px;right:90px;top:820px;display:flex;border-radius:28px;overflow:hidden}
+.pills div{flex:1;text-align:center;padding:34px 0;font-family:M;font-weight:900;font-size:40px;color:#111;border:3px solid rgba(255,255,255,.95);background:rgba(255,255,255,.55);backdrop-filter:blur(14px)}
+#cierre{position:absolute;inset:0;opacity:0;background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%)}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:#fff;border:4px solid #111;font-family:T;font-weight:700;font-size:30px;color:#111}
+#cuenta{position:absolute;left:0;right:0;top:1800px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.45)}
+</style></head>
+<body>
+<div id="bg"></div>
+<svg id="lines" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="stage">
+ <!-- 1 orbe + Tu pyme -->
+ <div class="L" id="s1"><div class="orb" id="orb1"><div class="c"></div><div class="h"></div></div>
+  <div class="big" id="t1" style="top:1180px;font-size:96px">Tu pyme,<br><span class="amb">en orden.</span></div></div>
+ <!-- 2 tarjeta F29 -->
+ <div class="L" id="s2"><div class="glass" id="g2" style="left:150px;top:560px;width:780px;height:560px;padding:44px 50px">
+   <div class="chip">● IMPUESTOS DEL MES</div>
+   <div style="font-family:M;font-weight:900;font-size:62px;margin-top:14px">F29 · IVA y PPM</div>
+   <div class="row" id="r21"><span>Débito − crédito</span><b>Revisado</b></div>
+   <div class="row" id="r22"><span>PPM</span><b>Calculado</b></div>
+   <div class="row" id="r23" style="border:none"><span>Plazo</span><b style="color:#15803d">✓ Al día</b></div></div>
+  <div class="big" style="top:1240px;font-size:72px" id="t2">Tus impuestos,<br><span class="amb">sin sustos.</span></div></div>
+ <!-- 3 banda -->
+ <div class="L" id="s3"><div class="band" id="b3">IMPUESTOS</div></div>
+ <!-- 4 liquidación -->
+ <div class="L" id="s4"><div class="glass" id="g4" style="left:150px;top:540px;width:780px;height:600px;padding:44px 50px">
+   <div class="chip">● REMUNERACIONES</div>
+   <div style="font-family:M;font-weight:900;font-size:62px;margin-top:14px">Liquidación de sueldo</div>
+   <div class="row"><span>Haberes</span><b>✓</b></div>
+   <div class="row"><span>AFP · salud · cesantía</span><b>✓</b></div>
+   <div class="row" style="border:none;background:rgba(248,176,40,.25);margin:10px -20px 0;padding:22px 20px;border-radius:18px"><span style="font-family:M;font-weight:900">Líquido a pagar</span><b>Claro</b></div></div>
+  <div class="big" style="top:1260px;font-size:72px" id="t4">Sueldos bien<br><span class="amb">calculados.</span></div></div>
+ <!-- 5 frase central con marcos -->
+ <div class="L" id="s5"><div class="big" style="top:820px;font-size:110px" id="t5">Contabilidad<br><span class="amb">con respaldo legal</span></div></div>
+ <!-- 6 tres pastillas -->
+ <div class="L" id="s6"><div class="pills" id="p6"><div>Contabilidad</div><div style="background:rgba(248,176,40,.55)">Impuestos</div><div>Sueldos</div></div>
+  <div class="big" style="top:1080px;font-size:64px" id="t6">Todo conectado,<br><span class="amb">en un solo lugar.</span></div></div>
+ <!-- 7 logo final -->
+ <div class="L" id="s7"><div class="orb" id="orb7" style="width:260px;height:260px;left:410px;top:430px"><div class="c"></div><div class="h"></div></div>
+  <div style="position:absolute;left:0;right:0;top:820px;text-align:center"><img src="a/logo.png" style="height:200px" id="lg"></div>
+  <div class="big" style="top:1090px;font-size:46px;font-family:T;font-weight:700;color:#3d2a06;line-height:1.3" id="t7">Contabilidad, impuestos y remuneraciones<br>para pymes de todo Chile</div></div>
+</div>
+<div id="cuenta">@creandogestion_contabilidad</div>
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1;color:#111">TU PYME EN ORDEN, <span style="color:#8a5a00">MES A MES.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1000px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px;color:#111">¿Dudas con tu caso? <span style="color:#8a5a00">Escríbenos</span></div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const S=(q,css)=>{const e=$(q);if(e.dataset.b===undefined)e.dataset.b=e.getAttribute('style')||'';e.setAttribute('style',e.dataset.b+css);};
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x)), io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;};
+const SC=[['s1',0,3.0],['s2',3.0,3.3],['s3',6.3,1.4],['s4',7.7,3.3],['s5',11.0,2.4],['s6',13.4,3.0],['s7',16.4,3.6]];
+const TC=20.0, TOTAL=TC+3.8;
+function orbC(el,t,sp){el.querySelector('.c').style.background=`conic-gradient(from ${t*sp}deg,#fff3c4,#F8B028,#c47f00,#ffe08a,#F8B028,#8a5a00,#fff3c4)`;}
+function lines(t,k){ // marcos redondeados concéntricos que respiran
+ let s='';for(let i=0;i<7;i++){const w=260+i*150+Math.sin(t*1.5+i)*10,h=200+i*120;s+=`<rect x="${540-w/2}" y="${960-h/2}" width="${w}" height="${h}" rx="${80+i*20}" fill="none" stroke="#c47f00" stroke-opacity="${(0.28-i*0.03)*k}" stroke-width="3"/>`;}return s;}
+window.render=t=>{
+ // fondo: crema con manchas ámbar que se mueven
+ const a=50+20*Math.sin(t*0.6),b=30+15*Math.cos(t*0.5);
+ $('#bg').style.background=`radial-gradient(45% 30% at ${a}% ${b}%,rgba(248,176,40,.45),rgba(248,176,40,0) 70%),radial-gradient(50% 35% at ${100-a}% ${85-b/2}%,rgba(255,211,107,.55),rgba(255,211,107,0) 70%),linear-gradient(180deg,#fff8e6,#fdebc0)`;
+ const c=$('#cierre');const cOn=t>=TC;c.style.opacity=cOn?cl((t-TC)/0.4):0;
+ if(cOn){const cc=t-TC,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;if(cc>0.5)return;}
+ let lk=0;
+ for(const [id,t0,d] of SC){const el=$('#'+id),lt=t-t0;const on=lt>=-0.3&&lt<d+0.3;
+  if(!on){el.style.opacity=0;continue;}
+  const fin=cl((lt+0.3)/0.35)*(1-cl((lt-d)/0.3));el.style.opacity=fin;
+  if(id==='s1'){const o=$('#orb1');orbC(o,t,90);const k=io(lt/1.4);o.style.transform=`translateZ(${-900+k*900}px) scale(${0.4+0.6*k})`;
+   const tk=ease(cl((lt-1.0)/0.5));S('#t1',`;opacity:${tk};transform:translateY(${(1-tk)*40}px);filter:blur(${(1-tk)*10}px)`);
+   el.style.transform=`translateZ(${cl((lt-d+0.4)/0.4)*700}px)`;}
+  if(id==='s2'){const k=io(lt/0.9);$('#g2').style.transform=`rotateY(${(1-k)*-35}deg) rotateX(${(1-k)*12}deg) translateZ(${(1-k)*-500}px) translateY(${Math.sin(lt*2)*6}px)`;
+   ['r21','r22','r23'].forEach((r,i)=>{const q=ease(cl((lt-0.6-i*0.35)/0.3));$('#'+r).style.opacity=q;$('#'+r).style.transform=`translateX(${(1-q)*40}px)`;});
+   const tk=ease(cl((lt-1.4)/0.5));S('#t2',`;opacity:${tk};transform:translateY(${(1-tk)*40}px);filter:blur(${(1-tk)*10}px)`);
+   el.style.transform=`translateX(${-io(cl((lt-d+0.3)/0.4))*600}px) rotateY(${io(cl((lt-d+0.3)/0.4))*25}deg)`;}
+  if(id==='s3'){const k=io(lt/0.5);$('#b3').style.transform=`translateX(${(1-k)*1200}px) skewY(-4deg) scaleY(${0.6+0.4*k})`;$('#b3').style.letterSpacing=`${6+lt*10}px`;
+   if(lt>d-0.3)$('#b3').style.transform+=` translateX(${-io((lt-d+0.3)/0.3)*1300}px)`;}
+  if(id==='s4'){const k=io(lt/0.9);$('#g4').style.transform=`rotateY(${(1-k)*35}deg) rotateX(${(1-k)*-10}deg) translateZ(${(1-k)*-500}px) translateY(${Math.sin(lt*2)*6}px)`;
+   const tk=ease(cl((lt-1.2)/0.5));S('#t4',`;opacity:${tk};transform:translateY(${(1-tk)*40}px);filter:blur(${(1-tk)*10}px)`);
+   el.style.transform=`scale(${1+io(cl((lt-d+0.3)/0.4))*0.5})`;}
+  if(id==='s5'){lk=Math.max(lk,fin);const k=ease(cl(lt/0.6));S('#t5',`;opacity:${k};transform:scale(${1.25-0.25*k});filter:blur(${(1-k)*14}px)`);}
+  if(id==='s6'){const k=io(lt/0.7);$('#p6').style.transform=`rotateX(${(1-k)*60}deg) translateZ(${(1-k)*-300}px)`;
+   const tk=ease(cl((lt-0.9)/0.5));S('#t6',`;opacity:${tk};transform:translateY(${(1-tk)*40}px);filter:blur(${(1-tk)*10}px)`);}
+  if(id==='s7'){const o=$('#orb7');orbC(o,t,120);const k=back(lt/0.7);o.style.transform=`scale(${k})`;
+   const lg=ease(cl((lt-0.5)/0.5));S('#lg',`;opacity:${lg};transform:scale(${0.85+0.15*lg});filter:blur(${(1-lg)*8}px)`);
+   const tk=ease(cl((lt-1.1)/0.5));S('#t7',`;opacity:${tk};transform:translateY(${(1-tk)*30}px)`);}
+ }
+ $('#lines').innerHTML=lines(t,lk);
+ $('#cuenta').style.opacity=t<TC?1:0;
+};
+function back(x){x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);}
+window.TOTAL=TOTAL;window.ST={};window.TC=TC;
+render(0);
+</script>
+</body></html>

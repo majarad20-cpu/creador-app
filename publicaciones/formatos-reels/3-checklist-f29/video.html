@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%);font-family:T;color:#111}
+#barra{position:absolute;left:0;right:0;top:64px;display:flex;justify-content:center;gap:18px}
+.cas{width:150px;height:64px;border-radius:16px;border:5px solid #111;background:#fff;display:flex;align-items:center;justify-content:center;font-family:M;font-weight:900;font-size:32px;color:#111;box-shadow:0 6px 0 #111}
+.cas.on{background:#F8B028}
+.cas.ok{background:#16a34a;color:#fff}
+#tit{position:absolute;left:70px;right:70px;top:180px;height:220px;display:flex;align-items:center;gap:30px}
+#num{font-family:M;font-weight:900;font-size:190px;line-height:1;color:#F8B028;-webkit-text-stroke:7px #111;paint-order:stroke fill}
+#tt{font-family:M;font-weight:900;font-size:64px;line-height:1.06}
+#card{position:absolute;left:70px;right:70px;top:420px;height:690px;background:#fff;border:5px solid #111;border-radius:30px;box-shadow:0 14px 0 #111;overflow:hidden}
+.win{display:flex;align-items:center;gap:12px;padding:16px 24px;border-bottom:4px solid #111;background:#fef3c7}
+.win i{width:18px;height:18px;border-radius:50%;border:3px solid #111;display:inline-block}
+.win b{margin-left:12px;font-family:M;font-weight:900;font-size:26px;letter-spacing:1px}
+#cc{padding:30px 34px}
+.r{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:3px dashed #e5d5a8}
+.r .d{font-family:M;font-weight:900;font-size:38px}
+.r .d small{display:block;font-family:T;font-weight:700;font-size:26px;color:#666;margin-top:4px}
+.pill{font-family:M;font-weight:900;font-size:28px;padding:10px 20px;border-radius:999px;border:4px solid #111;white-space:nowrap}
+.big{font-family:M;font-weight:900;text-align:center}
+.cod{display:inline-block;font-family:M;font-weight:900;font-size:24px;border:3px solid #111;border-radius:8px;padding:2px 10px;background:#fff;margin-right:12px}
+#masc{position:absolute;left:0;top:1120px}
+#subs{position:absolute;left:50px;right:50px;top:1440px;height:230px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;gap:6px 16px}
+.w{font-family:M;font-weight:900;font-size:64px;line-height:1.15;color:#111;display:inline-block}
+.w.k{background:#F8B028;padding:0 14px;border-radius:14px;border:4px solid #111;box-shadow:0 5px 0 #111}
+.w.now{color:#8a5a00}
+.w.k.now{color:#111}
+#norma{position:absolute;left:50px;right:50px;top:1700px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.6)}
+#cuenta{position:absolute;left:0;right:0;top:1790px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(17,17,17,.5)}
+#cierre{position:absolute;inset:0;opacity:0;background:radial-gradient(120% 80% at 50% 0%,#fff7e0 0%,#fdebc0 55%,#f8dc9c 100%)}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:#fff;border:4px solid #111;font-family:T;font-weight:700;font-size:30px;color:#111}
+</style></head>
+<body>
+<div id="main">
+  <div id="barra"></div>
+  <div id="tit"><div id="num"></div><div id="tt"></div></div>
+  <div id="card"><div class="win"><i></i><i></i><i></i><b id="wt">MI F29 · SIMULACIÓN</b></div><div id="cc"></div></div>
+  <svg id="masc" width="1080" height="330" viewBox="0 0 1080 330"></svg>
+  <div id="subs"></div>
+  <div id="norma"></div>
+  <div id="cuenta">@creandogestion_contabilidad · ejemplo general</div>
+</div>
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1;color:#111">5 MINUTOS DE REVISIÓN <span style="color:#8a5a00">TE AHORRAN UNA RECTIFICATORIA.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1040px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px;color:#111">¿Dudas con tu caso? <span style="color:#8a5a00">Escríbenos</span></div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x));
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const ORDER=['g','i1','i2','i3','i4','i5','f'];
+const ST={};let tt=0.3;for(const k of ORDER){ST[k]=tt;tt+=P[k].dur+(k==='f'?0.7:0.5);}
+const TC=tt, TOTAL=TC+3.8;
+const W=(k,i)=>ST[k]+P[k].words[i][1];
+const END=k=>ST[k]+P[k].dur;
+const TOK={
+ g:[['¿Vas'],['a'],['enviar'],['tu'],['F29?',2,1],['Revisa'],['estas'],['5',1,1],['cosas',1,1],['antes'],['de'],['apretar'],['enviar.']],
+ i1:[['Uno.'],['Compara'],['la'],['propuesta',1,1],['del'],['SII',3],['con'],['tu'],['registro',1,1],['de'],['compras',1,1],['y'],['ventas.',1,1],['Cada'],['compra'],['debe'],['estar'],['bien'],['clasificada:',1,1],['del'],['giro,'],['activo'],['fijo'],['o'],['no'],['deducible.']],
+ i2:[['Dos.'],['Si'],['el'],['mes'],['pasado'],['te'],['quedó'],['remanente',1,1],['de'],['crédito'],['fiscal,'],['súmalo'],['reajustado',1,1],['en'],['UTM.',3,1],['Va'],['en'],['el'],['código'],['504.',2,1]],
+ i3:[['Tres.'],['Si'],['vendes'],['con'],['boleta',1,1],['y'],['con'],['máquina'],['de'],['tarjetas,',1,1],['revisa'],['que'],['la'],['misma'],['venta'],['no'],['quede'],['contada'],['dos',1,1],['veces.',1,1]],
+ i4:[['Cuatro.'],['Revisa'],['la'],['tasa',1,1],['de'],['tu'],['PPM.',3,1],['En'],['el'],['régimen'],['Pro'],['Pyme'],['General'],['está'],['rebajada'],['a'],['la'],['mitad',1,1],['hasta'],['diciembre'],['de'],['2027.',3,1]],
+ i5:[['Cinco.'],['Aunque'],['no'],['hayas'],['vendido'],['nada,'],['igual'],['debes'],['declarar.',1,1],['Es'],['la'],['declaración'],['sin',1,1],['movimiento.',1,1]],
+ f:[['5',1,1],['de',1,1],['5.',1,1],['Ahora'],['sí,'],['envíalo'],['tranquilo.']]
+};
+const SUB={};
+for(const k of ORDER){let wi=0;const toks=TOK[k].map(([tx,n,kw])=>{const o={tx,kw:!!kw,t:W(k,wi)};wi+=(n||1);return o;});
+ if(wi!==P[k].words.length) console.error('desfase',k,wi,P[k].words.length);
+ const ch=[];let cur=[],len=0;for(const o of toks){if(cur.length&&(len+o.tx.length>20)){ch.push(cur);cur=[];len=0;}cur.push(o);len+=o.tx.length+1;if(/[.:?!,]$/.test(o.tx)&&len>9){ch.push(cur);cur=[];len=0;}}
+ if(cur.length)ch.push(cur);SUB[k]=ch;}
+function lineaEn(t){let k='g';for(const q of ORDER) if(t>=ST[q]-0.05) k=q;return k;}
+function subsHTML(t){const k=lineaEn(t);if(t>END(k)+0.25) return '';
+ const ch=SUB[k];let ci=0;for(let i=0;i<ch.length;i++) if(t>=ch[i][0].t-0.05) ci=i;
+ const now=ch[ci].filter(o=>t>=o.t).pop();
+ return ch[ci].map(o=>{if(t<o.t-0.02)return '';const s=0.7+0.3*back((t-o.t)/0.2);
+  return `<span class="w${o.kw?' k':''}${o===now?' now':''}" style="opacity:${cl((t-o.t)/0.12)};transform:scale(${s})">${o.tx}</span>`}).join('');}
+const ITEMS=['i1','i2','i3','i4','i5'];
+const CHK=k=>END(k)-0.15; // momento en que se marca
+const TIT={g:['?','Antes de enviar tu F29'],i1:['01','Propuesta vs. tu registro'],i2:['02','Remanente reajustado'],i3:['03','Boleta + voucher = 1 venta'],i4:['04','Tasa de PPM'],i5:['05','Sin ventas igual declaras'],f:['5/5','Listo para enviar']};
+const NORMA={g:'',i1:'Registro de Compras y Ventas: Res. Ex. SII N° 68 de 2017',i2:'Remanente del mes anterior reajustado en UTM · código 504 del F29',i3:'Vouchers como boleta: Res. Ex. SII N° 176 de 2020 · códigos 111 y 759',i4:'Art. 14 D N° 3 LIR · Ley 21.755 · Circular SII N° 53 de 2025',i5:'Art. 65 inc. 2 DL 825 · sin movimiento: hasta el día 28, por internet',f:''};
+const ap=(t,a,d=0.35)=>{const k=ease(cl((t-a)/d));return `opacity:${k};transform:translateY(${(1-k)*20}px)`;};
+const pop=(t,a)=>t<a?'opacity:0':`transform:scale(${back((t-a)/0.35)})`;
+function cardHTML(t,k){
+ if(k==='g'){const tE=W('g',6);
+  return `<div class="big" style="font-size:54px;margin-top:20px">Declaración mensual</div>
+  <div style="margin:30px auto 0;width:520px">${['Propuesta','Remanente','Boletas','PPM','Sin movimiento'].map((x,i)=>`<div style="display:flex;gap:18px;align-items:center;font-family:M;font-weight:900;font-size:34px;padding:6px 0;${ap(t,W('g',8)+i*0.12)}"><span style="width:44px;height:44px;border:4px solid #111;border-radius:10px;display:inline-block"></span>${x}</div>`).join('')}</div>
+  <div style="position:absolute;left:0;right:0;bottom:46px;text-align:center"><span style="display:inline-block;font-family:M;font-weight:900;font-size:44px;color:#fff;background:${t>=tE?'#9ca3af':'#2563EB'};padding:18px 60px;border-radius:999px;border:5px solid #111">ENVIAR F29</span>
+  ${t>=tE?`<div style="position:absolute;right:24px;top:-34px;${pop(t,tE)}"><span style="font-family:M;font-weight:900;font-size:58px;color:#fff;background:#dc2626;padding:8px 26px;border-radius:16px;border:5px solid #111;display:inline-block;transform:rotate(-6deg)">¡ESPERA!</span></div>`:''}</div>`;}
+ if(k==='i1'){const rows=[['Mercadería','Factura 1520 · $500.000','DEL GIRO','#dcfce7',W('i1',22)],['Notebook','Factura 88 · $700.000','ACTIVO FIJO','#dbeafe',W('i1',24)],['Gasto personal','Factura 301 · $45.000','NO DEDUCIBLE','#fee2e2',W('i1',27)]];
+  return `<div style="display:flex;justify-content:space-between;font-family:M;font-weight:900;font-size:28px;${ap(t,W('i1',3))}"><span>PROPUESTA DEL SII</span><span style="font-family:FA">&#xf362;</span><span>TU REGISTRO</span></div>`+
+  rows.map(([a,b,p,c,at],i)=>`<div class="r" style="${ap(t,W('i1',10)+i*0.25)}"><div class="d">${a}<small>${b}</small></div>${t>=at-0.1?`<span class="pill" style="background:${c};${pop(t,at-0.1)}">${p}</span>`:'<span class="pill" style="opacity:.35">¿?</span>'}</div>`).join('');}
+ if(k==='i2'){return `<div class="r" style="${ap(t,W('i2',7))}"><div class="d"><span class="cod">77</span>Remanente del mes pasado<small>Lo que te sobró de crédito fiscal</small></div></div>
+  <div class="big" style="font-size:44px;margin:34px 0;${ap(t,W('i2',12))}">÷ UTM del mes pasado<br>× UTM de este mes</div>
+  <div class="r" style="border:none;background:#fef3c7;border-radius:20px;padding:24px;${ap(t,W('i2',20))}"><div class="d"><span class="cod">504</span>Remanente reajustado</div><span class="pill" style="background:#16a34a;color:#fff;${pop(t,W('i2',21))}">✓ SUMADO</span></div>`;}
+ if(k==='i3'){const tD=W('i3',18);
+  const tk=(a,b,ic,at)=>`<div style="width:300px;border:5px solid #111;border-radius:18px;padding:20px;text-align:center;background:#fffdf5;${ap(t,at)}"><div style="font-family:FA;font-size:60px">${ic}</div><div style="font-family:M;font-weight:900;font-size:32px;margin-top:10px">${a}</div><div style="font-family:M;font-weight:900;font-size:44px;margin-top:6px">${b}</div></div>`;
+  return `<div style="display:flex;justify-content:space-around;align-items:center;margin-top:10px">${tk('Boleta N° 451','$10.000','&#xf543;',W('i3',4))}<div style="font-family:M;font-weight:900;font-size:60px">+</div>${tk('Voucher tarjeta','$10.000','&#xf09d;',W('i3',7))}</div>
+  <div style="margin-top:40px;text-align:center">${t>=tD?`<div style="${pop(t,tD)};font-family:M;font-weight:900;font-size:50px;color:#dc2626"><span style="text-decoration:line-through;text-decoration-thickness:6px">2 ventas · $20.000</span> ✗</div>`:''}
+  ${t>=tD+0.9?`<div style="${pop(t,tD+0.9)};font-family:M;font-weight:900;font-size:56px;color:#15803d;margin-top:18px">1 venta · $10.000 ✓</div>`:''}</div>`;}
+ if(k==='i4'){const tM=W('i4',19);
+  return `<div class="big" style="font-size:34px;color:#8a5a00;${ap(t,W('i4',3))}"><span class="cod">115</span>TASA PPM · PRO PYME GENERAL</div>
+  <div class="big" style="font-size:150px;margin-top:40px;${ap(t,W('i4',6))};${t>=tM?'color:#9ca3af;text-decoration:line-through;text-decoration-color:#dc2626;text-decoration-thickness:10px;font-size:90px':''}">0,25 %</div>
+  ${t>=tM?`<div class="big" style="font-size:150px;color:#15803d;${pop(t,tM)}">0,125 %</div>`:''}
+  <div class="big" style="font-size:30px;color:#555;margin-top:20px;${ap(t,W('i4',21))}">Ingresos ≤ 50.000 UF · hasta diciembre de 2027<br>(sobre 50.000 UF: 0,5 % → 0,25 %)</div>`;}
+ if(k==='i5'){const tS=W('i5',12);
+  return `${[['538','Débito fiscal'],['537','Crédito fiscal'],['62','PPM'],['91','Total a pagar']].map(([c,n],i)=>`<div class="r" style="${ap(t,W('i5',1)+i*0.2)}"><div class="d" style="font-size:34px"><span class="cod">${c}</span>${n}</div><span class="big" style="font-size:44px">$0</span></div>`).join('')}
+  ${t>=tS?`<div style="position:absolute;left:0;right:0;top:300px;text-align:center;${pop(t,tS)}"><span style="display:inline-block;font-family:M;font-weight:900;font-size:64px;color:#15803d;border:8px solid #15803d;border-radius:20px;padding:10px 30px;background:rgba(255,255,255,.9);transform:rotate(-8deg)">SIN MOVIMIENTO</span></div>`:''}`;}
+ if(k==='f'){const names=['Propuesta vs. registro','Remanente reajustado','Boleta + voucher','Tasa de PPM','Sin movimiento'];
+  return `<div style="margin:0 auto;width:640px">${names.map((x,i)=>`<div style="display:flex;gap:20px;align-items:center;font-family:M;font-weight:900;font-size:42px;padding:14px 0;${ap(t,ST.f+i*0.15)}"><span style="width:56px;height:56px;border:4px solid #111;border-radius:12px;background:#16a34a;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:34px">✓</span>${x}</div>`).join('')}</div>
+  <div style="position:absolute;left:0;right:0;bottom:40px;text-align:center;${pop(t,W('f',5))}"><span style="display:inline-block;font-family:M;font-weight:900;font-size:44px;color:#fff;background:#16a34a;padding:18px 60px;border-radius:999px;border:5px solid #111">ENVIAR F29 ✓</span></div>`;}
+ return '';
+}
+// mascota: calculadora
+function mascota(t,k){
+ let jump=0;for(const q of ITEMS){const d=t-CHK(q);if(d>=0&&d<0.5) jump=Math.sin(d/0.5*Math.PI)*70;}
+ const expr=k==='g'?'preo':(k==='f'?'feliz':'atenta');
+ const hab=Math.abs(Math.sin(t*14))*(t<END(k)?1:0);
+ const bob=Math.sin(t*3)*5;
+ const x=540,y=300-jump+bob;
+ let s=`<ellipse cx="${x}" cy="312" rx="${95-jump*0.4}" ry="14" fill="rgba(0,0,0,.18)"/>`;
+ s+=`<g transform="translate(${x} ${y})">`;
+ s+=`<rect x="-46" y="-30" width="22" height="30" rx="8" fill="#111"/><rect x="24" y="-30" width="22" height="30" rx="8" fill="#111"/>`;
+ const brazo=expr==='feliz'?-1:(jump>5?-0.6:0.2+0.1*Math.sin(t*4));
+ s+=`<path d="M -82 -150 Q -130 ${-140+brazo*60} -120 ${-100+brazo*70}" stroke="#111" stroke-width="16" stroke-linecap="round" fill="none"/><path d="M 82 -150 Q 130 ${-140+brazo*60} 120 ${-100+brazo*70}" stroke="#111" stroke-width="16" stroke-linecap="round" fill="none"/>`;
+ s+=`<rect x="-90" y="-250" width="180" height="225" rx="30" fill="#F8B028" stroke="#111" stroke-width="7"/>`;
+ s+=`<rect x="-66" y="-228" width="132" height="80" rx="14" fill="#1f3b2d" stroke="#111" stroke-width="5"/>`;
+ const parp=(Math.floor(t*10)%41===0)?0.15:1;
+ if(expr==='feliz') s+=`<path d="M -38 -184 Q -26 -200 -14 -184 M 14 -184 Q 26 -200 38 -184" stroke="#bbf7d0" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M -18 -168 Q 0 ${-152-hab*4} 18 -168" stroke="#bbf7d0" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+ else { s+=`<ellipse cx="-26" cy="-190" rx="9" ry="${12*parp}" fill="#bbf7d0"/><ellipse cx="26" cy="-190" rx="9" ry="${12*parp}" fill="#bbf7d0"/>`;
+  if(expr==='preo') s+=`<path d="M -40 -210 L -16 -204 M 40 -210 L 16 -204" stroke="#bbf7d0" stroke-width="5" stroke-linecap="round"/><path d="M -14 -162 Q 0 -172 14 -162" stroke="#bbf7d0" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M 96 -236 q 10 16 0 24 q -10 -8 0 -24" fill="#7dd3fc" stroke="#111" stroke-width="3"/>`;
+  else s+=`<path d="M -14 -166 Q 0 ${-158+hab*6} 14 -166" stroke="#bbf7d0" stroke-width="5" fill="none" stroke-linecap="round"/>`;}
+ for(let r=0;r<3;r++)for(let c=0;c<4;c++){s+=`<rect x="${-66+c*35}" y="${-132+r*34}" width="26" height="24" rx="6" fill="${(r===2&&c===3)?'#16a34a':'#fff7e0'}" stroke="#111" stroke-width="3"/>`;}
+ s+='</g>';
+ // burbuja de check
+ for(const q of ITEMS){const d=t-CHK(q);if(d>=0&&d<1.1){const a=Math.sin(cl(d/1.1)*Math.PI);s+=`<g transform="translate(${x+150} ${80-d*30})" opacity="${a}"><circle r="40" fill="#16a34a" stroke="#111" stroke-width="5"/><text y="16" text-anchor="middle" font-family="M" font-weight="900" font-size="46" fill="#fff">✓</text></g>`;}}
+ if(expr==='feliz') for(let i=0;i<5;i++){const ph=(t*1.1+i/5)%1;const a=[[360,90],[720,70],[330,210],[760,200],[540,30]][i];s+=`<text x="${a[0]}" y="${a[1]}" font-family="FA" font-size="${30+16*Math.sin(ph*Math.PI)}" fill="#c47f00" opacity="${Math.sin(ph*Math.PI)}">&#xf005;</text>`;}
+ if(expr==='preo') for(let i=0;i<3;i++){const ph=(t*0.9+i/3)%1;s+=`<text x="${660+i*36}" y="${110-ph*60}" font-family="M" font-weight="900" font-size="${44+i*6}" fill="#c47f00" opacity="${Math.sin(ph*Math.PI)}">?</text>`;}
+ return s;
+}
+window.render=t=>{
+ const c=$('#cierre'),m=$('#main');const cOn=t>=TC;c.style.opacity=cOn?cl((t-TC)/0.35):0;m.style.opacity=cOn?1-cl((t-TC)/0.35):1;
+ if(cOn){const cc=t-TC,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;if(cc>0.4)return;}
+ const k=lineaEn(t);
+ $('#barra').innerHTML=ITEMS.map((q,i)=>{const ok=t>=CHK(q),on=!ok&&k===q;const s=ok&&t-CHK(q)<0.4?back((t-CHK(q))/0.4)*1.0:1;return `<div class="cas${ok?' ok':on?' on':''}" style="transform:scale(${on?1.08:s})">${ok?'✓':i+1}</div>`}).join('');
+ const [n,ti]=TIT[k];const ka=back((t-ST[k]+0.05)/0.4);
+ $('#num').textContent=n;$('#num').style.transform=`scale(${Math.max(0.01,ka)})`;$('#num').style.fontSize=n.length>2?'130px':'190px';
+ $('#tt').textContent=ti;$('#tt').style.opacity=cl((t-ST[k])/0.3);
+ $('#wt').textContent=k==='i1'?'REGISTRO DE COMPRAS · SIMULACIÓN':(k==='i4'?'PPM · SIMULACIÓN':'MI F29 · SIMULACIÓN');
+ $('#cc').innerHTML=cardHTML(t,k);
+ $('#masc').innerHTML=mascota(t,k);
+ $('#subs').innerHTML=subsHTML(t);
+ $('#norma').textContent=NORMA[k];$('#norma').style.opacity=NORMA[k]?cl((t-ST[k])/0.4):0;
+};
+window.TOTAL=TOTAL;window.ST=ST;window.TC=TC;
+render(0);
+</script>
+</body></html>

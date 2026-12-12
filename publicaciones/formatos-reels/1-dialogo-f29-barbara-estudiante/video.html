@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:url(a/marca-900.woff2);font-weight:900}
+@font-face{font-family:M;src:url(a/marca-600.woff2);font-weight:600}
+@font-face{font-family:T;src:url(a/texto.woff2);font-weight:400}
+@font-face{font-family:T;src:url(a/texto-bold.woff2);font-weight:700}
+@font-face{font-family:FA;src:url(a/FA6-solid.woff2);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
+#rayos{position:absolute;left:50%;top:42%;width:3200px;height:3200px;margin:-1600px 0 0 -1600px;border-radius:50%}
+#vig{position:absolute;inset:0;background:radial-gradient(70% 55% at 50% 45%,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 100%)}
+#pills{position:absolute;left:0;right:0;top:64px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.p1{font-family:M;font-weight:900;font-size:40px;letter-spacing:1.5px;background:#fff;color:#111;padding:12px 30px;border-radius:16px;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.p2{font-family:M;font-weight:900;font-size:34px;letter-spacing:1.5px;background:#F8B028;color:#111;padding:10px 26px;border-radius:14px;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+#papel{position:absolute;left:80px;right:80px;top:250px;height:640px;transform:rotate(-1.2deg);border-radius:10px;
+ background:repeating-linear-gradient(#fbf6e9 0,#fbf6e9 51px,#cfdcf0 51px,#cfdcf0 53px);box-shadow:0 18px 0 rgba(0,0,0,.35),0 30px 60px rgba(0,0,0,.45);overflow:hidden}
+#papel:before{content:"";position:absolute;left:78px;top:0;bottom:0;width:3px;background:#e8a0a0}
+.cinta{position:absolute;top:226px;width:170px;height:50px;background:rgba(248,176,40,.75);z-index:3}
+#pc{position:absolute;inset:0;padding:40px 40px 30px 110px}
+.lbl{font-family:M;font-weight:900;font-size:32px;letter-spacing:2px;color:#8a5a00}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:30px}
+.fila .c{font-family:M;font-weight:900;font-size:48px;color:#222}
+.fila .c small{display:block;font-family:T;font-weight:700;font-size:26px;color:#666;margin-top:6px}
+.marc{min-width:330px;text-align:center;font-family:M;font-weight:900;font-size:58px;background:#111;color:#F8B028;border-radius:14px;padding:12px 18px;position:relative}
+.marc .cod{position:absolute;top:-16px;right:12px;font-size:18px;background:#fff;color:#111;border:2px solid #111;border-radius:8px;padding:1px 8px;letter-spacing:1px}
+.marc.neg{color:#fca5a5}
+.calc{font-family:T;font-weight:700;font-size:40px;color:#555;margin-top:22px;white-space:nowrap;overflow:hidden}
+.sello{margin-top:16px;border:6px solid #16a34a;border-radius:20px;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;color:#15803d;background:rgba(22,163,74,.08)}
+.sello .a{font-family:M;font-weight:900;font-size:46px}
+.sello .b{font-family:M;font-weight:900;font-size:84px}
+.tag{display:inline-flex;align-items:center;gap:12px;font-family:M;font-weight:900;font-size:40px;padding:14px 26px;border-radius:16px;border:4px solid #111;background:#fff;margin:10px 12px 0 0}
+#escena{position:absolute;left:60px;right:60px;top:935px;height:480px;border-radius:30px;overflow:hidden;background:#2a2f3a;box-shadow:0 18px 0 rgba(0,0,0,.35)}
+#subs{position:absolute;left:50px;right:50px;top:1445px;height:220px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;gap:6px 16px;text-align:center}
+.w{font-family:M;font-weight:900;font-size:64px;line-height:1.15;color:#fff;-webkit-text-stroke:3px #000;paint-order:stroke fill;display:inline-block}
+.w.k{background:#F8B028;color:#111;-webkit-text-stroke:0;padding:0 14px;border-radius:14px;box-shadow:0 6px 0 rgba(0,0,0,.4)}
+.w.now{color:#F8B028}
+.w.k.now{color:#111}
+#norma{position:absolute;left:50px;right:50px;top:1700px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(255,255,255,.6)}
+#cuenta{position:absolute;left:0;right:0;top:1790px;text-align:center;font-family:T;font-weight:700;font-size:26px;color:rgba(255,255,255,.5)}
+#cierre{position:absolute;inset:0;opacity:0;background:#111}
+.tarj{width:940px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:5px solid #111;border-radius:36px;padding:26px 30px}
+.av{width:86px;height:86px;border-radius:50%;background:#111;border:5px solid #F8B028;color:#F8B028;font-family:M;font-weight:900;font-size:34px;display:flex;align-items:center;justify-content:center}
+.btn{font-family:M;font-weight:900;font-size:32px;color:#fff;padding:16px 32px;border-radius:999px;background:#2563EB;white-space:nowrap}
+.acc{display:flex;gap:26px;justify-content:center}
+.acc div{display:flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;background:#fff;font-family:T;font-weight:700;font-size:30px;color:#111}
+</style></head>
+<body>
+<div id="main">
+  <div id="rayos"></div><div id="vig"></div>
+  <div id="pills"><div class="p1" id="p1">F29 · IVA DEL MES</div><div class="p2" id="p2"></div></div>
+  <div class="cinta" style="left:140px;transform:rotate(-8deg)"></div><div class="cinta" style="right:140px;transform:rotate(7deg)"></div>
+  <div id="papel"><div id="pc"></div></div>
+  <div id="escena"><svg id="svg" width="960" height="480" viewBox="0 0 960 480"></svg></div>
+  <div id="subs"></div>
+  <div id="norma"></div>
+  <div id="cuenta">@creandogestion_contabilidad · ejemplo ficticio</div>
+</div>
+<div id="cierre">
+  <div style="position:absolute;left:0;right:0;top:300px;text-align:center"><img src="a/logo.png" style="height:150px"></div>
+  <div style="position:absolute;left:90px;right:90px;top:540px;text-align:center;font-family:M;font-weight:900;font-size:72px;line-height:1.1;color:#fff">EL F29 NO ES UN MISTERIO: <span style="color:#F8B028">ES LO QUE COBRASTE MENOS LO QUE PAGASTE.</span></div>
+  <div style="position:absolute;left:70px;right:70px;top:1040px;display:flex;flex-direction:column;align-items:center;gap:30px">
+    <div class="tarj" id="tarj"><div style="display:flex;align-items:center;gap:18px"><div class="av">CG</div><div><div style="font-family:M;font-weight:900;font-size:30px">@creandogestion_contabilidad</div><div style="font-family:T;font-weight:700;font-size:25px;color:#555;margin-top:6px">Contabilidad, impuestos y caja pyme</div></div></div><div class="btn" id="btn">+ Seguir</div></div>
+    <div style="font-family:T;font-weight:700;font-size:34px;color:#fff">¿Dudas con tu caso? <span style="color:#F8B028">Escríbenos</span></div>
+    <div class="acc"><div><span style="font-family:FA;font-size:28px">&#xf02e;</span> Guardar</div><div><span style="font-family:FA;font-size:28px">&#xf1d8;</span> Compartir</div></div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const ease=x=>1-Math.pow(1-x,3), cl=x=>Math.max(0,Math.min(1,x));
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const ORDER=['b1','j1','j2','j3','j4','b2','j5'];
+const GAP={b1:0.4,j1:0.4,j2:0.5,j3:0.5,j4:0.6,b2:0.4,j5:0.7};
+const ST={};let tt=0.4;for(const k of ORDER){ST[k]=tt;tt+=DUR[k]+GAP[k];}
+const TC=tt, TOTAL=TC+3.8;
+const W=(k,i)=>ST[k]+P[k].words[i][1];
+// subtítulos: [texto, palabras habladas que cubre, clave]
+const TOK={
+ b1:[['Profe,'],['no'],['entiendo'],['nada'],['del'],['F29.',2,1],['¿Qué'],['es'],['esto?']],
+ j1:[['Tranquila,'],['Bárbara.'],['Es'],['tu'],['declaración',1,1],['mensual',1,1],['de'],['impuestos.'],['Partamos'],['por'],['el'],['IVA.',1,1]],
+ j2:[['Vendiste'],['$1.000.000',2],['neto.'],['El'],['19 %',3],['es'],['tu'],['débito',1,1],['fiscal:',1,1],['$190.000',3,1]],
+ j3:[['Compraste'],['$600.000',2],['neto.'],['Su'],['19 %',3],['es'],['tu'],['crédito',1,1],['fiscal:',1,1],['$114.000',3,1]],
+ j4:[['Débito'],['menos'],['crédito:'],['$76.000',5,1],['Ese'],['es'],['tu'],['IVA',1,1],['a',1,1],['pagar.',1,1]],
+ b2:[['¡Ah!'],['El'],['IVA'],['que'],['cobré,',1,1],['menos'],['el'],['que'],['pagué.',1,1]],
+ j5:[['Exacto.'],['Y'],['si'],['facturas'],['electrónico'],['y'],['declaras'],['por'],['internet,'],['tienes'],['hasta'],['el'],['día',1,1],['20',1,1],['del'],['mes'],['siguiente.']]
+};
+// tiempos y frases
+const SUB={};
+for(const k of ORDER){let wi=0;const toks=TOK[k].map(([tx,n,kw])=>{const o={tx,kw:!!kw,t:W(k,wi)};wi+=(n||1);return o;});
+ if(wi!==P[k].words.length) console.error('desfase',k,wi,P[k].words.length);
+ const ch=[];let cur=[],len=0;for(const o of toks){if(cur.length&&(len+o.tx.length>20)){ch.push(cur);cur=[];len=0;}cur.push(o);len+=o.tx.length+1;if(/[.:?!,]$/.test(o.tx)&&len>9){ch.push(cur);cur=[];len=0;}}
+ if(cur.length)ch.push(cur);SUB[k]=ch;}
+function lineaEn(t){let k=null;for(const q of ORDER) if(t>=ST[q]-0.05) k=q;return k;}
+function subsHTML(t){const k=lineaEn(t);if(!k||t>ST[k]+DUR[k]+0.25) return '';
+ const ch=SUB[k];let ci=0;for(let i=0;i<ch.length;i++) if(t>=ch[i][0].t-0.05) ci=i;
+ const now=ch[ci].filter(o=>t>=o.t).pop();
+ return ch[ci].map(o=>{const k2=cl((t-o.t)/0.12);if(t<o.t-0.02)return '';const s=0.7+0.3*back((t-o.t)/0.2);
+  return `<span class="w${o.kw?' k':''}${o===now?' now':''}" style="opacity:${k2};transform:scale(${s})">${o.tx}</span>`}).join('');}
+// ---------- personajes ----------
+function cara(expr,habla,t){
+ let s=`<circle cx="0" cy="-238" r="36" fill="#e0b48f"/>`;
+ return s;
+}
+function persona(x,y,o,t){
+ const {mujer,color,expr,habla,brazo}=o; const pel=mujer?'#5a2e16':'#2b2622';
+ let s=`<g transform="translate(${x} ${y})">`;
+ if(mujer) s+=`<path d="M -38 -252 Q -46 -296 0 -284 Q 46 -296 38 -252 L 44 -190 Q 0 -178 -44 -190 Z" fill="${pel}"/>`;
+ if(o.mochila) s+=`<rect x="-66" y="-196" width="40" height="92" rx="14" fill="#F8B028" stroke="#111" stroke-width="4"/>`;
+ // piernas
+ s+=`<rect x="-26" y="-92" width="20" height="92" rx="9" fill="#1f2937"/><rect x="6" y="-92" width="20" height="92" rx="9" fill="#1f2937"/>`;
+ s+=`<ellipse cx="-16" cy="2" rx="20" ry="9" fill="#111"/><ellipse cx="16" cy="2" rx="20" ry="9" fill="#111"/>`;
+ // cuerpo
+ s+=`<rect x="-46" y="-205" width="92" height="122" rx="38" fill="${color}" stroke="#111" stroke-width="4"/>`;
+ if(o.mochila) s+=`<path d="M -26 -200 L -26 -110 M 26 -200 L 26 -110" stroke="#b37400" stroke-width="7"/>`;
+ if(o.corbata) s+=`<path d="M 0 -200 L -9 -186 L 0 -130 L 9 -186 Z" fill="#F8B028" stroke="#111" stroke-width="3"/>`;
+ // brazos
+ const b=brazo||0;
+ s+=`<path d="M 40 -190 Q ${72+b*14} ${-150-b*46} ${62+b*30} ${-112-b*62}" stroke="${color}" stroke-width="20" stroke-linecap="round" fill="none"/>`;
+ s+=`<circle cx="${62+b*30}" cy="${-112-b*62}" r="11" fill="#e0b48f"/>`;
+ if(o.cuaderno){s+=`<path d="M -40 -190 Q -66 -160 -40 -132" stroke="${color}" stroke-width="20" stroke-linecap="round" fill="none"/><rect x="-70" y="-160" width="54" height="66" rx="5" fill="#fff" stroke="#111" stroke-width="4" transform="rotate(-10 -43 -127)"/><path d="M -62 -140 h34 M -62 -128 h34 M -62 -116 h26" stroke="#9ab" stroke-width="3" transform="rotate(-10 -43 -127)"/>`;}
+ else s+=`<path d="M -40 -190 Q -66 -150 -56 -112" stroke="${color}" stroke-width="20" stroke-linecap="round" fill="none"/><circle cx="-56" cy="-112" r="11" fill="#e0b48f"/>`;
+ // cabeza
+ s+=`<circle cx="0" cy="-240" r="38" fill="#e0b48f" stroke="#111" stroke-width="4"/>`;
+ if(mujer) s+=`<path d="M -40 -238 Q -40 -286 0 -282 Q 40 -286 40 -238 Q 22 -266 -10 -262 Q -26 -254 -40 -238 Z" fill="${pel}"/>`;
+ else s+=`<path d="M -38 -244 Q -40 -284 0 -282 Q 40 -284 38 -244 Q 28 -268 0 -268 Q -28 -268 -38 -244 Z" fill="${pel}"/>`;
+ // ojos y cejas
+ const parp=(Math.floor(t*10)%37===0)?0.2:1;
+ if(expr==='feliz'){
+  s+=`<path d="M -20 -238 Q -12 -248 -4 -238 M 4 -238 Q 12 -248 20 -238" stroke="#111" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;
+  s+=`<path d="M -15 ${-222} Q 0 ${-204-habla*4} 15 -222 Z" fill="#7f1d1d" stroke="#111" stroke-width="3"/>`;
+  s+=`<circle cx="-24" cy="-226" r="6" fill="#f9a8a8" opacity=".8"/><circle cx="24" cy="-226" r="6" fill="#f9a8a8" opacity=".8"/>`;
+ } else {
+  s+=`<ellipse cx="-12" cy="-238" rx="5.5" ry="${7*parp}" fill="#111"/><ellipse cx="12" cy="-238" rx="5.5" ry="${7*parp}" fill="#111"/>`;
+  if(o.lentes) s+=`<circle cx="-13" cy="-238" r="13" fill="none" stroke="#111" stroke-width="3.5"/><circle cx="13" cy="-238" r="13" fill="none" stroke="#111" stroke-width="3.5"/><path d="M 0 -239 h0" stroke="#111" stroke-width="3"/>`;
+  if(expr==='confusa'){
+   s+=`<path d="M -22 -258 L -6 -252 M 22 -262 L 8 -254" stroke="#111" stroke-width="4" stroke-linecap="round"/>`;
+   s+=`<path d="M -10 ${-218} Q -3 ${-224-habla*3} 4 -218 Q 9 -214 13 -219" stroke="#111" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+   s+=`<path d="M 34 -262 q 7 12 0 18 q -7 -6 0 -18" fill="#7dd3fc" stroke="#111" stroke-width="2"/>`;
+  } else {
+   s+=`<path d="M -20 -256 L -6 -256 M 6 -256 L 20 -256" stroke="#111" stroke-width="4" stroke-linecap="round"/>`;
+   s+=`<path d="M -11 -220 Q 0 ${-212+habla*8} 11 -220" stroke="#111" stroke-width="4" fill="${habla>0.3?'#7f1d1d':'none'}" stroke-linecap="round"/>`;
+  }
+ }
+ return s+'</g>';
+}
+function aula(t,quien,expB){
+ const hb=Math.abs(Math.sin(t*15));
+ let s='';
+ // pared y piso
+ s+=`<rect width="960" height="480" fill="#34405a"/><rect y="380" width="960" height="100" fill="#4a3826"/>`;
+ for(let i=0;i<8;i++) s+=`<rect x="${i*130-20}" y="380" width="4" height="100" fill="#3a2b1c"/>`;
+ // pizarra
+ s+=`<rect x="300" y="44" width="360" height="170" rx="10" fill="#1f3b2d" stroke="#7a5230" stroke-width="12"/>`;
+ s+=`<text x="480" y="122" text-anchor="middle" font-family="M" font-weight="900" font-size="54" fill="#f1f5f9" opacity=".9">F29</text>`;
+ s+=`<text x="480" y="180" text-anchor="middle" font-family="T" font-weight="700" font-size="30" fill="#f1f5f9" opacity=".75">débito − crédito</text>`;
+ // foco sobre quien habla
+ const fx=quien==='B'?250:710;
+ s+=`<defs><radialGradient id="foco"><stop offset="0" stop-color="#F8B028" stop-opacity=".55"/><stop offset="1" stop-color="#F8B028" stop-opacity="0"/></radialGradient></defs>`;
+ if(quien){s+=`<ellipse cx="${fx}" cy="250" rx="210" ry="230" fill="url(#foco)"/>`;
+ s+=`<ellipse cx="${fx}" cy="432" rx="120" ry="18" fill="#F8B028" opacity=".25"/>`;}
+ const bOn=quien==='B'?1:0.55, jOn=quien==='J'?1:0.55;
+ s+=`<g opacity="${bOn}" transform="translate(250 430) scale(1.22) translate(-250 -430)">`+persona(250,430,{mujer:1,color:'#c2410c',expr:expB,habla:quien==='B'?hb:0,brazo:expB==='confusa'?0.9+0.08*Math.sin(t*8):(expB==='feliz'?1.1:0.15),mochila:1},t)+`</g>`;
+ s+=`<g opacity="${jOn}" transform="translate(710 430) scale(1.22) translate(-710 -430)">`+persona(710,430,{color:'#1E2A44',expr:'normal',habla:quien==='J'?hb:0,brazo:quien==='J'?0.5+0.15*Math.sin(t*5):0.1,lentes:1,corbata:1,cuaderno:0},t)+`</g>`;
+ // signos de pregunta o brillos
+ if(expB==='confusa') for(let i=0;i<3;i++){const ph=(t*0.9+i/3)%1;s+=`<text x="${300+i*34}" y="${170-ph*60}" font-family="M" font-weight="900" font-size="${40+i*6}" fill="#F8B028" stroke="#111" stroke-width="3" paint-order="stroke" opacity="${Math.sin(ph*Math.PI)}">?</text>`;}
+ if(expB==='feliz') for(let i=0;i<4;i++){const ph=(t*1.2+i/4)%1;const a=[[190,140],[320,120],[175,250],[335,230]][i];s+=`<text x="${a[0]}" y="${a[1]}" font-family="FA" font-size="${28+14*Math.sin(ph*Math.PI)}" fill="#F8B028" opacity="${Math.sin(ph*Math.PI)}">&#xf005;</text>`;}
+ s+=`<text x="250" y="470" text-anchor="middle" font-family="T" font-weight="700" font-size="26" fill="#f5e6c8">Bárbara · estudiante</text><text x="710" y="470" text-anchor="middle" font-family="T" font-weight="700" font-size="24" fill="#f5e6c8">Profe Javier</text>`;
+ return s;
+}
+// ---------- hoja ----------
+function marc(t,tr,val,cod,neg){
+ if(t<tr) return `<div class="marc"><span class="cod">${cod}</span>???</div>`;
+ const k=cl((t-tr)/0.28);const sy=k<0.5?1-k*2:(k-0.5)*2;
+ return `<div class="marc${neg?' neg':''}" style="transform:scaleY(${Math.max(0.05,sy)})"><span class="cod">${cod}</span>${k<0.5?'???':val}</div>`;
+}
+const ap=(t,a,d=0.35)=>{const k=ease(cl((t-a)/d));return `opacity:${k};transform:translateY(${(1-k)*18}px)`;};
+const esc=(t,a,d=0.6)=>{const k=cl((t-a)/d);return `clip-path:inset(0 ${100-k*100}% 0 0)`;};
+function hoja(t){
+ const k=lineaEn(t)||'b1';
+ if(k==='b1'){const s=back((t-0.3)/0.5);
+  return `<div style="text-align:center;padding-top:70px;transform:scale(${0.6+0.4*s});opacity:${cl((t-0.2)/0.3)}"><div style="font-family:M;font-weight:900;font-size:150px;line-height:1;color:#111">¿F29?</div><div style="font-family:M;font-weight:900;font-size:52px;margin-top:30px;color:#8a5a00">¿QUÉ VA EN CADA CASILLA?</div><div style="font-family:T;font-weight:700;font-size:34px;margin-top:40px;color:#555">538 · 537 · 89 · 563 · 91 …</div></div>`;}
+ if(k==='j1'){const a=ST.j1;
+  return `<div class="lbl">FORMULARIO 29</div><div style="font-family:M;font-weight:900;font-size:60px;line-height:1.1;margin-top:14px;${ap(t,W('j1',4))}">Declaración <span style="background:#F8B028;padding:0 8px">mensual</span> de impuestos</div>
+  <div style="margin-top:40px;${ap(t,W('j1',7))}"><span class="tag" style="background:#F8B028;transform:scale(${t>W('j1',11)?1+0.06*Math.sin((t-W('j1',11))*8):1})"><span style="font-family:FA">&#xf0d6;</span> IVA</span><span class="tag" style="opacity:.55">PPM</span><span class="tag" style="opacity:.55">Retenciones</span></div>
+  <div style="font-family:T;font-weight:700;font-size:32px;color:#8a5a00;margin-top:26px;${ap(t,W('j1',8))}">↑ partamos por aquí</div>`;}
+ // IVA: filas acumulativas
+ const tV=W('j2',1),tD=W('j2',12), tC=W('j3',1),tCr=W('j3',12), tR=W('j4',3);
+ let h=`<div class="lbl">IVA DEL MES · EJEMPLO</div>`;
+ h+=`<div class="fila" style="${ap(t,tV)}"><div class="c">Débito fiscal<small style="white-space:nowrap">Ventas netas $1.000.000 × 19 %</small></div>${marc(t,tD,'$190.000','538')}</div>`;
+ if(t>=tC-0.3) h+=`<div class="fila" style="${ap(t,tC)}"><div class="c">Crédito fiscal<small style="white-space:nowrap">Compras netas $600.000 × 19 %</small></div>${marc(t,tCr,'$114.000','537')}</div>`;
+ if(t>=ST.j4-0.1){h+=`<div class="calc" style="${esc(t,ST.j4+0.1,1.2)}">$190.000 − $114.000 =</div>`;
+  const s=back((t-tR)/0.35);if(t>=tR) h+=`<div class="sello" style="transform:scale(${s}) rotate(${-2*(1-cl((t-tR)/0.35))}deg)"><div class="a">IVA A PAGAR<div style="font-family:T;font-size:24px;margin-top:4px">código 89</div></div><div class="b">$76.000</div></div>`;}
+ if(k==='j5'){const a=ST.j5;const s=back((t-W('j5',13))/0.4);
+  return `<div class="lbl">¿HASTA CUÁNDO?</div><div style="display:flex;gap:34px;align-items:center;margin-top:30px">
+   <div style="width:250px;border:6px solid #111;border-radius:22px;overflow:hidden;text-align:center;background:#fff;transform:scale(${t>=W('j5',13)?s:0.9});opacity:${cl((t-a)/0.3)}"><div style="background:#dc2626;color:#fff;font-family:M;font-weight:900;font-size:30px;padding:8px">MES SIGUIENTE</div><div style="font-family:M;font-weight:900;font-size:130px;line-height:1.1">${t>=W('j5',13)?'20':'?'}</div></div>
+   <div style="font-family:T;font-weight:700;font-size:38px;line-height:1.4;color:#222"><div style="${ap(t,W('j5',3))}">✔ Facturador electrónico</div><div style="${ap(t,W('j5',6))}">✔ Declaras y pagas en sii.cl</div><div style="color:#8a5a00;margin-top:14px;${ap(t,W('j5',15))}">Si no cumples ambos: día 12</div></div></div>`;}
+ return h;
+}
+const PILL={b1:'NO ENTIENDO NADA',j1:'DECLARACIÓN MENSUAL',j2:'DÉBITO FISCAL',j3:'CRÉDITO FISCAL',j4:'IVA A PAGAR',b2:'COBRADO − PAGADO',j5:'PLAZO'};
+const NORMA={b1:'',j1:'F29: IVA (DL 825), PPM (art. 84 LIR) y retenciones',j2:'Arts. 14 y 20 DL 825 · tasa 19 %',j3:'Art. 23 DL 825 · compras del giro con factura',j4:'Débito [538] − crédito [537] = IVA a pagar [89] · sin PPM ni retenciones',b2:'Débito [538] − crédito [537] = IVA a pagar [89] · sin PPM ni retenciones',j5:'Art. 64 DL 825 · DS Hacienda 1.001 de 2006 · SII'};
+const RCOL={b1:['#1a1a1a','#232323'],j1:['#1a1a1a','#262014'],j2:['#1c1406','#2e2108'],j3:['#1c1406','#2e2108'],j4:['#1f1505','#3d2a06'],b2:['#1f1505','#3d2a06'],j5:['#1a1a1a','#262014']};
+let lastK='';
+window.render=t=>{
+ const c=$('#cierre'),m=$('#main');const cOn=t>=TC;c.style.opacity=cOn?cl((t-TC)/0.35):0;m.style.opacity=cOn?1-cl((t-TC)/0.35):1;
+ if(cOn){const cc=t-TC,sig=cc>=1.18,btn=$('#btn');btn.textContent=sig?'✓ Siguiendo':'+ Seguir';btn.style.background=sig?'#16A34A':'#2563EB';$('#tarj').style.borderColor=sig?'#16A34A':'#111';btn.style.transform=`scale(${(cc>=1.06&&cc<=1.32)?1-0.08*Math.sin(((cc-1.06)/0.26)*Math.PI):1})`;if(cc>0.4)return;}
+ const k=lineaEn(t)||'b1';
+ const [r1,r2]=RCOL[k];$('#rayos').style.background=`repeating-conic-gradient(from ${t*6}deg,${r1} 0deg 9deg,${r2} 9deg 18deg)`;
+ $('#p2').textContent=PILL[k];const pk=back((t-ST[k]+0.05)/0.3);$('#p2').style.transform=`scale(${k==='b1'?Math.max(0.01,pk):(0.85+0.15*pk)})`;
+ const sh=(k==='b1'&&t<1.2)?Math.sin(t*60)*4*(1-t/1.2):0;$('#papel').style.transform=`rotate(${-1.2+sh*0.3}deg) translateX(${sh}px)`;
+ $('#pc').innerHTML=hoja(t);
+ const quien=P[k].w; const tB=W('j4',3);
+ const expB=(k==='b1'||k==='j1')?'confusa':(t>=tB+0.3?'feliz':'normal');
+ $('#svg').innerHTML=aula(t,(t>ST[k]+DUR[k])?'':quien,expB);
+ $('#subs').innerHTML=subsHTML(t);
+ $('#norma').textContent=NORMA[k];$('#norma').style.opacity=NORMA[k]?cl((t-ST[k])/0.4):0;
+};
+window.TOTAL=TOTAL;window.ST=ST;window.TC=TC;window.W=W;
+render(0);
+</script>
+</body></html>

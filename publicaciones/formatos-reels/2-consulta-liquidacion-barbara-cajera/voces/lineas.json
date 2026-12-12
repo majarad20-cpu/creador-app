@@ -1,0 +1,21 @@
+[
+["g0","B","¡Javier, me están descontando de más! Trabajé todo el mes, con horas extra… ¡y hasta domingos! Y mira lo que me llegó."],
+["s0a","J","Siéntate, Bárbara. Te la explico línea por línea, y vas a ver dónde está cada peso."],
+["s0b","B","Dice que gané ochocientos noventa y un mil novecientos cuarenta y nueve, y me llegaron setecientos cuarenta y tres mil trescientos siete. ¿Dónde quedaron ciento cuarenta y ocho mil pesos?"],
+["s1a","J","Trabajaste el mes completo, treinta días, así que te corresponde tu sueldo base entero: quinientos setenta y ocho mil pesos."],
+["s2a","J","A ver, calculemos tus horas extra. Hiciste diez en días normales."],
+["s2b","J","Tu sueldo de un día, por veintiocho días, que son cuatro semanas, dividido por las ciento sesenta y ocho horas de esas semanas. Tu hora normal vale tres mil doscientos once pesos. Con el recargo del cincuenta por ciento, cuatro mil ochocientos diecisiete. Por diez horas: cuarenta y ocho mil ciento sesenta y siete."],
+["s3a","B","¿Y los domingos que trabajé?"],
+["s3b","J","Tus catorce horas normales de domingo ya vienen pagadas en tu sueldo. Pero la ley te suma un treinta por ciento extra por cada una: trece mil cuatrocientos ochenta y siete pesos."],
+["s4a","J","Y tus tres horas extra del domingo llevan los dos recargos: el treinta por ciento del domingo y el cincuenta por ciento de hora extra. Cada una vale seis mil doscientos sesenta y dos. En total, dieciocho mil setecientos ochenta y cinco."],
+["s5a","B","¿Y la gratificación?"],
+["s5b","J","Es el veinticinco por ciento de lo que ganaste: ciento sesenta y cuatro mil seiscientos diez. No pasa el tope mensual, así que se paga completa."],
+["s6a","J","Todo eso suma tu total imponible: ochocientos veintitrés mil cuarenta y nueve. Sobre ese monto se calculan los descuentos."],
+["s7a","J","Aparte, la asignación de pérdida de caja y la movilización suman sesenta y ocho mil novecientos. No son sueldo, así que no pagan cotizaciones."],
+["s8a","B","Ya, ¿y los descuentos?"],
+["s8b","J","A, efe, pe Uno, diez coma cuarenta y seis por ciento: ochenta y seis mil noventa y uno. Fonasa, siete por ciento: cincuenta y siete mil seiscientos trece. Y seguro de cesantía, cero coma seis por ciento: cuatro mil novecientos treinta y ocho. En total, ciento cuarenta y ocho mil seiscientos cuarenta y dos."],
+["s9a","J","Y esa plata no se pierde: va a tu pensión, a tu salud y a tu seguro si quedas sin trabajo."],
+["s10a","J","Ochocientos noventa y un mil novecientos cuarenta y nueve, menos la previsión: tu líquido es setecientos cuarenta y tres mil trescientos siete. Ahí están tus pesos."],
+["s11a","B","Ahora sí entiendo. No me descontaron de más."],
+["c0","J","Tu liquidación no es un misterio: son sumas y restas con ley."]
+]
