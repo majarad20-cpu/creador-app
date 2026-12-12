@@ -30,6 +30,8 @@ h1 .hl{display:inline-block;align-self:flex-start;background:#F8B028;padding:0 1
 .serie div span{display:block;font-size:44px;line-height:1}
 .handle{position:absolute;left:0;right:0;top:1700px;text-align:center;font-family:M;font-weight:900;font-size:34px}
 .cta{position:absolute;left:0;right:0;top:1760px;text-align:center;font-family:T;font-weight:700;font-size:28px;color:#8a5a00}
+.numb{position:absolute;left:62px;top:405px;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#ffe2a3 0%,#F8B028 38%,#e8890c 72%,#b8650a 100%);border:7px solid #111;box-shadow:0 14px 0 #111,0 26px 50px rgba(138,90,0,.35);display:flex;align-items:center;justify-content:center;font-family:M;font-weight:900;font-size:170px;color:#111;line-height:1}
+.numb:after{content:"";position:absolute;left:46px;top:30px;width:70px;height:40px;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(-30deg)}
 </style></head>
 <body>
 <div class="logo"><img src="a/logo.png"></div>
@@ -63,7 +65,7 @@ const D={
   <div class="row"><span><b style="font-family:M">Socios</b></span><span class="tag ok">2°</span></div>
   <div style="font-family:T;font-weight:700;font-size:26px;color:#8a5a00;margin-top:8px">Según tu régimen tributario</div></div>`}};
 const d=D[n];
-document.getElementById('num').textContent=n;
+const vb=new URLSearchParams(location.search).get('v')==='b';const ne=document.getElementById('num');if(vb){ne.className='numb';ne.innerHTML='<span style="position:relative;top:6px">'+n+'</span>';}else ne.textContent=n;
 document.getElementById('h1').innerHTML=d.h;
 document.getElementById('sub').innerHTML=d.s;
 document.getElementById('vis').innerHTML=d.v;
