@@ -1,0 +1,12 @@
+¿Vas a enviar tu F29? Revisa estas 5 cosas antes de apretar enviar:
+
+1. Propuesta del SII vs. tu Registro de Compras y Ventas: cada compra debe estar bien clasificada (del giro, activo fijo o no deducible).
+2. Remanente de crédito fiscal del mes anterior: se reajusta en UTM y va en el código 504.
+3. Boleta y voucher de tarjeta: revisa que una misma venta no quede duplicada.
+4. Tasa de PPM (código 115): en Pro Pyme General está rebajada a la mitad (0,125 % hasta 50.000 UF; 0,25 % sobre 50.000 UF) hasta diciembre de 2027.
+5. Sin ventas igual se declara: F29 sin movimiento por internet hasta el día 28.
+
+Contenido educativo y general; revisa tu situación particular y la información vigente del SII.
+Fuentes: Res. Ex. SII N° 68/2017 y N° 176/2020; art. 14 D N° 3 LIR; Ley 21.755; Circular SII N° 53/2025; art. 65 inc. 2 D.L. 825.
+
+#f29 #iva #ppm #pymeschile #contadorchile

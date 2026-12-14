@@ -1,0 +1,14 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (5):
+- [norma] Ley 21.735 — «162 CdT · Ley 21.735»
+- [norma] Ley 16.744 — «Ley 16.744 · DS 44 de 2024 · art.»
+- [norma] Ley 21.850 — «24 y 29 · Ley 21.850 (cobro por la TGR)»
+- [tasa] Multa + 12 — «Multa + 12 meses más de revisión»
+- [norma] Ley 21.713 — «Con la Ley 21.713, municipios y medios de pago consultan tus datos.»
+
+Verificados:
+- Ley 19.983: Plazo para aceptar o reclamar una factura electrónica en el Registro de Compras y Ventas del SII: 8 días corridos desde su recepción en el SII; vencido el plazo sin reclamo, se entiende irrevocablemente aceptada (Ley N° 19.983, art. 3°). (sii.cl/preguntas_frecuentes/factura_electronica/001_003_6985.htm; bcn.cl/leychile/navegar?i=233421)
+- Ley 21.131: Ley de Pago a 30 días (Ley 21.131): plazo máximo de 30 días corridos para el pago de facturas. (Ley N° 21.131)
+- hasta el día 10: Cotizaciones previsionales: hasta el día 10 del mes siguiente, o el 13 si se pagan electrónicamente. (DL 3.500, Ley 17.322)
+- hasta el día 15: Libro de Remuneraciones Electrónico: obligatorio con 5 o más trabajadores; se carga hasta el día 15 del mes siguiente. (arts. 62 y 62 bis CdT; Dictamen DT 877/006 de 2021)
+- 1 UTM: Patente municipal: valor anual (1 jul–30 jun), entre 2,5 y 5 por mil del capital propio (mín. 1 UTM, máx. 8.000 UTM); se paga al contado o en dos cuotas iguales en julio y enero (D.L. 3.063, arts. 24 y 29). (bcn.cl/leychile/navegar?i=7054)
+- día 20: F29: se presenta hasta el día 12 del mes siguiente; hasta el día 20 si eres facturador electrónico (o emites boletas de honorarios electrónicas) y declaras y pagas por internet en sii.cl. Si vence en sábado, domingo o feriado, pasa al día hábil siguiente. (sii.cl (preguntas frecuentes F29))

@@ -1,0 +1,26 @@
+La Operación Renta no parte en abril: se prepara todo el año.
+Serie «La ruta de tu empresa» · 3 de 3
+
+Año comercial + 1 = año tributario (la Renta de abril de 2027 es del año 2026).
+
+DIC · Cierre: inventario, activo fijo, saldos e incobrables.
+ENE · Cuadraturas: sueldos = F29 [48] = DJ 1887; honorarios = F29 [151] = DJ 1879.
+FEB · Tu régimen tributario define todo:
+– Base imponible: en 14 A, renta líquida con ingresos devengados y corrección monetaria; en Pro Pyme, ingresos percibidos menos gastos pagados.
+– Registros empresariales: 14 A lleva RAI, DDAN, REX y SAC; 14 D N° 3, SAC siempre (RAI y REX si corresponde); 14 D N° 8 está liberada.
+– Capital propio tributario: del balance en 14 A; simplificado en Pro Pyme.
+MAR · Declaraciones juradas: 1887, 1879, 1835 (arriendos: la presenta la empresa arrendataria o el corredor), 1947 y 1948.
+ABR · Primero el F22 de la empresa, después el de cada socio:
+– 14 A y 14 D N° 3: impuesto de primera categoría menos los PPM del año.
+– 14 D N° 8: no paga ese impuesto; sus PPM pasan a los socios.
+– Socios: tributan por la base asignada (14 D N° 8) o por sus retiros, con crédito por el impuesto de la empresa (total en Pro Pyme, parcial en 14 A).
+MAY · Devolución para la empresa o el socio, según corresponda.
+JUN · Últimas declaraciones juradas (1847 y 1926).
+
+Las fechas exactas las fija el SII cada año por resolución.
+
+Fuentes: LIR, arts. 14, 20, 31 y 84; Circular SII N° 62 de 2020; Res. Ex. SII N° 98 de 2023 y N° 86 de 2024 (DJ 1835); resolución anual de vencimientos (AT 2027: Res. Ex. SII N° 135 de 2026); Código Tributario, art. 97 N° 1.
+
+Contenido educativo y general; revisa tu situación particular y la información vigente del SII.
+
+#pymeschile #contadorchile #operacionrenta #declaracionesjuradas #f22 #propyme

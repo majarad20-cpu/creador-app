@@ -1,0 +1,13 @@
+¿Cómo llega tu negocio al IVA a pagar en el F29?
+
+Cada documento del mes suma o resta según su tipo (montos netos de ejemplo, tasa 19 %):
+• Ventas (débito fiscal, código 538): $120.000 + $50.000 + $200.000 + $150.000 = $520.000 netos → IVA débito $98.800.
+• Compras del giro y activo fijo (crédito fiscal, código 537): $80.000 + $300.000 + $60.000 = $440.000 netos → IVA crédito $83.600.
+• Gastos no deducibles ($40.000): no dan derecho a crédito fiscal.
+
+Resultado (código 89): $98.800 − $83.600 = $15.200 de IVA a pagar (sin considerar PPM ni retenciones).
+
+Contenido educativo y general; revisa tu situación particular y la información vigente del SII.
+Fuente: D.L. 825, arts. 20 y 23 (tasa 19 %).
+
+#iva #f29 #pymeschile #contadorchile #impuestoschile

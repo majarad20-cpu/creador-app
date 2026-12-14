@@ -1,0 +1,8 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (2):
+- [fecha] 09-12-2025 — «09-12-2025)»
+- [norma] Ley 20.727 — «Ley 20.727 · sistemas de facturación gratuito y de mercado del SII»
+
+Verificados:
+- Ley 20.659: Régimen simplificado de constitución de empresas y sociedades (Registro de Empresas y Sociedades, gratuito y en línea): Ley 20.659. (Ley N° 20.659 (Registro de Empresas y Sociedades))
+- 5 días hábiles: Verificación de actividad: necesaria para emitir facturas u otros documentos con crédito fiscal (no si solo se emiten boletas). Se pide en sii.cl, Factura Electrónica; el SII autoriza de inmediato o pide acreditar en hasta 5 días hábiles, y puede visitar el domicilio. (preguntas frecuentes SII 001.105.1920 y 001.105.6426 (act. 09-12-2025))
+- Ley 21.755: Ley 21.755 (DO 11-07-2025): rebaja transitoria del IDPC Pro Pyme General a 12,5% en los años comerciales 2025-2027. (sii.cl/normativa_legislacion/circulares/2025/circu53.pdf)

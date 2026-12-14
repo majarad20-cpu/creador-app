@@ -1,0 +1,6 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (2):
+- [tasa] 19 % — «20 y 23 DL 825 · tasa 19 % · sin PPM ni retenciones»
+- [tasa] tasa 19 — «20 y 23 DL 825 · tasa 19 % · sin PPM ni retenciones»
+
+Verificados:
+- 19 %: Tasa general del IVA: 19 %. (sii.cl)

@@ -1,0 +1,7 @@
+DATOS POR VERIFICAR ANTES DE PUBLICAR (3):
+- [plazo] HASTA EL 30 — «HASTA EL 30 DE ABRIL»
+- [fecha] 30 DE ABRIL — «HASTA EL 30 DE ABRIL»
+- [fecha] 30 de junio — «Resolución anual del SII (AT 2027: 30 de junio)»
+
+Verificados:
+- 31 de diciembre: El año comercial cierra el 31 de diciembre (base del Año Tributario siguiente). (Ley sobre Impuesto a la Renta)
