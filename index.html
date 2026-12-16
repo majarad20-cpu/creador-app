@@ -14,10 +14,6 @@
           if (guardado && typeof guardado === 'object') {
             estadoDB = {};
             for (const col of Object.keys(SEED)) {
-              if (col === 'videos') {
-                estadoDB[col] = structuredClone(SEED[col]);
-                continue;
-              }
               estadoDB[col] = structuredClone(SEED[col]);
               for (const [k, v] of Object.entries(guardado[col] || {})) {
                 if (k.startsWith('web_') || col === 'ajustes' || col === 'planes' || (SEED[col][k] && (v?.actualizado || 0) > (SEED[col][k]?.actualizado || 0))) {
