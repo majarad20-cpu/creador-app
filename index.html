@@ -1167,6 +1167,7 @@ body.sin-scroll{overflow:hidden}
           <button type="button" data-estado="renovados" aria-pressed="false">✓ Renovados</button>
           <button type="button" data-estado="pendientes" aria-pressed="false">Por renovar</button>
         </div>
+        <button type="button" class="btn sm" id="vBtnPapelera" aria-pressed="false" hidden style="color:#b91c1c;border-color:rgba(185,28,28,.35)">🗑 Papelera (0)</button>
       </div>
     </div>
   </div>
@@ -1183,6 +1184,11 @@ body.sin-scroll{overflow:hidden}
     <h2>Formato</h2>
     <label class="f" for="fFormato">Tipo de vídeo
       <select id="fFormato">
+        <optgroup label="Motores adicionales (orden: 2. HyperFrames · 3. Manim)">
+          <option value="hyperframes">HyperFrames (HTML + CSS + GSAP · Prioridad 2)</option>
+          <option value="manim">Manim (3Blue1Brown · Matemática visual · Prioridad 3)</option>
+        </optgroup>
+        <optgroup label="Motor principal · Remotion (Prioridad 1)">
         <option value="secuencia">Secuencia (escenas combinadas)</option>
         <option value="info">Infografía animada</option>
         <option value="recorrido">Recorrido (mapa con reloj)</option>
@@ -1269,6 +1275,7 @@ body.sin-scroll{overflow:hidden}
         <option value="bolsillo">Termómetro de bolsillo en vivo (cuánto queda)</option>
         <option value="whatsapp">Consulta por WhatsApp + Diagnóstico</option>
         <option value="test">Test rápido con reloj en pantalla</option>
+        </optgroup>
       </select>
     </label>
     <p class="note" id="fFormatoInfo"></p>
@@ -11595,6 +11602,8 @@ var vPubFiltro = 'todo';    // 'todo' | 'por_subir' | 'semana' | 'publicado'
 var vCatActiva = 'todas';   // 'todas' | 'serie:...' | id de categoría
 var vModalCleanup = null;
 var vPubMapa = store.get('cda-pub') || {};
+var vPapelera = store.get('cda-papelera') || {};
+var vVerPapelera = false;
 var vCalColapsado = !!store.get('cda-cal-colapsado');
 var vListo = false;
 
@@ -11717,6 +11726,84 @@ const vCambiarPub = (id, nuevo) => {
   if (vPubMapa[id] === nuevo) delete vPubMapa[id];
   else vPubMapa[id] = nuevo;
   vGuardarPub();
+  vRender();
+};
+
+// ---------- Gestión de Biblioteca: Editar · Renovar · Rehacer · Eliminar (con Papelera) ----------
+const vGuardarPapelera = async () => {
+  store.set('cda-papelera', vPapelera);
+  if (db) {
+    try { await db.collection('ajustes').doc('papelera').set({ mapa: vPapelera, actualizado: Date.now() }); } catch {}
+  }
+};
+const vActualizarDoc = async (doc, cambios) => {
+  const nuevo = { ...doc.data(), ...cambios, actualizado: Date.now() };
+  if (db) {
+    try { await db.collection('videos').doc(doc.id).set(nuevo); } catch {}
+  }
+  const idx = vLista.findIndex((d) => d.id === doc.id);
+  if (idx >= 0) vLista[idx] = { id: doc.id, data: () => nuevo };
+  vRender();
+  return vLista[idx] || { id: doc.id, data: () => nuevo };
+};
+const vToggleRenovar = async (doc) => {
+  const x = doc.data();
+  const actual = vEsRenovado(x);
+  return vActualizarDoc(doc, { renovado: !actual });
+};
+const vPedirRehacer = async (doc, btn) => {
+  const x = doc.data();
+  await vActualizarDoc(doc, { renovado: false });
+  const titulo = (x.titulo || 'Sin título').replace(/\*/g, '');
+  const motor = x.motor || 'remotion';
+  const notas = x.notasRehacer ? `\nIndicaciones: ${x.notasRehacer}` : '';
+  const prompt = [
+    `Rehacer / renovar video de la Biblioteca:`,
+    `- Título: ${titulo}`,
+    `- Archivo: ${x.archivo || doc.id}`,
+    `- Formato actual: ${vNombreFmt(x)}`,
+    `- Motor preferido: ${motor} (orden: remotion → hyperframes → manim)`,
+    notas,
+    x.pie ? `\nTexto actual:\n${x.pie.slice(0, 320)}` : '',
+  ].filter(Boolean).join('\n');
+  await vCopiarTexto(prompt, btn);
+  if (btn) vAviso(btn, '✓ Pedido copiado');
+};
+const vEliminarPieza = async (doc) => {
+  const x = doc.data();
+  const titulo = (x.titulo || 'esta pieza').replace(/\*/g, '');
+  if (!window.confirm(`¿Enviar «${titulo}» a la papelera?\nPodrás restaurarla cuando quieras desde el botón Papelera.`)) return false;
+  vPapelera[doc.id] = { id: doc.id, data: x, eliminadoEn: Date.now() };
+  await vGuardarPapelera();
+  if (db) {
+    try { await db.collection('videos').doc(doc.id).delete(); } catch {}
+  }
+  vLista = vLista.filter((d) => d.id !== doc.id);
+  vRender();
+  return true;
+};
+const vRestaurarPieza = async (id) => {
+  const entry = vPapelera[id];
+  if (!entry) return;
+  const datos = entry.data || {};
+  delete vPapelera[id];
+  await vGuardarPapelera();
+  if (db) {
+    try { await db.collection('videos').doc(id).set(datos); } catch {}
+  }
+  if (!vLista.some((d) => d.id === id)) {
+    vLista.unshift({ id, data: () => datos });
+  }
+  if (!Object.keys(vPapelera).length) vVerPapelera = false;
+  vRender();
+};
+const vVaciarPapelera = async () => {
+  const n = Object.keys(vPapelera).length;
+  if (!n) return;
+  if (!window.confirm(`¿Vaciar definitivamente la papelera (${n} ${n === 1 ? 'pieza' : 'piezas'})?`)) return;
+  vPapelera = {};
+  vVerPapelera = false;
+  await vGuardarPapelera();
   vRender();
 };
 
@@ -12197,13 +12284,72 @@ const vAbrirModal = (doc) => {
   }
 
   if (x.docOrigen && typeof window.abrirEnEstudio === 'function') {
-    const bEdit = h('button', {class: 'btn', type: 'button'}, 'Editar guion');
-    bEdit.addEventListener('click', () => {
+    const bEditEst = h('button', {class: 'btn', type: 'button'}, 'Abrir guion en Estudio');
+    bEditEst.addEventListener('click', () => {
       vCerrarModal();
       window.abrirEnEstudio(x.docOrigen);
     });
-    acciones.append(bEdit);
+    acciones.append(bEditEst);
   }
+
+  // Panel inline para editar ficha (título, tema, motor, notas y pie)
+  const formEdit = h('div', {style: 'display:none;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:#f8f6f0;border:1px solid rgba(30,42,68,.16);margin-top:6px'});
+  const inpTit = h('input', {type: 'text', value: titulo, style: 'padding:7px 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:13px;width:100%'});
+  const selTema = h('select', {style: 'padding:7px 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:13px;background:#fff'});
+  TEMAS_CONTABLES.forEach((t) => selTema.append(h('option', {value: t.id, ...(t.id === vClasificarTema(x) ? {selected: true} : {})}, t.nombre)));
+  const selMotor = h('select', {style: 'padding:7px 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:13px;background:#fff'},
+    ...[
+      ['remotion', '1. Remotion (principal)'],
+      ['hyperframes', '2. HyperFrames (HTML + GSAP)'],
+      ['manim', '3. Manim (3Blue1Brown)'],
+    ].map(([v, l]) => h('option', {value: v, ...((x.motor || 'remotion') === v ? {selected: true} : {})}, l)));
+  const inpNotas = h('input', {type: 'text', value: x.notasRehacer || '', placeholder: 'Notas para rehacer (ej. cambiar voz, actualizar tasa 2027…)', style: 'padding:7px 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:13px;width:100%'});
+  const inpPie = h('textarea', {rows: 3, style: 'padding:7px 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:12.5px;width:100%'}, x.pie || '');
+  const bGuardarEdit = h('button', {class: 'btn sm primary', type: 'button'}, 'Guardar cambios');
+  bGuardarEdit.addEventListener('click', async () => {
+    const docAct = await vActualizarDoc(doc, {
+      titulo: inpTit.value.trim() || titulo,
+      temaContable: selTema.value,
+      motor: selMotor.value,
+      notasRehacer: inpNotas.value.trim() || undefined,
+      pie: inpPie.value.trim(),
+    });
+    vAbrirModal(docAct);
+  });
+  formEdit.append(
+    h('div', {style: 'font-size:12px;font-weight:800;color:#1e2a44'}, 'Editar ficha de la pieza'),
+    h('label', {style: 'font-size:12px;display:flex;flex-direction:column;gap:3px'}, 'Título', inpTit),
+    h('div', {style: 'display:grid;grid-template-columns:1fr 1fr;gap:8px'},
+      h('label', {style: 'font-size:12px;display:flex;flex-direction:column;gap:3px'}, 'Categoría', selTema),
+      h('label', {style: 'font-size:12px;display:flex;flex-direction:column;gap:3px'}, 'Motor para rehacer', selMotor)),
+    h('label', {style: 'font-size:12px;display:flex;flex-direction:column;gap:3px'}, 'Notas para rehacer', inpNotas),
+    h('label', {style: 'font-size:12px;display:flex;flex-direction:column;gap:3px'}, 'Texto de publicación (pie)', inpPie),
+    h('div', {style: 'display:flex;gap:8px;justify-content:flex-end'},
+      h('button', {class: 'btn sm', type: 'button', onclick: () => { formEdit.style.display = 'none'; }}, 'Cancelar'),
+      bGuardarEdit)
+  );
+
+  // Barra de gestión: Editar · Renovar · Rehacer · Eliminar
+  const esRenov = vEsRenovado(x);
+  const bEditarFicha = h('button', {class: 'btn sm', type: 'button'}, '✏️ Editar');
+  bEditarFicha.addEventListener('click', () => { formEdit.style.display = formEdit.style.display === 'none' ? 'flex' : 'none'; });
+
+  const bRenovar = h('button', {class: 'btn sm', type: 'button', title: esRenov ? 'Marcar como pendiente de renovación' : 'Marcar como ya renovado'}, esRenov ? '🔄 Marcar por renovar' : '✓ Marcar renovado');
+  bRenovar.addEventListener('click', async () => {
+    const docAct = await vToggleRenovar(doc);
+    vAbrirModal(docAct);
+  });
+
+  const bRehacer = h('button', {class: 'btn sm', type: 'button', title: 'Marca como Por renovar y copia el pedido listo para pegar en el chat', 'data-txt': '♻️ Rehacer'}, '♻️ Rehacer');
+  bRehacer.addEventListener('click', () => vPedirRehacer(doc, bRehacer));
+
+  const bEliminar = h('button', {class: 'btn sm', type: 'button', style: 'color:#b91c1c;border-color:rgba(185,28,28,.35)', title: 'Enviar a la papelera (se puede restaurar)'}, '🗑 Eliminar');
+  bEliminar.addEventListener('click', async () => {
+    if (await vEliminarPieza(doc)) vCerrarModal();
+  });
+
+  const barraGestion = h('div', {style: 'display:flex;flex-wrap:wrap;gap:6px;padding-top:8px;border-top:1px solid rgba(30,42,68,.12)'},
+    bEditarFicha, bRenovar, bRehacer, bEliminar);
 
   const bCerrar = h('button', {class: 'btn icon sm', type: 'button', 'aria-label': 'Cerrar vista rápida', onclick: vCerrarModal}, '✕');
   const side = h('div', {class: 'v-modal-side'},
@@ -12211,7 +12357,9 @@ const vAbrirModal = (doc) => {
     tags,
     barraPubModal,
     pieBox,
-    acciones
+    acciones,
+    barraGestion,
+    formEdit
   );
 
   const box = h('div', {class: 'v-modal-box', onclick: (e) => e.stopPropagation()}, mediaBox, side);
@@ -12219,6 +12367,7 @@ const vAbrirModal = (doc) => {
   modal.onclick = vCerrarModal;
   modal.hidden = false;
   document.body.classList.add('sin-scroll');
+  if (doc._abrirEnEdicion) { formEdit.style.display = 'flex'; delete doc._abrirEnEdicion; }
 };
 
 // ---------- Tarjeta Compacta ----------
@@ -12286,6 +12435,12 @@ const vTarjeta = (doc, mostrarTema = false) => {
   const bPie = x.pie ? h('button', {class: 'btn sm', type: 'button', 'data-txt': 'Pie'}, 'Pie') : null;
   if (bPie) bPie.addEventListener('click', () => vCopiarTexto(x.pie, bPie));
 
+  const bEdCard = h('button', {class: 'btn sm', type: 'button', title: 'Editar título, categoría, motor o texto', onclick: () => { doc._abrirEnEdicion = true; vAbrirModal(doc); }}, '✏️');
+  const bRenCard = h('button', {class: 'btn sm', type: 'button', title: renov ? 'Marcar como Por renovar' : 'Marcar como Renovado', onclick: () => vToggleRenovar(doc)}, '🔄');
+  const bRehCard = h('button', {class: 'btn sm', type: 'button', title: 'Rehacer: marca Por renovar y copia el pedido para el chat', 'data-txt': '♻️'}, '♻️');
+  bRehCard.addEventListener('click', () => vPedirRehacer(doc, bRehCard));
+  const bDelCard = h('button', {class: 'btn sm', type: 'button', title: 'Eliminar (enviar a papelera)', style: 'color:#b91c1c', onclick: () => vEliminarPieza(doc)}, '🗑');
+
   const metaItems = [];
   if (mostrarTema && temaObj) metaItems.push(h('span', {class: 'v-meta-cat'}, temaObj.corto), '·');
   metaItems.push(vNombreFmt(x));
@@ -12297,7 +12452,8 @@ const vTarjeta = (doc, mostrarTema = false) => {
       h('div', {class: 'v-titulo', onclick: () => vAbrirModal(doc)}, titulo),
       h('div', {class: 'v-meta'}, ...metaItems),
       h('div', {class: 'v-pub-bar'}, bSem, bPub),
-      h('div', {class: 'v-acciones'}, bVer, bBajar, ...(bPie ? [bPie] : []))
+      h('div', {class: 'v-acciones'}, bVer, bBajar, ...(bPie ? [bPie] : [])),
+      h('div', {class: 'v-acciones', style: 'margin-top:4px;opacity:.92'}, bEdCard, bRenCard, bRehCard, bDelCard)
     )
   );
 };
@@ -12416,6 +12572,57 @@ function vRender() {
   if ($('navBiblioCount')) $('navBiblioCount').textContent = vLista.length ? String(vLista.length) : '0';
   if ($('vBtnSem')) $('vBtnSem').textContent = nSemana ? `★ Esta semana (${nSemana})` : '★ Esta semana';
   if ($('vBtnPub')) $('vBtnPub').textContent = nPub ? `✓ Publicados (${nPub})` : '✓ Publicados';
+  const nPap = Object.keys(vPapelera || {}).length;
+  const bPap = $('vBtnPapelera');
+  if (bPap) {
+    bPap.hidden = nPap === 0 && !vVerPapelera;
+    bPap.textContent = vVerPapelera ? `← Volver (${nPap} en papelera)` : `🗑 Papelera (${nPap})`;
+    bPap.setAttribute('aria-pressed', String(vVerPapelera));
+  }
+
+  if (vVerPapelera) {
+    if ($('vSugeridos')) $('vSugeridos').hidden = true;
+    const itemsPap = Object.values(vPapelera).sort((a, b) => (b.eliminadoEn || 0) - (a.eliminadoEn || 0));
+    if (rail) {
+      rail.replaceChildren(
+        h('div', {class: 'bib-cats-t'}, 'Papelera'),
+        h('button', {class: 'bib-cat-btn', type: 'button', onclick: () => { vVerPapelera = false; vRender(); }},
+          h('span', {}, '← Volver a biblioteca'), h('span', {class: 'bib-cat-n'}, String(vLista.length))),
+        ...(itemsPap.length ? [h('button', {class: 'bib-cat-btn', type: 'button', style: 'color:#b91c1c', onclick: vVaciarPapelera},
+          h('span', {}, 'Vaciar papelera'), h('span', {class: 'bib-cat-n'}, String(itemsPap.length)))] : [])
+      );
+    }
+    if (!itemsPap.length) {
+      cont.replaceChildren(h('div', {class: 'empty'}, 'La papelera está vacía.'));
+      return;
+    }
+    cont.replaceChildren(
+      h('section', {class: 'bib-sec'},
+        h('div', {class: 'bib-sec-head'},
+          h('div', {},
+            h('h3', {class: 'bib-sec-t'}, 'Papelera de contenidos'),
+            h('p', {class: 'bib-sec-sub'}, 'Restaura cualquier video o carrusel en un clic, o vacía la papelera cuando quieras.')
+          ),
+          h('button', {class: 'btn sm', type: 'button', style: 'color:#b91c1c', onclick: vVaciarPapelera}, 'Vaciar papelera')
+        ),
+        h('div', {class: 'v-grid'}, ...itemsPap.map((it) => {
+          const x = it.data || {};
+          const tit = (x.titulo || it.id).replace(/\*/g, '');
+          const mini = vMiniatura(x);
+          return h('article', {class: 'v-card', style: 'opacity:.9'},
+            h('div', {class: 'v-thumb'}, mini ? h('img', {src: mini, alt: tit, loading: 'lazy'}) : h('div', {class: 'v-thumb-fallback'}, tit)),
+            h('div', {class: 'v-info'},
+              h('div', {class: 'v-titulo'}, tit),
+              h('div', {class: 'v-meta'}, vNombreFmt(x)),
+              h('div', {class: 'v-acciones'},
+                h('button', {class: 'btn sm primary', type: 'button', onclick: () => vRestaurarPieza(it.id)}, '↩ Restaurar'))
+            )
+          );
+        }))
+      )
+    );
+    return;
+  }
 
   vPintarSugeridos();
 
@@ -12651,22 +12858,33 @@ function vCapacidades() {
     });
   });
 
+  $('vBtnPapelera')?.addEventListener('click', () => {
+    vVerPapelera = !vVerPapelera;
+    vRender();
+  });
+
   if (!db) {
     $('vLista')?.replaceChildren(h('div', {class: 'empty'}, 'Abre esta página en línea para explorar tu biblioteca de contenidos.'));
     return;
   }
 
-  // Sincronizar estado de publicaciones ("semana" / "publicado") guardado en la colección ajustes
+  // Sincronizar estado de publicaciones ("semana" / "publicado") y papelera en ajustes
   db.collection('ajustes').onSnapshot((snap) => {
     const docPub = snap.docs.find((x) => x.id === 'publicaciones');
     const data = docPub ? docPub.data() : null;
     if (data?.mapa && typeof data.mapa === 'object') {
       vPubMapa = data.mapa;
       store.set('cda-pub', vPubMapa);
-      vRender();
     } else if (!docPub && Object.keys(vPubMapa).length) {
       vGuardarPub();
     }
+    const docPap = snap.docs.find((x) => x.id === 'papelera');
+    const dPap = docPap ? docPap.data() : null;
+    if (dPap?.mapa && typeof dPap.mapa === 'object') {
+      vPapelera = dPap.mapa;
+      store.set('cda-papelera', vPapelera);
+    }
+    vRender();
   }, () => {});
 
   const timer = setTimeout(() => {
@@ -12675,7 +12893,7 @@ function vCapacidades() {
 
   db.collection('videos').orderBy('fecha', 'desc').onSnapshot((snap) => {
     if (!snap.metadata.fromCache) clearTimeout(timer);
-    vLista = snap.docs;
+    vLista = snap.docs.filter((d) => !vPapelera[d.id]);
     vRender();
   }, () => {
     clearTimeout(timer);
