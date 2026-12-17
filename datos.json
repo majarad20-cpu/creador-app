@@ -13061,17 +13061,20 @@
     "v_3-mitos-tributarios": {
       "tipo": "video",
       "titulo": "3 mitos tributarios",
-      "formato": "clip",
-      "renovado": false,
-      "fecha": 1795895754697,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/3-mitos-tributarios.mp4",
-      "portada": null,
-      "pie": "#contabilidadchile #SII #F29 #boletadehonorarios #operacionrenta #pymeschile #mitos\n\n¿Dudas con tu caso? Escríbenos.",
+      "formato": "mitos_rapidos",
+      "renovado": true,
+      "fecha": 1797478008976,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/3-mitos-tributarios.mp4?v=20261217",
+      "portada": "salida/3-mitos-tributarios-portada.png",
+      "pie": "3 mitos tributarios muy comunes en Chile, desmentidos con su norma:\n1. F29 sin movimiento se declara igual hasta el día 28 (art. 65 inc. 2 D.L. 825).\n2. Solo las compras del giro dan crédito fiscal de IVA (art. 23 N° 1 D.L. 825).\n3. La retención de honorarios es un anticipo para cotizaciones e impuestos (Ley 21.133).\n\n¿Dudas con tu caso? Escríbenos.\n\n#mitostributarios #sii #f29 #pymeschile #contabilidadchile",
       "archivo": "3-mitos-tributarios.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_mito-f29-sin-movimiento"
-      }
+      },
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1797478008976
     },
     "v_a-donde-se-fue-la-plata-del-mes": {
       "tipo": "video",
@@ -13091,33 +13094,39 @@
     "v_a-donde-se-van-1000-de-tu-venta-marca": {
       "tipo": "video",
       "titulo": "A dónde se van 1000 de tu venta",
-      "formato": "info",
+      "formato": "flujo_plata",
       "renovado": true,
-      "fecha": 1795895754789,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/a-donde-se-van-1000-de-tu-venta-marca.mp4",
-      "portada": null,
-      "pie": "Vendiste $1.000. ¿Cuánto es realmente tuyo?\n\nDentro de ese precio hay IVA que cobraste para el fisco, el costo de lo que vendiste, sueldos, arriendo y servicios. Lo que queda después de todo eso es tu utilidad, y suele ser bastante menos de lo que entra a la caja.\n\nLos montos del reparto son un ejemplo ilustrativo: cada negocio tiene su propia estructura de costos. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#PymesChile #IVA #Margen #FlujoDeCaja #GestiónFinanciera #ContabilidadPyme",
+      "fecha": 1797478008976,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/a-donde-se-van-1000-de-tu-venta-marca.mp4?v=20261217",
+      "portada": "salida/a-donde-se-van-1000-de-tu-venta-marca-portada.png",
+      "pie": "Vendiste $1.000. ¿Cuánto de ese dinero es realmente tuyo?\n\nDentro del precio hay IVA (19 % sobre el neto, D.L. 825), costo de mercadería, sueldos, arriendo y servicios. Lo que queda al final es tu utilidad real.\n\nLos montos del reparto son un ejemplo ilustrativo: cada negocio tiene su propia estructura de costos.\n\n¿Dudas con tu caso? Escríbenos.\n\n#PymesChile #IVA #Margen #FlujoDeCaja #GestionFinanciera #ContabilidadPyme",
       "archivo": "a-donde-se-van-1000-de-tu-venta-marca.mp4",
       "serie": "Contabilidad en 60 segundos",
       "docOrigen": {
         "col": "piezas",
         "id": "p_info_a-donde-se-van-1000-de-tu-venta"
-      }
+      },
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1797478008976
     },
     "v_adivina-adivina-la-cifra": {
       "tipo": "video",
       "titulo": "Adivina la cifra",
       "formato": "adivina",
-      "renovado": false,
-      "fecha": 1795895754893,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/adivina-adivina-la-cifra.mp4",
+      "renovado": true,
+      "fecha": 1797478008976,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/adivina-adivina-la-cifra.mp4?v=20261217",
       "portada": "salida/adivina-adivina-la-cifra-portada.png",
-      "pie": "IVA en Chile: 19%.\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #ahorro #finanzas #emprendedores",
+      "pie": "Dos cálculos rápidos para tu día a día: cómo separar el IVA de 19 % (D.L. 825) y cuánto suma ahorrar $5.000 diarios durante 365 días ($1.825.000).\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #ahorro #finanzas #emprendedores #CreandoGestion",
       "archivo": "adivina-adivina-la-cifra.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_adivina_adivina-la-cifra-iva-y-ahorro"
-      }
+      },
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1797478008976
     },
     "v_agenda-las-fechas-clave-de-tu-mes": {
       "tipo": "video",
@@ -13448,15 +13457,18 @@
       "titulo": "¿Cuánto IVA hay en $1.190.000?",
       "formato": "calculadora",
       "renovado": true,
-      "fecha": 1796146038596,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/calculadora-cuanto-iva-hay-en-1-190-000.mp4",
+      "fecha": 1797478008976,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/calculadora-cuanto-iva-hay-en-1-190-000.mp4?v=20261217",
       "portada": "salida/calculadora-cuanto-iva-hay-en-1-190-000-portada.png",
-      "pie": "Guarda esta fórmula: total ÷ 1,19 = neto; neto × 0,19 = IVA.\n\nIVA general en Chile: 19% (DL N° 825).\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #contabilidad #emprendedores #pymes #CreandoGestion",
+      "pie": "Fórmula rápida para separar el IVA en Chile (19 %, D.L. 825): total ÷ 1,19 = neto; neto × 0,19 = IVA.\n\nEn una venta de $1.190.000 con IVA incluido, $1.000.000 es tu neto y $190.000 corresponde al IVA que declaras en el F29.\n\n¿Dudas con tu caso? Escríbenos.\n\n#iva #contabilidad #emprendedores #pymes #CreandoGestion",
       "archivo": "calculadora-cuanto-iva-hay-en-1-190-000.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_calculadora_cuanto-iva-hay-en-1190000"
-      }
+      },
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1797478008976
     },
     "v_calendario-asi-se-mueve-el-iva-de-tu-negocio-en-un-mes": {
       "tipo": "video",
@@ -14526,17 +14538,20 @@
     "v_quiz-impuestos-chile": {
       "tipo": "video",
       "titulo": "Quiz impuestos Chile",
-      "formato": "clip",
-      "renovado": false,
-      "fecha": 1795895762285,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/quiz-impuestos-chile.mp4",
-      "portada": null,
-      "pie": "#quiz #contabilidadchile #SII #IVA #operacionrenta #impuestoschile\n\n¿Dudas con tu caso? Escríbenos.",
+      "formato": "trivia",
+      "renovado": true,
+      "fecha": 1797478008976,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/quiz-impuestos-chile.mp4?v=20261217",
+      "portada": "salida/quiz-impuestos-chile-portada.png",
+      "pie": "3 preguntas básicas sobre impuestos en Chile: IVA general de 19 % (art. 14 D.L. 825), Operación Renta en abril con F22 (art. 69 LIR) y declaración mensual de IVA en el F29 (art. 64 D.L. 825).\n\n¿Dudas con tu caso? Escríbenos.\n\n#quiz #contabilidadchile #SII #IVA #operacionrenta #impuestoschile",
       "archivo": "quiz-impuestos-chile.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_quiz-impuestos-chile"
-      }
+      },
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1797478008976
     },
     "v_radiografia-contabilidad-completa-vs-simplificada": {
       "tipo": "video",
