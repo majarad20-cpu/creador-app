@@ -1164,6 +1164,8 @@ body.sin-scroll{overflow:hidden}
           <button type="button" data-estado="pendientes" aria-pressed="false">Por renovar</button>
         </div>
         <button type="button" class="btn sm" id="vBtnPapelera" aria-pressed="false" hidden style="color:#b91c1c;border-color:rgba(185,28,28,.35)">🗑 Papelera (0)</button>
+        <button type="button" class="btn sm" id="vBtnCopiarCola" data-txt="📋 Copiar cola" title="Copia la lista de videos marcados Por renovar, editados o eliminados para pegar en el chat">📋 Copiar cola</button>
+        <button type="button" class="btn sm" id="vBtnSync" title="Sincroniza automáticamente tus marcas y cambios con GitHub (creador-app/cola-cambios.json)">☁️ Conectar GitHub</button>
       </div>
     </div>
   </div>
@@ -11722,6 +11724,7 @@ const vCambiarPub = (id, nuevo) => {
   if (vPubMapa[id] === nuevo) delete vPubMapa[id];
   else vPubMapa[id] = nuevo;
   vGuardarPub();
+  vProgramarSync();
   vRender();
 };
 
@@ -11739,17 +11742,18 @@ const vActualizarDoc = async (doc, cambios) => {
   }
   const idx = vLista.findIndex((d) => d.id === doc.id);
   if (idx >= 0) vLista[idx] = { id: doc.id, data: () => nuevo };
+  vProgramarSync();
   vRender();
   return vLista[idx] || { id: doc.id, data: () => nuevo };
 };
 const vToggleRenovar = async (doc) => {
   const x = doc.data();
   const actual = vEsRenovado(x);
-  return vActualizarDoc(doc, { renovado: !actual });
+  return vActualizarDoc(doc, { renovado: !actual, marcadoPorUsuario: true });
 };
 const vPedirRehacer = async (doc, btn) => {
   const x = doc.data();
-  await vActualizarDoc(doc, { renovado: false });
+  await vActualizarDoc(doc, { renovado: false, marcadoPorUsuario: true });
   const titulo = (x.titulo || 'Sin título').replace(/\*/g, '');
   const motor = x.motor || 'remotion';
   const notas = x.notasRehacer ? `\nIndicaciones: ${x.notasRehacer}` : '';
@@ -11775,6 +11779,7 @@ const vEliminarPieza = async (doc) => {
     try { await db.collection('videos').doc(doc.id).delete(); } catch {}
   }
   vLista = vLista.filter((d) => d.id !== doc.id);
+  vProgramarSync();
   vRender();
   return true;
 };
@@ -11791,6 +11796,7 @@ const vRestaurarPieza = async (id) => {
     vLista.unshift({ id, data: () => datos });
   }
   if (!Object.keys(vPapelera).length) vVerPapelera = false;
+  vProgramarSync();
   vRender();
 };
 const vVaciarPapelera = async () => {
@@ -11800,7 +11806,241 @@ const vVaciarPapelera = async () => {
   vPapelera = {};
   vVerPapelera = false;
   await vGuardarPapelera();
+  vProgramarSync();
   vRender();
+};
+
+// ---------- Cola de cambios + Sincronización automática con GitHub (creador-app/cola-cambios.json) ----------
+const GH_REPO = 'majarad20-cpu/creador-app';
+const GH_FILE = 'cola-cambios.json';
+const GH_KEY_TOKEN = 'cda-gh-token';
+let vSyncTimer = null;
+let vSyncEstado = '';
+
+const vGetGhToken = () => {
+  try { return (localStorage.getItem(GH_KEY_TOKEN) || '').trim(); } catch { return ''; }
+};
+const vSetGhToken = (tok) => {
+  try {
+    if (tok && tok.trim()) localStorage.setItem(GH_KEY_TOKEN, tok.trim());
+    else localStorage.removeItem(GH_KEY_TOKEN);
+  } catch {}
+};
+
+const vConstruirCola = () => {
+  const porRenovar = [];
+  const editados = [];
+  for (const d of vLista) {
+    const x = d.data();
+    const esCarr = x.tipo === 'carrusel';
+    if (!esCarr && !vEsRenovado(x) && (x.marcadoPorUsuario || x.actualizado)) {
+      porRenovar.push({
+        id: d.id,
+        titulo: (x.titulo || d.id).replace(/\*/g, ''),
+        archivo: x.archivo || d.id,
+        formato: x.formato || '',
+        motor: x.motor || 'remotion',
+        notas: x.notasRehacer || '',
+        actualizado: x.actualizado || Date.now(),
+      });
+    } else if (x.actualizado && (x.notasRehacer || x.motor || x.temaContable)) {
+      editados.push({
+        id: d.id,
+        titulo: (x.titulo || d.id).replace(/\*/g, ''),
+        archivo: x.archivo || d.id,
+        temaContable: x.temaContable || '',
+        motor: x.motor || 'remotion',
+        renovado: vEsRenovado(x),
+        notas: x.notasRehacer || '',
+        actualizado: x.actualizado,
+      });
+    }
+  }
+  // Si no hay marcados explícitos recientes pero el usuario filtró "Por renovar", incluimos también los que tienen renovado === false
+  if (!porRenovar.length) {
+    for (const d of vLista) {
+      const x = d.data();
+      if (x.tipo !== 'carrusel' && x.renovado === false) {
+        porRenovar.push({
+          id: d.id,
+          titulo: (x.titulo || d.id).replace(/\*/g, ''),
+          archivo: x.archivo || d.id,
+          formato: x.formato || '',
+          motor: x.motor || 'remotion',
+          notas: x.notasRehacer || '',
+          actualizado: x.actualizado || 0,
+        });
+      }
+    }
+  }
+  const eliminados = Object.values(vPapelera || {}).map((it) => ({
+    id: it.id,
+    titulo: (it.data?.titulo || it.id).replace(/\*/g, ''),
+    archivo: it.data?.archivo || it.id,
+    eliminadoEn: it.eliminadoEn || Date.now(),
+  }));
+  return {
+    actualizado: new Date().toISOString(),
+    por_renovar: porRenovar,
+    editados,
+    eliminados,
+    publicaciones: vPubMapa || {},
+  };
+};
+
+const vCopiarCola = async (btn) => {
+  const cola = vConstruirCola();
+  const lineas = ['Cola de cambios desde la Biblioteca de creador-app:'];
+  if (cola.por_renovar.length) {
+    lineas.push('', `🔄 POR RENOVAR / REHACER (${cola.por_renovar.length}):`);
+    cola.por_renovar.forEach((p, i) => {
+      lineas.push(`${i + 1}. ${p.titulo} [${p.archivo}] · motor: ${p.motor}${p.notas ? ` · notas: ${p.notas}` : ''}`);
+    });
+  }
+  if (cola.editados.length) {
+    lineas.push('', `✏️ EDITADOS (${cola.editados.length}):`);
+    cola.editados.forEach((p, i) => {
+      lineas.push(`${i + 1}. ${p.titulo} [${p.archivo}] · cat: ${p.temaContable || '-'} · motor: ${p.motor}${p.notas ? ` · notas: ${p.notas}` : ''}`);
+    });
+  }
+  if (cola.eliminados.length) {
+    lineas.push('', `🗑 ELIMINADOS / PAPELERA (${cola.eliminados.length}):`);
+    cola.eliminados.forEach((p, i) => lineas.push(`${i + 1}. ${p.titulo} [${p.archivo}]`));
+  }
+  if (lineas.length === 1) {
+    lineas.push('No hay videos marcados recientemente como Por renovar, editados o en papelera.');
+  }
+  await vCopiarTexto(lineas.join('\n'), btn);
+  if (btn) vAviso(btn, `✓ Copiados (${cola.por_renovar.length + cola.eliminados.length})`);
+};
+
+const vActualizarBtnSync = (txt) => {
+  const b = $('vBtnSync');
+  if (!b) return;
+  const tok = vGetGhToken();
+  if (txt) {
+    b.textContent = txt;
+    return;
+  }
+  b.textContent = tok ? (vSyncEstado || '☁️ GitHub conectado ✓') : '☁️ Conectar GitHub';
+  b.style.borderColor = tok ? 'rgba(22,163,74,.45)' : '';
+  b.style.color = tok ? '#15803d' : '';
+};
+
+const vSincronizarGitHub = async (silencioso = false) => {
+  const tok = vGetGhToken();
+  if (!tok) return { ok: false, error: 'Sin token' };
+  const url = `https://api.github.com/repos/${GH_REPO}/contents/${GH_FILE}`;
+  const headers = {
+    Authorization: `Bearer ${tok}`,
+    Accept: 'application/vnd.github+json',
+    'Content-Type': 'application/json',
+  };
+  vActualizarBtnSync('☁️ Guardando…');
+  try {
+    let sha = undefined;
+    const getR = await fetch(url, { headers, cache: 'no-cache' });
+    if (getR.ok) {
+      const meta = await getR.json();
+      sha = meta.sha;
+    }
+    const cola = vConstruirCola();
+    const jsonStr = JSON.stringify(cola, null, 2) + '\n';
+    const content = btoa(unescape(encodeURIComponent(jsonStr)));
+    const putR = await fetch(url, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify({
+        message: `Actualiza cola-cambios.json desde la app (${cola.por_renovar.length} por renovar, ${cola.eliminados.length} eliminados)`,
+        content,
+        ...(sha ? { sha } : {}),
+      }),
+    });
+    if (!putR.ok) {
+      const errTxt = await putR.text().catch(() => String(putR.status));
+      vSyncEstado = '☁️ Error de sync';
+      vActualizarBtnSync();
+      if (!silencioso) alert(`No se pudo sincronizar con GitHub (${putR.status}). Revisa que el token tenga permiso Contents: Read and write en creador-app.`);
+      return { ok: false, error: errTxt };
+    }
+    vSyncEstado = '☁️ Sincronizado ✓';
+    vActualizarBtnSync();
+    return { ok: true, cola };
+  } catch (e) {
+    vSyncEstado = '☁️ Sin conexión';
+    vActualizarBtnSync();
+    return { ok: false, error: String(e) };
+  }
+};
+
+const vProgramarSync = () => {
+  if (!vGetGhToken()) return;
+  clearTimeout(vSyncTimer);
+  vSyncTimer = setTimeout(() => { vSincronizarGitHub(true); }, 1200);
+};
+
+const vAbrirSyncModal = () => {
+  const modal = $('vModal');
+  if (!modal) return;
+  const tokActual = vGetGhToken();
+  const inp = h('input', {
+    type: 'password',
+    value: tokActual,
+    placeholder: 'github_pat_…',
+    style: 'width:100%;padding:9px 12px;border-radius:10px;border:1px solid #cbd5e1;font-size:13px',
+  });
+  const msg = h('div', {style: 'font-size:12.5px;min-height:18px;color:#475569'});
+  const bGuardar = h('button', {class: 'btn primary', type: 'button'}, 'Guardar y sincronizar ahora');
+  bGuardar.addEventListener('click', async () => {
+    const t = inp.value.trim();
+    if (!t) { msg.textContent = 'Pega tu token primero.'; msg.style.color = '#b91c1c'; return; }
+    vSetGhToken(t);
+    msg.textContent = 'Conectando y subiendo tu cola a GitHub…';
+    msg.style.color = '#1e2a44';
+    const r = await vSincronizarGitHub(true);
+    if (r.ok) {
+      msg.textContent = `✓ Listo: ${r.cola.por_renovar.length} por renovar y ${r.cola.eliminados.length} en papelera guardados en creador-app/cola-cambios.json.`;
+      msg.style.color = '#15803d';
+    } else {
+      msg.textContent = 'No se pudo conectar. Verifica que el token tenga permiso Contents (Read and write) en creador-app.';
+      msg.style.color = '#b91c1c';
+    }
+  });
+  const bDescon = tokActual ? h('button', {class: 'btn sm', type: 'button', style: 'color:#b91c1c'}, 'Desconectar') : null;
+  if (bDescon) {
+    bDescon.addEventListener('click', () => {
+      vSetGhToken('');
+      vSyncEstado = '';
+      vActualizarBtnSync();
+      vCerrarModal();
+    });
+  }
+  const bCerrar = h('button', {class: 'btn icon sm', type: 'button', onclick: vCerrarModal}, '✕');
+  const box = h('div', {
+    class: 'v-modal-box',
+    style: 'max-width:540px;grid-template-columns:1fr;padding:22px;gap:14px;display:flex;flex-direction:column',
+    onclick: (e) => e.stopPropagation(),
+  },
+    h('div', {class: 'v-modal-top'}, h('h3', {class: 'v-modal-t'}, '☁️ Sincronización automática con GitHub'), bCerrar),
+    h('p', {style: 'font-size:13.5px;line-height:1.45;color:#475569;margin:0'},
+      'Conecta tu app una sola vez. Cada vez que marques un video «Por renovar», «Rehacer», «Editar» o «Eliminar», se guardará automáticamente en ',
+      h('code', {}, 'creador-app/cola-cambios.json'),
+      ' para que Antigravity o Claude lo lean al instante sin copiar ni pegar.'),
+    h('ol', {style: 'font-size:12.5px;line-height:1.55;color:#334155;padding-left:18px;margin:0'},
+      h('li', {}, 'Abre ', h('a', {href: 'https://github.com/settings/personal-access-tokens/new', target: '_blank', rel: 'noopener', style: 'color:#1e2a44;font-weight:700'}, 'Crear token en GitHub ↗')),
+      h('li', {}, 'En Repository access elige ', h('strong', {}, 'Only select repositories → creador-app'), '.'),
+      h('li', {}, 'En Permissions → Repository permissions → ', h('strong', {}, 'Contents: Read and write'), ' → Generate token y pégalo abajo.')),
+    h('label', {style: 'font-size:12.5px;font-weight:700;display:flex;flex-direction:column;gap:5px'}, 'Token de GitHub (se guarda solo en este navegador)', inp),
+    msg,
+    h('div', {style: 'display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap'},
+      ...(bDescon ? [bDescon] : []),
+      h('button', {class: 'btn', type: 'button', onclick: vCerrarModal}, 'Cerrar'),
+      bGuardar)
+  );
+  modal.replaceChildren(box);
+  modal.onclick = vCerrarModal;
+  modal.hidden = false;
+  document.body.classList.add('sin-scroll');
 };
 
 const vMiniatura = (x) => {
@@ -12858,6 +13098,10 @@ function vCapacidades() {
     vVerPapelera = !vVerPapelera;
     vRender();
   });
+
+  $('vBtnCopiarCola')?.addEventListener('click', (e) => vCopiarCola(e.currentTarget));
+  $('vBtnSync')?.addEventListener('click', vAbrirSyncModal);
+  vActualizarBtnSync();
 
   if (!db) {
     $('vLista')?.replaceChildren(h('div', {class: 'empty'}, 'Abre esta página en línea para explorar tu biblioteca de contenidos.'));
