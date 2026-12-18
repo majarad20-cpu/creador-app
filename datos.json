@@ -15652,6 +15652,20 @@
       "portada": "salida/que-registra-realmente-tu-contabilidad-portada.png",
       "pie": "Tu contabilidad no es solo un requisito del SII (Art. 17 Código Tributario): registra tus activos, pasivos, ventas y gastos necesarios del giro (Art. 31 LIR) para mostrar tu utilidad real y ayudarte a decidir con datos.\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #libromayor #pymeschile #sii #finanzaspyme #CreandoGestion",
       "archivo": "que-registra-realmente-tu-contabilidad.mp4"
+    },
+    "v_pizarra-apuntes-bonitos-contabilidad": {
+      "tipo": "video",
+      "titulo": "Apuntes clave de contabilidad Pyme (Mano real · Bullet Journal)",
+      "formato": "pizarra",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797602308676,
+      "actualizado": 1797602308676,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/apuntes-clave-de-contabilidad-pyme.mp4?v=20261218",
+      "portada": "salida/apuntes-clave-de-contabilidad-pyme-portada.png",
+      "pie": "Apuntes rápidos de contabilidad para tu Pyme en Chile: separa el IVA (19 %, D.L. 825), concilia tu banco cada semana, valida tus facturas a tiempo (Ley 19.983: 8 días corridos) y mantén respaldos del giro (Art. 31 LIR y Art. 17 Código Tributario).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#apuntescontables #contabilidadchile #pymeschile #sii #f29 #CreandoGestion",
+      "archivo": "apuntes-clave-de-contabilidad-pyme.mp4"
     }
   },
   "ajustes": {
