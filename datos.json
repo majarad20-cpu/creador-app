@@ -15624,6 +15624,34 @@
       "portada": "salida/pizarra_pro-3-errores-al-llevar-tu-contabilidad-portada.png",
       "pie": "3 errores frecuentes al llevar la contabilidad de una pyme en Chile:\n1. Confundir caja con utilidad y gastar el IVA del 19 % (Art. 14 D.L. 825).\n2. Dejar el orden contable para marzo o abril, arriesgando observaciones en tu F22 (Art. 69 LIR y Art. 97 Código Tributario).\n3. Pasar compras personales como gastos de la empresa, exponiéndote a gastos rechazados (Art. 21 y Art. 31 LIR).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #errorescontables #pymeschile #sii #f22 #CreandoGestion",
       "archivo": "pizarra_pro-3-errores-al-llevar-tu-contabilidad.mp4"
+    },
+    "v_pizarra-cuaderno-contabilidad-mes-a-mes": {
+      "tipo": "video",
+      "titulo": "Cómo llevar tu contabilidad mes a mes (Mano real · Cuaderno)",
+      "formato": "pizarra",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797594762444,
+      "actualizado": 1797594762444,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/como-llevar-tu-contabilidad-mes-a-mes.mp4?v=20261218",
+      "portada": "salida/como-llevar-tu-contabilidad-mes-a-mes-portada.png",
+      "pie": "Llevar tu contabilidad al día en Chile es más simple con una rutina mensual clara: cuentas separadas, conciliación bancaria semanal, revisión de tu Registro de Compras y Ventas (Ley 19.983: 8 días corridos para reclamar una factura) y declaración oportuna del F29 (Art. 64 D.L. 825).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #pymeschile #f29 #sii #ordenfinanciero #CreandoGestion",
+      "archivo": "como-llevar-tu-contabilidad-mes-a-mes.mp4"
+    },
+    "v_pizarra-libro-mayor-que-registra-contabilidad": {
+      "tipo": "video",
+      "titulo": "Qué registra realmente tu contabilidad (Mano real · Libro Mayor)",
+      "formato": "pizarra",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797594762445,
+      "actualizado": 1797594762445,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/que-registra-realmente-tu-contabilidad.mp4?v=20261218",
+      "portada": "salida/que-registra-realmente-tu-contabilidad-portada.png",
+      "pie": "Tu contabilidad no es solo un requisito del SII (Art. 17 Código Tributario): registra tus activos, pasivos, ventas y gastos necesarios del giro (Art. 31 LIR) para mostrar tu utilidad real y ayudarte a decidir con datos.\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #libromayor #pymeschile #sii #finanzaspyme #CreandoGestion",
+      "archivo": "que-registra-realmente-tu-contabilidad.mp4"
     }
   },
   "ajustes": {
