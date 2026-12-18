@@ -15666,6 +15666,20 @@
       "portada": "salida/apuntes-clave-de-contabilidad-pyme-portada.png",
       "pie": "Apuntes rápidos de contabilidad para tu Pyme en Chile: separa el IVA (19 %, D.L. 825), concilia tu banco cada semana, valida tus facturas a tiempo (Ley 19.983: 8 días corridos) y mantén respaldos del giro (Art. 31 LIR y Art. 17 Código Tributario).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#apuntescontables #contabilidadchile #pymeschile #sii #f29 #CreandoGestion",
       "archivo": "apuntes-clave-de-contabilidad-pyme.mp4"
+    },
+    "v_pizarra-guia-visual-apuntes-contables": {
+      "tipo": "video",
+      "titulo": "Guía visual de apuntes contables (Mano real · Escritorio)",
+      "formato": "pizarra",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797633077473,
+      "actualizado": 1797633077473,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/guia-visual-de-apuntes-contables.mp4?v=20261218b",
+      "portada": "salida/guia-visual-de-apuntes-contables-portada.png",
+      "pie": "Guía visual para tomar apuntes contables claros: código de colores (verde lo correcto, rojo el error, amarillo el dato clave), el mito del F29 sin movimiento (se presenta igual, Art. 64 D.L. 825), tu checklist del mes y los tres pasos del cierre: conciliar el banco, revisar el RCV y presentar el F29 (hasta el día 12, o el 20 si emites factura electrónica).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#apuntescontables #contabilidadchile #pymeschile #sii #f29 #CreandoGestion",
+      "archivo": "guia-visual-de-apuntes-contables.mp4"
     }
   },
   "ajustes": {
