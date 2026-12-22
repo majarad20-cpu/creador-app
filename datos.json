@@ -15792,6 +15792,48 @@
       "portada": "salida/sueldo-empresarial-vs-retiros-apuntes-portada.png",
       "pie": "Sueldo empresarial vs. retiros de utilidades en apuntes visuales (reglas del SII en Chile):\n\n1. El error más caro (Art. 21 LIR): sacar dinero de la cuenta empresa para gastos personales sin respaldo ni registro puede tratarse como gasto rechazado, con recargo del 10 % en tu Global Complementario (si es atribuible) o Impuesto Único del 40 % (si no es atribuible).\n2. Sueldo empresarial (Art. 31 N° 6 y Art. 42 N° 1 LIR): es gasto aceptado y rebaja el Impuesto de Primera Categoría si trabajas efectivamente en la pyme, fijas un monto razonable de mercado y emites liquidación mensual.\n3. Retiros de utilidades (Art. 14 LIR): no son gasto para la empresa; proceden cuando existen ganancias y se declaran en abril (F22) aprovechando el crédito de Primera Categoría según tu régimen.\n4. Fórmula práctica: sueldo fijo razonable mes a mes + cuenta separada + retiros documentados solo cuando hay utilidades y caja.\n\nContenido educativo y general; revisa tu régimen tributario y situación particular.\n\n#sueldoempresarial #retiros #apuntescontables #pymeschile #sii #operacionrenta #CreandoGestion",
       "archivo": "sueldo-empresarial-vs-retiros-apuntes.mp4"
+    },
+    "v_dos_pymes-5m-abril": {
+      "tipo": "video",
+      "titulo": "Dos pymes venden $5M… mira qué pasa en abril (Dos pymes en paralelo)",
+      "formato": "dos_pymes",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797978684045,
+      "actualizado": 1797978684045,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/dos_pymes-dos-pymes-venden-5m-mira-que-pasa-en-abril.mp4?v=20261222",
+      "portada": "salida/dos_pymes-dos-pymes-venden-5m-mira-que-pasa-en-abril-portada.png",
+      "pie": "Dos pymes venden lo mismo ($5.000.000 netos al mes, ejemplo ficticio), pero llegan muy distinto a abril:\n\n• Pyme A (sin orden): mezcla su dinero personal con la empresa, usa el IVA del 19 % como si fuera propio y saca dinero sin respaldo (riesgo de gasto rechazado, Art. 21 LIR).\n• Pyme B (ordenada): separa el IVA para el F29 (Art. 64 D.L. 825), fija sueldo empresarial respaldado (Art. 31 N° 6 LIR y DJ 1887) y llega a su F22 en regla y con caja real.\n\nEjemplo ilustrativo con cifras ficticias. Contenido educativo y general; revisa tu régimen tributario particular.\n\n#pymeschile #contabilidadchile #f29 #operacionrenta #sii #flujodecaja #CreandoGestion",
+      "archivo": "dos_pymes-dos-pymes-venden-5m-mira-que-pasa-en-abril.mp4"
+    },
+    "v_lupa_error-3-errores-compras-f29": {
+      "tipo": "video",
+      "titulo": "3 errores en tus compras que el SII rechaza (Auditoría con lupa)",
+      "formato": "lupa_error",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797978685045,
+      "actualizado": 1797978685045,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/lupa_error-3-errores-en-tus-compras-que-el-sii-rechaza.mp4?v=20261222",
+      "portada": "salida/lupa_error-3-errores-en-tus-compras-que-el-sii-rechaza-portada.png",
+      "pie": "3 errores frecuentes al revisar tus compras antes del F29 en Chile (ejemplo con cifras ficticias):\n\n1. Usar el IVA de cajas navideñas o regalos al personal como crédito fiscal: no corresponde por no relacionarse directo con el giro (Art. 23 N° 1 D.L. 825 y Oficio SII N° 2626 de 2025).\n2. Pasar gastos personales (como un auto de uso particular) como gasto de la empresa: no es gasto necesario y puede quedar afecto a gasto rechazado (Art. 31 y Art. 21 LIR).\n3. No clasificar correctamente tus documentos en el Registro de Compras y Ventas (RCV) antes de declarar el F29.\n\nEjemplo ilustrativo con cifras ficticias ($380.000 + $450.000 + $190.000 = $1.020.000 en riesgo en el ejemplo). Contenido educativo y general; revisa tu situación particular.\n\n#f29 #rcv #iva #sii #pymeschile #contabilidadchile #CreandoGestion",
+      "archivo": "lupa_error-3-errores-en-tus-compras-que-el-sii-rechaza.mp4"
+    },
+    "v_ilustrado-vendia-12m-sin-iva": {
+      "tipo": "video",
+      "titulo": "Vendía $12 millones… y no tenía para el IVA (Storytelling ilustrado)",
+      "formato": "ilustrado",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797978686045,
+      "actualizado": 1797978686045,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/ilustrado-vendia-12-millones-y-no-tenia-para-el-iva.mp4?v=20261222",
+      "portada": "salida/ilustrado-vendia-12-millones-y-no-tenia-para-el-iva-portada.png",
+      "pie": "Vendía $12 millones al mes (caso ilustrativo)… y llegó al día 20 sin dinero para el IVA.\n\nEs uno de los sustos más comunes en pymes chilenas: ver entrar dinero a la cuenta y gastarlo como si todo fuera ganancia, olvidando que el IVA del 19 % se declara y paga en el F29 (hasta el día 12, o hasta el día 20 si emites factura electrónica, Art. 14 y 64 D.L. 825).\n\nEl cambio simple que ordena la caja:\n1. Separa el IVA apenas cobras tus ventas.\n2. Define un sueldo fijo para tus gastos personales.\n3. Revisa tu Registro de Compras y Ventas antes del cierre de mes.\n\nHistoria ilustrativa con cifras ficticias. Contenido educativo y general; revisa tu situación particular.\n\n#storytelling #pymeschile #iva #f29 #contabilidadchile #flujodecaja #CreandoGestion",
+      "archivo": "ilustrado-vendia-12-millones-y-no-tenia-para-el-iva.mp4"
     }
   },
   "ajustes": {
