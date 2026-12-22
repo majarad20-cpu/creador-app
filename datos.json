@@ -15750,6 +15750,20 @@
       "portada": "salida/pizarra_pro-3-errores-al-poner-precio-portada.png",
       "pie": "3 errores al poner precio en tu pyme:\n1. Calcular el costo solo con los insumos (suma también tus costos fijos y tu sueldo).\n2. Creer que sumar 40 % al costo deja 40 % de ganancia: $12.000 + 40 % = $16.800, y el margen real es 28,6 %. Precio neto = costo ÷ (1 - margen).\n3. Tomar el precio con IVA como ingreso propio: si tu venta está afecta, el 19 % se declara y paga en el F29 (Art. 14 D.L. 825).\n\nEjemplo con cifras ficticias. Contenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#precios #costos #pymeschile #contabilidadchile #f29 #CreandoGestion",
       "archivo": "pizarra_pro-3-errores-al-poner-precio.mp4"
+    },
+    "v_pizarra_pro-cajas-navidenas-gift-cards": {
+      "tipo": "video",
+      "titulo": "Cajas navideñas y gift cards a trabajadores (Pizarra pro · Cuaderno Bic)",
+      "formato": "pizarra_pro",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797913479424,
+      "actualizado": 1797913479424,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores.mp4?v=20261222",
+      "portada": "salida/pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores-portada.png",
+      "pie": "5 reglas clave si tu empresa entrega cajas navideñas o gift cards a trabajadores en Chile:\n\n1. Gasto aceptado en Renta (Art. 31 LIR y Circular N° 53 de 2020): procede si está pactado en contrato o se entrega bajo criterio de universalidad y por un monto razonable; de lo contrario, es gasto rechazado.\n2. IVA de cajas navideñas (Art. 23 N° 1 D.L. 825 y Oficio SII N° 2626 de 2025): no da derecho a crédito fiscal IVA por no relacionarse directamente con el giro; puede pasar a gasto/costo si cumple el Art. 31 LIR.\n3. Gift cards (Oficio SII N° 865 de 2016 y Art. 55 D.L. 825): su compra sin comisión no se grava con IVA porque actúa solo como medio de pago; el documento tributario se emite al canjearla.\n4. Liquidación de sueldo (Art. 41 Código del Trabajo y Art. 42 N° 1 LIR): constituyen remuneración en especie imponible y tributable del mes de entrega (diciembre), sumándose y descontándose por igual valor.\n5. Respaldo: conserva comprobante/factura a nombre de la empresa, nómina firmada de recepción y liquidaciones de diciembre.\n\nContenido educativo y general; revisa tu situación particular y convenios colectivos vigentes.\n\n#cajasnavideñas #giftcard #aguinaldo #sii #pymeschile #contabilidadchile #CreandoGestion",
+      "archivo": "pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores.mp4"
     }
   },
   "ajustes": {
