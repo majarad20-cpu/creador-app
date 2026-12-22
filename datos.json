@@ -15778,6 +15778,20 @@
       "portada": "salida/pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme-portada.png",
       "pie": "Sueldo empresarial vs. retiros de utilidades en Chile: cómo pagarte como dueño de tu pyme sin problemas con el SII:\n\n1. Sueldo empresarial (Art. 31 N° 6 LIR): es gasto aceptado para la empresa y rebaja el Impuesto de Primera Categoría, siempre que trabajes efectivamente en el negocio y el monto sea razonablemente proporcionado al mercado.\n2. Respaldo del sueldo (Art. 42 N° 1 LIR): se formaliza con liquidación mensual y queda afecto a Impuesto Único de Segunda Categoría (si supera el tramo exento).\n3. Retiros de utilidades (Art. 14 LIR): no son gasto para la empresa; se declaran en tu Impuesto Global Complementario en abril (F22), aprovechando el crédito de Primera Categoría según tu régimen tributario.\n4. El error más caro (Art. 21 LIR): sacar dinero de la cuenta empresa para gastos personales sin respaldo ni registro puede tratarse como gasto rechazado, afecto a Global Complementario más recargo del 10 % (si es atribuible) o Impuesto Único del 40 % (si no es atribuible).\n5. Buena práctica: define un sueldo empresarial fijo y razonable para tu día a día y deja los retiros documentados para cuando existan utilidades y caja disponible.\n\nContenido educativo y general; revisa tu régimen tributario y situación particular.\n\n#sueldoempresarial #retiros #pymeschile #sii #operacionrenta #contabilidadchile #CreandoGestion",
       "archivo": "pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme.mp4"
+    },
+    "v_pizarra-sueldo-empresarial-vs-retiros-apuntes": {
+      "tipo": "video",
+      "titulo": "Sueldo empresarial vs. retiros en apuntes (Mano real · Punteado)",
+      "formato": "pizarra",
+      "motor": "remotion",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1797974081037,
+      "actualizado": 1797974081037,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/sueldo-empresarial-vs-retiros-apuntes.mp4?v=20261222",
+      "portada": "salida/sueldo-empresarial-vs-retiros-apuntes-portada.png",
+      "pie": "Sueldo empresarial vs. retiros de utilidades en apuntes visuales (reglas del SII en Chile):\n\n1. El error más caro (Art. 21 LIR): sacar dinero de la cuenta empresa para gastos personales sin respaldo ni registro puede tratarse como gasto rechazado, con recargo del 10 % en tu Global Complementario (si es atribuible) o Impuesto Único del 40 % (si no es atribuible).\n2. Sueldo empresarial (Art. 31 N° 6 y Art. 42 N° 1 LIR): es gasto aceptado y rebaja el Impuesto de Primera Categoría si trabajas efectivamente en la pyme, fijas un monto razonable de mercado y emites liquidación mensual.\n3. Retiros de utilidades (Art. 14 LIR): no son gasto para la empresa; proceden cuando existen ganancias y se declaran en abril (F22) aprovechando el crédito de Primera Categoría según tu régimen.\n4. Fórmula práctica: sueldo fijo razonable mes a mes + cuenta separada + retiros documentados solo cuando hay utilidades y caja.\n\nContenido educativo y general; revisa tu régimen tributario y situación particular.\n\n#sueldoempresarial #retiros #apuntescontables #pymeschile #sii #operacionrenta #CreandoGestion",
+      "archivo": "sueldo-empresarial-vs-retiros-apuntes.mp4"
     }
   },
   "ajustes": {
