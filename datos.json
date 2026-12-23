@@ -16120,6 +16120,22 @@
       "pie": "¿Compras cosas para tu negocio y pides boleta en la caja? Mira cuánto dinero estás dejando sobre la mesa.\n\nExplicado en simple con una compra de $119.000 ($100.000 producto + $19.000 IVA 19 %):\n• Si pides BOLETA: pagaste $19.000 de IVA, pero no puedes descontarlos del IVA que declaras a fin de mes.\n• Si pides FACTURA con el RUT de tu empresa: esos $19.000 se descuentan de tu IVA mensual (crédito fiscal) y los $100.000 quedan respaldados como gasto real de tu negocio.\n• En 10 compras iguales al mes, son $190.000 de diferencia.\n• Regla de oro: pide factura solo por compras reales de tu giro (insumos, mercadería, herramientas), nunca por gastos personales.\n\nMarco legal de referencia: Art. 23 N° 1 y Art. 25 D.L. N° 825 (Ley del IVA); Art. 31 y Art. 14 D N° 3 LIR. Contenido educativo y general.\n\n#boletaofactura #ivachile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim.mp4",
       "aprobado": true
+    },
+    "v_elige_3s-transferencia-boleta": {
+      "tipo": "video",
+      "titulo": "Te transfirieron $50.000 por una venta… ¿das boleta? (Elige en 3s)",
+      "formato": "elige_3s",
+      "motor": "remotion",
+      "serie": "Elige bien en 3 segundos · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798044342987,
+      "actualizado": 1798044342987,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e.mp4",
+      "portada": "salida/elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e-portada.png",
+      "pie": "Reto en 3 segundos: vendiste un producto de tu negocio y te pagaron $50.000 por transferencia a tu cuenta personal. ¿Tienes que dar boleta?\n\nRespuesta correcta: B — Sí, siempre.\n• La obligación de emitir boleta o factura electrónica no depende del medio de pago (efectivo, tarjeta o transferencia) ni de si el cliente la pide (Art. 52 y 53 D.L. N° 825).\n• Además, los bancos informan al SII las cuentas que reciben más de 50 transferencias en un mes o 100 en 6 meses de personas distintas (Art. 85 ter Código Tributario, Ley N° 21.713).\n• Consejo simple: usa una cuenta separada para tu negocio y respalda todas tus ventas.\n\nContenido educativo y general.\n\n#transferencias #boletaelectronica #emprendedoreschile #sii #pymeschile #CreandoGestion",
+      "archivo": "elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
