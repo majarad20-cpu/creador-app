@@ -16136,6 +16136,22 @@
       "pie": "Reto en 3 segundos: vendiste un producto de tu negocio y te pagaron $50.000 por transferencia a tu cuenta personal. ¿Tienes que dar boleta?\n\nRespuesta correcta: B — Sí, siempre.\n• La obligación de emitir boleta o factura electrónica no depende del medio de pago (efectivo, tarjeta o transferencia) ni de si el cliente la pide (Art. 52 y 53 D.L. N° 825).\n• Además, los bancos informan al SII las cuentas que reciben más de 50 transferencias en un mes o 100 en 6 meses de personas distintas (Art. 85 ter Código Tributario, Ley N° 21.713).\n• Consejo simple: usa una cuenta separada para tu negocio y respalda todas tus ventas.\n\nContenido educativo y general.\n\n#transferencias #boletaelectronica #emprendedoreschile #sii #pymeschile #CreandoGestion",
       "archivo": "elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e.mp4",
       "aprobado": true
+    },
+    "v_lupa_documento-liquidacion-sueldo": {
+      "tipo": "video",
+      "titulo": "Cómo leer tu liquidación de sueldo en 30 segundos (Lupa al Documento)",
+      "formato": "lupa_documento",
+      "motor": "remotion",
+      "serie": "Lupa al Documento Real · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798045954602,
+      "actualizado": 1798045954602,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos-.mp4",
+      "portada": "salida/lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos--portada.png",
+      "pie": "¿Te pasan tu liquidación de sueldo y solo miras el número final? Aquí tienes las 3 partes que de verdad importan, explicadas en simple.\n\nEjemplo ilustrativo con sueldo imponible de $1.000.000 (contrato indefinido):\n• 1. Total Imponible ($1.000.000): tu sueldo antes de descuentos; es la base para cotizaciones, licencias médicas y vacaciones.\n• 2. Descuentos legales (−$190.400): AFP referencia 11,44 % (−$114.400), Fonasa 7 % (−$70.000) y Seguro de Cesantía 0,6 % (−$6.000). No es dinero que se quede la empresa: debe declararlo y pagarlo a tu nombre.\n• 3. Sueldo Líquido ($809.600): el dinero que efectivamente llega a tu cuenta bancaria (en este ejemplo, base tributable bajo tramo exento de Impuesto Único).\n\nMarco legal de referencia: Art. 54 y Art. 58 Código del Trabajo, D.L. N° 3.500 y Ley N° 19.728. Contenido educativo y general; los porcentajes de AFP y salud pueden variar según tu institución.\n\n#liquidaciondesueldo #sueldochile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos-.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
