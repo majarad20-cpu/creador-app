@@ -16152,6 +16152,22 @@
       "pie": "¿Te pasan tu liquidación de sueldo y solo miras el número final? Aquí tienes las 3 partes que de verdad importan, explicadas en simple.\n\nEjemplo ilustrativo con sueldo imponible de $1.000.000 (contrato indefinido):\n• 1. Total Imponible ($1.000.000): tu sueldo antes de descuentos; es la base para cotizaciones, licencias médicas y vacaciones.\n• 2. Descuentos legales (−$190.400): AFP referencia 11,44 % (−$114.400), Fonasa 7 % (−$70.000) y Seguro de Cesantía 0,6 % (−$6.000). No es dinero que se quede la empresa: debe declararlo y pagarlo a tu nombre.\n• 3. Sueldo Líquido ($809.600): el dinero que efectivamente llega a tu cuenta bancaria (en este ejemplo, base tributable bajo tramo exento de Impuesto Único).\n\nMarco legal de referencia: Art. 54 y Art. 58 Código del Trabajo, D.L. N° 3.500 y Ley N° 19.728. Contenido educativo y general; los porcentajes de AFP y salud pueden variar según tu institución.\n\n#liquidaciondesueldo #sueldochile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos-.mp4",
       "aprobado": true
+    },
+    "v_gemelos_mes-dos-tiendas-mismas-ventas": {
+      "tipo": "video",
+      "titulo": "Dos tiendas venden lo mismo… ¿por qué una queda sin dinero? (Dos Emprendedores)",
+      "formato": "gemelos_mes",
+      "motor": "remotion",
+      "serie": "Dos Emprendedores · Mismo Mes",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798047219641,
+      "actualizado": 1798047219641,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin-.mp4",
+      "portada": "salida/gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin--portada.png",
+      "pie": "Dos negocios venden exactamente lo mismo en el mes ($5.950.000 con IVA). ¿Por qué uno termina en rojo el día 20 y el otro con sueldo pagado y ahorro?\n\nEl ejemplo paso a paso:\n• Ventas del mes: $5.000.000 neto + $950.000 IVA (19 %) = $5.950.000.\n• Insumos con factura: $2.000.000 neto + $380.000 IVA = $2.380.000.\n• Gastos fijos (arriendo/servicios): $1.500.000.\n• IVA neto a pagar en F29: $950.000 − $380.000 = $570.000.\n• Local A mezcla todo, gasta $2.000.000 creyendo que es ganancia y el día 20 le faltan $500.000.\n• Local B aparta los $570.000 de IVA, se paga un sueldo fijo de $1.200.000, cumple al día y ahorra $300.000.\n\nMarco legal de referencia: Art. 23 y Art. 64 D.L. N° 825 (crédito fiscal y declaración mensual F29). Contenido educativo y general.\n\n#flujodecaja #emprendedoreschile #pymeschile #f29 #finanzasensimple #CreandoGestion",
+      "archivo": "gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin-.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
