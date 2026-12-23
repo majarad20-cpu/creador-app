@@ -15986,11 +15986,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798003254005,
-      "actualizado": 1798003254005,
+      "actualizado": 1798027825533,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/cine_corto-el-sii-me-observo-3-millones-en-gastos.mp4?v=20261223",
       "portada": "salida/cine_corto-el-sii-me-observo-3-millones-en-gastos-portada.png",
       "pie": "«¡El SII me observó $3 millones en gastos!» — una conversación que pasa todos los meses en estudios contables de Chile (historia ilustrativa).\n\n• Automóviles particulares, station wagons y gastos personales del hogar NO son gastos aceptados de tu pyme (Art. 31 inc. 1° LIR y Art. 23 N° 4 D.L. 825).\n• Si se pasan por la empresa, pueden quedar afectos a la tributación de gasto rechazado del Art. 21 LIR.\n• La salida ordenada: fijar un sueldo empresarial respaldado (Art. 31 N° 6 LIR) y pagar tus gastos personales desde tu cuenta personal.\n\nContenido educativo y general; revisa tu situación particular y la normativa vigente del SII.\n\n#pymeschile #gastosrechazados #sii #contabilidadchile #operacionrenta #CreandoGestion",
-      "archivo": "cine_corto-el-sii-me-observo-3-millones-en-gastos.mp4"
+      "archivo": "cine_corto-el-sii-me-observo-3-millones-en-gastos.mp4",
+      "aprobado": true
+    },
+    "v_stop_motion-costo-contratar-1m-liquido": {
+      "tipo": "video",
+      "titulo": "Ofreces .000.000 líquido… mira cuánto cuesta de verdad (Stop-Motion)",
+      "formato": "stop_motion",
+      "motor": "remotion",
+      "serie": "Stop-Motion · Creando Gestión",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798027825533,
+      "actualizado": 1798027825533,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4?v=20261223",
+      "portada": "salida/stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve-portada.png",
+      "pie": "¿Sabes cuánto le cuesta realmente a tu pyme contratar a alguien por $1.000.000 líquido en Chile?\n\nEjemplo ilustrativo (contrato indefinido, Fonasa 7 %, AFP promedio ~11,44 %, tasa base mutual, sin adicional por siniestralidad):\n• Sueldo líquido que recibe el trabajador: $1.000.000\n• Sueldo bruto imponible necesario (+descuentos legales trabajador): $1.235.000 (+$235.000)\n• Aporte previsional cargo empleador vigente desde agosto 2026 (Ley N° 21.735 + SIS = 3,5 %): +$43.225\n• Seguro de Cesantía AFC empleador indefinido (2,4 %, Ley 19.728) + Mutual base y Ley SANNA (0,93 %, Ley 16.744): +$41.126\n• Costo mensual directo en caja: $1.319.351\n• Si provisionas vacaciones proporcionales y eventual indemnización por años de servicio (referencial +$175.000/mes): ~$1.494.351\n\nContenido educativo y general; las tasas varían según AFP, plan de salud, tipo de contrato y actividad económica. Revisa Previred y normativa vigente.\n\n#remuneraciones #pymeschile #sueldoschile #ley21735 #contabilidadchile #CreandoGestion",
+      "archivo": "stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4"
     }
   },
   "ajustes": {
