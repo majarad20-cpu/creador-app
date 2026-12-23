@@ -16018,11 +16018,12 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798030658924,
-      "actualizado": 1798030658924,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/manim_3b1b-mito-subir-de-tramo-global-complementario.mp4?v=20261223",
+      "actualizado": 1798032037879,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/manim_3b1b-mito-subir-de-tramo-global-complementario.mp4?v=20261223b",
       "portada": "salida/manim_3b1b-mito-subir-de-tramo-global-complementario-portada.png",
       "pie": "¿Creías que al subir de tramo de impuesto te cobraban la tasa nueva sobre todo tu ingreso anual?\n\nLa geometría de la tabla oficial del Impuesto Global Complementario (Art. 52 LIR · Año Tributario 2026, SII) demuestra por qué no es así:\n\nEjemplo ilustrativo con renta imponible anual de $35.000.000 (tramo marginal del 8 %):\n• Tramo 1 ($0 a $11.265.804 / 13,5 UTA): Exento (0 %) → $0\n• Tramo 2 ($11.265.804 a $25.035.120 / 30 UTA): 4 % sobre $13.769.316 → $550.773\n• Tramo 3 ($25.035.120 a $35.000.000): 8 % solo sobre el excedente de $9.964.880 → $797.190\n• Impuesto total real: $1.347.963 (tasa efectiva real = 3,85 %, no 8 %)\n\n¿Y la «Cantidad a rebajar» de $1.452.037 en la tabla del SII? Es exactamente el área que NO pagaste al 8 % en los dos primeros tramos ($35.000.000 × 8 % − $1.452.037 = $1.347.963).\n\nContenido educativo y general; verifica tu situación particular y los valores oficiales vigentes en sii.cl.\n\n#globalcomplementario #operacionrenta #sii #impuestoschile #contabilidadchile #CreandoGestion",
-      "archivo": "manim_3b1b-mito-subir-de-tramo-global-complementario.mp4"
+      "archivo": "manim_3b1b-mito-subir-de-tramo-global-complementario.mp4",
+      "aprobado": true
     }
   },
   "ajustes": {
