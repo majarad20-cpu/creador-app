@@ -16075,7 +16075,7 @@
     },
     "v_maqueta_viva-vendiste-100k-cafeteria": {
       "tipo": "video",
-      "titulo": "Vendiste 00.000 hoy en tu cafetería… ¿cuánto es tuyo? (Maqueta Viva)",
+      "titulo": "Vendiste $100.000 hoy en tu cafetería… ¿cuánto es tuyo? (Maqueta Viva)",
       "formato": "maqueta_viva",
       "motor": "remotion",
       "serie": "Maqueta Viva · Tu Negocio en Simple",
@@ -16088,6 +16088,22 @@
       "pie": "Imagina que hoy abriste tu cafetería y vendiste $100.000. ¿Cuánto de ese dinero es de verdad tuyo?\n\nExplicado en simple (ejemplo ilustrativo de un día de ventas):\n• Venta total del día en caja: $100.000\n• 1. Sobre del SII (IVA que pagaron tus clientes): −$16.000 (exacto $15.966 = 15,97 % del total con IVA 19 % sobre el neto, Art. 14 D.L. N° 825; a fin de mes le descuentas el IVA de tus compras con factura).\n• 2. Volver a comprar café, leche y vasos: −$34.000\n• 3. Parte diaria de arriendo, luz y equipo: −$30.000\n• Lo que de verdad te queda libre: $20.000\n\nRegla simple para no quedarte sin dinero a fin de mes: separa desde el día uno lo que es del SII, lo que es del negocio y lo que es tuyo.\n\nContenido educativo y general; los porcentajes cambian según tu rubro y costos reales.\n\n#emprendedoreschile #finanzasensimple #pymeschile #iva #contabilidadchile #CreandoGestion",
       "archivo": "maqueta_viva-vendiste-100-000-hoy-en-tu-cafeteria-cuanto-es-de-.mp4",
       "aprobado": true
+    },
+    "v_traductor_simple-que-es-el-ppm": {
+      "tipo": "video",
+      "titulo": "¿Qué es el PPM? Explicado en 30 segundos (Traductor de Contador)",
+      "formato": "traductor_simple",
+      "motor": "remotion",
+      "serie": "Traductor de Contador · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798040992364,
+      "actualizado": 1798040992364,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple.mp4",
+      "portada": "salida/traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple-portada.png",
+      "pie": "¿Ves la sigla PPM todos los meses y nadie te la explicó en simple?\n\nEn 30 segundos, sin palabras enredadas:\n• PPM (Pago Provisional Mensual) NO es un impuesto extra: es una alcancía mensual donde vas adelantando un pequeño porcentaje de tus ventas para la Operación Renta de abril.\n• Ejemplo ilustrativo (Pyme Pro Pyme General, ventas netas del mes $1.000.000): con la rebaja transitoria vigente en 2025–2027 (0,125 % en lugar de 0,25 %, Art. 25 Ley N° 21.755 y Circular SII N° 53/2025), apartas $1.250 ese mes.\n• Cuando llega abril: si te toca pagar impuesto a la renta, se descuenta lo que ya ahorraste; y si ahorraste de más, se solicita devolución.\n\nContenido educativo y general; la tasa de PPM puede variar según tus ingresos del año anterior y tu régimen tributario.\n\n#ppm #emprendedoreschile #contabilidadensimple #sii #f29 #CreandoGestion",
+      "archivo": "traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
