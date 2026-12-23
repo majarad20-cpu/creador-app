@@ -16167,7 +16167,7 @@
       "portada": "salida/gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin--portada.png",
       "pie": "Dos negocios venden exactamente lo mismo en el mes ($5.950.000 con IVA). ¿Por qué uno termina en rojo el día 20 y el otro con sueldo pagado y ahorro?\n\nEl ejemplo paso a paso:\n• Ventas del mes: $5.000.000 neto + $950.000 IVA (19 %) = $5.950.000.\n• Insumos con factura: $2.000.000 neto + $380.000 IVA = $2.380.000.\n• Gastos fijos (arriendo/servicios): $1.500.000.\n• IVA neto a pagar en F29: $950.000 − $380.000 = $570.000.\n• Local A mezcla todo, gasta $2.000.000 creyendo que es ganancia y el día 20 le faltan $500.000.\n• Local B aparta los $570.000 de IVA, se paga un sueldo fijo de $1.200.000, cumple al día y ahorra $300.000.\n\nMarco legal de referencia: Art. 23 y Art. 64 D.L. N° 825 (crédito fiscal y declaración mensual F29). Contenido educativo y general.\n\n#flujodecaja #emprendedoreschile #pymeschile #f29 #finanzasensimple #CreandoGestion",
       "archivo": "gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin-.mp4",
-      "aprobado": false
+      "aprobado": true
     }
   },
   "ajustes": {
