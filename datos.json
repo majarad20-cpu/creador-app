@@ -16200,6 +16200,22 @@
       "pie": "Mito roto en 20 segundos: «No vendí nada este mes, así que no tengo que declarar el F29».\n\n¡Falso!\n• Si tu negocio tiene Inicio de Actividades afecto a IVA, debes declarar el Formulario 29 todos los meses, incluso con $0 en ventas y $0 en compras (declaración «Sin Movimiento» en el portal del SII).\n• Declararlo a tiempo toma menos de 1 minuto y cuesta $0.\n• No declararlo expone a multa por atraso desde 1 UTM (aprox. $69.000 de referencia).\n\nMarco legal de referencia: Art. 64 D.L. N° 825 y Art. 97 N° 1 inciso 1° Código Tributario. Contenido educativo y general.\n\n#f29 #mitoroto #pymeschile #sii #emprendedoreschile #CreandoGestion",
       "archivo": "mito_roto-no-vendi-nada-este-mes-asi-que-no-declaro-f29-mito.mp4",
       "aprobado": true
+    },
+    "v_calculadora_simple-boleta-500-mil-2026": {
+      "tipo": "video",
+      "titulo": "Cómo cobrar $500.000 líquidos en tu boleta de honorarios 2026 (Calculadora en Vivo)",
+      "formato": "calculadora_simple",
+      "motor": "remotion",
+      "serie": "Calculadora en Vivo · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798052200245,
+      "actualizado": 1798052200245,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor.mp4",
+      "portada": "salida/calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor-portada.png",
+      "pie": "¿Quieres recibir $500.000 líquidos en tu boleta de honorarios 2026? No multipliques por 1,1525.\n\nLa cuenta exacta paso a paso (tasa de retención 2026: 15,25 %):\n• Error común ($500.000 × 1,1525 = $576.250): al descontar 15,25 % (−$87.878) te llegan solo $488.372. Pierdes $11.628 en una sola boleta.\n• Cuenta exacta ($500.000 ÷ 0,8475 = $589.971): al descontar 15,25 % (−$89.971) recibes exactos $500.000 líquidos.\n• ¿Por qué 0,8475? Porque 100 % − 15,25 % = 84,75 % es la parte que llega a tu cuenta.\n\nMarco legal de referencia: aumento gradual de retención de honorarios Ley N° 21.133 (15,25 % en 2026; 16 % en 2027; 17 % en 2028). Contenido educativo y general.\n\n#boletadehonorarios #retencion2026 #independienteschile #finanzasensimple #sii #CreandoGestion",
+      "archivo": "calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
