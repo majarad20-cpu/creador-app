@@ -16210,11 +16210,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798052200245,
-      "actualizado": 1798052200245,
+      "actualizado": 1798054039320,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor.mp4",
       "portada": "salida/calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor-portada.png",
       "pie": "¿Quieres recibir $500.000 líquidos en tu boleta de honorarios 2026? No multipliques por 1,1525.\n\nLa cuenta exacta paso a paso (tasa de retención 2026: 15,25 %):\n• Error común ($500.000 × 1,1525 = $576.250): al descontar 15,25 % (−$87.878) te llegan solo $488.372. Pierdes $11.628 en una sola boleta.\n• Cuenta exacta ($500.000 ÷ 0,8475 = $589.971): al descontar 15,25 % (−$89.971) recibes exactos $500.000 líquidos.\n• ¿Por qué 0,8475? Porque 100 % − 15,25 % = 84,75 % es la parte que llega a tu cuenta.\n\nMarco legal de referencia: aumento gradual de retención de honorarios Ley N° 21.133 (15,25 % en 2026; 16 % en 2027; 17 % en 2028). Contenido educativo y general.\n\n#boletadehonorarios #retencion2026 #independienteschile #finanzasensimple #sii #CreandoGestion",
       "archivo": "calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor.mp4",
+      "aprobado": true
+    },
+    "v_sabias_que-50-transferencias-banco-sii": {
+      "tipo": "video",
+      "titulo": "¿Sabías que tu banco informa al SII si recibes más de 50 transferencias al mes?",
+      "formato": "sabias_que",
+      "motor": "remotion",
+      "serie": "¿Sabías que…? · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798054039320,
+      "actualizado": 1798054039320,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas-.mp4",
+      "portada": "salida/sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas--portada.png",
+      "pie": "¿Sabías que tu banco informa al SII si recibes más de 50 transferencias de personas distintas en un mismo mes?\n\nLa regla en simple (vigente en Chile):\n• Se activa si recibes más de 50 abonos de 50 personas distintas en un día, semana o mes, o al menos 100 abonos de 100 personas distintas en un semestre (sumando todas tus cuentas en ese banco).\n• El reporte es semestral (en julio y enero) e incluye tu RUT, cuenta, cantidad de abonos y monto total agregado. NO incluye quién te transfirió ni por qué, y NO cuentan transferencias entre tus propias cuentas.\n• Ojo: el reporte NO es un impuesto ni una multa automática. Aportes familiares o cuotas de curso no pagan impuestos; si el dinero viene de ventas o servicios habituales, corresponde formalizar y emitir boleta.\n\nMarco legal de referencia: Art. 85 ter del Código Tributario (Ley N° 21.713) y Circular SII N° 2 de 2025. Contenido educativo y general.\n\n#sabiasque #50transferencias #sii #emprendedoreschile #finanzasensimple #CreandoGestion",
+      "archivo": "sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas-.mp4",
       "aprobado": false
     }
   },
