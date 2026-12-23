@@ -16002,11 +16002,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798027825533,
-      "actualizado": 1798027825533,
+      "actualizado": 1798029429584,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4?v=20261223",
       "portada": "salida/stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve-portada.png",
       "pie": "¿Sabes cuánto le cuesta realmente a tu pyme contratar a alguien por $1.000.000 líquido en Chile?\n\nEjemplo ilustrativo (contrato indefinido, Fonasa 7 %, AFP promedio ~11,44 %, tasa base mutual, sin adicional por siniestralidad):\n• Sueldo líquido que recibe el trabajador: $1.000.000\n• Sueldo bruto imponible necesario (+descuentos legales trabajador): $1.235.000 (+$235.000)\n• Aporte previsional cargo empleador vigente desde agosto 2026 (Ley N° 21.735 + SIS = 3,5 %): +$43.225\n• Seguro de Cesantía AFC empleador indefinido (2,4 %, Ley 19.728) + Mutual base y Ley SANNA (0,93 %, Ley 16.744): +$41.126\n• Costo mensual directo en caja: $1.319.351\n• Si provisionas vacaciones proporcionales y eventual indemnización por años de servicio (referencial +$175.000/mes): ~$1.494.351\n\nContenido educativo y general; las tasas varían según AFP, plan de salud, tipo de contrato y actividad económica. Revisa Previred y normativa vigente.\n\n#remuneraciones #pymeschile #sueldoschile #ley21735 #contabilidadchile #CreandoGestion",
-      "archivo": "stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4"
+      "archivo": "stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4",
+      "aprobado": true
+    },
+    "v_podcast_clip-sueldo-empresarial-o-retiro": {
+      "tipo": "video",
+      "titulo": "¿Sueldo empresarial o retiro de utilidades? (Clip de Podcast a 2 voces)",
+      "formato": "podcast_clip",
+      "motor": "remotion",
+      "serie": "Estudio Podcast · Creando Gestión",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798029429584,
+      "actualizado": 1798029429584,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/podcast_clip-sueldo-empresarial-o-retiro-de-utilidades.mp4?v=20261223",
+      "portada": "salida/podcast_clip-sueldo-empresarial-o-retiro-de-utilidades-portada.png",
+      "pie": "¿Te conviene más pagarte sueldo empresarial o hacer retiros de utilidades en tu pyme?\n\nEn este clip de estudio revisamos las reglas clave vigentes en Chile:\n• Sueldo empresarial (Art. 31 inc. 4° N° 6 LIR · Circular N° 53/2020 y Ord. SII N° 2409/2026): es gasto tributario aceptado para la empresa si el socio, accionista o titular trabaja efectivamente en el negocio y la remuneración es razonablemente proporcionada a mercado. Tributa como renta del Art. 42 N° 1 LIR.\n• Retiro de utilidades (Régimen Pro Pyme General, Art. 14 D N° 3 LIR): no es gasto de la empresa. Primero tributa la pyme con Impuesto de Primera Categoría —tasa transitoria de 12,5 % en ejercicios 2025, 2026 y 2027 según Art. 25 Ley N° 21.755 y Circular SII N° 53/2025— y luego el retiro pasa al Global Complementario del socio con crédito por ese IDPC.\n• En la práctica, una estrategia mixta bien planificada con tu contador evita desorden de caja y sorpresas en Operación Renta.\n\nContenido educativo y general; revisa tu régimen tributario y tramo personal con tu asesor.\n\n#sueldoempresarial #pymeschile #sii #operacionrenta #contabilidadchile #CreandoGestion",
+      "archivo": "podcast_clip-sueldo-empresarial-o-retiro-de-utilidades.mp4"
     }
   },
   "ajustes": {
