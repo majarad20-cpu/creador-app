@@ -16104,6 +16104,22 @@
       "pie": "¿Ves la sigla PPM todos los meses y nadie te la explicó en simple?\n\nEn 30 segundos, sin palabras enredadas:\n• PPM (Pago Provisional Mensual) NO es un impuesto extra: es una alcancía mensual donde vas adelantando un pequeño porcentaje de tus ventas para la Operación Renta de abril.\n• Ejemplo ilustrativo (Pyme Pro Pyme General, ventas netas del mes $1.000.000): con la rebaja transitoria vigente en 2025–2027 (0,125 % en lugar de 0,25 %, Art. 25 Ley N° 21.755 y Circular SII N° 53/2025), apartas $1.250 ese mes.\n• Cuando llega abril: si te toca pagar impuesto a la renta, se descuenta lo que ya ahorraste; y si ahorraste de más, se solicita devolución.\n\nContenido educativo y general; la tasa de PPM puede variar según tus ingresos del año anterior y tu régimen tributario.\n\n#ppm #emprendedoreschile #contabilidadensimple #sii #f29 #CreandoGestion",
       "archivo": "traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple.mp4",
       "aprobado": true
+    },
+    "v_collage_papel-boleta-o-factura": {
+      "tipo": "video",
+      "titulo": "¿Boleta o factura al comprar para tu negocio? (Collage Editorial)",
+      "formato": "collage_papel",
+      "motor": "remotion",
+      "serie": "Collage Editorial · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798043168041,
+      "actualizado": 1798043168041,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim.mp4",
+      "portada": "salida/collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim-portada.png",
+      "pie": "¿Compras cosas para tu negocio y pides boleta en la caja? Mira cuánto dinero estás dejando sobre la mesa.\n\nExplicado en simple con una compra de $119.000 ($100.000 producto + $19.000 IVA 19 %):\n• Si pides BOLETA: pagaste $19.000 de IVA, pero no puedes descontarlos del IVA que declaras a fin de mes.\n• Si pides FACTURA con el RUT de tu empresa: esos $19.000 se descuentan de tu IVA mensual (crédito fiscal) y los $100.000 quedan respaldados como gasto real de tu negocio.\n• En 10 compras iguales al mes, son $190.000 de diferencia.\n• Regla de oro: pide factura solo por compras reales de tu giro (insumos, mercadería, herramientas), nunca por gastos personales.\n\nMarco legal de referencia: Art. 23 N° 1 y Art. 25 D.L. N° 825 (Ley del IVA); Art. 31 y Art. 14 D N° 3 LIR. Contenido educativo y general.\n\n#boletaofactura #ivachile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
