@@ -16360,6 +16360,22 @@
       "pie": "Los 5 sobres de una venta de $1.190.000 en tu PyME — ¿cuánto dinero es realmente tuyo?\n\nCuando te pagan $1.190.000 (IVA incluido), separa ese dinero en 5 sobres claros (ejemplo referencial PyME):\n• Sobre 1 — IVA 19 % (exacto): $190.000 (16 % del total) → dinero recaudado para el F29 (se compensa con el IVA crédito de tus compras con factura).\n• Sobre 2 — Proveedores e insumos: $450.000 (38 %) → reponer mercadería y materiales.\n• Sobre 3 — Gastos fijos y operación: $350.000 (29 %) → arriendo, sueldos, luz, comisiones POS.\n• Sobre 4 — Impuestos y reserva: $50.000 (4 %) → PPM y colchón para Operación Renta.\n• Sobre 5 — Ganancia libre real: $150.000 (~13 %) → lo que sí puedes retirar o reinvertir con tranquilidad.\n\nRegla de oro: antes de gastar un peso de lo que entra al banco, repártelo en tus 5 sobres.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; estructura de costos y margen meramente ilustrativa. Contenido educativo y general.\n\n#los5sobres #flujodecaja #pymeschile #finanzasensimple #iva #CreandoGestion",
       "archivo": "viaje_billete-los-5-sobres-de-una-venta-de-1-190-000-en-tu-pyme.mp4",
       "aprobado": true
+    },
+    "v_termometro_riesgo-senales-sii": {
+      "tipo": "video",
+      "titulo": "Termómetro de Riesgo: 3 señales que alertan al SII en tu PyME",
+      "formato": "termometro_riesgo",
+      "motor": "remotion",
+      "serie": "Termómetro de Riesgo · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798069311153,
+      "actualizado": 1798069311153,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii-.mp4",
+      "portada": "salida/termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii--portada.png",
+      "pie": "Termómetro de Riesgo PyME: las señales que encienden alertas automáticas ante el SII y cómo volver a zona verde:\n\n🟡 Señal 1 — Compras ajenas a tu giro con factura empresa: riesgo de rechazo de crédito IVA (Art. 23 N° 1 D.L. N° 825) y gasto rechazado (Art. 21 LIR).\n🟠 Señal 2 — Ingresos bancarios que no cuadran con tus ventas declaradas: los bancos informan abonos según la normativa vigente (Art. 85 ter Código Tributario, Ley N° 21.713).\n🔴 Señal 3 — Meses sin declarar F29 (incluso sin movimiento) o créditos de IVA sin respaldo documental.\n\n🟢 Cómo bajar el termómetro a zona segura en 3 hábitos mensuales:\n1. Concilia tu cuenta bancaria contra tus boletas y facturas emitidas.\n2. Revisa tu Registro de Compras y Ventas (RCV) antes de enviar el F29.\n3. Declara siempre dentro de plazo, incluso sin movimiento.\n\nMarco legal de referencia: Art. 23 N° 1 D.L. N° 825, Art. 21 y 31 LIR, Art. 85 ter y Art. 97 del Código Tributario. Contenido educativo y general.\n\n#termometroderiesgo #alertapyme #sii #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii-.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
