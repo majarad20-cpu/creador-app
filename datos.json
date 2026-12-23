@@ -16312,6 +16312,22 @@
       "pie": "¿Por qué un café cuesta $3.500? Radiografía real de su precio:\n\nCuando ves $3.500 en la pizarra, así se reparte ese monto (ejemplo referencial PyME):\n• IVA 19 % (exacto): $559 — dinero del Fisco, nunca fue del local ($3.500 ÷ 1,19 = $2.941 neto).\n• Insumos directos (café, leche, vaso, tapa): ~$950 (27 %).\n• Gastos fijos y operación (arriendo, luz, barista, máquina, comisiones POS): ~$1.350 (39 %).\n• Impuestos del negocio y mantención: ~$241 (7 %).\n• Ganancia real del dueño: ~$400 (~11 %).\n\nLección para cualquier rubro (cafeterías, panaderías, peluquerías, talleres o tiendas online): nunca fijes tus precios mirando solo el costo del insumo.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; estructura de costos y margen meramente ilustrativos. Contenido educativo y general.\n\n#radiografiadelprecio #costos #margen #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "desglose_precio-por-que-un-cafe-cuesta-3-500-radiografia-real-de-s.mp4",
       "aprobado": false
+    },
+    "v_semaforo_sii-4-gastos": {
+      "tipo": "video",
+      "titulo": "Semáforo de Gastos: ¿estos 4 gastos pasan o te los rechazan?",
+      "formato": "semaforo_sii",
+      "motor": "remotion",
+      "serie": "Semáforo de Gastos · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798062811991,
+      "actualizado": 1798062811991,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/semaforo_sii-semaforo-de-gastos-estos-4-gastos-pasan-o-te-los-r.mp4",
+      "portada": "salida/semaforo_sii-semaforo-de-gastos-estos-4-gastos-pasan-o-te-los-r-portada.png",
+      "pie": "Semáforo de Gastos: ¿estos 4 gastos pasan como gasto de tu empresa o el SII te los rechaza?\n\n🟢 LUZ VERDE — Pasa:\n• Notebook, insumos o herramientas de trabajo con factura a nombre de tu empresa y ligados a tu giro.\n\n🟡 LUZ AMARILLA — Depende (con respaldo):\n• Celular, internet o almuerzo con un cliente: solo corresponde la proporción vinculada al negocio y debidamente acreditada.\n\n🔴 LUZ ROJA — Rechazado:\n• Supermercado familiar, ropa de uso diario o gustos personales (aunque pidas factura con el RUT de la empresa).\n• Pagos sin documento tributario ni respaldo fehaciente.\n\nOjo: los gastos rechazados pueden quedar afectos al impuesto único del 40 % (o agregarse al Global Complementario del dueño con recargo del 10 %, según el caso).\n\nFiltro rápido en 10 segundos antes de pasar la tarjeta de la empresa:\n1. ¿Ayuda a generar ventas o mantener tu giro?\n2. ¿Tiene factura o respaldo formal a nombre de la empresa?\n3. ¿Es 100 % del negocio y no personal?\n\nMarco legal de referencia: Art. 31 inciso 1° LIR (Ley N° 21.210) y Art. 21 LIR. Contenido educativo y general.\n\n#semaforodegastos #gastosrechazados #pymeschile #contabilidadensimple #sii #CreandoGestion",
+      "archivo": "semaforo_sii-semaforo-de-gastos-estos-4-gastos-pasan-o-te-los-r.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
