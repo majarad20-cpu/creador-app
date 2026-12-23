@@ -16226,11 +16226,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798054039320,
-      "actualizado": 1798054039320,
+      "actualizado": 1798057001332,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas-.mp4",
       "portada": "salida/sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas--portada.png",
       "pie": "¿Sabías que tu banco informa al SII si recibes más de 50 transferencias de personas distintas en un mismo mes?\n\nLa regla en simple (vigente en Chile):\n• Se activa si recibes más de 50 abonos de 50 personas distintas en un día, semana o mes, o al menos 100 abonos de 100 personas distintas en un semestre (sumando todas tus cuentas en ese banco).\n• El reporte es semestral (en julio y enero) e incluye tu RUT, cuenta, cantidad de abonos y monto total agregado. NO incluye quién te transfirió ni por qué, y NO cuentan transferencias entre tus propias cuentas.\n• Ojo: el reporte NO es un impuesto ni una multa automática. Aportes familiares o cuotas de curso no pagan impuestos; si el dinero viene de ventas o servicios habituales, corresponde formalizar y emitir boleta.\n\nMarco legal de referencia: Art. 85 ter del Código Tributario (Ley N° 21.713) y Circular SII N° 2 de 2025. Contenido educativo y general.\n\n#sabiasque #50transferencias #sii #emprendedoreschile #finanzasensimple #CreandoGestion",
       "archivo": "sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas-.mp4",
+      "aprobado": true
+    },
+    "v_tips_simples-3-tips-iva-pyme": {
+      "tipo": "video",
+      "titulo": "3 tips para no pagar IVA de más cada mes en tu negocio",
+      "formato": "tips_simples",
+      "motor": "remotion",
+      "serie": "3 Tips en Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798057001332,
+      "actualizado": 1798057001332,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/tips_simples-3-tips-para-no-pagar-iva-de-mas-cada-mes-en-tu-neg.mp4",
+      "portada": "salida/tips_simples-3-tips-para-no-pagar-iva-de-mas-cada-mes-en-tu-neg-portada.png",
+      "pie": "3 tips simples para no pagar IVA de más cada mes en tu negocio:\n\n1. Pide siempre factura (no boleta) en las compras de tu giro: la boleta no da derecho a crédito fiscal; la factura electrónica de gastos necesarios para tu actividad sí descuenta IVA.\n2. Revisa tu Registro de Compras antes del día 20: comprueba que estén todas tus facturas y da acuse de recibo a las facturas a crédito para aprovechar ese IVA en el mes correspondiente.\n3. Separa el 19 % apenas cobras: de cada $119.000 con IVA, $100.000 son de tu negocio y $19.000 pertenecen al Fisco. Si los apartas el mismo día, el 20 nunca te desordena la caja.\n\nMarco legal de referencia: Art. 23 D.L. N° 825, Ley N° 19.983 (acuse de recibo) y Registro de Compras y Ventas SII. Contenido educativo y general.\n\n#3tips #iva #f29 #pymeschile #finanzasensimple #CreandoGestion",
+      "archivo": "tips_simples-3-tips-para-no-pagar-iva-de-mas-cada-mes-en-tu-neg.mp4",
       "aprobado": false
     }
   },
