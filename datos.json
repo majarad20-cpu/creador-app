@@ -16376,6 +16376,22 @@
       "pie": "Termómetro de Riesgo PyME: las señales que encienden alertas automáticas ante el SII y cómo volver a zona verde:\n\n🟡 Señal 1 — Compras ajenas a tu giro con factura empresa: riesgo de rechazo de crédito IVA (Art. 23 N° 1 D.L. N° 825) y gasto rechazado (Art. 21 LIR).\n🟠 Señal 2 — Ingresos bancarios que no cuadran con tus ventas declaradas: los bancos informan abonos según la normativa vigente (Art. 85 ter Código Tributario, Ley N° 21.713).\n🔴 Señal 3 — Meses sin declarar F29 (incluso sin movimiento) o créditos de IVA sin respaldo documental.\n\n🟢 Cómo bajar el termómetro a zona segura en 3 hábitos mensuales:\n1. Concilia tu cuenta bancaria contra tus boletas y facturas emitidas.\n2. Revisa tu Registro de Compras y Ventas (RCV) antes de enviar el F29.\n3. Declara siempre dentro de plazo, incluso sin movimiento.\n\nMarco legal de referencia: Art. 23 N° 1 D.L. N° 825, Art. 21 y 31 LIR, Art. 85 ter y Art. 97 del Código Tributario. Contenido educativo y general.\n\n#termometroderiesgo #alertapyme #sii #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii-.mp4",
       "aprobado": true
+    },
+    "v_simulador_palanca-descuento-10": {
+      "tipo": "video",
+      "titulo": "Simulador ¿Y si…?: el impacto real de hacer un 10 % de descuento",
+      "formato": "simulador_palanca",
+      "motor": "remotion",
+      "serie": "Simulador ¿Y si…? · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798070463627,
+      "actualizado": 1798070463627,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d.mp4",
+      "portada": "salida/simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d-portada.png",
+      "pie": "Simulador ¿Y si…?: ¿qué pasa realmente en tu ganancia cuando haces un 10 % de descuento?\n\nPartamos de un ejemplo simple (valores netos, sin IVA):\n• Precio base: $10.000 | Costo total: $8.000 | Ganancia: $2.000 (20 % de margen).\n\n🔴 Si bajas el precio 10 % ($9.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia cae de $2.000 a $1.000 (−50 %).\n• Para ganar lo mismo que antes, necesitas vender el DOBLE (+100 % más unidades).\n\n🟢 Si agregas valor y subes el precio 10 % ($11.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia salta de $2.000 a $3.000 (+50 % más utilidad por unidad).\n\nRegla de oro: un descuento pequeño jamás sale de tus costos — sale 100 % directo de tu utilidad.\n\nNota: ejemplo financiero ilustrativo con costos constantes en montos netos. Contenido educativo y general.\n\n#simuladorfinanciero #margen #precios #pymeschile #finanzasensimple #CreandoGestion",
+      "archivo": "simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
