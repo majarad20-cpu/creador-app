@@ -16440,6 +16440,22 @@
       "pie": "Top 3 errores que te hacen pagar impuestos de más en tu PyME (cuenta regresiva):\n\n🥉 #3 Comprar insumos con boleta común: si es una compra del giro y no pides factura con el RUT de tu PyME, pierdes el 19 % de IVA crédito fiscal.\n🥈 #2 Dejar fuera los gastos chicos del mes: envíos, comisiones, insumos y herramientas del negocio sin respaldo inflan tu utilidad tributaria en Operación Renta.\n🥇 #1 Mezclar tu cuenta personal con la de tu PyME: hace imposible distinguir gastos del giro, deja deducciones fuera y eleva el riesgo de observaciones del SII.\n\nRegla simple: cuenta exclusiva PyME + respaldo de cada gasto del giro + factura con tu RUT.\n\nReferencia general: Art. 23 D.L. N° 825 (IVA 19 %) y Art. 31 LIR (gastos necesarios). Contenido educativo y general.\n\n#top3pyme #impuestoschile #iva #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "podio_top-top-3-errores-que-te-hacen-pagar-impuestos-de-mas-.mp4",
       "aprobado": true
+    },
+    "v_mapa_camino-contrato-o-boleta": {
+      "tipo": "video",
+      "titulo": "¿Contrato de Trabajo o Boleta de Honorarios? Descúbrelo en 3 preguntas",
+      "formato": "mapa_camino",
+      "motor": "remotion",
+      "serie": "Árbol de Decisión · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798090235799,
+      "actualizado": 1798090235799,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr.mp4",
+      "portada": "salida/mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr-portada.png",
+      "pie": "¿Contrato de Trabajo o Boleta de Honorarios en tu PyME? Resuélvelo con este árbol de 3 preguntas:\n\n1️⃣ ¿Tiene horario fijo y jefatura directa?\n• SÍ → Contrato de Trabajo (existe subordinación y dependencia).\n• NO → Pasa a la pregunta 2.\n\n2️⃣ ¿Cubre un puesto permanente todos los meses en tu equipo?\n• SÍ → Contrato de Trabajo.\n• NO → Pasa a la pregunta 3.\n\n3️⃣ ¿Entrega un servicio puntual por proyecto, con horario libre y herramientas propias?\n• SÍ → Boleta de Honorarios.\n• NO → Contrato de Trabajo.\n\nRegla clave: en Chile manda la realidad de cómo trabaja la persona, no el papel que firmen.\n\nReferencia general: Art. 7 y Art. 8 del Código del Trabajo de Chile. Contenido educativo y general.\n\n#contratodetrabajo #boletadehonorarios #pymeschile #laboralchile #contabilidadensimple #CreandoGestion",
+      "archivo": "mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
