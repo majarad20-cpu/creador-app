@@ -16392,6 +16392,22 @@
       "pie": "Simulador ¿Y si…?: ¿qué pasa realmente en tu ganancia cuando haces un 10 % de descuento?\n\nPartamos de un ejemplo simple (valores netos, sin IVA):\n• Precio base: $10.000 | Costo total: $8.000 | Ganancia: $2.000 (20 % de margen).\n\n🔴 Si bajas el precio 10 % ($9.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia cae de $2.000 a $1.000 (−50 %).\n• Para ganar lo mismo que antes, necesitas vender el DOBLE (+100 % más unidades).\n\n🟢 Si agregas valor y subes el precio 10 % ($11.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia salta de $2.000 a $3.000 (+50 % más utilidad por unidad).\n\nRegla de oro: un descuento pequeño jamás sale de tus costos — sale 100 % directo de tu utilidad.\n\nNota: ejemplo financiero ilustrativo con costos constantes en montos netos. Contenido educativo y general.\n\n#simuladorfinanciero #margen #precios #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d.mp4",
       "aprobado": true
+    },
+    "v_rutina_reloj-15-min-viernes": {
+      "tipo": "video",
+      "titulo": "Rutina de 15 minutos cada viernes para tener tu PyME ordenada",
+      "formato": "rutina_reloj",
+      "motor": "remotion",
+      "serie": "Rutina en 60 Segundos · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798071541333,
+      "actualizado": 1798071541333,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/rutina_reloj-rutina-de-15-minutos-cada-viernes-para-tener-tu-py.mp4",
+      "portada": "salida/rutina_reloj-rutina-de-15-minutos-cada-viernes-para-tener-tu-py-portada.png",
+      "pie": "Tu rutina de 15 minutos cada viernes para mantener tu PyME ordenada todo el año:\n\n⏱ MIN 0–3 (3 min) — Ventas y boletas: revisa tus abonos bancarios de la semana y confirma que cada venta tenga su boleta o factura emitida.\n⏱ MIN 3–7 (4 min) — Compras y RCV: revisa tus facturas recibidas en el Registro de Compras y Ventas del SII, verifica que sean del giro y guarda respaldos.\n⏱ MIN 7–11 (4 min) — Apartar el IVA: calcula una estimación rápida de tu IVA semanal y sepáralo de tu caja libre para no sufrir el día 20.\n⏱ MIN 11–15 (4 min) — Cobros y agenda: recuerda facturas pendientes a clientes y anota los pagos fijos de la próxima semana (arriendo, sueldos, cotizaciones, proveedores).\n\n15 minutos constantes valen más que un maratón estresante a fin de mes.\n\nContenido educativo y general de orden administrativo PyME.\n\n#rutinapyme #ordenfinanciero #f29 #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "rutina_reloj-rutina-de-15-minutos-cada-viernes-para-tener-tu-py.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
