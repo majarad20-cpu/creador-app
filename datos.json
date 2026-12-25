@@ -16456,22 +16456,6 @@
       "pie": "¿Contrato de Trabajo o Boleta de Honorarios en tu PyME? Resuélvelo con este árbol de 3 preguntas:\n\n1️⃣ ¿Tiene horario fijo y jefatura directa?\n• SÍ → Contrato de Trabajo (existe subordinación y dependencia).\n• NO → Pasa a la pregunta 2.\n\n2️⃣ ¿Cubre un puesto permanente todos los meses en tu equipo?\n• SÍ → Contrato de Trabajo.\n• NO → Pasa a la pregunta 3.\n\n3️⃣ ¿Entrega un servicio puntual por proyecto, con horario libre y herramientas propias?\n• SÍ → Boleta de Honorarios.\n• NO → Contrato de Trabajo.\n\nRegla clave: en Chile manda la realidad de cómo trabaja la persona, no el papel que firmen.\n\nReferencia general: Art. 7 y Art. 8 del Código del Trabajo de Chile. Contenido educativo y general.\n\n#contratodetrabajo #boletadehonorarios #pymeschile #laboralchile #contabilidadensimple #CreandoGestion",
       "archivo": "mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr.mp4",
       "aprobado": true
-    },
-    "v_bloques_numero-regla-50-30-20": {
-      "tipo": "video",
-      "titulo": "Cómo ordenar $1.000.000 en 100 bloques: regla 50 / 30 / 20 en simple",
-      "formato": "bloques_numero",
-      "motor": "remotion",
-      "serie": "Anatomía del Porcentaje · En Simple",
-      "renovado": true,
-      "porRenovar": false,
-      "fecha": 1798181009913,
-      "actualizado": 1798181009913,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/bloques_numero-como-ordenar-1-000-000-en-100-bloques-regla-50-30-.mp4",
-      "portada": "salida/bloques_numero-como-ordenar-1-000-000-en-100-bloques-regla-50-30--portada.png",
-      "pie": "Cómo ordenar $1.000.000 en 100 bloques iguales (1 bloque = 1 % = $10.000) con la regla 50 / 30 / 20:\n\n🔵 50 bloques ($500.000) — Esenciales: arriendo, comida, cuentas básicas y transporte.\n🟡 30 bloques ($300.000) — Vida diaria: salidas, compras y gustos con un límite claro.\n🟢 20 bloques ($200.000) — Futuro: fondo de emergencia, ahorro o inversión (los primeros que apartas al recibir tu ingreso).\n\nTip práctico: si eres dueño de PyME, págate un sueldo fijo primero y aplica esta regla sobre tu ingreso personal — nunca sobre la caja de tu negocio.\n\nNota: regla referencial de finanzas personales con montos de ejemplo. Contenido educativo y general.\n\n#regla503020 #finanzaspersonales #ahorro #pymeschile #finanzasensimple #CreandoGestion",
-      "archivo": "bloques_numero-como-ordenar-1-000-000-en-100-bloques-regla-50-30-.mp4",
-      "aprobado": false
     }
   },
   "ajustes": {
