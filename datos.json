@@ -13074,7 +13074,8 @@
       },
       "motor": "remotion",
       "porRenovar": false,
-      "actualizado": 1797478008976
+      "actualizado": 1797478008976,
+      "temaContable": "emprendedor"
     },
     "v_a-donde-se-fue-la-plata-del-mes": {
       "tipo": "video",
@@ -13089,7 +13090,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_secuencia_a-donde-se-fue-la-plata-del-mes"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_a-donde-se-van-1000-de-tu-venta-marca": {
       "tipo": "video",
@@ -13108,7 +13110,8 @@
       },
       "motor": "remotion",
       "porRenovar": false,
-      "actualizado": 1797478008976
+      "actualizado": 1797478008976,
+      "temaContable": "caja"
     },
     "v_adivina-adivina-la-cifra": {
       "tipo": "video",
@@ -13126,7 +13129,8 @@
       },
       "motor": "remotion",
       "porRenovar": false,
-      "actualizado": 1797478008976
+      "actualizado": 1797478008976,
+      "temaContable": "emprendedor"
     },
     "v_agenda-las-fechas-clave-de-tu-mes": {
       "tipo": "video",
@@ -13141,7 +13145,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_agenda_las-fechas-clave-de-tu-mes"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_analogia-tu-flujo-de-caja-es-un-balde": {
       "tipo": "video",
@@ -13156,7 +13161,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_analogia_tu-caja-es-un-balde"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_anatomia-anatomia-de-una-factura": {
       "tipo": "video",
@@ -13171,7 +13177,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_anatomia_anatomia-de-una-factura"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_anatomia-ficha-del-regimen-general-14-a": {
       "tipo": "video",
@@ -13191,7 +13198,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_anatomia_ficha-regimen-general-14a"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_anatomia-ficha-del-regimen-pro-pyme-general": {
       "tipo": "video",
@@ -13212,7 +13220,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_anatomia_ficha-regimen-pro-pyme-general"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_anatomia-ficha-del-regimen-pro-pyme-transparente": {
       "tipo": "video",
@@ -13233,7 +13242,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_anatomia_ficha-regimen-pro-pyme-transparente"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_antesdespues-tu-negocio-antes-y-despues-de-ordenarse": {
       "tipo": "video",
@@ -13248,7 +13258,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_antesdespues_antes-y-despues-de-ordenar"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_arbol-emito-boleta-o-factura": {
       "tipo": "video",
@@ -13263,7 +13274,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_arbol_boleta-o-factura"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_asi-se-arma-tu-f29": {
       "tipo": "video",
@@ -13278,7 +13290,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_panel_asi-se-arma-tu-f29"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_asiento-el-asiento-compra-a-credito": {
       "tipo": "video",
@@ -13293,7 +13306,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_asiento_compra-de-mercaderia-a-credito"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_audiograma-sacar-plata-de-la-caja-no-es-tener-sueldo": {
       "tipo": "video",
@@ -13308,7 +13322,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_audiograma_sueldo-empresarial-vs-retiros"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_audios-audios-con-tu-contador": {
       "tipo": "video",
@@ -13323,7 +13338,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_audios_me-pagaron-en-efectivo"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_balance-el-balance-siempre-cuadra": {
       "tipo": "video",
@@ -13338,7 +13354,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_balance_la-ecuacion-contable"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_balanza-comprar-o-arrendar-tu-equipo": {
       "tipo": "video",
@@ -13353,7 +13370,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_balanza_comprar-o-arrendar-tu-equipo"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_banderas-tu-negocio-esta-sano": {
       "tipo": "video",
@@ -13368,7 +13386,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_banderas_tu-negocio-esta-sano"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_bingo-bingo-del-emprendedor": {
       "tipo": "video",
@@ -13383,7 +13402,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_bingo_bingo-del-emprendedor"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_boleta-de-honorarios-cuanto-recibes": {
       "tipo": "video",
@@ -13399,7 +13419,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_panel_boleta-de-honorarios-cuanto-recibes"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_boleta-que-hay-dentro-de-una-venta-de-11-900": {
       "tipo": "video",
@@ -13414,7 +13435,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_boleta_que-hay-dentro-de-una-venta"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_bolsillo-facturaste-5-000-000-cuanto-queda-de-verdad": {
       "tipo": "video",
@@ -13435,7 +13457,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_bolsillo_vendiste-5-millones-cuanto-queda"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_calculadora-boletas-de-honorarios-2027-sube-al-16": {
       "tipo": "video",
@@ -13450,7 +13473,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_calculadora_retencion-honorarios-16-en-2027"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_calculadora-cuanto-iva-hay-en-1-190-000": {
       "tipo": "video",
@@ -13468,7 +13492,8 @@
       },
       "motor": "remotion",
       "porRenovar": false,
-      "actualizado": 1797478008976
+      "actualizado": 1797478008976,
+      "temaContable": "iva"
     },
     "v_calendario-asi-se-mueve-el-iva-de-tu-negocio-en-un-mes": {
       "tipo": "video",
@@ -13483,7 +13508,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_calendario_el-iva-en-un-mes"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_carpeta-arma-tu-carpeta-del-cierre-de-mes": {
       "tipo": "video",
@@ -13498,7 +13524,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_carpeta_arma-tu-carpeta-del-cierre-de-mes"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_carpeta-checklist-antes-del-31-de-diciembre": {
       "tipo": "video",
@@ -13513,7 +13540,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_carpeta_checklist-cierre-anual-31-de-diciembre"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_carrera-en-que-se-va-la-plata-de-un-cafe": {
       "tipo": "video",
@@ -13528,7 +13556,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_carrera_en-que-se-va-la-plata-de-un-cafe"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_cascada-de-la-venta-a-tu-bolsillo": {
       "tipo": "video",
@@ -13543,7 +13572,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_cascada_de-la-venta-a-tu-bolsillo"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_cascada-tu-boleta-de-1-000-000-en-2027": {
       "tipo": "video",
@@ -13558,7 +13588,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_cascada_boleta-honorarios-2027-bolsillo"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_ciclo-el-ciclo-de-caja-de-tu-negocio": {
       "tipo": "video",
@@ -13573,7 +13604,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_ciclo_el-ciclo-de-caja"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_clase-profe-por-que-el-balance-siempre-cuadra": {
       "tipo": "video",
@@ -13588,7 +13620,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_clase_por-que-el-balance-cuadra"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_comparar-los-gastos-de-tu-negocio-asi-si-asi-no": {
       "tipo": "video",
@@ -13603,7 +13636,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_comparar_gastos-asi-si-asi-no"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_consulta-cuanto-iva-pago-este-mes": {
       "tipo": "video",
@@ -13618,7 +13652,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_consulta_cuanto-iva-pago-este-mes"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_consulta-factura-en-diciembre-pago-en-enero": {
       "tipo": "video",
@@ -13633,7 +13668,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_consulta_factura-en-diciembre-pago-en-enero"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_consulta-no-retiraste-la-ganancia-paga-la-mitad": {
       "tipo": "video",
@@ -13648,7 +13684,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_consulta_incentivo-al-ahorro-14e"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_conviene-utilidad-de-30m-retirar-o-reinvertir": {
       "tipo": "video",
@@ -13663,7 +13700,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_conviene_retirar-todo-vs-reinvertir-14e"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_cuanto-cuesta-contratar-a-alguien": {
       "tipo": "video",
@@ -13679,7 +13717,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_panel_cuanto-cuesta-contratar-a-alguien"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_cuanto-separo-para-el-iva": {
       "tipo": "video",
@@ -13694,7 +13733,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_pantalla_cuanto-separo-para-el-iva"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_de-donde-sale-tu-sueldo-liquido": {
       "tipo": "video",
@@ -13710,7 +13750,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_panel_de-donde-sale-tu-sueldo-liquido"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_debate-emprendedor-vs-contadora": {
       "tipo": "video",
@@ -13725,7 +13766,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_debate_creencias-de-emprendedor"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_dicevs-lo-que-dice-tu-contador-vs-lo-que-escuchas": {
       "tipo": "video",
@@ -13740,7 +13782,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_dicevs_lo-que-dice-tu-contador"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_ejercicio-ejercicio-el-iva-de-una-compra": {
       "tipo": "video",
@@ -13755,7 +13798,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_ejercicio_iva-de-una-compra-de-59500"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_el-iva-no-es-tuyo": {
       "tipo": "video",
@@ -13770,7 +13814,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_el-iva-no-es-tuyo"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_el-sistema-tributario-chileno-completo": {
       "tipo": "video",
@@ -13786,7 +13831,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_info_el-sistema-tributario-chileno-completo"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_el-viaje-de-una-factura-marca": {
       "tipo": "video",
@@ -13802,7 +13848,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_recorrido_el-viaje-de-una-factura"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_en-que-piensas": {
       "tipo": "video",
@@ -13817,7 +13864,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_dialogo_en-que-piensas"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_envez-en-vez-de-esto-haz-esto": {
       "tipo": "video",
@@ -13832,7 +13880,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_envez_en-vez-de-esto-haz-esto"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_error-ves-el-error": {
       "tipo": "video",
@@ -13847,7 +13896,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_error_encuentra-el-error-en-esta-venta"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_escalera-devolucion-o-pago-la-logica-del-f22": {
       "tipo": "video",
@@ -13862,7 +13912,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_escalera_devolucion-o-pago-la-logica-del-f22"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_escalera-pro-pyme-transparente-asi-llega-a-tu-bolsillo": {
       "tipo": "video",
@@ -13877,7 +13928,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_escalera_regimen-pro-pyme-transparente"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_escenario-y-si-un-cliente-te-pide-90-dias-para-pagar": {
       "tipo": "video",
@@ -13892,7 +13944,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_escenario_cliente-pide-90-dias"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_expectativa-emprender-expectativa-vs-realidad": {
       "tipo": "video",
@@ -13907,7 +13960,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_expectativa_emprender-expectativa-vs-realidad"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_expediente-el-caso-de-la-plata-que-desaparecia": {
       "tipo": "video",
@@ -13922,7 +13976,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_expediente_el-caso-de-la-plata-que-desaparecia"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_f29-el-f22-de-tu-empresa-linea-por-linea": {
       "tipo": "video",
@@ -13937,7 +13992,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_f29_el-f22-de-tu-empresa"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_f29-recorrido-por-el-f29": {
       "tipo": "video",
@@ -13952,7 +14008,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_f29_recorrido-por-el-f29"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_ficha-la-res-144-en-3-claves": {
       "tipo": "video",
@@ -13967,7 +14024,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_ficha_res-144-en-3-claves"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_flujo-cierra-tu-mes-en-5-pasos": {
       "tipo": "video",
@@ -13982,7 +14040,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_flujo_cierra-tu-mes-en-5-pasos"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_flujo-de-caja-vs-utilidad-en-tu-pyme": {
       "tipo": "video",
@@ -13997,7 +14056,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_flujo-de-caja-vs-utilidad"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_flujo-lo-que-pasa-cuando-me-mandas-tus-boletas": {
       "tipo": "video",
@@ -14012,7 +14072,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_flujo_lo-que-pasa-cuando-me-mandas-tus-boletas"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_flujo-tu-renta-2027-empieza-hoy": {
       "tipo": "video",
@@ -14027,7 +14088,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_flujo_operacion-renta-2027-empieza-hoy"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_glosario-capital-de-trabajo": {
       "tipo": "video",
@@ -14043,7 +14105,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_glosario_capital-de-trabajo"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_grafico-vender-mas-no-siempre-es-tener-mas-caja": {
       "tipo": "video",
@@ -14058,7 +14121,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_grafico_vender-mas-no-es-tener-mas-caja"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_hyperframes-piloto-patente-municipal-enero": {
       "tipo": "video",
@@ -14069,7 +14133,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/hyperframes-piloto-patente-municipal-enero.mp4",
       "portada": "salida/hyperframes-piloto-patente-municipal-enero-portada.png",
       "pie": "Recordatorio clave para pymes en Chile antes de enero: la patente municipal.\n\n• Valor anual (1 de julio al 30 de junio): entre 2,5 y 5 por mil del capital propio tributario, con mínimo de 1 UTM y máximo de 8.000 UTM.\n• Pago: al contado o en dos cuotas iguales en julio y enero.\n\nContenido educativo y general; revisa el monto y fecha exacta en tu municipalidad.\n\nDato: la patente municipal se calcula sobre el capital propio con tasa entre 2,5 y 5 por mil (mínimo 1 UTM, máximo 8.000 UTM) y se paga al contado o en dos cuotas iguales en julio y enero (D.L. N° 3.063, arts. 24 y 29).\n\n¿Dudas con tu caso? Escríbenos.\n\n#PatenteMunicipal #PymesChile #FlujoDeCaja #ContabilidadChile #CreandoGestion",
-      "archivo": "hyperframes-piloto-patente-municipal-enero.mp4"
+      "archivo": "hyperframes-piloto-patente-municipal-enero.mp4",
+      "temaContable": "sii"
     },
     "v_iceberg-lo-que-realmente-cuesta-un-trabajador": {
       "tipo": "video",
@@ -14084,7 +14149,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_iceberg_lo-que-cuesta-un-trabajador"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_iceberg-regimen-general-14-a-lo-que-no-se-ve": {
       "tipo": "video",
@@ -14099,7 +14165,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_iceberg_regimen-general-14a"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_la-regla-50-30-20": {
       "tipo": "video",
@@ -14114,7 +14181,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_regla-50-30-20"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_la-retencion-no-es-plata-perdida": {
       "tipo": "video",
@@ -14130,7 +14198,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_retencion-honorarios"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_la-retencion-sube-cada-ano": {
       "tipo": "video",
@@ -14145,7 +14214,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_retencion-sube-cada-ano"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_la-reunion-con-el-contador": {
       "tipo": "video",
@@ -14161,7 +14231,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_reunion-con-el-contador"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_letrachica-la-letra-chica-de-tu-credito": {
       "tipo": "video",
@@ -14176,7 +14247,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_letrachica_la-letra-chica-de-tu-credito"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_ley-dice-la-ley-el-contrato-por-escrito": {
       "tipo": "video",
@@ -14191,7 +14263,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_ley_codigo-del-trabajo-art-9"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_libro-abramos-el-libro-depreciacion": {
       "tipo": "video",
@@ -14206,7 +14279,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_libro_depreciacion-lineal"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_libro-el-libro-de-caja-explicado": {
       "tipo": "video",
@@ -14221,7 +14295,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_libro_el-libro-de-caja"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_libro-regimen-pro-pyme-general": {
       "tipo": "video",
@@ -14236,7 +14311,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_libro_regimen-pro-pyme-general"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_liquidacion-una-liquidacion-paso-a-paso": {
       "tipo": "video",
@@ -14251,7 +14327,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_liquidacion_liquidacion-paso-a-paso"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_los-libros-del-abuelo": {
       "tipo": "video",
@@ -14267,7 +14344,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_los-libros-del-abuelo"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_medidor-que-tan-en-riesgo-esta-tu-negocio": {
       "tipo": "video",
@@ -14282,7 +14360,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_medidor_que-tan-en-riesgo-esta-tu-negocio"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_niveles-donde-guardar-los-respaldos-de-tu-negocio": {
       "tipo": "video",
@@ -14297,7 +14376,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_niveles_donde-guardar-los-respaldos"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_norma-nueva-resolucion-guias-de-despacho": {
       "tipo": "video",
@@ -14312,7 +14392,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_norma_res-144-guias-de-despacho"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_notas-mis-pendientes-de-fin-de-mes": {
       "tipo": "video",
@@ -14327,7 +14408,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_notas_pendientes-de-fin-de-mes"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_noticia-retencion-2027": {
       "tipo": "video",
@@ -14342,7 +14424,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_noticia-retencion-2027"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_noticiero-noticias-de-tu-negocio": {
       "tipo": "video",
@@ -14357,7 +14440,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_noticiero_noticias-de-noviembre-2026"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme": {
       "tipo": "video",
@@ -14368,7 +14452,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme.mp4",
       "portada": null,
       "pie": "Guía paso a paso de la Operación Renta 2027 (AT 2027) para pymes en Chile:\n\n1. Cierre contable 2026 (enero-febrero): conciliación bancaria al 31/12/2026, cuadratura de 12 F29 con RCV e inventario.\n2. Declaraciones Juradas (marzo): DJ 1887 (sueldos) y DJ 1879 (honorarios) vencen el 29 de marzo de 2027 (Res. Ex. SII N° 135/2026).\n3. PPM y créditos: todo lo pagado mes a mes en 2026 rebaja tu impuesto anual en el F22.\n4. Tasa IDPC AT 2027: 12,5% transitorio para Pro Pyme General (Ley N° 21.755) vs. 27% régimen 14 A, más incentivo al ahorro art. 14 E.\n5. Revisión del F22 en abril antes de enviar para evitar observaciones.\n\n¿Dudas con tu caso? Escríbenos.\n\n#OperacionRenta2027 #PymesChile #SII #F22 #ProPyme #ContabilidadChile #CreandoGestion",
-      "archivo": "operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme.mp4"
+      "archivo": "operacion-renta-2027-guia-completa-paso-a-paso-para-tu-pyme.mp4",
+      "temaContable": "renta"
     },
     "v_operacion-renta-2027-que-se-declara": {
       "tipo": "video",
@@ -14383,7 +14468,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-que-se-declara-en-abril"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_perdidas-errores-que-cuestan-plata": {
       "tipo": "video",
@@ -14398,7 +14484,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_perdidas_errores-que-cuestan-plata"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_piramide-el-orden-de-tus-finanzas": {
       "tipo": "video",
@@ -14413,7 +14500,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_piramide_el-orden-de-tus-finanzas"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_pizarron-clase-la-formula-del-iva": {
       "tipo": "video",
@@ -14428,7 +14516,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_pizarron_la-formula-del-iva"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_planilla-calcula-tu-boleta-de-honorarios": {
       "tipo": "video",
@@ -14443,7 +14532,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_planilla_calcula-tu-boleta-de-honorarios"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_plazo-tienes-listo-tu-cierre-de-mes": {
       "tipo": "video",
@@ -14458,7 +14548,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_plazo_faltan-10-dias-cierre-de-mes"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_podcast-cuanto-me-pago-a-mi-mismo": {
       "tipo": "video",
@@ -14473,7 +14564,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_podcast_cuanto-me-pago-a-mi-mismo"
-      }
+      },
+      "temaContable": "laboral"
     },
     "v_portal-tu-clave-tributaria-en-5-pasos": {
       "tipo": "video",
@@ -14488,7 +14580,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_portal_clave-tributaria-en-linea"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_postits-tu-plan-financiero-en-6-notas": {
       "tipo": "video",
@@ -14503,7 +14596,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_postits_tu-plan-financiero-en-6-notas"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_pro-pyme-en-30-segundos-mapa-semaforo-y-pasos": {
       "tipo": "video",
@@ -14518,7 +14612,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-pro-pyme-mapa-semaforo"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_puntaje-le-pongo-nota-a-5-formas-de-cobrar": {
       "tipo": "video",
@@ -14533,7 +14628,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_puntaje_nota-a-5-formas-de-cobrar"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_quiz-impuestos-chile": {
       "tipo": "video",
@@ -14551,7 +14647,8 @@
       },
       "motor": "remotion",
       "porRenovar": false,
-      "actualizado": 1797478008976
+      "actualizado": 1797478008976,
+      "temaContable": "emprendedor"
     },
     "v_radiografia-contabilidad-completa-vs-simplificada": {
       "tipo": "video",
@@ -14566,7 +14663,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_radiografia_contabilidad-completa-vs-simplificada"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_radiografia-radiografia-boleta-vs-factura": {
       "tipo": "video",
@@ -14581,7 +14679,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_radiografia_boleta-vs-factura"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_rafaga-preguntas-rapidas": {
       "tipo": "video",
@@ -14596,7 +14695,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_rafaga_preguntas-rapidas-del-negocio"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_rcv-revisemos-tu-registro-de-compras": {
       "tipo": "video",
@@ -14611,7 +14711,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_rcv_revisemos-tu-registro-de-compras"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_reaccion-factura-de-supermercado-con-el-rut-de-la-pyme": {
       "tipo": "video",
@@ -14626,7 +14727,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_reaccion_mito-todo-con-factura-supermercado"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_renta-2027-3-errores-que-te-observan-el-f22": {
       "tipo": "video",
@@ -14641,7 +14743,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-errores-f22-acrilica"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-en-glassboard-guia-visual": {
       "tipo": "video",
@@ -14656,7 +14759,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-checklist-glassboard"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-fechas-clave-de-marzo-y-abril": {
       "tipo": "video",
@@ -14671,7 +14775,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-fechas-clave-marzo-abril"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-libro-de-caja-obligatorio": {
       "tipo": "video",
@@ -14686,7 +14791,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-libro-caja-kraft"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22": {
       "tipo": "video",
@@ -14697,7 +14803,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22.mp4",
       "portada": null,
       "pie": "Los 5 cruces que más generan observaciones del SII en el Formulario 22 (Operación Renta 2027):\n\n1. F29 y RCV 2026 vs. ingresos declarados en F22.\n2. Notas de crédito y corte de facturas percibidas vs. impagas al 31/12/2026 (Pro Pyme 14 D N° 3).\n3. Activos fijos y depreciación instantánea vs. vida útil.\n4. Gastos personales mezclados en la sociedad: el SII los rechaza como gasto. Si benefician al dueño, tributan en sus impuestos personales con un recargo de 10 %; el impuesto único de 40 % aplica cuando benefician a relacionados o no se pueden acreditar (art. 21 LIR; Circular SII 53/2020).\n5. Declaraciones Juradas (DJ 1887, DJ 1879, retiros) fuera de plazo o descuadradas.\n\n¿Dudas con tu caso? Escríbenos.\n\n#OperacionRenta2027 #F22 #SII #ObservacionesSII #PymesChile #ContabilidadChile #CreandoGestion",
-      "archivo": "renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22.mp4"
+      "archivo": "renta-2027-los-5-cruces-que-hacen-que-el-sii-observe-tu-f22.mp4",
+      "temaContable": "renta"
     },
     "v_renta-2027-mito-vs-verdad-para-pymes": {
       "tipo": "video",
@@ -14712,7 +14819,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-mito-vs-verdad-ruta"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-rebaja-hasta-50-con-14-e": {
       "tipo": "video",
@@ -14727,7 +14835,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-incentivo-ahorro-14e-tiza"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-sin-estres-del-desorden-al-control": {
       "tipo": "video",
@@ -14742,7 +14851,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-doodles-contables"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_renta-2027-sueldos-honorarios-y-previred-en-tu-f22": {
       "tipo": "video",
@@ -14757,7 +14867,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-remuneraciones-honorarios-previred"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_renta-2027-tasa-12-5-para-pro-pyme": {
       "tipo": "video",
@@ -14772,7 +14883,8 @@
       "docOrigen": {
         "col": "guiones",
         "id": "g_renta-2027-tasa-impuesto-pymes-12-5"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_rutina-tu-contabilidad-en-tres-ritmos": {
       "tipo": "video",
@@ -14787,7 +14899,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_rutina_tu-contabilidad-en-tres-ritmos"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_seguidor-me-preguntaron-esto": {
       "tipo": "video",
@@ -14802,7 +14915,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_seguidor_no-vendi-nada-declaro-f29"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_semaforo-aguinaldos-y-cenas-de-fin-de-ano-que-acepta-el-sii": {
       "tipo": "video",
@@ -14817,7 +14931,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_semaforo_aguinaldos-regalos-y-cenas-de-fin-de-ano"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_semaforo-semaforo-del-sii-4-gastos-de-tu-pyme": {
       "tipo": "video",
@@ -14838,7 +14953,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_semaforo_gastos-que-el-sii-mira-con-lupa"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_simulador-y-si-subo-el-precio": {
       "tipo": "video",
@@ -14853,7 +14969,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_simulador_que-pasa-si-subo-el-precio"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_sipero-lo-bueno-y-la-letra-chica": {
       "tipo": "video",
@@ -14868,7 +14985,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_sipero_lo-bueno-y-la-letra-chica"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_sketch-cuando-el-cliente-trae-las-boletas": {
       "tipo": "video",
@@ -14883,7 +15001,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_sketch_la-bolsa-de-boletas"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_tabla-14-a-14-d-n-3-o-14-d-n-8": {
       "tipo": "video",
@@ -14898,7 +15017,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_tabla_14a-vs-14d3-vs-14d8"
-      }
+      },
+      "temaContable": "renta"
     },
     "v_tablero-revisa-el-tablero-de-tu-negocio": {
       "tipo": "video",
@@ -14913,7 +15033,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_tablero_el-tablero-de-tu-negocio"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_test-test-rapido-cuanto-sabes-de-tu-pyme": {
       "tipo": "video",
@@ -14928,7 +15049,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_test_test-rapido-dueno-de-pyme"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_tipos-tipos-de-emprendedores-frente-a-sus-papeles": {
       "tipo": "video",
@@ -14943,7 +15065,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_tipos_tipos-de-emprendedores-y-sus-papeles"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_titular-un-comentario-que-hay-que-aclarar": {
       "tipo": "video",
@@ -14958,7 +15081,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_titular_si-vendo-poco-no-declaro-iva"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "v_top-5-errores-que-le-cuestan-plata-a-tu-negocio": {
       "tipo": "video",
@@ -14973,7 +15097,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_top_5-errores-que-cuestan-plata"
-      }
+      },
+      "temaContable": "orden"
     },
     "v_tramite-clave-tributaria-en-la-oficina": {
       "tipo": "video",
@@ -14988,7 +15113,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_tramite_clave-tributaria-en-la-oficina"
-      }
+      },
+      "temaContable": "sii"
     },
     "v_truco-debito-y-credito-sin-confundirte": {
       "tipo": "video",
@@ -15003,7 +15129,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_truco_debito-y-credito-sin-confundirte"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_tutorial-emite-tu-boleta-2027-sin-equivocarte": {
       "tipo": "video",
@@ -15018,7 +15145,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_tutorial_emitir-boleta-honorarios-2027"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "v_utilidad-no-es-caja": {
       "tipo": "video",
@@ -15034,7 +15162,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_utilidad-no-es-caja"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_whatsapp-compre-auto-con-el-rut-de-la-pyme-pasa-el-iva": {
       "tipo": "video",
@@ -15049,7 +15178,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_whatsapp_compre-camioneta-pasa-el-iva"
-      }
+      },
+      "temaContable": "iva"
     },
     "v_wrapped-tu-2026-en-numeros": {
       "tipo": "video",
@@ -15064,7 +15194,8 @@
       "docOrigen": {
         "col": "piezas",
         "id": "p_wrapped_tu-2026-en-numeros"
-      }
+      },
+      "temaContable": "orden"
     },
     "c_boletas-honorarios-2027-tabla-16": {
       "tipo": "carrusel",
@@ -15086,7 +15217,8 @@
       ],
       "portada": "salida/boletas-honorarios-2027-tabla-16-carrusel/lamina-1.png",
       "pie": "Tabla rápida de boletas de honorarios 2027 en Chile (retención 16%):\n\n• Para $500.000 líquidos → boleta bruta $595.238 (retención $95.238)\n• Para $800.000 líquidos → boleta bruta $952.381 (retención $152.381)\n• Para $1.000.000 líquidos → boleta bruta $1.190.476 (retención $190.476)\n• Para $1.500.000 líquidos → boleta bruta $1.785.714 (retención $285.714)\n• Para $2.000.000 líquidos → boleta bruta $2.380.952 (retención $380.952)\n\nFórmula 2027: Líquido ÷ 0,84 = Bruto. Montos de ejemplo redondeados al peso; contenido educativo y general.\n\nDato: la escala gradual de retención de boletas de honorarios fija 15,25% en 2026, 16% en 2027 y 17% en 2028 (Ley N° 21.133, SII).\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #Retencion2027 #SII #IndependientesChile #ContabilidadChile #CreandoGestion",
-      "archivo": "boletas-honorarios-2027-tabla-16"
+      "archivo": "boletas-honorarios-2027-tabla-16",
+      "temaContable": "honorarios"
     },
     "c_cierre-anual-31-diciembre-checklist": {
       "tipo": "carrusel",
@@ -15106,7 +15238,8 @@
       ],
       "portada": "salida/cierre-anual-31-diciembre-checklist-carrusel/lamina-1.png",
       "pie": "5 puntos clave que toda pyme en Chile debiera revisar antes del 31 de diciembre para llegar ordenada a la Operación Renta AT 2027:\n\n1. Facturas de compra del giro efectivamente pagadas (clave en Pro Pyme General).\n2. Cartolas bancarias de enero a diciembre conciliadas.\n3. Inventario valorizado al 31 de diciembre (si manejas mercadería).\n4. Nómina anual de sueldos y boletas de honorarios completa para las DJ 1887 y 1879.\n5. Retiros de socios y saldo real de caja respaldados.\n\nContenido educativo y general; revisa tu régimen y situación particular en sii.cl.\n\nDato: el año comercial cierra el 31 de diciembre (Ley sobre Impuesto a la Renta), la tasa de IDPC Pro Pyme General es 12,5% en el AT 2027 (Ley N° 21.755) y las DJ 1887 y 1879 vencen el 29 de marzo de 2027 (Res. Ex. SII N° 135 de 2026).\n\n¿Dudas con tu caso? Escríbenos.\n\n#CierreAnual2026 #OperacionRenta2027 #ProPyme #PymesChile #ContabilidadChile #CreandoGestion",
-      "archivo": "cierre-anual-31-diciembre-checklist"
+      "archivo": "cierre-anual-31-diciembre-checklist",
+      "temaContable": "orden"
     },
     "c_dia-20-23-50": {
       "tipo": "carrusel",
@@ -15132,7 +15265,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_chat-dia-20"
-      }
+      },
+      "temaContable": "iva"
     },
     "c_el-habito-de-los-1-200-000": {
       "tipo": "carrusel",
@@ -15159,7 +15293,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_multas-ultimo-dia"
-      }
+      },
+      "temaContable": "orden"
     },
     "c_el-iva-y-la-boleta": {
       "tipo": "carrusel",
@@ -15184,7 +15319,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_el-iva-y-la-boleta"
-      }
+      },
+      "temaContable": "iva"
     },
     "c_gastos-diciembre-sii-semaforo": {
       "tipo": "carrusel",
@@ -15204,7 +15340,8 @@
       ],
       "portada": "salida/gastos-diciembre-sii-semaforo-carrusel/lamina-1.png",
       "pie": "Semáforo tributario de diciembre para dueños de pyme en Chile:\n\n• Verde: aguinaldos a trabajadores con criterio general y registrados en liquidación de sueldo.\n• Amarillo: cena de equipo o atenciones de fin de año — requieren documento tributario, monto razonable y vínculo real con el negocio.\n• Rojo: regalos familiares o compras personales con factura de la empresa (sin crédito fiscal IVA y riesgo de gasto rechazado).\n\nContenido educativo y general; revisa tu situación particular en sii.cl.\n\nDato: solo se aceptan como gasto los desembolsos necesarios para producir la renta debidamente acreditados (Ley sobre Impuesto a la Renta, art. 31), y los gastos rechazados en régimen 14 A se afectan con impuesto único de 40% (art. 21 LIR).\n\n¿Dudas con tu caso? Escríbenos.\n\n#GastosRechazados #CierreContable #PymesChile #SII #ContabilidadChile #CreandoGestion",
-      "archivo": "gastos-diciembre-sii-semaforo"
+      "archivo": "gastos-diciembre-sii-semaforo",
+      "temaContable": "iva"
     },
     "c_la-caja-del-negocio": {
       "tipo": "carrusel",
@@ -15230,7 +15367,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_la-caja-del-negocio"
-      }
+      },
+      "temaContable": "caja"
     },
     "c_la-factura-olvidada": {
       "tipo": "carrusel",
@@ -15255,7 +15393,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_la-factura-olvidada"
-      }
+      },
+      "temaContable": "iva"
     },
     "c_la-retencion-no-es-plata-perdida": {
       "tipo": "carrusel",
@@ -15282,7 +15421,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_retencion-honorarios"
-      }
+      },
+      "temaContable": "honorarios"
     },
     "c_la-reunion-con-el-contador": {
       "tipo": "carrusel",
@@ -15307,7 +15447,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_reunion-con-el-contador"
-      }
+      },
+      "temaContable": "emprendedor"
     },
     "c_los-libros-del-abuelo": {
       "tipo": "carrusel",
@@ -15334,7 +15475,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_los-libros-del-abuelo"
-      }
+      },
+      "temaContable": "sii"
     },
     "c_vendia-mucho-y-perdia-plata": {
       "tipo": "carrusel",
@@ -15363,7 +15505,8 @@
       "docOrigen": {
         "col": "historias",
         "id": "h_vendia-mucho-y-perdia-plata"
-      }
+      },
+      "temaContable": "caja"
     },
     "v_plazo-donar-en-vida-a-mitad-de-impuesto": {
       "tipo": "video",
@@ -15374,7 +15517,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/plazo-donar-en-vida-a-mitad-de-impuesto.mp4",
       "portada": "salida/plazo-donar-en-vida-a-mitad-de-impuesto-portada.png",
       "pie": "Por un año, el impuesto a las donaciones en vida tiene una rebaja de 50 %:\n\n• Vigencia: escrituras desde el 01-12-2026 hasta el 01-12-2027, ambas fechas inclusive.\n• Beneficiarios: hijos y descendientes, cónyuge o conviviente civil, padres y ascendientes (si el donante no tiene ninguno, a cualquier persona).\n• Requisitos: hasta el 50 % del patrimonio del donante, una sola escritura por donante y sin insinuación judicial.\n• Ejemplo: donar acciones por $200 millones a una hija → impuesto aproximado baja de $5,26 millones a $2,63 millones.\n\nLa donación afecta la herencia de todos: se revisa también con un abogado. Guárdalo para revisarlo en familia.\n\nDato: rebaja transitoria de 50 % al Impuesto a las Donaciones (Ley 21.850; Circular SII 47 del 04-12-2026).\n\n¿Dudas con tu caso? Escríbenos.\n\n#DonacionesEnVida #Ley21850 #ImpuestoHerenciasYDonaciones #SII #CreandoGestion",
-      "archivo": "plazo-donar-en-vida-a-mitad-de-impuesto.mp4"
+      "archivo": "plazo-donar-en-vida-a-mitad-de-impuesto.mp4",
+      "temaContable": "orden"
     },
     "v_sipero-aguinaldo-de-navidad-es-obligatorio": {
       "tipo": "video",
@@ -15385,7 +15529,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/sipero-aguinaldo-de-navidad-es-obligatorio.mp4",
       "portada": "salida/sipero-aguinaldo-de-navidad-es-obligatorio-portada.png",
       "pie": "Aguinaldo de Navidad en el sector privado: ¿es obligatorio?\n\n• Regla general: ninguna ley obliga a pagarlo.\n• Excepciones: es obligatorio si está pactado en el contrato individual o colectivo, o si se ha pagado de forma reiterada (cláusula tácita, revisar caso a caso).\n• Liquidación: cuando se paga, es remuneración imponible y tributable.\n• Honorarios: quien emite boleta de honorarios no es trabajador dependiente.\n\nGuárdalo para revisar las liquidaciones de diciembre.\n\nDato: calificación de bonos y aguinaldos como remuneración (Código del Trabajo, arts. 41 y 42; consulta Dirección del Trabajo sobre bonos).\n\n¿Dudas con tu caso? Escríbenos.\n\n#AguinaldoDeNavidad #RemuneracionesChile #CodigoDelTrabajo #PymesChile #CreandoGestion",
-      "archivo": "sipero-aguinaldo-de-navidad-es-obligatorio.mp4"
+      "archivo": "sipero-aguinaldo-de-navidad-es-obligatorio.mp4",
+      "temaContable": "emprendedor"
     },
     "v_calendario-el-25-de-diciembre-el-comercio-cierra": {
       "tipo": "video",
@@ -15396,7 +15541,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/calendario-el-25-de-diciembre-el-comercio-cierra.mp4",
       "portada": "salida/calendario-el-25-de-diciembre-el-comercio-cierra-portada.png",
       "pie": "Feriado obligatorio e irrenunciable del comercio (25 de diciembre y 1 de enero):\n\n• Horario de descanso Navidad 2026 (DT): desde las 20:00 del jueves 24 hasta las 06:00 del sábado 26 de diciembre de 2026.\n• Pueden abrir: negocios atendidos solo por sus dueños o familiares directos.\n• Rubros exceptuados: restaurantes, cines, farmacias de turno, combustibles, entre otros.\n\nGuárdalo para planificar los turnos de tu equipo.\n\nDato: feriados obligatorios e irrenunciables para trabajadores del comercio (Ley 19.973; Dirección del Trabajo).\n\n¿Dudas con tu caso? Escríbenos.\n\n#FeriadoIrrenunciable #ComercioChile #Ley19973 #DireccionDelTrabajo #CreandoGestion",
-      "archivo": "calendario-el-25-de-diciembre-el-comercio-cierra.mp4"
+      "archivo": "calendario-el-25-de-diciembre-el-comercio-cierra.mp4",
+      "temaContable": "laboral"
     },
     "v_comparar-pagarse-como-dueno-sueldo-retiro-o-boleta": {
       "tipo": "video",
@@ -15407,7 +15553,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/comparar-pagarse-como-dueno-sueldo-retiro-o-boleta.mp4",
       "portada": "salida/comparar-pagarse-como-dueno-sueldo-retiro-o-boleta-portada.png",
       "pie": "Pagarse como dueño en Chile: los 3 caminos formales y sus reglas:\n\n1. Sueldo empresarial: es gasto aceptado si hay trabajo efectivo, impuesto único retenido, cotizaciones pagadas y monto de mercado. El socio con facultades de administración no cotiza seguro de cesantía.\n2. Retiro: no es gasto para la empresa y tributa en el Impuesto Global Complementario.\n3. Boleta a la propia SpA: exige servicio real, necesario y a precio razonable, con retención de 15,25 %.\n\nAtención: sacar plata sin respaldo puede terminar como gasto rechazado con recargo de 10 %. Guárdalo para ordenar cómo te pagas.\n\nDato: art. 31 N° 6 inc. 3° LIR (sueldo empresarial), IGC (retiros), Circular SII 53/2020 (boleta a propia SpA), Retención de 2da Categoría (15,25 %) y art. 21 LIR (gasto rechazado con recargo de 10 %).\n\n¿Dudas con tu caso? Escríbenos.\n\n#SueldoEmpresarial #RetiroDeUtilidades #DueñoDePyme #ContabilidadChile #CreandoGestion",
-      "archivo": "comparar-pagarse-como-dueno-sueldo-retiro-o-boleta.mp4"
+      "archivo": "comparar-pagarse-como-dueno-sueldo-retiro-o-boleta.mp4",
+      "temaContable": "laboral"
     },
     "v_plazo-65-anos-o-mas-exencion-total-de-contribuciones": {
       "tipo": "video",
@@ -15418,7 +15565,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/plazo-65-anos-o-mas-exencion-total-de-contribuciones.mp4",
       "portada": "salida/plazo-65-anos-o-mas-exencion-total-de-contribuciones-portada.png",
       "pie": "Exención del 100 % de las contribuciones de la vivienda principal para personas naturales de 65 años o más, desde el 01-01-2027:\n\n• Requisitos clave: tener un solo inmueble habitacional en el país, que sea tu residencia habitual, y estar al día en el aseo municipal y en las contribuciones del año anterior.\n• Cómo se pide: es voluntaria; se solicita con una declaración jurada al SII la primera vez y luego se renueva sola.\n• Plazo: presentarla hasta el 31-12-2026 para que rija en 2027 (si se presenta en 2027, rige desde 2028). No hay devolución de años anteriores.\n• Ojo: es distinta del beneficio para el adulto mayor de la Ley 20.732, que es una rebaja de las cuotas y no una exención.\n\nGuárdalo o compártelo con quien le sirva.\n\nDato: exención del 100 % de contribuciones de vivienda principal para personas naturales de 65 años o más (Ley 21.850 y Circular SII 45 de 2026).\n\n¿Dudas con tu caso? Escríbenos.\n\n#Contribuciones #AdultoMayor #BienesRaices #Ley21850 #SII #CreandoGestion",
-      "archivo": "plazo-65-anos-o-mas-exencion-total-de-contribuciones.mp4"
+      "archivo": "plazo-65-anos-o-mas-exencion-total-de-contribuciones.mp4",
+      "temaContable": "orden"
     },
     "v_escalera-empresa-sin-movimiento-dormida-o-cerrada": {
       "tipo": "video",
@@ -15429,7 +15577,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/escalera-empresa-sin-movimiento-dormida-o-cerrada.mp4",
       "portada": "salida/escalera-empresa-sin-movimiento-dormida-o-cerrada-portada.png",
       "pie": "Empresa sin movimiento: ¿dejarla dormida o cerrarla?\n\n• Si sigue activa: debes declarar el F29 cada mes aunque sea sin movimiento (art. 65 inc. 2 DL 825).\n• Para cerrarla: término de giro con el formulario 2121 dentro de los 2 meses siguientes al cese (art. 69 CT).\n• Antes de presentar: último F29, anular folios no usados, deuda cero en la TGR y balance de cierre.\n• Impuesto final según régimen: 35 % en 14 D3 con opción de reliquidar en los socios; en 14 D8 el resultado se asigna a los socios.\n\nGuárdalo si tienes una sociedad sin movimiento.\n\nDato: declaración de F29 sin movimiento (art. 65 inc. 2 DL 825) y término de giro F2121 (art. 69 CT; SII).\n\n¿Dudas con tu caso? Escríbenos.\n\n#TerminoDeGiro #Formulario2121 #F29SinMovimiento #PymesChile #CreandoGestion",
-      "archivo": "escalera-empresa-sin-movimiento-dormida-o-cerrada.mp4"
+      "archivo": "escalera-empresa-sin-movimiento-dormida-o-cerrada.mp4",
+      "temaContable": "sii"
     },
     "v_conviene-abril-2027-cobertura-total-o-parcial": {
       "tipo": "video",
@@ -15447,7 +15596,8 @@
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (5):\n- [tasa] 80 % — «Renta imponible (80 %)»\n- [tasa] cien por ciento — «Desde la Renta 2028 ya no hay opción: todos cotizan sobre el cien por ciento.»\n- [tasa] 90 % — «• Parcial: sobre el 90 %.»\n- [fecha] 1 de julio de 2027 — «• Período cubierto: del 1 de julio de 2027 al 30 de junio de 2028.»\n- [fecha] 30 de junio de 2028 — «• Período cubierto: del 1 de julio de 2027 al 30 de junio de 2028.»\n\nVerificados:\n- 100 %: Régimen 14 A: los gastos rechazados (art. 21 LIR) se afectan con impuesto único de 40% o tributan en impuestos finales incrementados en 10%. (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_8809.htm)\n- Ley 21.133: Retención honorarios: 14,5% 2025, 15,25% 2026, 16% 2027, 17% 2028 (Ley 21.133). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_7297.htm)",
       "pie": "Si boleteaste en 2026, en la Renta de abril de 2027 eliges por última vez entre cobertura total o parcial.\n\n• Total: salud y pensión se cotizan sobre el 100 % de tu renta imponible (el 80 % de tus honorarios brutos).\n• Parcial: sobre el 90 %. Te devuelven algo más en abril, pero tus licencias médicas, pre y postnatal se calculan sobre una base menor.\n• Seguro de invalidez y sobrevivencia, accidentes del trabajo y SANNA van al 100 % en ambas.\n• Período cubierto: del 1 de julio de 2027 al 30 de junio de 2028.\n• Desde la Operación Renta 2028 ya no hay opción: todos cotizan sobre el 100 %.\n\nEjemplo ficticio: $12.000.000 de honorarios → renta imponible $9.600.000 → parcial sobre $8.640.000.\n\nFuente: Ley 21.133 (art. 2° transitorio), DL 3.500 (arts. 89-90), Subsecretaría de Previsión Social y ChileAtiende (ficha 12016).\n\nInformación general; tu caso puede tener particularidades.\n\n¿Dudas con tu caso? Escríbenos.\n\n#boletadehonorarios #operacionrenta2027 #cotizaciones #independientes #pymeschile #contadorchile",
       "archivo": "conviene-abril-2027-cobertura-total-o-parcial.mp4",
-      "driveId": "18luX9bQEiSPA4bDinlyGYY4pFe6RIwHy"
+      "driveId": "18luX9bQEiSPA4bDinlyGYY4pFe6RIwHy",
+      "temaContable": "honorarios"
     },
     "v_la-renta-no-parte-en-abril": {
       "tipo": "video",
@@ -15465,7 +15615,8 @@
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (9):\n- [plazo] hasta el 30 — «Empresario individual: 1947/1948 con el F22 · 14 A: DJ 1926 hasta el 30 de junio»\n- [fecha] 30 de junio — «Empresario individual: 1947/1948 con el F22 · 14 A: DJ 1926 hasta el 30 de junio»\n- [fecha] 1 de abril — «Luego viene el F22: se espera desde el 1 de abril y con pago vence el 30.»\n- [tasa] multa y puede dejar observado el F22 — «Ojo: una DJ atrasada tiene multa y puede dejar observado el F22 de trabajadores o socios.»\n- [monto legal] 1 UTM — «1 UTM a 1 UTA»\n- [monto legal] 1 UTA — «1 UTM a 1 UTA»\n- [fecha] 24 de marzo — «Las que más tocan a una pyme:\n• 24 de marzo: DJ 1835 (bienes raíces arrendados).»\n- [fecha] 30 de abril — «Formulario 22: se espera desde el 1 de abril (el SII confirma la fecha en marzo) y vence el 30 de abril si tienes que pagar.»\n- [tasa] multa de 1 UTM a 1 — «Una DJ atrasada tiene multa de 1 UTM a 1 UTA y puede dejar observado el F22 de tus trabajadores o socios.»\n\nVerificados:\n- 29 de marzo: AT 2027: las DJ 1887 (sueldos) y 1879 (honorarios) vencen el 29 de marzo de 2027 (Res. Ex. SII N°135 de 2026). (sii.cl/normativa_legislacion/resoluciones/2026/reso135.pdf)",
       "pie": "La Operación Renta no parte en abril: parte en marzo, con las declaraciones juradas (DJ) de las empresas.\n\nEn 2027 se declara lo que ganaste en 2026, en dos etapas:\n\n1. Declaraciones juradas: la empresa informa al SII lo que pagó a otros. Las que más tocan a una pyme:\n• 24 de marzo: DJ 1835 (bienes raíces arrendados).\n• 29 de marzo: DJ 1887 (sueldos) y DJ 1879 (honorarios).\n• 29 de marzo, si hay socios personas naturales: DJ 1947 (Pro Pyme Transparente: informa la base imponible asignada a cada socio para su Global Complementario; los retiros van solo como dato informativo) y DJ 1948 (Pro Pyme General y 14 A: informa los retiros, que es por lo que tributa el socio).\n• Empresario individual: la 1947 o la 1948 van junto con el F22.\n• 30 de junio: DJ 1926 (empresas del 14 A).\n\n2. Formulario 22: se espera desde el 1 de abril (el SII confirma la fecha en marzo) y vence el 30 de abril si tienes que pagar.\n\nUna DJ atrasada tiene multa de 1 UTM a 1 UTA y puede dejar observado el F22 de tus trabajadores o socios.\n\nFuente: Res. Ex. SII N° 135 de 2026; arts. 14 A, 14 D N° 3 y 14 D N° 8 y art. 69 LIR; art. 97 N° 1 del Código Tributario; instrucciones SII de las DJ 1947 y 1948. Guárdalo para marzo.\n\nInformación general; tu caso puede tener particularidades.\n\n¿Dudas con tu caso? Escríbenos.\n\n#operacionrenta2027 #declaracionesjuradas #f22 #sii #pymeschile #contadorchile",
       "archivo": "la-renta-no-parte-en-abril.mp4",
-      "driveId": "1n8X1kt33-IY58iyDu-LEAme23bPMUaWX"
+      "driveId": "1n8X1kt33-IY58iyDu-LEAme23bPMUaWX",
+      "temaContable": "renta"
     },
     "v_consulta-me-estan-descontando-de-mas": {
       "tipo": "video",
@@ -15483,7 +15634,8 @@
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (15):\n- [norma] Ley 21.830 — «42 CdT · ingreso mínimo $553.553 (Ley 21.830)»\n- [monto legal] Tope: 4,75 × $553 — «Tope: 4,75 × $553.553 ÷ 12 = $219.115»\n- [monto legal] tope 4,75 — «50 CdT · tope 4,75 ingresos mínimos al año»\n- [tasa] diez por ciento — «AFP: diez por ciento va a tu cuenta, más la comisión de tu AFP.»\n- [tasa] siete por ciento — «Fonasa, siete por ciento: noventa mil ochocientos ochenta.»\n- [tasa] cero coma seis por ciento — «Y seguro de cesantía, cero coma seis por ciento porque tu contrato es indefinido: siete mil setecientos noventa.»\n- [tasa] 7 % — «Fonasa (7 %)»\n- [tasa] 0,6 % — «Seguro de cesantía (0,6 %)»\n- [norma] Ley 19.728 — «Cotización de salud 7 % · Ley 19.728 (seguro de cesantía)»\n- [tasa] cuatro por ciento — «Lo pasaste, así que pagas el cuatro por ciento menos una rebaja: dos mil ochocientos diecinueve.»\n- [tasa] 2,4 % — «Seguro de cesantía (2,4 %)»\n- [norma] Ley 21.735 — «Ley 19.728 · Ley 21.735»\n- [tasa] 50 % — «Haberes imponibles\n• Sueldo base: $950.000\n• 10 horas extra (jornada 42 h, recargo 50 %): $79.167\n• Bono por metas: $50.000\n• Gratificación (25 %, con tope mens»\n- [monto legal] tope mensual de $219 — «Haberes imponibles\n• Sueldo base: $950.000\n• 10 horas extra (jornada 42 h, recargo 50 %): $79.167\n• Bono por metas: $50.000\n• Gratificación (25 %, con tope mens»\n- [tasa] 3,5 % — «Tu empleador paga aparte el 2,4 % del seguro de cesantía y el 3,5 % de la reforma de pensiones.»\n\nVerificados:\n- 11,27 %: IDPC régimen general (art. 14 A): 27% para el AT 2027 (año comercial 2026). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_4708.htm)\n- 13,5 UTM: Código del Trabajo, art. 9: el contrato de trabajo debe constar por escrito en los plazos que indica; si no, el empleador puede ser multado con 1 a 5 UTM. (bcn.cl)\n- 25 %: Herencias y donaciones: tasas 1% a 25% (tramos hasta 80 UTA y sobre 1.200 UTA), recargo 20%/40% según parentesco (Ley 16.271). (sii.cl/preguntas_frecuentes/herencias/001_160_0332.htm)\n- recargo 50 %): $79.167: Retención honorarios: 14,5% 2025, 15,25% 2026, 16% 2027, 17% 2028 (Ley 21.133). (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_7297.htm)\n- 10 %: Régimen 14 A: los gastos rechazados (art. 21 LIR) se afectan con impuesto único de 40% o tributan en impuestos finales incrementados en 10%. (sii.cl/preguntas_frecuentes/declaracion_renta/001_140_8809.htm)",
       "pie": "¿Te ha pasado que miras tu liquidación y sientes que te descontaron de más? Así se calcula una liquidación de sueldo, línea por línea (caso ficticio, diciembre de 2026):\n\nHaberes imponibles\n• Sueldo base: $950.000\n• 10 horas extra (jornada 42 h, recargo 50 %): $79.167\n• Bono por metas: $50.000\n• Gratificación (25 %, con tope mensual de $219.115): $219.115\n= Total imponible: $1.298.282\n\nHaberes no imponibles\n• Colación $60.000 + movilización $40.000 = $100.000 (no pagan cotizaciones ni impuesto)\n\nDescuentos\n• AFP 11,27 % (10 % + comisión de la AFP del ejemplo): −$146.316\n• Fonasa 7 %: −$90.880\n• Seguro de cesantía 0,6 % (contrato indefinido): −$7.790\n• Impuesto único (base $1.053.296; exento hasta $982.827 en diciembre): −$2.819\n\nLíquido a pagar: $1.150.477. La diferencia ($247.805) es previsión e impuesto.\n\nTu empleador paga aparte el 2,4 % del seguro de cesantía y el 3,5 % de la reforma de pensiones.\n\nFuente: Código del Trabajo (arts. 30, 32, 41, 42 y 50), DL 3.500, Ley 19.728, Ley 21.735, LIR (arts. 42 N° 1 y 43), tabla SII de diciembre 2026 e indicadores Previred. Guárdalo para tu próxima liquidación.\n\nInformación general; tu caso puede tener particularidades.\n\n¿Dudas con tu caso? Escríbenos.\n\n#liquidaciondesueldo #remuneraciones #trabajadores #recursoshumanos #pymeschile #contadorchile",
       "archivo": "consulta-me-estan-descontando-de-mas.mp4",
-      "driveId": "1-KbYb5U-FBfsJjBQNZJ3QNKXmnJ_J0hO"
+      "driveId": "1-KbYb5U-FBfsJjBQNZJ3QNKXmnJ_J0hO",
+      "temaContable": "laboral"
     },
     "v_proceso-formaliza-tu-negocio-en-10-pasos": {
       "tipo": "video",
@@ -15501,7 +15653,8 @@
       "revision": "salida/proceso-formaliza-tu-negocio-en-10-pasos-revision.txt",
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (2):\n- [fecha] 09-12-2025 — «09-12-2025)»\n- [norma] Ley 20.727 — «Ley 20.727 · sistemas de facturación gratuito y de mercado del SII»\n\nVerificados:\n- Ley 20.659: Régimen simplificado de constitución de empresas y sociedades (Registro de Empresas y Sociedades, gratuito y en línea): Ley 20.659. (Ley N° 20.659 (Registro de Empresas y Sociedades))\n- 5 días hábiles: Verificación de actividad: necesaria para emitir facturas u otros documentos con crédito fiscal (no si solo se emiten boletas). Se pide en sii.cl, Factura Electrónica; el SII autoriza de inmediato o pide acreditar en hasta 5 días hábiles, y puede visitar el domicilio. (preguntas frecuentes SII 001.105.1920 y 001.105.6426 (act. 09-12-2025))\n- Ley 21.755: Ley 21.755 (DO 11-07-2025): rebaja transitoria del IDPC Pro Pyme General a 12,5% en los años comerciales 2025-2027. (sii.cl/normativa_legislacion/circulares/2025/circu53.pdf)",
       "pie": "Formalizar tu negocio no es un solo trámite: es un camino de 10 pasos.\nSerie «La ruta de tu empresa» · 1 de 3\n\n1. Defines tu empresa: tipo de sociedad, socios, capital y administración.\n2. La constituyes en línea y sin costo en el Registro de Empresas y Sociedades, con firma electrónica avanzada o ante notario.\n3. El SII te asigna el RUT al instante.\n4. Haces el inicio de actividades: giros, domicilio, capital y régimen tributario. Plazo: 2 meses desde que comienzas a operar.\n5. Acreditas tu domicilio. Si arriendas y vas a emitir facturas, el contrato va firmado ante notario.\n6. Descargas el e-RUT de tu empresa, gratis en sii.cl.\n7. Solicitas la verificación de actividad: es necesaria para emitir facturas (no si solo emitirás boletas).\n8. Tu régimen define tu contabilidad: completa, simplificada o libro de caja. Si llevas libros en hojas sueltas, se timbran en el SII.\n9. Sacas la patente municipal (provisoria por 2 años si te faltan permisos).\n10. Te inscribes en facturación electrónica: certificado digital y el sistema gratuito del SII o uno de mercado.\n\nY emites tu factura N° 1.\n\nFuentes: Ley 20.659; Código Tributario, arts. 66 y 68; LIR, art. 14; DL 3.063 y Ley 21.755; Ley 20.727; SII (verificación de actividad, e-RUT y facturación electrónica).\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#pymeschile #contadorchile #emprendimientochile #formalizacion #iniciodeactividades #facturaelectronica",
-      "archivo": "proceso-formaliza-tu-negocio-en-10-pasos.mp4"
+      "archivo": "proceso-formaliza-tu-negocio-en-10-pasos.mp4",
+      "temaContable": "sii"
     },
     "v_proceso-obligaciones-de-un-negocio-formalizado": {
       "tipo": "video",
@@ -15519,7 +15672,8 @@
       "revision": "salida/proceso-obligaciones-de-un-negocio-formalizado-revision.txt",
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (5):\n- [norma] Ley 21.735 — «162 CdT · Ley 21.735»\n- [norma] Ley 16.744 — «Ley 16.744 · DS 44 de 2024 · art.»\n- [norma] Ley 21.850 — «24 y 29 · Ley 21.850 (cobro por la TGR)»\n- [tasa] Multa + 12 — «Multa + 12 meses más de revisión»\n- [norma] Ley 21.713 — «Con la Ley 21.713, municipios y medios de pago consultan tus datos.»\n\nVerificados:\n- Ley 19.983: Plazo para aceptar o reclamar una factura electrónica en el Registro de Compras y Ventas del SII: 8 días corridos desde su recepción en el SII; vencido el plazo sin reclamo, se entiende irrevocablemente aceptada (Ley N° 19.983, art. 3°). (sii.cl/preguntas_frecuentes/factura_electronica/001_003_6985.htm; bcn.cl/leychile/navegar?i=233421)\n- Ley 21.131: Ley de Pago a 30 días (Ley 21.131): plazo máximo de 30 días corridos para el pago de facturas. (Ley N° 21.131)\n- hasta el día 10: Cotizaciones previsionales: hasta el día 10 del mes siguiente, o el 13 si se pagan electrónicamente. (DL 3.500, Ley 17.322)\n- hasta el día 15: Libro de Remuneraciones Electrónico: obligatorio con 5 o más trabajadores; se carga hasta el día 15 del mes siguiente. (arts. 62 y 62 bis CdT; Dictamen DT 877/006 de 2021)\n- 1 UTM: Patente municipal: valor anual (1 jul–30 jun), entre 2,5 y 5 por mil del capital propio (mín. 1 UTM, máx. 8.000 UTM); se paga al contado o en dos cuotas iguales en julio y enero (D.L. 3.063, arts. 24 y 29). (bcn.cl/leychile/navegar?i=7054)\n- día 20: F29: se presenta hasta el día 12 del mes siguiente; hasta el día 20 si eres facturador electrónico (o emites boletas de honorarios electrónicas) y declaras y pagas por internet en sii.cl. Si vence en sábado, domingo o feriado, pasa al día hábil siguiente. (sii.cl (preguntas frecuentes F29))",
       "pie": "Ya formalizaste tu empresa. Ahora viene lo que se cumple todos los meses (y una vez al año).\nSerie «La ruta de tu empresa» · 2 de 3\n\nTRIBUTARIAS\n• Cada venta con su documento: factura, boleta o voucher de tarjeta (vale como boleta).\n• Revisas las facturas de tus proveedores: tienes 8 días para reclamarlas.\n• F29 todos los meses: día 20 si eres facturador electrónico y declaras en sii.cl; día 12 en los demás casos. Sin movimiento, igual se declara.\n• Libros contables según tu régimen: 14 A, completa; 14 D N° 3, completa o simplificada; 14 D N° 8, libro de caja y registro de compras y ventas.\n• Una vez al año: declaraciones juradas en marzo y F22 en abril.\n\nLABORALES (si tienes trabajadores)\n• Contrato escrito dentro de 15 días (5 si es por obra o plazo fijo menor a 30 días).\n• Cotizaciones hasta el día 10, o el 13 si pagas en forma electrónica.\n• Libro de remuneraciones electrónico con 5 o más trabajadores, hasta el día 15.\n• Seguridad: mutualidad o ISL; reglamento interno con 10 o más trabajadores; comité paritario con más de 25.\n\nLEGALES\n• Patente municipal en julio y enero.\n• Avisas tus cambios al SII dentro de 2 meses.\n• Guardas tus respaldos: el SII puede revisar 3 años hacia atrás (6 en casos graves).\n\nCumplir a tiempo cuesta menos que una multa.\n\nFuentes: DL 825, arts. 52, 53, 64 y 65; Ley 19.983; LIR, arts. 14 y 84; Código del Trabajo, arts. 9, 10, 62, 62 bis, 153 y 162; DL 3.500; Ley 16.744; DL 3.063; Código Tributario, arts. 68, 97 y 200.\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#pymeschile #contadorchile #obligacionestributarias #f29 #remuneraciones #emprendedores",
-      "archivo": "proceso-obligaciones-de-un-negocio-formalizado.mp4"
+      "archivo": "proceso-obligaciones-de-un-negocio-formalizado.mp4",
+      "temaContable": "sii"
     },
     "v_proceso-operacion-renta-el-cierre-del-ano": {
       "tipo": "video",
@@ -15531,13 +15685,15 @@
       "estado": "programado",
       "fechaProgramada": "2026-12-30",
       "duracion": 66,
-      "fecha": 1798632000000,
+      "fecha": 1797236924000,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/proceso-operacion-renta-el-cierre-del-ano.mp4",
       "portada": "salida/proceso-operacion-renta-el-cierre-del-ano-portada.png",
       "revision": "salida/proceso-operacion-renta-el-cierre-del-ano-revision.txt",
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (3):\n- [plazo] HASTA EL 30 — «HASTA EL 30 DE ABRIL»\n- [fecha] 30 DE ABRIL — «HASTA EL 30 DE ABRIL»\n- [fecha] 30 de junio — «Resolución anual del SII (AT 2027: 30 de junio)»\n\nVerificados:\n- 31 de diciembre: El año comercial cierra el 31 de diciembre (base del Año Tributario siguiente). (Ley sobre Impuesto a la Renta)",
       "pie": "La Operación Renta no parte en abril: se prepara todo el año.\nSerie «La ruta de tu empresa» · 3 de 3\n\nAño comercial + 1 = año tributario (la Renta de abril de 2027 es del año 2026).\n\nDIC · Cierre: inventario, activo fijo, saldos e incobrables.\nENE · Cuadraturas: sueldos = F29 [48] = DJ 1887; honorarios = F29 [151] = DJ 1879.\nFEB · Tu régimen tributario define todo:\n– Base imponible: en 14 A, renta líquida con ingresos devengados y corrección monetaria; en Pro Pyme, ingresos percibidos menos gastos pagados.\n– Registros empresariales: 14 A lleva RAI, DDAN, REX y SAC; 14 D N° 3, SAC siempre (RAI y REX si corresponde); 14 D N° 8 está liberada.\n– Capital propio tributario: del balance en 14 A; simplificado en Pro Pyme.\nMAR · Declaraciones juradas: 1887, 1879, 1835 (arriendos: la presenta la empresa arrendataria o el corredor), 1947 y 1948.\nABR · Primero el F22 de la empresa, después el de cada socio:\n– 14 A y 14 D N° 3: impuesto de primera categoría menos los PPM del año.\n– 14 D N° 8: no paga ese impuesto; sus PPM pasan a los socios.\n– Socios: tributan por la base asignada (14 D N° 8) o por sus retiros, con crédito por el impuesto de la empresa (total en Pro Pyme, parcial en 14 A).\nMAY · Devolución para la empresa o el socio, según corresponda.\nJUN · Últimas declaraciones juradas (1847 y 1926).\n\nLas fechas exactas las fija el SII cada año por resolución.\n\nFuentes: LIR, arts. 14, 20, 31 y 84; Circular SII N° 62 de 2020; Res. Ex. SII N° 98 de 2023 y N° 86 de 2024 (DJ 1835); resolución anual de vencimientos (AT 2027: Res. Ex. SII N° 135 de 2026); Código Tributario, art. 97 N° 1.\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#pymeschile #contadorchile #operacionrenta #declaracionesjuradas #f22 #propyme",
-      "archivo": "proceso-operacion-renta-el-cierre-del-ano.mp4"
+      "archivo": "proceso-operacion-renta-el-cierre-del-ano.mp4",
+      "actualizado": 1797236924000,
+      "temaContable": "renta"
     },
     "v_ejecucion-calculo-del-iva": {
       "tipo": "video",
@@ -15552,7 +15708,8 @@
       "revision": "salida/ejecucion-calculo-del-iva-revision.txt",
       "revisionTexto": "DATOS POR VERIFICAR ANTES DE PUBLICAR (2):\n- [tasa] 19 % — «20 y 23 DL 825 · tasa 19 % · sin PPM ni retenciones»\n- [tasa] tasa 19 — «20 y 23 DL 825 · tasa 19 % · sin PPM ni retenciones»\n\nVerificados:\n- 19 %: Tasa general del IVA: 19 %. (sii.cl)",
       "pie": "¿Cómo llega tu negocio al IVA a pagar en el F29?\n\nCada documento del mes suma o resta según su tipo (montos netos de ejemplo, tasa 19 %):\n• Ventas (débito fiscal, código 538): $120.000 + $50.000 + $200.000 + $150.000 = $520.000 netos → IVA débito $98.800.\n• Compras del giro y activo fijo (crédito fiscal, código 537): $80.000 + $300.000 + $60.000 = $440.000 netos → IVA crédito $83.600.\n• Gastos no deducibles ($40.000): no dan derecho a crédito fiscal.\n\nResultado (código 89): $98.800 − $83.600 = $15.200 de IVA a pagar (sin considerar PPM ni retenciones).\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\nFuente: D.L. 825, arts. 20 y 23 (tasa 19 %).\n\n#iva #f29 #pymeschile #contadorchile #impuestoschile",
-      "archivo": "ejecucion-calculo-del-iva.mp4"
+      "archivo": "ejecucion-calculo-del-iva.mp4",
+      "temaContable": "iva"
     },
     "v_checklist-5-cosas-antes-de-enviar-tu-f29": {
       "tipo": "video",
@@ -15567,7 +15724,8 @@
       "revision": "salida/checklist-5-cosas-antes-de-enviar-tu-f29-revision.txt",
       "revisionTexto": "Sin datos por verificar.\n\nVerificados:\n- Ley 21.755: Ley 21.755 (DO 11-07-2025): rebaja transitoria del IDPC Pro Pyme General a 12,5% en los años comerciales 2025-2027. (sii.cl/normativa_legislacion/circulares/2025/circu53.pdf)\n- 0,125 %: PPM Pro Pyme General rebajado a la mitad hasta diciembre de 2027: 0,125 % con ingresos de hasta 50.000 UF y 0,25 % sobre 50.000 UF (tasas regulares 0,25 % y 0,5 %). (Ley 21.755; Circular SII N° 53 de 2025; art. 14 D N° 3 LIR)\n- hasta el día 28: F29 sin movimiento y sin pago por internet: hasta el día 28 del mes siguiente. (sii.cl)",
       "pie": "¿Vas a enviar tu F29? Revisa estas 5 cosas antes de apretar enviar:\n\n1. Propuesta del SII vs. tu Registro de Compras y Ventas: cada compra debe estar bien clasificada (del giro, activo fijo o no deducible).\n2. Remanente de crédito fiscal del mes anterior: se reajusta en UTM y va en el código 504.\n3. Boleta y voucher de tarjeta: revisa que una misma venta no quede duplicada.\n4. Tasa de PPM (código 115): en Pro Pyme General está rebajada a la mitad (0,125 % hasta 50.000 UF; 0,25 % sobre 50.000 UF) hasta diciembre de 2027.\n5. Sin ventas igual se declara: F29 sin movimiento por internet hasta el día 28.\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\nFuentes: Res. Ex. SII N° 68/2017 y N° 176/2020; art. 14 D N° 3 LIR; Ley 21.755; Circular SII N° 53/2025; art. 65 inc. 2 D.L. 825.\n\n#f29 #iva #ppm #pymeschile #contadorchile",
-      "archivo": "checklist-5-cosas-antes-de-enviar-tu-f29.mp4"
+      "archivo": "checklist-5-cosas-antes-de-enviar-tu-f29.mp4",
+      "temaContable": "iva"
     },
     "v_contabilidad-y-operacion-renta": {
       "tipo": "video",
@@ -15581,7 +15739,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/contabilidad-y-operacion-renta.mp4?v=20261217",
       "portada": "salida/contabilidad-y-operacion-renta-portada.png",
       "pie": "Tu Operación Renta no se decide en abril: se construye mes a mes con tu contabilidad, sea completa o simplificada.\n\n• Contabilidad completa (Art. 14 A LIR, u opcional en 14 D N° 3): Libro Diario, Mayor y Balance bajo base devengada.\n• Contabilidad simplificada (Pro Pyme General 14 D N° 3 y Pro Pyme Transparente 14 D N° 8): Libro de Caja y Registro de Compras y Ventas bajo ingresos percibidos y egresos pagados.\n\nAmbas son contabilidad fidedigna (Art. 17 Código Tributario) y son la base para presentar tus Declaraciones Juradas en marzo y tu Formulario 22 en abril (Art. 69 LIR) sin observaciones ni pérdida de gastos deducibles.\n\nInformación general; tu caso puede tener particularidades.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #operacionrenta #propyme #f22 #sii #pymeschile #CreandoGestion",
-      "archivo": "contabilidad-y-operacion-renta.mp4"
+      "archivo": "contabilidad-y-operacion-renta.mp4",
+      "temaContable": "renta"
     },
     "v_pizarra_pro-pasos-para-formalizar-tu-negocio-en-chile": {
       "tipo": "video",
@@ -15595,7 +15754,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-pasos-para-formalizar-tu-negocio-en-chile.mp4?v=20261217",
       "portada": "salida/pizarra_pro-pasos-para-formalizar-tu-negocio-en-chile-portada.png",
       "pie": "5 pasos para formalizar tu negocio en Chile en orden:\n1. Constituye tu empresa en el Registro de Empresas y Sociedades (Ley 20.659).\n2. Haz tu Inicio de Actividades y elige régimen tributario en sii.cl (Art. 68 Código Tributario).\n3. Verifica tu actividad (hasta 5 días hábiles) y habilita boletas y facturas electrónicas.\n4. Tramita tu patente municipal y permisos sectoriales si corresponden (D.L. 3.063, arts. 23 y 24; mínimo 1 UTM anual).\n5. Separa tu cuenta bancaria y declara el F29 todos los meses, incluso sin movimiento hasta el día 28 (Arts. 64 y 65 inc. 2 D.L. 825).\n\nContenido educativo y general; revisa tu caso particular y la normativa vigente del SII y tu municipalidad.\n\n¿Dudas con tu caso? Escríbenos.\n\n#formalizartunegocio #emprendedoreschile #pymeschile #sii #f29 #contabilidadchile #CreandoGestion",
-      "archivo": "pizarra_pro-pasos-para-formalizar-tu-negocio-en-chile.mp4"
+      "archivo": "pizarra_pro-pasos-para-formalizar-tu-negocio-en-chile.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra_pro-4-habitos-contabilidad": {
       "tipo": "video",
@@ -15609,7 +15769,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-4-habitos-para-llevar-tu-contabilidad-al-dia.mp4?v=20261218",
       "portada": "salida/pizarra_pro-4-habitos-para-llevar-tu-contabilidad-al-dia-portada.png",
       "pie": "4 hábitos prácticos para llevar la contabilidad de tu negocio al día en Chile:\n1. Cuentas bancarias separadas (principio de entidad).\n2. Conciliación bancaria semanal para cuidar tu flujo de caja.\n3. Revisar tu Registro de Compras y Ventas a tiempo (Ley 19.983: 8 días corridos para reclamar una factura).\n4. Respaldar digitalmente cada gasto necesario del giro (Art. 17 Código Tributario y Art. 31 LIR).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #pymeschile #sii #f29 #ordenfinanciero #CreandoGestion",
-      "archivo": "pizarra_pro-4-habitos-para-llevar-tu-contabilidad-al-dia.mp4"
+      "archivo": "pizarra_pro-4-habitos-para-llevar-tu-contabilidad-al-dia.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra_pro-3-errores-contabilidad": {
       "tipo": "video",
@@ -15623,7 +15784,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-3-errores-al-llevar-tu-contabilidad.mp4?v=20261218",
       "portada": "salida/pizarra_pro-3-errores-al-llevar-tu-contabilidad-portada.png",
       "pie": "3 errores frecuentes al llevar la contabilidad de una pyme en Chile:\n1. Confundir caja con utilidad y gastar el IVA del 19 % (Art. 14 D.L. 825).\n2. Dejar el orden contable para marzo o abril, arriesgando observaciones en tu F22 (Art. 69 LIR y Art. 97 Código Tributario).\n3. Pasar compras personales como gastos de la empresa, exponiéndote a gastos rechazados (Art. 21 y Art. 31 LIR).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #errorescontables #pymeschile #sii #f22 #CreandoGestion",
-      "archivo": "pizarra_pro-3-errores-al-llevar-tu-contabilidad.mp4"
+      "archivo": "pizarra_pro-3-errores-al-llevar-tu-contabilidad.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra-cuaderno-contabilidad-mes-a-mes": {
       "tipo": "video",
@@ -15637,7 +15799,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/como-llevar-tu-contabilidad-mes-a-mes.mp4?v=20261218",
       "portada": "salida/como-llevar-tu-contabilidad-mes-a-mes-portada.png",
       "pie": "Llevar tu contabilidad al día en Chile es más simple con una rutina mensual clara: cuentas separadas, conciliación bancaria semanal, revisión de tu Registro de Compras y Ventas (Ley 19.983: 8 días corridos para reclamar una factura) y declaración oportuna del F29 (Art. 64 D.L. 825).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #pymeschile #f29 #sii #ordenfinanciero #CreandoGestion",
-      "archivo": "como-llevar-tu-contabilidad-mes-a-mes.mp4"
+      "archivo": "como-llevar-tu-contabilidad-mes-a-mes.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra-libro-mayor-que-registra-contabilidad": {
       "tipo": "video",
@@ -15651,7 +15814,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/que-registra-realmente-tu-contabilidad.mp4?v=20261218",
       "portada": "salida/que-registra-realmente-tu-contabilidad-portada.png",
       "pie": "Tu contabilidad no es solo un requisito del SII (Art. 17 Código Tributario): registra tus activos, pasivos, ventas y gastos necesarios del giro (Art. 31 LIR) para mostrar tu utilidad real y ayudarte a decidir con datos.\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #libromayor #pymeschile #sii #finanzaspyme #CreandoGestion",
-      "archivo": "que-registra-realmente-tu-contabilidad.mp4"
+      "archivo": "que-registra-realmente-tu-contabilidad.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra-apuntes-bonitos-contabilidad": {
       "tipo": "video",
@@ -15665,7 +15829,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/apuntes-clave-de-contabilidad-pyme.mp4?v=20261218",
       "portada": "salida/apuntes-clave-de-contabilidad-pyme-portada.png",
       "pie": "Apuntes rápidos de contabilidad para tu Pyme en Chile: separa el IVA (19 %, D.L. 825), concilia tu banco cada semana, valida tus facturas a tiempo (Ley 19.983: 8 días corridos) y mantén respaldos del giro (Art. 31 LIR y Art. 17 Código Tributario).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#apuntescontables #contabilidadchile #pymeschile #sii #f29 #CreandoGestion",
-      "archivo": "apuntes-clave-de-contabilidad-pyme.mp4"
+      "archivo": "apuntes-clave-de-contabilidad-pyme.mp4",
+      "temaContable": "sii"
     },
     "v_pizarra-guia-visual-apuntes-contables": {
       "tipo": "video",
@@ -15679,7 +15844,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/guia-visual-de-apuntes-contables.mp4?v=20261219b",
       "portada": "salida/guia-visual-de-apuntes-contables-portada.png",
       "pie": "Guía visual para tomar apuntes contables claros: código de colores (verde lo correcto, rojo el error, amarillo el dato clave), el mito del F29 sin movimiento (se presenta igual, Art. 64 D.L. 825), tu checklist del mes y los tres pasos del cierre: conciliar el banco, revisar el RCV y presentar el F29 (hasta el día 12, o el 20 si emites factura electrónica).\n\nContenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#apuntescontables #contabilidadchile #pymeschile #sii #f29 #CreandoGestion",
-      "archivo": "guia-visual-de-apuntes-contables.mp4"
+      "archivo": "guia-visual-de-apuntes-contables.mp4",
+      "temaContable": "emprendedor"
     },
     "v_pizarra-costos-precios-1": {
       "tipo": "video",
@@ -15693,7 +15859,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/costos-y-precios-1-3-cuanto-te-cuesta-tu-producto.mp4?v=20261219",
       "portada": "salida/costos-y-precios-1-3-cuanto-te-cuesta-tu-producto-portada.png",
       "pie": "Costos y precios (1 de 3): tu costo real no son solo los ingredientes. Suma los costos variables (cambian con cada unidad) y tu parte de los costos fijos (arriendo, servicios y tu propio sueldo), repartidos según lo que vendes en un mes normal.\n\nEjemplo: $7.000 de variables + $500.000 de fijos ÷ 100 tortas ($5.000) = costo real de $12.000 por torta.\n\nEjemplo ficticio con fines educativos; cada negocio tiene sus propios costos. Contenido general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#costos #preciodeventa #pymeschile #emprendedoreschile #contabilidadchile #CreandoGestion",
-      "archivo": "costos-y-precios-1-3-cuanto-te-cuesta-tu-producto.mp4"
+      "archivo": "costos-y-precios-1-3-cuanto-te-cuesta-tu-producto.mp4",
+      "temaContable": "caja"
     },
     "v_pizarra-costos-precios-2": {
       "tipo": "video",
@@ -15707,7 +15874,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/costos-y-precios-2-3-como-fijar-tu-precio-de-venta.mp4?v=20261219",
       "portada": "salida/costos-y-precios-2-3-como-fijar-tu-precio-de-venta-portada.png",
       "pie": "Costos y precios (2 de 3): sumar un 40% al costo no te deja un 40% de ganancia. El margen se mide sobre el precio de venta.\n\nFórmula: Precio neto = Costo ÷ (1 - margen). Ejemplo: $12.000 ÷ 0,6 = $20.000 (ganancia $8.000 = 40% del precio). Si tu venta está afecta a IVA (19 %, D.L. 825), súmalo: $20.000 + $3.800 = $23.800. Ese IVA se declara y paga en el F29.\n\nEjemplo ficticio con fines educativos; cada negocio tiene sus propios costos. Contenido general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#costos #preciodeventa #pymeschile #emprendedoreschile #contabilidadchile #CreandoGestion",
-      "archivo": "costos-y-precios-2-3-como-fijar-tu-precio-de-venta.mp4"
+      "archivo": "costos-y-precios-2-3-como-fijar-tu-precio-de-venta.mp4",
+      "temaContable": "caja"
     },
     "v_pizarra-costos-precios-3": {
       "tipo": "video",
@@ -15721,7 +15889,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/costos-y-precios-3-3-cuanto-necesitas-vender.mp4?v=20261219",
       "portada": "salida/costos-y-precios-3-3-cuanto-necesitas-vender-portada.png",
       "pie": "Costos y precios (3 de 3): el punto de equilibrio te dice cuánto vender para no perder.\n\nMargen de contribución = precio neto - costo variable ($20.000 - $7.000 = $13.000). Punto de equilibrio = costos fijos ÷ margen de contribución ($500.000 ÷ $13.000 = 38,5 → 39 tortas al mes). Con 100 tortas: 100 × $13.000 - $500.000 = $800.000 al mes, antes de impuestos.\n\nEjemplo ficticio con fines educativos; cada negocio tiene sus propios costos. Contenido general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#costos #preciodeventa #pymeschile #emprendedoreschile #contabilidadchile #CreandoGestion",
-      "archivo": "costos-y-precios-3-3-cuanto-necesitas-vender.mp4"
+      "archivo": "costos-y-precios-3-3-cuanto-necesitas-vender.mp4",
+      "temaContable": "caja"
     },
     "v_pizarra-como-fijar-precio-bic": {
       "tipo": "video",
@@ -15735,7 +15904,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/como-fijar-tu-precio-apuntes-a-bic.mp4?v=20261219",
       "portada": "salida/como-fijar-tu-precio-apuntes-a-bic-portada.png",
       "pie": "Costos y precios (2 de 3): sumar un 40% al costo no te deja un 40% de ganancia. El margen se mide sobre el precio de venta.\n\nFórmula: Precio neto = Costo ÷ (1 - margen). Ejemplo: $12.000 ÷ 0,6 = $20.000 (ganancia $8.000 = 40% del precio). Si tu venta está afecta a IVA (19 %, D.L. 825), súmalo: $20.000 + $3.800 = $23.800. Ese IVA se declara y paga en el F29.\n\nEjemplo ficticio con fines educativos; cada negocio tiene sus propios costos. Contenido general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#costos #preciodeventa #pymeschile #emprendedoreschile #contabilidadchile #CreandoGestion",
-      "archivo": "como-fijar-tu-precio-apuntes-a-bic.mp4"
+      "archivo": "como-fijar-tu-precio-apuntes-a-bic.mp4",
+      "temaContable": "caja"
     },
     "v_pizarra_pro-3-errores-precio-bic": {
       "tipo": "video",
@@ -15749,7 +15919,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-3-errores-al-poner-precio.mp4?v=20261219",
       "portada": "salida/pizarra_pro-3-errores-al-poner-precio-portada.png",
       "pie": "3 errores al poner precio en tu pyme:\n1. Calcular el costo solo con los insumos (suma también tus costos fijos y tu sueldo).\n2. Creer que sumar 40 % al costo deja 40 % de ganancia: $12.000 + 40 % = $16.800, y el margen real es 28,6 %. Precio neto = costo ÷ (1 - margen).\n3. Tomar el precio con IVA como ingreso propio: si tu venta está afecta, el 19 % se declara y paga en el F29 (Art. 14 D.L. 825).\n\nEjemplo con cifras ficticias. Contenido educativo y general; revisa tu situación particular.\n\n¿Dudas con tu caso? Escríbenos.\n\n#precios #costos #pymeschile #contabilidadchile #f29 #CreandoGestion",
-      "archivo": "pizarra_pro-3-errores-al-poner-precio.mp4"
+      "archivo": "pizarra_pro-3-errores-al-poner-precio.mp4",
+      "temaContable": "caja"
     },
     "v_pizarra_pro-cajas-navidenas-gift-cards": {
       "tipo": "video",
@@ -15763,7 +15934,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores.mp4?v=20261222",
       "portada": "salida/pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores-portada.png",
       "pie": "5 reglas clave si tu empresa entrega cajas navideñas o gift cards a trabajadores en Chile:\n\n1. Gasto aceptado en Renta (Art. 31 LIR y Circular N° 53 de 2020): procede si está pactado en contrato o se entrega bajo criterio de universalidad y por un monto razonable; de lo contrario, es gasto rechazado.\n2. IVA de cajas navideñas (Art. 23 N° 1 D.L. 825 y Oficio SII N° 2626 de 2025): no da derecho a crédito fiscal IVA por no relacionarse directamente con el giro; puede pasar a gasto/costo si cumple el Art. 31 LIR.\n3. Gift cards (Oficio SII N° 865 de 2016 y Art. 55 D.L. 825): su compra sin comisión no se grava con IVA porque actúa solo como medio de pago; el documento tributario se emite al canjearla.\n4. Liquidación de sueldo (Art. 41 Código del Trabajo y Art. 42 N° 1 LIR): constituyen remuneración en especie imponible y tributable del mes de entrega (diciembre), sumándose y descontándose por igual valor.\n5. Respaldo: conserva comprobante/factura a nombre de la empresa, nómina firmada de recepción y liquidaciones de diciembre.\n\nContenido educativo y general; revisa tu situación particular y convenios colectivos vigentes.\n\n#cajasnavideñas #giftcard #aguinaldo #sii #pymeschile #contabilidadchile #CreandoGestion",
-      "archivo": "pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores.mp4"
+      "archivo": "pizarra_pro-cajas-navidenas-y-gift-cards-a-trabajadores.mp4",
+      "temaContable": "laboral"
     },
     "v_pizarra_pro-sueldo-empresarial-vs-retiros": {
       "tipo": "video",
@@ -15777,7 +15949,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme.mp4?v=20261222",
       "portada": "salida/pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme-portada.png",
       "pie": "Sueldo empresarial vs. retiros de utilidades en Chile: cómo pagarte como dueño de tu pyme sin problemas con el SII:\n\n1. Sueldo empresarial (Art. 31 N° 6 LIR): es gasto aceptado para la empresa y rebaja el Impuesto de Primera Categoría, siempre que trabajes efectivamente en el negocio y el monto sea razonablemente proporcionado al mercado.\n2. Respaldo del sueldo (Art. 42 N° 1 LIR): se formaliza con liquidación mensual y queda afecto a Impuesto Único de Segunda Categoría (si supera el tramo exento).\n3. Retiros de utilidades (Art. 14 LIR): no son gasto para la empresa; se declaran en tu Impuesto Global Complementario en abril (F22), aprovechando el crédito de Primera Categoría según tu régimen tributario.\n4. El error más caro (Art. 21 LIR): sacar dinero de la cuenta empresa para gastos personales sin respaldo ni registro puede tratarse como gasto rechazado, afecto a Global Complementario más recargo del 10 % (si es atribuible) o Impuesto Único del 40 % (si no es atribuible).\n5. Buena práctica: define un sueldo empresarial fijo y razonable para tu día a día y deja los retiros documentados para cuando existan utilidades y caja disponible.\n\nContenido educativo y general; revisa tu régimen tributario y situación particular.\n\n#sueldoempresarial #retiros #pymeschile #sii #operacionrenta #contabilidadchile #CreandoGestion",
-      "archivo": "pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme.mp4"
+      "archivo": "pizarra_pro-sueldo-empresarial-vs-retiros-en-tu-pyme.mp4",
+      "temaContable": "laboral"
     },
     "v_pizarra-sueldo-empresarial-vs-retiros-apuntes": {
       "tipo": "video",
@@ -15791,7 +15964,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/sueldo-empresarial-vs-retiros-apuntes.mp4?v=20261222",
       "portada": "salida/sueldo-empresarial-vs-retiros-apuntes-portada.png",
       "pie": "Sueldo empresarial vs. retiros de utilidades en apuntes visuales (reglas del SII en Chile):\n\n1. El error más caro (Art. 21 LIR): sacar dinero de la cuenta empresa para gastos personales sin respaldo ni registro puede tratarse como gasto rechazado, con recargo del 10 % en tu Global Complementario (si es atribuible) o Impuesto Único del 40 % (si no es atribuible).\n2. Sueldo empresarial (Art. 31 N° 6 y Art. 42 N° 1 LIR): es gasto aceptado y rebaja el Impuesto de Primera Categoría si trabajas efectivamente en la pyme, fijas un monto razonable de mercado y emites liquidación mensual.\n3. Retiros de utilidades (Art. 14 LIR): no son gasto para la empresa; proceden cuando existen ganancias y se declaran en abril (F22) aprovechando el crédito de Primera Categoría según tu régimen.\n4. Fórmula práctica: sueldo fijo razonable mes a mes + cuenta separada + retiros documentados solo cuando hay utilidades y caja.\n\nContenido educativo y general; revisa tu régimen tributario y situación particular.\n\n#sueldoempresarial #retiros #apuntescontables #pymeschile #sii #operacionrenta #CreandoGestion",
-      "archivo": "sueldo-empresarial-vs-retiros-apuntes.mp4"
+      "archivo": "sueldo-empresarial-vs-retiros-apuntes.mp4",
+      "temaContable": "laboral"
     },
     "v_dos_pymes-5m-abril": {
       "tipo": "video",
@@ -15806,7 +15980,8 @@
       "portada": "salida/dos_pymes-dos-pymes-venden-5m-mira-que-pasa-en-abril-portada.png",
       "pie": "Dos pymes venden lo mismo ($5.000.000 netos al mes, ejemplo ficticio), pero llegan muy distinto a abril:\n\n• Pyme A (sin orden): mezcla su dinero personal con la empresa, usa el IVA del 19 % como si fuera propio y saca dinero sin respaldo (riesgo de gasto rechazado, Art. 21 LIR).\n• Pyme B (ordenada): separa el IVA para el F29 (Art. 64 D.L. 825), fija sueldo empresarial respaldado (Art. 31 N° 6 LIR y DJ 1887) y llega a su F22 en regla y con caja real.\n\nEjemplo ilustrativo con cifras ficticias. Contenido educativo y general; revisa tu régimen tributario particular.\n\n#pymeschile #contabilidadchile #f29 #operacionrenta #sii #flujodecaja #CreandoGestion",
       "archivo": "dos_pymes-dos-pymes-venden-5m-mira-que-pasa-en-abril.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "renta"
     },
     "v_lupa_error-3-errores-compras-f29": {
       "tipo": "video",
@@ -15821,7 +15996,8 @@
       "portada": "salida/lupa_error-3-errores-en-tus-compras-que-el-sii-rechaza-portada.png",
       "pie": "3 errores frecuentes al revisar tus compras antes del F29 en Chile (ejemplo con cifras ficticias):\n\n1. Usar el IVA de cajas navideñas o regalos al personal como crédito fiscal: no corresponde por no relacionarse directo con el giro (Art. 23 N° 1 D.L. 825 y Oficio SII N° 2626 de 2025).\n2. Pasar gastos personales (como un auto de uso particular) como gasto de la empresa: no es gasto necesario y puede quedar afecto a gasto rechazado (Art. 31 y Art. 21 LIR).\n3. No clasificar correctamente tus documentos en el Registro de Compras y Ventas (RCV) antes de declarar el F29.\n\nEjemplo ilustrativo con cifras ficticias ($380.000 + $450.000 + $190.000 = $1.020.000 en riesgo en el ejemplo). Contenido educativo y general; revisa tu situación particular.\n\n#f29 #rcv #iva #sii #pymeschile #contabilidadchile #CreandoGestion",
       "archivo": "lupa_error-3-errores-en-tus-compras-que-el-sii-rechaza.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_ilustrado-vendia-12m-sin-iva": {
       "tipo": "video",
@@ -15836,7 +16012,8 @@
       "portada": "salida/ilustrado-vendia-12-millones-y-no-tenia-para-el-iva-portada.png",
       "pie": "Vendía $12 millones al mes (caso ilustrativo)… y llegó al día 20 sin dinero para el IVA.\n\nEs uno de los sustos más comunes en pymes chilenas: ver entrar dinero a la cuenta y gastarlo como si todo fuera ganancia, olvidando que el IVA del 19 % se declara y paga en el F29 (hasta el día 12, o hasta el día 20 si emites factura electrónica, Art. 14 y 64 D.L. 825).\n\nEl cambio simple que ordena la caja:\n1. Separa el IVA apenas cobras tus ventas.\n2. Define un sueldo fijo para tus gastos personales.\n3. Revisa tu Registro de Compras y Ventas antes del cierre de mes.\n\nHistoria ilustrativa con cifras ficticias. Contenido educativo y general; revisa tu situación particular.\n\n#storytelling #pymeschile #iva #f29 #contabilidadchile #flujodecaja #CreandoGestion",
       "archivo": "ilustrado-vendia-12-millones-y-no-tenia-para-el-iva.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_escritorio_vivo-4-gastos-mesa": {
       "tipo": "video",
@@ -15851,7 +16028,8 @@
       "portada": "salida/escritorio_vivo-4-gastos-en-la-mesa-cuales-si-entran-portada.png",
       "pie": "¿Todos los gastos que pagas con la tarjeta de tu empresa entran en tu pyme? En este ejemplo ilustrativo revisamos 4 documentos habituales:\n\n• Insumos del giro ($420.000): SÍ entra como gasto necesario y crédito fiscal (Art. 31 LIR y Art. 23 D.L. 825).\n• Supermercado familiar ($185.000): NO entra; gasto personal con riesgo de gasto rechazado (Art. 21 LIR).\n• Software de facturación ($65.000): SÍ entra como gasto necesario respaldado (Art. 31 inc. 1° LIR).\n• Regalos navideños al personal ($240.000): NO dan derecho a crédito fiscal de IVA (Art. 23 N° 1 D.L. 825 y Oficio SII N° 2626 de 2025).\n\nContenido educativo y general con montos de ejemplo; revisa tu situación particular y la normativa vigente del SII.\n\n#pymeschile #contabilidadchile #gastospyme #f29 #sii #CreandoGestion",
       "archivo": "escritorio_vivo-4-gastos-en-la-mesa-cuales-si-entran.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_cuenta_viva-5m-cuanto-tuyo": {
       "tipo": "video",
@@ -15866,7 +16044,8 @@
       "portada": "salida/cuenta_viva-entraron-5-000-000-cuanto-es-tuyo-portada.png",
       "pie": "¿Te ha pasado ver $5.000.000 en la cuenta de tu pyme y sentir que te fue increíble, hasta que llegan los pagos del mes?\n\nEn este ejemplo ilustrativo con cifras ficticias:\n• Ventas brutas con IVA: $5.000.000\n• IVA 19 % incluido ($5.000.000 / 1,19 = $4.201.681 neto): -$798.319 (Art. 14 D.L. 825)\n• Proveedores e insumos: -$2.101.681\n• Sueldo y cotizaciones previsionales: -$1.150.000\n• Gastos fijos y PPM (Art. 84 LIR): -$350.000\n• Margen libre real: $600.000 (12 % del ingreso depositado)\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#flujodecaja #pymeschile #iva #f29 #contabilidadchile #CreandoGestion",
       "archivo": "cuenta_viva-entraron-5-000-000-cuanto-es-tuyo.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_reloj_multa-olvidas-f29": {
       "tipo": "video",
@@ -15881,7 +16060,8 @@
       "portada": "salida/reloj_multa-que-pasa-si-olvidas-tu-f29-portada.png",
       "pie": "¿Qué pasa si se te pasa la fecha del Formulario 29 (IVA) en Chile?\n\nEn este ejemplo ilustrativo con un IVA base ficticio de $500.000:\n• Plazo normal: hasta el día 12 del mes siguiente, o hasta el día 20 si emites factura electrónica y declaras por internet (Art. 64 D.L. 825).\n• Multa por retardo en impuestos de retención o recargo (Art. 97 N° 11 Código Tributario): parte en 10 % y sube 2 % por cada mes o fracción de retardo, con tope de 30 % si regularizas voluntariamente (20 % a 60 % si lo detecta el SII en fiscalización).\n• Reajuste e interés moratorio (Art. 53 Código Tributario, modificado por Ley 21.713 / Circular N° 1 de 2025): se aplica IPC e interés diario según tasa semestral publicada por el SII.\n• Si declaras sin pago (sin movimiento) fuera de plazo, aplica Art. 97 N° 2 (1 UTM a 1 UTA).\n\nLos valores de IPC, interés diario y condonación PASC mostrados son ilustrativos y varían según periodo y comportamiento tributario. Contenido educativo y general; revisa tu situación particular en sii.cl.\n\n#f29 #sii #multassii #iva #pymeschile #CreandoGestion",
       "archivo": "reloj_multa-que-pasa-si-olvidas-tu-f29.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_cinta_venta-119k-cuanto-ganas": {
       "tipo": "video",
@@ -15896,7 +16076,8 @@
       "portada": "salida/cinta_venta-vendes-a-119-000-cuanto-ganas-portada.png",
       "pie": "¿Sabes cuánto ganas realmente por cada venta de $119.000 (precio con IVA)?\n\nEn este ejemplo ilustrativo con cifras ficticias:\n• Precio pagado por el cliente: $119.000\n• IVA 19 % ($100.000 neto × 19 %): -$19.000 (Art. 14 D.L. 825)\n• Costo directo del producto: -$45.000\n• Comisión medio de pago, empaque y envío: -$12.000\n• Proporción de gastos fijos: -$23.000\n• Ganancia neta real: $20.000 (16,8 % del precio bruto; 20 % del neto)\n\nSuma verificada: $19.000 + $45.000 + $12.000 + $23.000 + $20.000 = $119.000. Contenido educativo y general.\n\n#costospyme #margen #precios #iva #pymeschile #CreandoGestion",
       "archivo": "cinta_venta-vendes-a-119-000-cuanto-ganas.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_veredicto_sii-auto-como-gasto": {
       "tipo": "video",
@@ -15911,7 +16092,8 @@
       "portada": "salida/veredicto_sii-puedes-pasar-el-auto-en-tu-pyme-portada.png",
       "pie": "¿Puedes pasar el auto como gasto de tu pyme en Chile? La respuesta corta es: DEPENDE del tipo de vehículo y su uso real.\n\n1. Automóviles, station wagons y similares: NO son gasto aceptado ni otorgan crédito fiscal de IVA por regla general, salvo que el giro habitual sea la venta/arriendo de vehículos o exista calificación expresa del Director del SII (Art. 31 inc. 1° LIR y Art. 23 N° 4 D.L. 825).\n2. Camionetas, furgones y vehículos de carga: SÍ pueden aceptarse (como activo fijo depreciable, mantención y crédito IVA) cuando se usan directamente en el giro (Circular N° 5 de 2018 SII).\n3. Respaldo y uso efectivo: factura al RUT empresa y uso acreditable en el negocio; de lo contrario, aplica tributación de gasto rechazado (Art. 21 LIR).\n\nContenido educativo y general; revisa tu situación particular y la normativa vigente del SII.\n\n#gastospyme #vehiculospyme #sii #contabilidadchile #pymeschile #CreandoGestion",
       "archivo": "veredicto_sii-puedes-pasar-el-auto-en-tu-pyme.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_domino_editorial-ep01-factura-8-dias": {
       "tipo": "video",
@@ -15927,7 +16109,8 @@
       "portada": "salida/domino_editorial-una-factura-sin-revisar-el-efecto-domino-portada.png",
       "pie": "¿Sabías que si no reclamas una factura electrónica a tiempo, queda irrevocablemente aceptada por ley?\n\nEl efecto dominó en 4 pasos (Ley N° 19.983, Art. 3 y 5):\n• Día 1: La factura entra a tu Registro de Compras del SII.\n• Día 8: Vencen los 8 días corridos (incluyendo fines de semana y festivos) contados desde la recepción en el SII.\n• Día 20+: Sin reclamo oportuno, queda irrevocablemente aceptada, puede cederse a un factoring y adquiere mérito ejecutivo.\n• El Corte: Revisa tu Registro de Compras y Ventas cada semana para aceptar o reclamar a tiempo.\n\nContenido educativo y general; revisa tu situación particular y la normativa vigente del SII (Ley N° 19.983, Circulares SII N° 4 y 35 de 2017).\n\n#ley19983 #facturacion #sii #pymeschile #contabilidadchile #CreandoGestion",
       "archivo": "domino_editorial-una-factura-sin-revisar-el-efecto-domino.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_micro_ensayo-ep02-vender-mas-desorden": {
       "tipo": "video",
@@ -15943,7 +16126,8 @@
       "portada": "salida/micro_ensayo-vender-mas-no-salva-el-desorden-portada.png",
       "pie": "¿Por qué tantas pymes venden cada vez más y sienten que tienen menos liquidez?\n\nPorque sin conocer tu margen real ni separar el IVA y tus costos fijos, aumentar el volumen solo agranda el descalce de caja. Antes de empujar las ventas, asegúrate de tener tres bases claras: precio que deje utilidad real, IVA separado para el F29 y revisión semanal de tu caja.\n\nContenido educativo y general para emprendedores y pymes en Chile.\n\n#pymeschile #finanzaspyme #flujodecaja #contabilidadchile #emprendedoreschile #CreandoGestion",
       "archivo": "micro_ensayo-vender-mas-no-salva-el-desorden.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_autopsia_numero-ep03-35-margen-sin-caja": {
       "tipo": "video",
@@ -15959,7 +16143,8 @@
       "portada": "salida/autopsia_numero-35-de-margen-y-sin-caja-portada.png",
       "pie": "¿Cómo puede una pyme con 35 % de margen bruto quedarse sin liquidez en un solo mes?\n\nEn este ejemplo ilustrativo con cifras ficticias:\n• Venta facturada a 60 días: $11.900.000 ($10.000.000 neto + $1.900.000 IVA 19 %).\n• Día 20: Debes declarar y pagar el IVA de la factura emitida en tu F29 (-$1.900.000, Art. 64 D.L. 825).\n• Día 30: Pagas costos directos y sueldos (-$6.500.000).\n• Descalce al día 30: -$8.400.000 antes de cobrar un solo peso.\n• Con 50 % de anticipo (+$5.950.000 el día 1), amortiguas el IVA y gran parte de la operación.\n\nContenido educativo y general; revisa tu situación particular y el flujo de caja de tu empresa.\n\n#flujodecaja #margen #capitaldetrabajo #pymeschile #f29 #CreandoGestion",
       "archivo": "autopsia_numero-35-de-margen-y-sin-caja.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_chat_editorial-ep04-no-vendi-f29": {
       "tipo": "video",
@@ -15975,7 +16160,8 @@
       "portada": "salida/chat_editorial-no-vendi-nada-igual-declaro-f29-portada.png",
       "pie": "«Este mes no vendí nada, así que no declaro F29» — es uno de los errores más comunes en pymes y emprendedores en Chile.\n\n• Mientras tengas inicio de actividades afecto a IVA vigente, debes presentar el Formulario 29 «sin movimiento» todos los meses dentro de plazo.\n• No hacerlo expone a la multa del Art. 97 N° 2 del Código Tributario (de 1 UTM a 1 UTA por declaración fuera de plazo sin pago inmediato).\n• Si no vas a operar por un tiempo definitivo, evalúa dar aviso de Término de Giro ante el SII.\n\nContenido educativo y general; revisa tu situación particular y la información vigente en sii.cl.\n\n#f29 #sii #pymeschile #contabilidadchile #impuestoschile #CreandoGestion",
       "archivo": "chat_editorial-no-vendi-nada-igual-declaro-f29.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_cine_corto-sii-observo-3m-gastos": {
       "tipo": "video",
@@ -15991,11 +16177,12 @@
       "portada": "salida/cine_corto-el-sii-me-observo-3-millones-en-gastos-portada.png",
       "pie": "«¡El SII me observó $3 millones en gastos!» — una conversación que pasa todos los meses en estudios contables de Chile (historia ilustrativa).\n\n• Automóviles particulares, station wagons y gastos personales del hogar NO son gastos aceptados de tu pyme (Art. 31 inc. 1° LIR y Art. 23 N° 4 D.L. 825).\n• Si se pasan por la empresa, pueden quedar afectos a la tributación de gasto rechazado del Art. 21 LIR.\n• La salida ordenada: fijar un sueldo empresarial respaldado (Art. 31 N° 6 LIR) y pagar tus gastos personales desde tu cuenta personal.\n\nContenido educativo y general; revisa tu situación particular y la normativa vigente del SII.\n\n#pymeschile #gastosrechazados #sii #contabilidadchile #operacionrenta #CreandoGestion",
       "archivo": "cine_corto-el-sii-me-observo-3-millones-en-gastos.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_stop_motion-costo-contratar-1m-liquido": {
       "tipo": "video",
-      "titulo": "Ofreces .000.000 líquido… mira cuánto cuesta de verdad (Stop-Motion)",
+      "titulo": "Ofreces $1.000.000 líquido… mira cuánto cuesta de verdad (Stop-Motion)",
       "formato": "stop_motion",
       "motor": "remotion",
       "serie": "Stop-Motion · Creando Gestión",
@@ -16007,7 +16194,8 @@
       "portada": "salida/stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve-portada.png",
       "pie": "¿Sabes cuánto le cuesta realmente a tu pyme contratar a alguien por $1.000.000 líquido en Chile?\n\nEjemplo ilustrativo (contrato indefinido, Fonasa 7 %, AFP promedio ~11,44 %, tasa base mutual, sin adicional por siniestralidad):\n• Sueldo líquido que recibe el trabajador: $1.000.000\n• Sueldo bruto imponible necesario (+descuentos legales trabajador): $1.235.000 (+$235.000)\n• Aporte previsional cargo empleador vigente desde agosto 2026 (Ley N° 21.735 + SIS = 3,5 %): +$43.225\n• Seguro de Cesantía AFC empleador indefinido (2,4 %, Ley 19.728) + Mutual base y Ley SANNA (0,93 %, Ley 16.744): +$41.126\n• Costo mensual directo en caja: $1.319.351\n• Si provisionas vacaciones proporcionales y eventual indemnización por años de servicio (referencial +$175.000/mes): ~$1.494.351\n\nContenido educativo y general; las tasas varían según AFP, plan de salud, tipo de contrato y actividad económica. Revisa Previred y normativa vigente.\n\n#remuneraciones #pymeschile #sueldoschile #ley21735 #contabilidadchile #CreandoGestion",
       "archivo": "stop_motion-ofreces-1-000-000-liquido-mira-cuanto-cuesta-de-ve.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "emprendedor"
     },
     "v_manim_3b1b-mito-subir-de-tramo-igc": {
       "tipo": "video",
@@ -16023,7 +16211,8 @@
       "portada": "salida/manim_3b1b-mito-subir-de-tramo-global-complementario-portada.png",
       "pie": "¿Creías que al subir de tramo de impuesto te cobraban la tasa nueva sobre todo tu ingreso anual?\n\nLa geometría de la tabla oficial del Impuesto Global Complementario (Art. 52 LIR · Año Tributario 2026, SII) demuestra por qué no es así:\n\nEjemplo ilustrativo con renta imponible anual de $35.000.000 (tramo marginal del 8 %):\n• Tramo 1 ($0 a $11.265.804 / 13,5 UTA): Exento (0 %) → $0\n• Tramo 2 ($11.265.804 a $25.035.120 / 30 UTA): 4 % sobre $13.769.316 → $550.773\n• Tramo 3 ($25.035.120 a $35.000.000): 8 % solo sobre el excedente de $9.964.880 → $797.190\n• Impuesto total real: $1.347.963 (tasa efectiva real = 3,85 %, no 8 %)\n\n¿Y la «Cantidad a rebajar» de $1.452.037 en la tabla del SII? Es exactamente el área que NO pagaste al 8 % en los dos primeros tramos ($35.000.000 × 8 % − $1.452.037 = $1.347.963).\n\nContenido educativo y general; verifica tu situación particular y los valores oficiales vigentes en sii.cl.\n\n#globalcomplementario #operacionrenta #sii #impuestoschile #contabilidadchile #CreandoGestion",
       "archivo": "manim_3b1b-mito-subir-de-tramo-global-complementario.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "renta"
     },
     "v_manim_3b1b-factura-iva-119": {
       "tipo": "video",
@@ -16039,7 +16228,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/manim_3b1b-factura-iva-19-vs-dividir-119.mp4?v=20261223",
       "portada": "salida/manim_3b1b-factura-iva-19-vs-dividir-119-portada.png",
       "pie": "¿Alguna vez multiplicaste el total de una factura por 19 % para sacar el IVA?\n\nEn Chile el IVA (19 %, Art. 14 D.L. N° 825) se aplica sobre el valor NETO, no sobre el total bruto:\n\nEjemplo ilustrativo con factura total de $1.190.000:\n• Error común ($1.190.000 × 19 %): $226.100 ❌\n• Cálculo correcto (Total = 100 partes neto + 19 partes IVA = 119 partes):\n  – Valor neto: $1.190.000 ÷ 1,19 = $1.000.000\n  – IVA real (19 % del neto): $190.000 (equivale al 15,97 % del total)\n• Diferencia de error en una sola factura: $36.100.\n\nContenido educativo y general; revisa siempre el detalle de tus documentos tributarios electrónicos en el RCV del SII.\n\n#iva #facturaselectronicas #contabilidadchile #f29 #pymeschile #CreandoGestion",
-      "archivo": "manim_3b1b-factura-iva-19-vs-dividir-119.mp4"
+      "archivo": "manim_3b1b-factura-iva-19-vs-dividir-119.mp4",
+      "temaContable": "iva"
     },
     "v_manim_3b1b-contabilidad-balance-prestamo": {
       "tipo": "video",
@@ -16055,7 +16245,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/manim_3b1b-contabilidad-ecuacion-balance-prestamo.mp4?v=20261223",
       "portada": "salida/manim_3b1b-contabilidad-ecuacion-balance-prestamo-portada.png",
       "pie": "¿Por qué un préstamo bancario de $10.000.000 sube tu saldo en la cuenta pero NO hace crecer tu patrimonio?\n\nLa ecuación contable fundamental (Activo = Pasivo + Patrimonio) lo muestra al instante con este ejemplo ilustrativo:\n• Inicio: Activo $15M (Caja $5M + Equipos $10M) = Pasivo $3M + Patrimonio $12M.\n• Pides préstamo de $10M: Activo sube a $25M y Pasivo sube a $13M → Patrimonio sigue igual en $12M ($0 de ganancia).\n• Vendes mercadería en $10M cuyo costo era $6M: Activo neto sube +$4M (a $29M) → recién aquí tu Patrimonio crece +$4M (a $16M).\n\nContenido educativo y general de contabilidad financiera.\n\n#contabilidad #partidadoble #balancegeneral #pymeschile #finanzaspyme #CreandoGestion",
-      "archivo": "manim_3b1b-contabilidad-ecuacion-balance-prestamo.mp4"
+      "archivo": "manim_3b1b-contabilidad-ecuacion-balance-prestamo.mp4",
+      "temaContable": "sii"
     },
     "v_manim_3b1b-margen-vs-markup-30": {
       "tipo": "video",
@@ -16071,7 +16262,8 @@
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/manim_3b1b-margen-vs-markup-30-por-ciento.mp4?v=20261223",
       "portada": "salida/manim_3b1b-margen-vs-markup-30-por-ciento-portada.png",
       "pie": "¿Creías que multiplicar tu costo por 1,30 te dejaba un 30 % de margen?\n\nMira la geometría de un ejemplo ilustrativo con costo neto de $10.000:\n• Recargo (Markup) del 30 %: $10.000 × 1,30 = $13.000 → ganancia $3.000 ÷ $13.000 = 23,08 % de margen real.\n• Margen real del 30 %: $10.000 ÷ (1 − 0,30) = $10.000 ÷ 0,70 = $14.286 → ganancia $4.286 ÷ $14.286 = 30,0 %.\n• Diferencia por unidad: $1.286. En 1.000 unidades al mes son $1.286.000 menos en caja.\n\nContenido educativo y general sobre fijación de precios y finanzas pyme.\n\n#margen #preciospyme #finanzaschile #contabilidadchile #pymeschile #CreandoGestion",
-      "archivo": "manim_3b1b-margen-vs-markup-30-por-ciento.mp4"
+      "archivo": "manim_3b1b-margen-vs-markup-30-por-ciento.mp4",
+      "temaContable": "caja"
     },
     "v_maqueta_viva-vendiste-100k-cafeteria": {
       "tipo": "video",
@@ -16087,7 +16279,8 @@
       "portada": "salida/maqueta_viva-vendiste-100-000-hoy-en-tu-cafeteria-cuanto-es-de--portada.png",
       "pie": "Imagina que hoy abriste tu cafetería y vendiste $100.000. ¿Cuánto de ese dinero es de verdad tuyo?\n\nExplicado en simple (ejemplo ilustrativo de un día de ventas):\n• Venta total del día en caja: $100.000\n• 1. Sobre del SII (IVA que pagaron tus clientes): −$16.000 (exacto $15.966 = 15,97 % del total con IVA 19 % sobre el neto, Art. 14 D.L. N° 825; a fin de mes le descuentas el IVA de tus compras con factura).\n• 2. Volver a comprar café, leche y vasos: −$34.000\n• 3. Parte diaria de arriendo, luz y equipo: −$30.000\n• Lo que de verdad te queda libre: $20.000\n\nRegla simple para no quedarte sin dinero a fin de mes: separa desde el día uno lo que es del SII, lo que es del negocio y lo que es tuyo.\n\nContenido educativo y general; los porcentajes cambian según tu rubro y costos reales.\n\n#emprendedoreschile #finanzasensimple #pymeschile #iva #contabilidadchile #CreandoGestion",
       "archivo": "maqueta_viva-vendiste-100-000-hoy-en-tu-cafeteria-cuanto-es-de-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_traductor_simple-que-es-el-ppm": {
       "tipo": "video",
@@ -16103,7 +16296,8 @@
       "portada": "salida/traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple-portada.png",
       "pie": "¿Ves la sigla PPM todos los meses y nadie te la explicó en simple?\n\nEn 30 segundos, sin palabras enredadas:\n• PPM (Pago Provisional Mensual) NO es un impuesto extra: es una alcancía mensual donde vas adelantando un pequeño porcentaje de tus ventas para la Operación Renta de abril.\n• Ejemplo ilustrativo (Pyme Pro Pyme General, ventas netas del mes $1.000.000): con la rebaja transitoria vigente en 2025–2027 (0,125 % en lugar de 0,25 %, Art. 25 Ley N° 21.755 y Circular SII N° 53/2025), apartas $1.250 ese mes.\n• Cuando llega abril: si te toca pagar impuesto a la renta, se descuenta lo que ya ahorraste; y si ahorraste de más, se solicita devolución.\n\nContenido educativo y general; la tasa de PPM puede variar según tus ingresos del año anterior y tu régimen tributario.\n\n#ppm #emprendedoreschile #contabilidadensimple #sii #f29 #CreandoGestion",
       "archivo": "traductor_simple-que-es-el-ppm-explicado-en-30-segundos-en-simple.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "renta"
     },
     "v_collage_papel-boleta-o-factura": {
       "tipo": "video",
@@ -16119,7 +16313,8 @@
       "portada": "salida/collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim-portada.png",
       "pie": "¿Compras cosas para tu negocio y pides boleta en la caja? Mira cuánto dinero estás dejando sobre la mesa.\n\nExplicado en simple con una compra de $119.000 ($100.000 producto + $19.000 IVA 19 %):\n• Si pides BOLETA: pagaste $19.000 de IVA, pero no puedes descontarlos del IVA que declaras a fin de mes.\n• Si pides FACTURA con el RUT de tu empresa: esos $19.000 se descuentan de tu IVA mensual (crédito fiscal) y los $100.000 quedan respaldados como gasto real de tu negocio.\n• En 10 compras iguales al mes, son $190.000 de diferencia.\n• Regla de oro: pide factura solo por compras reales de tu giro (insumos, mercadería, herramientas), nunca por gastos personales.\n\nMarco legal de referencia: Art. 23 N° 1 y Art. 25 D.L. N° 825 (Ley del IVA); Art. 31 y Art. 14 D N° 3 LIR. Contenido educativo y general.\n\n#boletaofactura #ivachile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "collage_papel-boleta-o-factura-al-comprar-para-tu-negocio-en-sim.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_elige_3s-transferencia-boleta": {
       "tipo": "video",
@@ -16135,7 +16330,8 @@
       "portada": "salida/elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e-portada.png",
       "pie": "Reto en 3 segundos: vendiste un producto de tu negocio y te pagaron $50.000 por transferencia a tu cuenta personal. ¿Tienes que dar boleta?\n\nRespuesta correcta: B — Sí, siempre.\n• La obligación de emitir boleta o factura electrónica no depende del medio de pago (efectivo, tarjeta o transferencia) ni de si el cliente la pide (Art. 52 y 53 D.L. N° 825).\n• Además, los bancos informan al SII las cuentas que reciben más de 50 transferencias en un mes o 100 en 6 meses de personas distintas (Art. 85 ter Código Tributario, Ley N° 21.713).\n• Consejo simple: usa una cuenta separada para tu negocio y respalda todas tus ventas.\n\nContenido educativo y general.\n\n#transferencias #boletaelectronica #emprendedoreschile #sii #pymeschile #CreandoGestion",
       "archivo": "elige_3s-te-transfirieron-50-000-por-una-venta-das-boleta-e.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_lupa_documento-liquidacion-sueldo": {
       "tipo": "video",
@@ -16151,7 +16347,8 @@
       "portada": "salida/lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos--portada.png",
       "pie": "¿Te pasan tu liquidación de sueldo y solo miras el número final? Aquí tienes las 3 partes que de verdad importan, explicadas en simple.\n\nEjemplo ilustrativo con sueldo imponible de $1.000.000 (contrato indefinido):\n• 1. Total Imponible ($1.000.000): tu sueldo antes de descuentos; es la base para cotizaciones, licencias médicas y vacaciones.\n• 2. Descuentos legales (−$190.400): AFP referencia 11,44 % (−$114.400), Fonasa 7 % (−$70.000) y Seguro de Cesantía 0,6 % (−$6.000). No es dinero que se quede la empresa: debe declararlo y pagarlo a tu nombre.\n• 3. Sueldo Líquido ($809.600): el dinero que efectivamente llega a tu cuenta bancaria (en este ejemplo, base tributable bajo tramo exento de Impuesto Único).\n\nMarco legal de referencia: Art. 54 y Art. 58 Código del Trabajo, D.L. N° 3.500 y Ley N° 19.728. Contenido educativo y general; los porcentajes de AFP y salud pueden variar según tu institución.\n\n#liquidaciondesueldo #sueldochile #emprendedoreschile #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "lupa_documento-como-leer-tu-liquidacion-de-sueldo-en-30-segundos-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "laboral"
     },
     "v_gemelos_mes-dos-tiendas-mismas-ventas": {
       "tipo": "video",
@@ -16167,7 +16364,8 @@
       "portada": "salida/gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin--portada.png",
       "pie": "Dos negocios venden exactamente lo mismo en el mes ($5.950.000 con IVA). ¿Por qué uno termina en rojo el día 20 y el otro con sueldo pagado y ahorro?\n\nEl ejemplo paso a paso:\n• Ventas del mes: $5.000.000 neto + $950.000 IVA (19 %) = $5.950.000.\n• Insumos con factura: $2.000.000 neto + $380.000 IVA = $2.380.000.\n• Gastos fijos (arriendo/servicios): $1.500.000.\n• IVA neto a pagar en F29: $950.000 − $380.000 = $570.000.\n• Local A mezcla todo, gasta $2.000.000 creyendo que es ganancia y el día 20 le faltan $500.000.\n• Local B aparta los $570.000 de IVA, se paga un sueldo fijo de $1.200.000, cumple al día y ahorra $300.000.\n\nMarco legal de referencia: Art. 23 y Art. 64 D.L. N° 825 (crédito fiscal y declaración mensual F29). Contenido educativo y general.\n\n#flujodecaja #emprendedoreschile #pymeschile #f29 #finanzasensimple #CreandoGestion",
       "archivo": "gemelos_mes-dos-tiendas-venden-lo-mismo-por-que-una-queda-sin-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_mapa_fechas-4-fechas-clave-pyme": {
       "tipo": "video",
@@ -16183,7 +16381,8 @@
       "portada": "salida/mapa_fechas-las-4-fechas-que-mas-multas-generan-a-una-pyme-en--portada.png",
       "pie": "Casi todas las multas a una pyme en Chile nacen por olvidar una de estas 4 fechas clave.\n\nEl mapa completo en simple:\n• Día 10 al 13 de cada mes — Cotizaciones en Previred: plazo legal día 10; hasta el día 13 (13:45 h) pagando electrónicamente (Art. 19 D.L. N° 3.500 y Ley N° 17.322).\n• Día 12 al 20 de cada mes — Formulario 29 (IVA y PPM): plazo hasta el 20 para facturadores electrónicos que declaran por internet; aplica incluso sin movimiento (Art. 64 D.L. N° 825).\n• Marzo — Declaraciones Juradas (DJ): resúmenes anuales de sueldos, honorarios y retiros según calendario anual SII.\n• Abril — Operación Renta (F22): cierre anual hasta el 30 de abril (Art. 69 LIR).\n\nContenido educativo y general; revisa siempre el calendario oficial vigente del SII cuando un vencimiento cae en fin de semana o feriado.\n\n#calendariotributario #pymeschile #f29 #previred #operacionrenta #CreandoGestion",
       "archivo": "mapa_fechas-las-4-fechas-que-mas-multas-generan-a-una-pyme-en-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_mito_roto-f29-sin-movimiento": {
       "tipo": "video",
@@ -16199,7 +16398,8 @@
       "portada": "salida/mito_roto-no-vendi-nada-este-mes-asi-que-no-declaro-f29-mito-portada.png",
       "pie": "Mito roto en 20 segundos: «No vendí nada este mes, así que no tengo que declarar el F29».\n\n¡Falso!\n• Si tu negocio tiene Inicio de Actividades afecto a IVA, debes declarar el Formulario 29 todos los meses, incluso con $0 en ventas y $0 en compras (declaración «Sin Movimiento» en el portal del SII).\n• Declararlo a tiempo toma menos de 1 minuto y cuesta $0.\n• No declararlo expone a multa por atraso desde 1 UTM (aprox. $69.000 de referencia).\n\nMarco legal de referencia: Art. 64 D.L. N° 825 y Art. 97 N° 1 inciso 1° Código Tributario. Contenido educativo y general.\n\n#f29 #mitoroto #pymeschile #sii #emprendedoreschile #CreandoGestion",
       "archivo": "mito_roto-no-vendi-nada-este-mes-asi-que-no-declaro-f29-mito.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_calculadora_simple-boleta-500-mil-2026": {
       "tipo": "video",
@@ -16215,7 +16415,8 @@
       "portada": "salida/calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor-portada.png",
       "pie": "¿Quieres recibir $500.000 líquidos en tu boleta de honorarios 2026? No multipliques por 1,1525.\n\nLa cuenta exacta paso a paso (tasa de retención 2026: 15,25 %):\n• Error común ($500.000 × 1,1525 = $576.250): al descontar 15,25 % (−$87.878) te llegan solo $488.372. Pierdes $11.628 en una sola boleta.\n• Cuenta exacta ($500.000 ÷ 0,8475 = $589.971): al descontar 15,25 % (−$89.971) recibes exactos $500.000 líquidos.\n• ¿Por qué 0,8475? Porque 100 % − 15,25 % = 84,75 % es la parte que llega a tu cuenta.\n\nMarco legal de referencia: aumento gradual de retención de honorarios Ley N° 21.133 (15,25 % en 2026; 16 % en 2027; 17 % en 2028). Contenido educativo y general.\n\n#boletadehonorarios #retencion2026 #independienteschile #finanzasensimple #sii #CreandoGestion",
       "archivo": "calculadora_simple-como-cobrar-500-000-liquidos-en-tu-boleta-de-honor.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "honorarios"
     },
     "v_sabias_que-50-transferencias-banco-sii": {
       "tipo": "video",
@@ -16231,7 +16432,8 @@
       "portada": "salida/sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas--portada.png",
       "pie": "¿Sabías que tu banco informa al SII si recibes más de 50 transferencias de personas distintas en un mismo mes?\n\nLa regla en simple (vigente en Chile):\n• Se activa si recibes más de 50 abonos de 50 personas distintas en un día, semana o mes, o al menos 100 abonos de 100 personas distintas en un semestre (sumando todas tus cuentas en ese banco).\n• El reporte es semestral (en julio y enero) e incluye tu RUT, cuenta, cantidad de abonos y monto total agregado. NO incluye quién te transfirió ni por qué, y NO cuentan transferencias entre tus propias cuentas.\n• Ojo: el reporte NO es un impuesto ni una multa automática. Aportes familiares o cuotas de curso no pagan impuestos; si el dinero viene de ventas o servicios habituales, corresponde formalizar y emitir boleta.\n\nMarco legal de referencia: Art. 85 ter del Código Tributario (Ley N° 21.713) y Circular SII N° 2 de 2025. Contenido educativo y general.\n\n#sabiasque #50transferencias #sii #emprendedoreschile #finanzasensimple #CreandoGestion",
       "archivo": "sabias_que-sabias-que-tu-banco-informa-al-sii-si-recibes-mas-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_tips_simples-3-tips-iva-pyme": {
       "tipo": "video",
@@ -16247,7 +16449,8 @@
       "portada": "salida/tips_simples-3-tips-para-no-pagar-iva-de-mas-cada-mes-en-tu-neg-portada.png",
       "pie": "3 tips simples para no pagar IVA de más cada mes en tu negocio:\n\n1. Pide siempre factura (no boleta) en las compras de tu giro: la boleta no da derecho a crédito fiscal; la factura electrónica de gastos necesarios para tu actividad sí descuenta IVA.\n2. Revisa tu Registro de Compras antes del día 20: comprueba que estén todas tus facturas y da acuse de recibo a las facturas a crédito para aprovechar ese IVA en el mes correspondiente.\n3. Separa el 19 % apenas cobras: de cada $119.000 con IVA, $100.000 son de tu negocio y $19.000 pertenecen al Fisco. Si los apartas el mismo día, el 20 nunca te desordena la caja.\n\nMarco legal de referencia: Art. 23 D.L. N° 825, Ley N° 19.983 (acuse de recibo) y Registro de Compras y Ventas SII. Contenido educativo y general.\n\n#3tips #iva #f29 #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "tips_simples-3-tips-para-no-pagar-iva-de-mas-cada-mes-en-tu-neg.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_versus_simple-boleta-vs-empresa": {
       "tipo": "video",
@@ -16263,7 +16466,8 @@
       "portada": "salida/versus_simple-boleta-de-honorarios-vs-empresa-spa-eirl-cual-te-c-portada.png",
       "pie": "Boleta de Honorarios vs Empresa (SpA / EIRL): ¿cuál te conviene según tu etapa?\n\nDuelo en 3 rounds (en simple):\n• Round 1 (Rapidez): la boleta se activa en minutos en el SII y sin F29 mensual; la empresa requiere formalización y declaraciones mensuales.\n• Round 2 (Ventas y gastos): la boleta es solo para servicios personales (retención 15,25 % en 2026); la empresa permite vender productos y servicios, facturar y descontar gastos reales e IVA.\n• Round 3 (Protección): la empresa separa tu patrimonio personal del negocio.\n\nVeredicto: parte con boleta si prestas servicios solo y con pocos gastos; crea empresa si vendes productos, facturas, tienes gastos importantes o buscas proteger tus bienes.\n\nMarco legal de referencia: Art. 42 N° 2 y Art. 14 D LIR, Ley N° 21.133 (retención 15,25 % en 2026) y Ley N° 20.659 (Tu Empresa en un Día). Contenido educativo y general.\n\n#versus #boletadehonorarios #crearempresa #spa #pymeschile #CreandoGestion",
       "archivo": "versus_simple-boleta-de-honorarios-vs-empresa-spa-eirl-cual-te-c.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "honorarios"
     },
     "v_pregunta_real-sueldo-empresarial": {
       "tipo": "video",
@@ -16279,7 +16483,8 @@
       "portada": "salida/pregunta_real-puedo-pagarme-un-sueldo-si-soy-el-dueno-de-mi-empr-portada.png",
       "pie": "El Contador Responde: ¿puedo pagarme un sueldo fijo si soy el dueño de mi propia empresa?\n\n¡Sí! Se llama sueldo empresarial y te ayuda por partida doble:\n• Entra como gasto aceptado de tu empresa (baja la base sobre la cual tributa el negocio).\n• Separa tu bolsillo personal de la caja de la empresa y te permite acreditar ingresos.\n\nSolo cumple estas 3 condiciones clave:\n1. Trabajar efectivamente en la empresa.\n2. Fijar un monto razonable acorde al mercado y al tamaño de tu negocio.\n3. Emitir liquidación y pagar cotizaciones previsionales y de salud al día.\n\nDato clave: el tramo exento del Impuesto Único de Segunda Categoría llega hasta 13,5 UTM mensuales (aprox. $930.000 de referencia).\n\nMarco legal de referencia: Art. 31 N° 6 inciso 3° LIR (Ley N° 21.210). Contenido educativo y general.\n\n#sueldoempresarial #elcontadorresponde #pymeschile #finanzasensimple #sii #CreandoGestion",
       "archivo": "pregunta_real-puedo-pagarme-un-sueldo-si-soy-el-dueno-de-mi-empr.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "laboral"
     },
     "v_costo_error-no-dar-boleta-10k": {
       "tipo": "video",
@@ -16295,7 +16500,8 @@
       "portada": "salida/costo_error-cuanto-cuesta-no-dar-boleta-en-una-venta-de-10-000-portada.png",
       "pie": "¿Cuánto cuesta NO dar boleta en una venta de $10.000 en Chile?\n\nLa cuenta real del error:\n• El IVA de una venta de $10.000 es apenas $1.597.\n• Sin embargo, no emitir boleta se sanciona con multa del 50 % al 500 % de la operación, con un piso mínimo de 2 UTM (aprox. $144.000 de referencia en 2026) — cerca de 90 veces ese monto.\n• Además, la ley contempla clausura temporal del establecimiento de hasta 20 días (sin poder vender ni emitir documentos, mientras arriendos y sueldos siguen corriendo).\n\nEscudo en 10 segundos: emite boleta o comprobante electrónico en todas tus ventas (efectivo, tarjeta o transferencia) y mantén un plan de contingencia si se cae internet.\n\nMarco legal de referencia: Art. 97 N° 10 del Código Tributario (Ley N° 21.713) y Circular SII N° 33 de 2025. Contenido educativo y general.\n\n#cuantocuestaelerror #boletaelectronica #multasii #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "costo_error-cuanto-cuesta-no-dar-boleta-en-una-venta-de-10-000.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_desglose_precio-cafe-3500": {
       "tipo": "video",
@@ -16311,7 +16517,8 @@
       "portada": "salida/desglose_precio-por-que-un-cafe-cuesta-3-500-desglose-real-de-una--portada.png",
       "pie": "¿Por qué un café cuesta $3.500? Desglose real de una venta (100 % exacto):\n\nCuando un cliente paga $3.500 en boleta, así se divide cada peso (ejemplo referencial PyME):\n• IVA 19 % (exacto): $559 (16 %) — dinero del Estado ($3.500 ÷ 1,19 = $2.941 neto).\n• Insumos directos (café, leche, vaso, tapa): $950 (27 %).\n• Gastos del local y operación (arriendo, sueldos, luz, comisiones de tarjeta, impuestos): $1.591 (46 %).\n• Ganancia real del dueño: $400 (11 %).\n\nTotal: $559 + $950 + $1.591 + $400 = $3.500 exactos.\n\nAplica a cualquier rubro (panaderías, peluquerías, talleres, tiendas online): nunca fijes precios mirando solo cuánto cuesta el insumo.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; estructura de costos y margen referenciales ilustrativos. Contenido educativo y general.\n\n#desglosedelprecio #costos #margen #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "desglose_precio-por-que-un-cafe-cuesta-3-500-desglose-real-de-una-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_semaforo_sii-4-gastos": {
       "tipo": "video",
@@ -16327,7 +16534,8 @@
       "portada": "salida/semaforo_sii-escaner-de-gastos-estos-4-gastos-pasan-el-filtro-o-portada.png",
       "pie": "Escáner de Gastos: ¿estos 4 gastos pasan el filtro de tu empresa o el SII te los rechaza?\n\n✅ ACEPTADO (Pasa el filtro):\n• Notebook, insumos o herramientas de trabajo con factura a nombre de tu empresa y ligados a tu giro.\n\n⚠️ CON CONDICIÓN (Depende del respaldo):\n• Celular, internet o almuerzo con un cliente: solo corresponde la proporción vinculada al negocio y debidamente acreditada.\n\n❌ RECHAZADO (No entra como gasto):\n• Supermercado familiar, ropa de uso diario o gustos personales (aunque pidas factura con el RUT de la empresa).\n• Pagos sin documento tributario ni respaldo fehaciente.\n\nOjo: los gastos rechazados pueden quedar afectos al impuesto único del 40 % (o agregarse al Global Complementario del dueño con recargo del 10 %, según el caso).\n\nChecklist rápido en 10 segundos antes de pasar la tarjeta de la empresa:\n1. ¿Ayuda a generar ventas o mantener tu giro?\n2. ¿Tiene factura o respaldo formal a nombre de la empresa?\n3. ¿Es 100 % del negocio y no personal?\n\nMarco legal de referencia: Art. 31 inciso 1° LIR (Ley N° 21.210) y Art. 21 LIR. Contenido educativo y general.\n\n#escanerdegastos #gastosrechazados #pymeschile #contabilidadensimple #sii #CreandoGestion",
       "archivo": "semaforo_sii-escaner-de-gastos-estos-4-gastos-pasan-el-filtro-o.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_timbre_sii-3-decisiones-pyme": {
       "tipo": "video",
@@ -16343,11 +16551,12 @@
       "portada": "salida/timbre_sii-timbre-del-contador-3-decisiones-de-pyme-en-45-seg-portada.png",
       "pie": "Timbre del Contador: 3 decisiones súper comunes de PyME bajo el sello (¿Aprobado, Depende o Rechazado?)\n\n❌ CASO 1 — RECHAZADO:\nCobrar las ventas de tu empresa en tu cuenta personal. Mezcla tus finanzas, dificulta la conciliación bancaria y puede levantar alertas de abonos (Art. 85 ter Código Tributario). Solución: cuenta exclusiva para la empresa.\n\n⚠️ CASO 2 — DEPENDE:\nComprar un auto a nombre de tu empresa. Los automóviles y station wagons en general NO dan derecho a gasto ni crédito fiscal de IVA (Art. 31 LIR y Art. 23 N° 4 D.L. N° 825), salvo giros específicos o autorización expresa. Sí califican vehículos utilitarios de trabajo (camionetas cabina simple, furgones) vinculados al giro.\n\n✅ CASO 3 — APROBADO:\nPagar software de gestión, herramientas digitales o capacitación relacionada con el giro. Con factura o respaldo formal a nombre de la empresa, entra como gasto aceptado.\n\nMarco legal de referencia: Art. 31 inc. 1° LIR, Art. 23 N° 4 D.L. N° 825 y Art. 85 ter Código Tributario (Ley N° 21.713). Contenido educativo y general.\n\n#timbredelcontador #pymeschile #contabilidadensimple #finanzaspyme #sii #CreandoGestion",
       "archivo": "timbre_sii-timbre-del-contador-3-decisiones-de-pyme-en-45-seg.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "emprendedor"
     },
     "v_viaje_billete-venta-1190000": {
       "tipo": "video",
-      "titulo": "Los 5 sobres de una venta de .190.000 en tu PyME",
+      "titulo": "Los 5 sobres de una venta de $1.190.000 en tu PyME",
       "formato": "viaje_billete",
       "motor": "remotion",
       "serie": "Los 5 Sobres de tu Venta · En Simple",
@@ -16359,7 +16568,8 @@
       "portada": "salida/viaje_billete-los-5-sobres-de-una-venta-de-1-190-000-en-tu-pyme-portada.png",
       "pie": "Los 5 sobres de una venta de $1.190.000 en tu PyME — ¿cuánto dinero es realmente tuyo?\n\nCuando te pagan $1.190.000 (IVA incluido), separa ese dinero en 5 sobres claros (ejemplo referencial PyME):\n• Sobre 1 — IVA 19 % (exacto): $190.000 (16 % del total) → dinero recaudado para el F29 (se compensa con el IVA crédito de tus compras con factura).\n• Sobre 2 — Proveedores e insumos: $450.000 (38 %) → reponer mercadería y materiales.\n• Sobre 3 — Gastos fijos y operación: $350.000 (29 %) → arriendo, sueldos, luz, comisiones POS.\n• Sobre 4 — Impuestos y reserva: $50.000 (4 %) → PPM y colchón para Operación Renta.\n• Sobre 5 — Ganancia libre real: $150.000 (~13 %) → lo que sí puedes retirar o reinvertir con tranquilidad.\n\nRegla de oro: antes de gastar un peso de lo que entra al banco, repártelo en tus 5 sobres.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; estructura de costos y margen meramente ilustrativa. Contenido educativo y general.\n\n#los5sobres #flujodecaja #pymeschile #finanzasensimple #iva #CreandoGestion",
       "archivo": "viaje_billete-los-5-sobres-de-una-venta-de-1-190-000-en-tu-pyme.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_termometro_riesgo-senales-sii": {
       "tipo": "video",
@@ -16375,7 +16585,8 @@
       "portada": "salida/termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii--portada.png",
       "pie": "Termómetro de Riesgo PyME: las señales que encienden alertas automáticas ante el SII y cómo volver a zona verde:\n\n🟡 Señal 1 — Compras ajenas a tu giro con factura empresa: riesgo de rechazo de crédito IVA (Art. 23 N° 1 D.L. N° 825) y gasto rechazado (Art. 21 LIR).\n🟠 Señal 2 — Ingresos bancarios que no cuadran con tus ventas declaradas: los bancos informan abonos según la normativa vigente (Art. 85 ter Código Tributario, Ley N° 21.713).\n🔴 Señal 3 — Meses sin declarar F29 (incluso sin movimiento) o créditos de IVA sin respaldo documental.\n\n🟢 Cómo bajar el termómetro a zona segura en 3 hábitos mensuales:\n1. Concilia tu cuenta bancaria contra tus boletas y facturas emitidas.\n2. Revisa tu Registro de Compras y Ventas (RCV) antes de enviar el F29.\n3. Declara siempre dentro de plazo, incluso sin movimiento.\n\nMarco legal de referencia: Art. 23 N° 1 D.L. N° 825, Art. 21 y 31 LIR, Art. 85 ter y Art. 97 del Código Tributario. Contenido educativo y general.\n\n#termometroderiesgo #alertapyme #sii #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "termometro_riesgo-termometro-de-riesgo-3-senales-que-alertan-al-sii-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_simulador_palanca-descuento-10": {
       "tipo": "video",
@@ -16391,7 +16602,8 @@
       "portada": "salida/simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d-portada.png",
       "pie": "Simulador ¿Y si…?: ¿qué pasa realmente en tu ganancia cuando haces un 10 % de descuento?\n\nPartamos de un ejemplo simple (valores netos, sin IVA):\n• Precio base: $10.000 | Costo total: $8.000 | Ganancia: $2.000 (20 % de margen).\n\n🔴 Si bajas el precio 10 % ($9.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia cae de $2.000 a $1.000 (−50 %).\n• Para ganar lo mismo que antes, necesitas vender el DOBLE (+100 % más unidades).\n\n🟢 Si agregas valor y subes el precio 10 % ($11.000):\n• Tus costos siguen siendo $8.000.\n• Tu ganancia salta de $2.000 a $3.000 (+50 % más utilidad por unidad).\n\nRegla de oro: un descuento pequeño jamás sale de tus costos — sale 100 % directo de tu utilidad.\n\nNota: ejemplo financiero ilustrativo con costos constantes en montos netos. Contenido educativo y general.\n\n#simuladorfinanciero #margen #precios #pymeschile #finanzasensimple #CreandoGestion",
       "archivo": "simulador_palanca-simulador-y-si-el-impacto-real-de-hacer-un-10-de-d.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_rutina_reloj-checklist-pro-viernes": {
       "tipo": "video",
@@ -16407,7 +16619,8 @@
       "portada": "salida/rutina_reloj-checklist-pro-de-los-viernes-4-puntos-para-tener-t-portada.png",
       "pie": "Checklist Pro de los viernes para mantener tu PyME ordenada todo el año:\n\n✅ #1 Ventas y boletas: revisa tus abonos bancarios de la semana y confirma que cada venta tenga su boleta o factura emitida.\n✅ #2 Compras y RCV: revisa tus facturas recibidas en el Registro de Compras y Ventas del SII, verifica que sean del giro y guarda respaldos.\n✅ #3 Apartar el IVA: calcula una estimación rápida de tu IVA semanal y sepáralo de tu caja libre para no sufrir el día 20.\n✅ #4 Cobros y agenda: recuerda facturas pendientes a clientes y anota los pagos fijos de la próxima semana (arriendo, sueldos, cotizaciones, proveedores).\n\nUn checklist corto y constante vale más que un maratón estresante a fin de mes.\n\nContenido educativo y general de orden administrativo PyME.\n\n#checklistpyme #ordenfinanciero #f29 #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "rutina_reloj-checklist-pro-de-los-viernes-4-puntos-para-tener-t.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_caso_3_actos-6-millones-casi-quiebra": {
       "tipo": "video",
@@ -16423,7 +16636,8 @@
       "portada": "salida/caso_3_actos-vendia-6-millones-al-mes-y-casi-quiebra-historia-e-portada.png",
       "pie": "Vendía $6.000.000 al mes… y estuvo a un paso de cerrar. Historia de una PyME en 3 actos (caso ilustrativo):\n\n🔵 Acto 1 — El espejismo: local lleno y ventas creciendo, pero usando una sola cuenta para todo y sin apartar el IVA.\n🔴 Acto 2 — La crisis: llegó el día 20 con $4.950.000 entre IVA, proveedores y arriendo, y solo $380.000 disponibles en banco.\n🟢 Acto 3 — El giro: sin vender un peso más, separó cuenta personal y PyME, apartó el IVA cada viernes y se fijó un sueldo. En 90 días recuperó el control y vio $1.050.000 de utilidad real.\n\nMoraleja: no quiebras por vender poco — quiebras por no ver dónde se va tu dinero.\n\nNota: caso educativo ilustrativo con cifras de ejemplo (F29 mensual, D.L. N° 825). Contenido general.\n\n#historiaen3actos #flujodecaja #pymeschile #ordenfinanciero #finanzasensimple #CreandoGestion",
       "archivo": "caso_3_actos-vendia-6-millones-al-mes-y-casi-quiebra-historia-e.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_podio_top-3-errores-impuestos": {
       "tipo": "video",
@@ -16439,7 +16653,8 @@
       "portada": "salida/podio_top-top-3-errores-que-te-hacen-pagar-impuestos-de-mas--portada.png",
       "pie": "Top 3 errores que te hacen pagar impuestos de más en tu PyME (cuenta regresiva):\n\n🥉 #3 Comprar insumos con boleta común: si es una compra del giro y no pides factura con el RUT de tu PyME, pierdes el 19 % de IVA crédito fiscal.\n🥈 #2 Dejar fuera los gastos chicos del mes: envíos, comisiones, insumos y herramientas del negocio sin respaldo inflan tu utilidad tributaria en Operación Renta.\n🥇 #1 Mezclar tu cuenta personal con la de tu PyME: hace imposible distinguir gastos del giro, deja deducciones fuera y eleva el riesgo de observaciones del SII.\n\nRegla simple: cuenta exclusiva PyME + respaldo de cada gasto del giro + factura con tu RUT.\n\nReferencia general: Art. 23 D.L. N° 825 (IVA 19 %) y Art. 31 LIR (gastos necesarios). Contenido educativo y general.\n\n#top3pyme #impuestoschile #iva #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "podio_top-top-3-errores-que-te-hacen-pagar-impuestos-de-mas-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_mapa_camino-contrato-o-boleta": {
       "tipo": "video",
@@ -16455,7 +16670,8 @@
       "portada": "salida/mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr-portada.png",
       "pie": "¿Contrato de Trabajo o Boleta de Honorarios en tu PyME? Resuélvelo con este árbol de 3 preguntas:\n\n1️⃣ ¿Tiene horario fijo y jefatura directa?\n• SÍ → Contrato de Trabajo (existe subordinación y dependencia).\n• NO → Pasa a la pregunta 2.\n\n2️⃣ ¿Cubre un puesto permanente todos los meses en tu equipo?\n• SÍ → Contrato de Trabajo.\n• NO → Pasa a la pregunta 3.\n\n3️⃣ ¿Entrega un servicio puntual por proyecto, con horario libre y herramientas propias?\n• SÍ → Boleta de Honorarios.\n• NO → Contrato de Trabajo.\n\nRegla clave: en Chile manda la realidad de cómo trabaja la persona, no el papel que firmen.\n\nReferencia general: Art. 7 y Art. 8 del Código del Trabajo de Chile. Contenido educativo y general.\n\n#contratodetrabajo #boletadehonorarios #pymeschile #laboralchile #contabilidadensimple #CreandoGestion",
       "archivo": "mapa_camino-contrato-de-trabajo-o-boleta-de-honorarios-descubr.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "honorarios"
     },
     "v_chat_real-transferencia-boleta": {
       "tipo": "video",
@@ -16471,7 +16687,8 @@
       "portada": "salida/chat_real-me-transfirieron-a-mi-cuenta-personal-por-una-vent-portada.png",
       "pie": "Me transfirieron $80.000 a mi cuenta personal por una venta… ¿debo dar boleta igual?\n\nLa respuesta corta: SÍ, siempre. El medio de pago (efectivo, tarjeta o transferencia) no cambia tu obligación tributaria.\n\n• Ejemplo real: en una venta de $80.000 (IVA incluido), $67.227 son neto y $12.773 corresponden a IVA (19 % exacto).\n• Aviso bancario al SII: los bancos informan cuando recibes más de 50 transferencias de personas distintas en un mes o más de 100 en 6 meses (Art. 85 ter Código Tributario, Ley N° 21.713).\n• Sanción por no emitir boleta: multa de 50 % a 500 % del monto de la operación (mínimo 2 UTM) y clausura de hasta 20 días (Art. 97 N° 10 Código Tributario).\n\n3 pasos simples: emite boleta el mismo día, separa la cuenta del negocio de tu cuenta personal y respalda cada transferencia.\n\nMarco legal de referencia: Art. 52 y 53 D.L. N° 825; Art. 85 ter y Art. 97 N° 10 Código Tributario. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#chatreal #boletaelectronica #transferencias #sii #pymeschile #CreandoGestion",
       "archivo": "chat_real-me-transfirieron-a-mi-cuenta-personal-por-una-vent.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_en_facil-como-funciona-iva": {
       "tipo": "video",
@@ -16487,7 +16704,8 @@
       "portada": "salida/en_facil-como-funciona-el-iva-te-lo-explico-en-facil-portada.png",
       "pie": "¿Cómo funciona el IVA en tu negocio? Explicado en fácil:\n\n1. Cuando vendes $119.000 (IVA incluido): $100.000 son de tu negocio y $19.000 son IVA que cobraste para el Estado.\n2. Cuando compras insumos del giro con factura por $59.500: $50.000 son neto y $9.500 son IVA que queda a tu favor.\n3. A fin de mes en tu F29 solo pagas la diferencia: $19.000 − $9.500 = $9.500.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; débito y crédito fiscal Art. 20 y Art. 23 D.L. N° 825. Montos ilustrativos. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#teloexplicoenfacil #iva #pymeschile #f29 #contabilidadensimple #CreandoGestion",
       "archivo": "en_facil-como-funciona-el-iva-te-lo-explico-en-facil.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_no_entiendo-que-es-ppm": {
       "tipo": "video",
@@ -16503,7 +16721,8 @@
       "portada": "salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-es-el-ppm-portada.png",
       "pie": "«Soy dueña de PyME y no entiendo qué es el PPM… si ya pago IVA cada mes, ¿por qué me cobran esto también?»\n\nExplicado en fácil:\n• El PPM (Pago Provisional Mensual) NO es un impuesto extra.\n• Es un ahorro o adelanto mensual que vas juntando de enero a diciembre contra un posible Impuesto a la Renta que te toque pagar en abril (tasa inicial Pro PyME: 0,25 % sobre ingresos brutos percibidos).\n• En Operación Renta se descuenta del impuesto determinado: si te faltó, pagas solo la diferencia; y si queda saldo a favor (PPM pagado en exceso), puedes solicitar devolución según corresponda a tu caso.\n\nMarco legal de referencia: Art. 84 letra a), Art. 14 letra D) y Art. 97 de la Ley sobre Impuesto a la Renta (D.L. N° 824). Montos de ejemplo ilustrativo. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#soydueñodepyme #ppm #operacionrenta #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-es-el-ppm.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "renta"
     },
     "v_mapa_visual-3-tipos-empresa": {
       "tipo": "video",
@@ -16519,7 +16738,8 @@
       "portada": "salida/mapa_visual-eirl-spa-o-limitada-los-3-tipos-de-empresa-en-1-ma-portada.png",
       "pie": "¿EIRL, SpA o Limitada? Los 3 tipos de empresa más usados en Chile, resumidos en un solo mapa:\n\n• E.I.R.L. (1 solo dueño): separa tu patrimonio personal del negocio, pensada para un giro específico (Ley N° 19.857).\n• S.p.A. (1 o más accionistas): la más flexible; puedes partir solo, sumar socios después, vender acciones y operar varios giros (Arts. 424–446 Código de Comercio).\n• Limitada / Ltda. (2 a 50 socios): ideal para socios de confianza o negocios familiares; los cambios societarios requieren acuerdo unánime (Ley N° 3.918).\n\nEn las tres tu responsabilidad personal queda limitada al monto de tu aporte.\n\nContenido educativo y general; revisa tu situación particular antes de constituir tu sociedad.\n\n#mapasconceptuales #creartuempresa #spa #eirl #pymeschile #CreandoGestion",
       "archivo": "mapa_visual-eirl-spa-o-limitada-los-3-tipos-de-empresa-en-1-ma.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "sii"
     },
     "v_mapa_visual-tipo2-idea-empresa": {
       "tipo": "video",
@@ -16535,7 +16755,8 @@
       "portada": "salida/mapa_visual-de-idea-a-empresa-facturando-en-chile-el-mapa-en-4-portada.png",
       "pie": "¿Cómo pasar de una idea a una empresa facturando en Chile? El mapa en 4 estaciones:\n\n01. Crear sociedad: en Tu Empresa en un Día (Ley N° 20.659) o escritura pública para obtener el RUT de la empresa.\n02. Inicio de Actividades: trámite online en sii.cl declarando tus códigos de giro (Art. 68 Código Tributario).\n03. Verificar actividad y domicilio: acreditación ante el SII necesaria para emitir documentos con derecho a crédito fiscal.\n04. Emitir boleta y factura electrónica: usando el sistema gratuito del SII o software de mercado (Art. 54 D.L. N° 825).\n\nNota práctica: según tu actividad y comuna, recuerda también gestionar tu patente municipal y permisos sectoriales si corresponde.\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#mapasconceptuales #formalizatunegocio #emprendedoreschile #sii #pymeschile #CreandoGestion",
       "archivo": "mapa_visual-de-idea-a-empresa-facturando-en-chile-el-mapa-en-4.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "sii"
     },
     "v_mapa_visual-tipo3-4-obligaciones": {
       "tipo": "video",
@@ -16551,7 +16772,8 @@
       "portada": "salida/mapa_visual-las-4-obligaciones-clave-de-toda-pyme-en-chile-map-portada.png",
       "pie": "Las 4 obligaciones clave de toda PyME en Chile, en un solo mapa 360°:\n\n1. Cada venta: emitir boleta o factura electrónica sin importar el medio de pago (Art. 52 D.L. N° 825).\n2. Cada mes: declarar tu F29 con IVA y PPM (incluso sin movimiento; plazo hasta el día 12 o día 20 si eres facturador electrónico).\n3. Si tienes trabajadores: pagar cotizaciones previsionales (día 10 presencial o día 13 por pago electrónico en Previred, Art. 19 D.L. N° 3.500).\n4. Cada año: Declaraciones Juradas en marzo y Operación Renta (F22) en abril (Arts. 65 y 69 LIR).\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#mapasconceptuales #pymeschile #f29 #operacionrenta #contabilidadensimple #CreandoGestion",
       "archivo": "mapa_visual-las-4-obligaciones-clave-de-toda-pyme-en-chile-map.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_mapa_visual-tipo4-completa-simplificada": {
       "tipo": "video",
@@ -16567,7 +16789,8 @@
       "portada": "salida/mapa_visual-contabilidad-completa-vs-simplificada-el-mapa-comp-portada.png",
       "pie": "¿Contabilidad Completa o Simplificada? El mapa comparativo en 3 puentes:\n\n1. Qué registra:\n• Completa: Libro Diario, Libro Mayor, Inventarios y Balance.\n• Simplificada: registro de caja con ingresos percibidos y egresos pagados.\n\n2. Qué te muestra:\n• Completa: fotografía integral de activos, pasivos, deudas y patrimonio.\n• Simplificada: resultado rápido entre lo cobrado y lo pagado.\n\n3. Cuándo conviene:\n• Completa: ideal para crecer, pedir financiamiento bancario, rendir cuentas a socios o tener control financiero fino.\n• Simplificada: ideal para pymes ágiles en régimen Pro PyME (14 D3 o 14 D8).\n\nDato clave: en Pro PyME General (14 D3) puedes optar voluntariamente por llevar contabilidad completa.\n\nMarco legal: Art. 14 letra D) y Art. 68 LIR; Art. 17 Código Tributario. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#mapasconceptuales #contabilidadcompleta #contabilidadsimplificada #propyme #pymeschile #CreandoGestion",
       "archivo": "mapa_visual-contabilidad-completa-vs-simplificada-el-mapa-comp.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "sii"
     },
     "v_mapa_visual-tipo5-balance-horizontal": {
       "tipo": "video",
@@ -16583,7 +16806,8 @@
       "portada": "salida/mapa_visual-el-balance-general-explicado-de-izquierda-a-derech-portada.png",
       "pie": "¿Cómo leer un Balance General en menos de 1 minuto? Míralo de izquierda a derecha:\n\n1. ACTIVOS → Lo que tu negocio tiene (dinero en banco, inventario, equipos y cuentas por cobrar).\n2. PASIVOS → Lo que tu negocio debe a terceros (proveedores, préstamos bancarios e impuestos por pagar).\n3. PATRIMONIO → Lo que realmente pertenece a los dueños (capital aportado + utilidades acumuladas).\n\nLa ecuación que siempre cuadra: ACTIVOS = PASIVOS + PATRIMONIO.\n\nContenido educativo y general.\n\n#mapasconceptuales #balancegeneral #contabilidadensimple #finanzaspyme #pymeschile #CreandoGestion",
       "archivo": "mapa_visual-el-balance-general-explicado-de-izquierda-a-derech.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "sii"
     },
     "v_mapa_visual-tipo6-piramide-orden": {
       "tipo": "video",
@@ -16599,7 +16823,8 @@
       "portada": "salida/mapa_visual-la-piramide-del-orden-financiero-de-tu-pyme-3-nive-portada.png",
       "pie": "La pirámide del orden financiero para cualquier PyME (de abajo hacia arriba):\n\n1. NIVEL 1 · LA BASE — Caja separada: cuenta bancaria exclusiva para el negocio, nunca mezclada con tus gastos personales.\n2. NIVEL 2 · CONTROL — Impuestos al día: boletas/facturas emitidas, gastos del giro respaldados y F29 declarado en plazo.\n3. NIVEL 3 · LA CIMA — Ganancia real: sueldo empresarial definido, margen claro por producto y reserva para crecer.\n\nSi falla la base, se desordena todo lo de arriba.\n\nContenido educativo y general.\n\n#mapasconceptuales #finanzaspyme #ordenfinanciero #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "mapa_visual-la-piramide-del-orden-financiero-de-tu-pyme-3-nive.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_mapa_visual-tipo7-ciclo-dinero": {
       "tipo": "video",
@@ -16615,7 +16840,8 @@
       "portada": "salida/mapa_visual-el-ciclo-del-dinero-en-tu-pyme-4-pasos-cada-mes-portada.png",
       "pie": "¿Vendes bien pero igual te quedas corto de caja? Así gira el ciclo del dinero en tu PyME cada mes:\n\n01. INVIERTES: compras mercadería, insumos o financias la operación.\n02. VENDES: entregas tu producto/servicio con boleta o factura y controlas el plazo real de cobro.\n03. SEPARAS (el paso clave): apartas el IVA cobrado, el PPM y los costos fijos antes de gastar.\n04. REINVIERTES: con la utilidad realmente libre vuelves al paso 1 con capital sano.\n\nSi el paso 3 se salta, el ciclo se ahoga al mes siguiente.\n\nContenido educativo y general.\n\n#mapasconceptuales #flujodecaja #pymeschile #finanzaspyme #contabilidadensimple #CreandoGestion",
       "archivo": "mapa_visual-el-ciclo-del-dinero-en-tu-pyme-4-pasos-cada-mes.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_tutorial_visual-emitir-boleta": {
       "tipo": "video",
@@ -16631,7 +16857,8 @@
       "portada": "salida/tutorial_visual-como-emitir-una-boleta-electronica-en-4-pasos-portada.png",
       "pie": "¿Cómo emitir una boleta electrónica en Chile sin enredos? Sigue esta guía visual en 4 pasos:\n\n1. Elige Boleta Electrónica (para ventas a personas / consumidor final).\n2. Ingresa el monto total con IVA incluido (ej. $25.000 → el sistema calcula automáticamente $21.008 neto + $3.992 de IVA 19 %).\n3. Marca el medio de pago (efectivo, tarjeta o transferencia: todos llevan boleta) y presiona Emitir.\n4. Entrega el comprobante por PDF, WhatsApp o impreso; tu venta queda registrada para tu F29.\n\nMarco legal: Arts. 52 y 54 D.L. N° 825. Interfaz genérica ilustrativa. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#tutorialvisual #boletaelectronica #pymeschile #sii #contabilidadensimple #CreandoGestion",
       "archivo": "tutorial_visual-como-emitir-una-boleta-electronica-en-4-pasos.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_rayos_x_doc-liquidacion-sueldo": {
       "tipo": "video",
@@ -16647,7 +16874,8 @@
       "portada": "salida/rayos_x_doc-como-leer-tu-liquidacion-de-sueldo-en-3-claves-portada.png",
       "pie": "¿Cómo leer tu liquidación de sueldo en Chile en 3 claves? Radiografía rápida con un ejemplo ilustrativo de $1.000.000 imponible (contrato indefinido):\n\n1. Total Imponible ($1.000.000): base sobre la que se calculan las cotizaciones legales.\n2. Descuentos Legales (-$186.000 aprox.):\n• AFP (~11 % referencial: 10 % obligatorio + comisión según AFP): -$110.000\n• Salud (7 % Fonasa): -$70.000\n• Seguro de Cesantía trabajador indefinido (0,6 %): -$6.000\n3. Sueldo Líquido ($814.000): el monto real que llega a tu cuenta bancaria (en este ejemplo, exento de Impuesto Único).\n\nMarco legal de referencia: Arts. 41, 54 y 58 Código del Trabajo; D.L. N° 3.500; Ley N° 19.728. Montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #liquidaciondesueldo #remuneraciones #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-leer-tu-liquidacion-de-sueldo-en-3-claves.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "laboral"
     },
     "v_rayos_x_doc-factura-electronica": {
       "tipo": "video",
@@ -16663,7 +16891,8 @@
       "portada": "salida/rayos_x_doc-como-leer-una-factura-electronica-en-3-claves-portada.png",
       "pie": "¿Cómo leer una Factura Electrónica en Chile en 3 claves? Radiografía rápida con un ejemplo ilustrativo de $1.000.000 neto:\n\n1. Monto Neto ($1.000.000): el valor real de tu venta o compra antes de impuestos.\n2. IVA 19 % (+$190.000): no es ganancia. Si vendes es Débito Fiscal para tu F29; si compras insumos o servicios vinculados a tu giro, te genera Crédito Fiscal.\n3. Total Factura ($1.190.000) y plazo legal: desde que la factura llega al SII tienes 8 días corridos para dar acuse de recibo o reclamar si tiene algún error (pasado ese plazo se entiende irrevocablemente aceptada).\n\nMarco legal de referencia: D.L. N° 825 (Arts. 14, 20, 23, 52 y 54); Ley N° 19.983 (Art. 3°). Documento y montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #facturaelectronica #iva #pymeschile #sii #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-leer-una-factura-electronica-en-3-claves.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_rayos_x_doc-factura-5-zonas": {
       "tipo": "video",
@@ -16679,7 +16908,8 @@
       "portada": "salida/rayos_x_doc-como-revisar-una-factura-electronica-en-5-zonas-cl-portada.png",
       "pie": "¿Cómo revisar una Factura Electrónica en Chile antes de aceptarla o pagarla? Radiografía completa en 5 zonas clave (ejemplo ilustrativo de $1.000.000 neto):\n\n1. Emisor, Receptor y Fechas: confirma datos del proveedor, tu RUT/razón social, fecha de emisión y fecha de vencimiento.\n2. Cantidades, Ítems y Descripción: verifica que las unidades, glosas y precios coincidan con los bienes o servicios recibidos y se vinculen a tu giro.\n3. Monto Neto ($1.000.000): suma real de la operación antes de impuestos.\n4. IVA 19 % (+$190.000): Débito Fiscal si vendes; Crédito Fiscal si compras para tu giro (D.L. N° 825).\n5. Total Factura ($1.190.000) y plazo legal: tienes 8 días corridos desde la recepción en el SII para dar acuse de recibo o reclamar errores (Ley N° 19.983).\n\nDocumento y montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #facturaelectronica #pymeschile #iva #sii #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-revisar-una-factura-electronica-en-5-zonas-cl.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_rayos_x_doc-liquidacion-5-zonas": {
       "tipo": "video",
@@ -16695,7 +16925,8 @@
       "portada": "salida/rayos_x_doc-como-revisar-tu-liquidacion-de-sueldo-en-5-zonas-c-portada.png?v=2",
       "pie": "¿Cómo revisar una Liquidación de Sueldo en Chile en 5 zonas clave? Ejemplo ilustrativo (contrato indefinido, 30 días trabajados):\n\n1. Datos y Período: tipo de contrato, mes liquidado, días trabajados y fecha de pago.\n2. Haberes Imponibles ($1.000.000): Sueldo Base ($800.000) + Gratificación legal 25 % ($200.000) → base de cotizaciones.\n3. Haberes No Imponibles (+$80.000): Colación ($45.000) + Movilización ($35.000) → no pagan AFP ni salud (Art. 41 inc. 2° C. del Trabajo).\n4. Descuentos Legales (-$186.000 sobre el Imponible): AFP (~11 % ref. -$110.000), Salud Fonasa 7 % (-$70.000) y Seguro Cesantía 0,6 % (-$6.000).\n5. Sueldo Líquido ($894.000): $1.080.000 Total Haberes − $186.000 Descuentos (ejemplo exento de Impuesto Único).\n\nReferencias: Arts. 41, 50, 54 y 58 Código del Trabajo; D.L. N° 3.500; Ley N° 19.728. Montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #liquidaciondesueldo #remuneraciones #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-revisar-tu-liquidacion-de-sueldo-en-5-zonas-c.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "laboral"
     },
     "v_flujo_sankey-venta-1190000": {
       "tipo": "video",
@@ -16711,7 +16942,8 @@
       "portada": "salida/flujo_sankey-vendiste-1-190-000-cuanto-queda-de-verdad-portada.png",
       "pie": "Vendiste $1.190.000 con IVA incluido… ¿cuánto queda realmente libre? Mira el flujo proporcional completo (ejemplo ilustrativo PyME):\n\n• Venta cobrada (100 %): $1.190.000\n• − IVA 19 % (16 %): -$190.000 (no es tuyo, va al cruce del F29)\n• − Costo directo / mercadería (42 %): -$500.000\n• − Gastos fijos del mes (18,5 %): -$220.000\n• − Reserva impuestos / PPM (5 %): -$60.000\n• = Ganancia real libre (18,5 %): $220.000\n\nNota: si compras insumos con factura del giro, ese IVA Crédito Fiscal rebaja el IVA a pagar en tu F29 (D.L. N° 825). Estructura ilustrativa; tus porcentajes varían según tu rubro y régimen tributario.\n\n#cuantoquedadeverdad #flujodecaja #finanzaspyme #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "flujo_sankey-vendiste-1-190-000-cuanto-queda-de-verdad.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "caja"
     },
     "v_corte_mito-f29-sin-movimiento": {
       "tipo": "video",
@@ -16727,7 +16959,8 @@
       "portada": "salida/corte_mito-mito-si-no-vendi-nada-no-declaro-el-f29-portada.png",
       "pie": "MITO: «Si no vendí nada este mes, no tengo que declarar el F29».\nREALIDAD: FALSO. Si tienes inicio de actividades afecto a IVA vigente en Chile, debes declarar tu F29 Sin Movimiento igual.\n\n• Si lo omites o atrasas: te expones a multa desde 1 UTM (Art. 97 N° 2 Código Tributario) y observaciones en el SII.\n• Solución en 1 minuto:\n  1. Entra a sii.cl con tu Clave Tributaria.\n  2. Selecciona «Declarar IVA (F29) → Declaración Sin Movimiento».\n  3. Envíala en plazo (hasta el día 12 del mes siguiente, o hasta el día 20 si emites DTE).\n\nMarco legal: Art. 64 D.L. N° 825; Art. 97 N° 2 Código Tributario. Contenido educativo y general.\n\n#cortealmito #f29 #sii #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "corte_mito-mito-si-no-vendi-nada-no-declaro-el-f29.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     },
     "v_regla_plazos-4-plazos-mes": {
       "tipo": "video",
@@ -16743,7 +16976,8 @@
       "portada": "salida/regla_plazos-los-4-plazos-clave-de-cada-mes-en-tu-pyme-portada.png",
       "pie": "Los 4 plazos clave de cada mes para cualquier PyME en Chile:\n\n1. Día 10 / 13 — Cotizaciones Previsionales: plazo legal día 10; pagando en línea por Previred se extiende hasta el día 13 a las 13:45 hrs (Ley N° 17.322 / D.L. N° 3.500).\n2. Día 12 — F29 Regla General: declaración y pago de IVA, PPM y retenciones para quienes no emiten DTE (Art. 64 D.L. N° 825).\n3. Día 20 — F29 Facturadores Electrónicos (DTE): plazo extendido declarando y pagando por Internet en sii.cl (D.S. N° 1.001).\n4. Día 30 / Fin de mes — Sueldos y Cierre: pago de remuneraciones dentro de la periodicidad pactada (Art. 55 C. del Trabajo) y orden documental del mes.\n\nNota: cuando un vencimiento cae sábado, domingo o festivo, revisa la prórroga al día hábil siguiente según cada organismo. Contenido educativo y general.\n\n#regladeplazos #calendariotributario #f29 #previred #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "regla_plazos-los-4-plazos-clave-de-cada-mes-en-tu-pyme.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_cortina_cambio-separar-cuentas": {
       "tipo": "video",
@@ -16759,7 +16993,8 @@
       "portada": "salida/cortina_cambio-antes-vs-despues-separar-tu-cuenta-personal-de-tu--portada.png",
       "pie": "Antes vs Después de aplicar el hábito #1 en cualquier PyME de Chile: separar tu cuenta personal de la cuenta de tu negocio.\n\n• Cuenta bancaria: de 1 sola cuenta mezclada → a una cuenta exclusiva para ventas y gastos del giro.\n• Retiros del dueño: de sacar dinero sin orden cada semana → a un sueldo empresarial fijo definido cada mes (Art. 31 N° 6 LIR).\n• Impuestos y F29: de cerrar a última hora con gastos rechazados → a IVA y respaldos claros mes a mes (Art. 23 D.L. N° 825).\n\nContenido educativo y general.\n\n#antesydespues #ordenfinanciero #pymeschile #sueldoempresarial #contabilidadensimple #CreandoGestion",
       "archivo": "cortina_cambio-antes-vs-despues-separar-tu-cuenta-personal-de-tu-.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "orden"
     },
     "v_tarjeta_vf-3-reglas-iva-sueldo": {
       "tipo": "video",
@@ -16775,7 +17010,8 @@
       "portada": "salida/tarjeta_vf-verdadero-o-falso-3-reglas-de-iva-y-sueldo-en-tu-p-portada.png",
       "pie": "Verdadero o Falso: 3 reglas reales de IVA y sueldo empresarial en Chile que toda PyME debe tener claras:\n\n01. FALSO — Comprar un automóvil o station wagon para la PyME NO da derecho a Crédito Fiscal de IVA, salvo giro de venta/arriendo de vehículos o autorización expresa (Art. 23 N° 4 D.L. N° 825).\n02. VERDADERO — El dueño que trabaja efectivamente en su SpA, EIRL o Ltda. puede asignarse sueldo empresarial razonable como gasto tributario aceptado (Art. 31 N° 6 inc. 3° LIR).\n03. FALSO — Una boleta de compra no da Crédito Fiscal de IVA; para descontar IVA en el F29 necesitas Factura Electrónica del giro (Art. 23 N° 1 y Art. 25 D.L. N° 825).\n\nContenido educativo y general.\n\n#verdaderofalso #ivachile #sueldoempresarial #f29 #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "tarjeta_vf-verdadero-o-falso-3-reglas-de-iva-y-sueldo-en-tu-p.mp4",
-      "aprobado": true
+      "aprobado": true,
+      "temaContable": "iva"
     }
   },
   "ajustes": {
