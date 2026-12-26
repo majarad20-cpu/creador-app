@@ -13079,19 +13079,20 @@
     },
     "v_a-donde-se-fue-la-plata-del-mes": {
       "tipo": "video",
-      "titulo": "A dónde se fue la plata del mes",
-      "formato": "secuencia",
-      "renovado": false,
-      "fecha": 1795895754745,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/a-donde-se-fue-la-plata-del-mes.mp4",
-      "portada": null,
-      "pie": "¿Llegas a fin de mes sin saber dónde se fue la plata?\n\nEn este ejemplo, 37 compras de menos de $10.000 suman $206.970 en un mes:\n• Delivery: $80.100\n• Café: $63.000\n• Uber: $43.400\n• Suscripciones: $20.470\n\nEn un año son $2.483.640.\n\nTres hábitos: revisa tu cartola cada viernes, separa la tarjeta del negocio de la personal y ponle un tope semanal a los gastos chicos.\n\nMontos de ejemplo.\n\n¿Dudas con tu caso? Escríbenos.\n\n#FinanzasPersonales #Emprendedores #PymesChile #FlujoDeCaja #GestiónFinanciera #ContabilidadPyme",
-      "archivo": "a-donde-se-fue-la-plata-del-mes.mp4",
-      "docOrigen": {
-        "col": "piezas",
-        "id": "p_secuencia_a-donde-se-fue-la-plata-del-mes"
-      },
-      "temaContable": "caja"
+      "titulo": "¿A dónde se fue el dinero del mes? (Gastos hormiga)",
+      "formato": "flujo_sankey",
+      "motor": "remotion",
+      "serie": "¿Cuánto queda de verdad? · Flujo Sankey",
+      "temaContable": "caja",
+      "renovado": true,
+      "porRenovar": false,
+      "aprobado": false,
+      "fecha": 1798315901499,
+      "actualizado": 1798315901499,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/flujo_sankey-a-donde-se-fue-el-dinero-del-mes-gastos-hormiga.mp4",
+      "portada": "salida/flujo_sankey-a-donde-se-fue-el-dinero-del-mes-gastos-hormiga-portada.png",
+      "pie": "¿Llegas a fin de mes sin saber a dónde se fue tu dinero?\n\nEn este ejemplo práctico (sobre $500.000 disponibles en el mes), 37 compras chicas de menos de $10.000 suman $206.970 en un solo mes (41,4 %):\n• Delivery: $80.100 (16,0 %)\n• Cafetería: $63.000 (12,6 %)\n• Traslados app: $43.400 (8,7 %)\n• Suscripciones: $20.470 (4,1 %)\n\nProyectado a 12 meses, esa fuga silenciosa equivale a $2.483.640 al año.\n\nTres hábitos simples para frenarla:\n1. Revisa tu cartola todos los viernes.\n2. Separa la tarjeta de tu negocio de la personal.\n3. Fija un tope semanal para gastos chicos.\n\nMontos de ejemplo. Contenido educativo y general.\n\n#flujodecaja #gastoshormiga #finanzaspyme #ordenfinanciero #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "flujo_sankey-a-donde-se-fue-el-dinero-del-mes-gastos-hormiga.mp4"
     },
     "v_a-donde-se-van-1000-de-tu-venta-marca": {
       "tipo": "video",
