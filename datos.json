@@ -16658,12 +16658,12 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798298043548,
-      "actualizado": 1798298043548,
+      "actualizado": 1798305066336,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/rayos_x_doc-como-leer-una-factura-electronica-en-3-claves.mp4",
       "portada": "salida/rayos_x_doc-como-leer-una-factura-electronica-en-3-claves-portada.png",
       "pie": "¿Cómo leer una Factura Electrónica en Chile en 3 claves? Radiografía rápida con un ejemplo ilustrativo de $1.000.000 neto:\n\n1. Monto Neto ($1.000.000): el valor real de tu venta o compra antes de impuestos.\n2. IVA 19 % (+$190.000): no es ganancia. Si vendes es Débito Fiscal para tu F29; si compras insumos o servicios vinculados a tu giro, te genera Crédito Fiscal.\n3. Total Factura ($1.190.000) y plazo legal: desde que la factura llega al SII tienes 8 días corridos para dar acuse de recibo o reclamar si tiene algún error (pasado ese plazo se entiende irrevocablemente aceptada).\n\nMarco legal de referencia: D.L. N° 825 (Arts. 14, 20, 23, 52 y 54); Ley N° 19.983 (Art. 3°). Documento y montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #facturaelectronica #iva #pymeschile #sii #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-leer-una-factura-electronica-en-3-claves.mp4",
-      "aprobado": false
+      "aprobado": true
     },
     "v_rayos_x_doc-factura-5-zonas": {
       "tipo": "video",
@@ -16674,12 +16674,12 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798301320092,
-      "actualizado": 1798301320092,
+      "actualizado": 1798305066336,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/rayos_x_doc-como-revisar-una-factura-electronica-en-5-zonas-cl.mp4",
       "portada": "salida/rayos_x_doc-como-revisar-una-factura-electronica-en-5-zonas-cl-portada.png",
       "pie": "¿Cómo revisar una Factura Electrónica en Chile antes de aceptarla o pagarla? Radiografía completa en 5 zonas clave (ejemplo ilustrativo de $1.000.000 neto):\n\n1. Emisor, Receptor y Fechas: confirma datos del proveedor, tu RUT/razón social, fecha de emisión y fecha de vencimiento.\n2. Cantidades, Ítems y Descripción: verifica que las unidades, glosas y precios coincidan con los bienes o servicios recibidos y se vinculen a tu giro.\n3. Monto Neto ($1.000.000): suma real de la operación antes de impuestos.\n4. IVA 19 % (+$190.000): Débito Fiscal si vendes; Crédito Fiscal si compras para tu giro (D.L. N° 825).\n5. Total Factura ($1.190.000) y plazo legal: tienes 8 días corridos desde la recepción en el SII para dar acuse de recibo o reclamar errores (Ley N° 19.983).\n\nDocumento y montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #facturaelectronica #pymeschile #iva #sii #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-revisar-una-factura-electronica-en-5-zonas-cl.mp4",
-      "aprobado": false
+      "aprobado": true
     },
     "v_rayos_x_doc-liquidacion-5-zonas": {
       "tipo": "video",
@@ -16690,11 +16690,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798301320093,
-      "actualizado": 1798303388549,
+      "actualizado": 1798305066336,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/rayos_x_doc-como-revisar-tu-liquidacion-de-sueldo-en-5-zonas-c.mp4?v=2",
       "portada": "salida/rayos_x_doc-como-revisar-tu-liquidacion-de-sueldo-en-5-zonas-c-portada.png?v=2",
       "pie": "¿Cómo revisar una Liquidación de Sueldo en Chile en 5 zonas clave? Ejemplo ilustrativo (contrato indefinido, 30 días trabajados):\n\n1. Datos y Período: tipo de contrato, mes liquidado, días trabajados y fecha de pago.\n2. Haberes Imponibles ($1.000.000): Sueldo Base ($800.000) + Gratificación legal 25 % ($200.000) → base de cotizaciones.\n3. Haberes No Imponibles (+$80.000): Colación ($45.000) + Movilización ($35.000) → no pagan AFP ni salud (Art. 41 inc. 2° C. del Trabajo).\n4. Descuentos Legales (-$186.000 sobre el Imponible): AFP (~11 % ref. -$110.000), Salud Fonasa 7 % (-$70.000) y Seguro Cesantía 0,6 % (-$6.000).\n5. Sueldo Líquido ($894.000): $1.080.000 Total Haberes − $186.000 Descuentos (ejemplo exento de Impuesto Único).\n\nReferencias: Arts. 41, 50, 54 y 58 Código del Trabajo; D.L. N° 3.500; Ley N° 19.728. Montos ilustrativos. Contenido educativo y general.\n\n#radiografiadocumento #liquidaciondesueldo #remuneraciones #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "rayos_x_doc-como-revisar-tu-liquidacion-de-sueldo-en-5-zonas-c.mp4",
+      "aprobado": true
+    },
+    "v_flujo_sankey-venta-1190000": {
+      "tipo": "video",
+      "titulo": "Vendiste $1.190.000: ¿cuánto queda de verdad?",
+      "formato": "flujo_sankey",
+      "motor": "remotion",
+      "serie": "¿Cuánto queda de verdad? · Flujo Sankey",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798305066336,
+      "actualizado": 1798305066336,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/flujo_sankey-vendiste-1-190-000-cuanto-queda-de-verdad.mp4",
+      "portada": "salida/flujo_sankey-vendiste-1-190-000-cuanto-queda-de-verdad-portada.png",
+      "pie": "Vendiste $1.190.000 con IVA incluido… ¿cuánto queda realmente libre? Mira el flujo proporcional completo (ejemplo ilustrativo PyME):\n\n• Venta cobrada (100 %): $1.190.000\n• − IVA 19 % (16 %): -$190.000 (no es tuyo, va al cruce del F29)\n• − Costo directo / mercadería (42 %): -$500.000\n• − Gastos fijos del mes (18,5 %): -$220.000\n• − Reserva impuestos / PPM (5 %): -$60.000\n• = Ganancia real libre (18,5 %): $220.000\n\nNota: si compras insumos con factura del giro, ese IVA Crédito Fiscal rebaja el IVA a pagar en tu F29 (D.L. N° 825). Estructura ilustrativa; tus porcentajes varían según tu rubro y régimen tributario.\n\n#cuantoquedadeverdad #flujodecaja #finanzaspyme #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "flujo_sankey-vendiste-1-190-000-cuanto-queda-de-verdad.mp4",
       "aprobado": false
     }
   },
