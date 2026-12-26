@@ -13153,17 +13153,20 @@
       "tipo": "video",
       "titulo": "Tu flujo de caja es un balde",
       "formato": "analogia",
-      "renovado": false,
-      "fecha": 1795895754957,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/analogia-tu-flujo-de-caja-es-un-balde.mp4",
-      "portada": null,
-      "pie": "#flujodecaja #emprendedores #pymes #finanzas\n\n¿Dudas con tu caso? Escríbenos.",
+      "renovado": true,
+      "fecha": 1798318905654,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/analogia-tu-flujo-de-caja-es-un-balde.mp4?v=2",
+      "portada": "salida/analogia-tu-flujo-de-caja-es-un-balde-portada.png?v=2",
+      "pie": "Tu flujo de caja funciona igual que un balde:\n• Ventas cobradas = agua que entra.\n• Tus pagos (proveedores, sueldos, arriendo) = agua que sale.\n• Ventas a crédito = agua que todavía no llega.\n\nNo basta con vender más: cobra a tiempo y controla las salidas.\n\n#flujodecaja #emprendedores #pymes #finanzas #CreandoGestion",
       "archivo": "analogia-tu-flujo-de-caja-es-un-balde.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_analogia_tu-caja-es-un-balde"
       },
-      "temaContable": "caja"
+      "temaContable": "caja",
+      "porRenovar": false,
+      "actualizado": 1798318905654,
+      "duracion": 39
     },
     "v_anatomia-anatomia-de-una-factura": {
       "tipo": "video",
@@ -13282,17 +13285,20 @@
       "tipo": "video",
       "titulo": "Así se arma tu F29",
       "formato": "panel",
-      "renovado": false,
-      "fecha": 1795895755249,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/asi-se-arma-tu-f29.mp4",
-      "portada": null,
+      "renovado": true,
+      "fecha": 1798318906654,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/asi-se-arma-tu-f29.mp4?v=2",
+      "portada": "salida/asi-se-arma-tu-f29-portada.png?v=2",
       "pie": "¿Sabes de dónde sale lo que pagas cada mes en el F29?\n\nCon una ferretería de ejemplo:\n• IVA de las ventas (débito): $1.330.000\n• IVA de las compras con factura (crédito): $798.000\n• IVA a pagar: $1.330.000 − $798.000 = $532.000\n• Más PPM ($70.000, tasa de ejemplo) y retención de honorarios ($45.750)\n• Total a pagar: $647.750\n\nEmpresa y montos ficticios; la tasa de PPM depende de cada contribuyente. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#F29 #IVA #PymesChile #Contabilidad #EducaciónTributaria #ContabilidadPyme",
       "archivo": "asi-se-arma-tu-f29.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_panel_asi-se-arma-tu-f29"
       },
-      "temaContable": "iva"
+      "temaContable": "iva",
+      "porRenovar": false,
+      "actualizado": 1798318906654,
+      "duracion": 61
     },
     "v_asiento-el-asiento-compra-a-credito": {
       "tipo": "video",
@@ -13410,10 +13416,10 @@
       "tipo": "video",
       "titulo": "Boleta de honorarios cuánto recibes",
       "formato": "panel",
-      "renovado": false,
-      "fecha": 1795895755473,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/boleta-de-honorarios-cuanto-recibes.mp4",
-      "portada": null,
+      "renovado": true,
+      "fecha": 1798318907654,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/boleta-de-honorarios-cuanto-recibes.mp4?v=2",
+      "portada": "salida/boleta-de-honorarios-cuanto-recibes-portada.png?v=2",
       "pie": "Boleteas $500.000. ¿Cuánto recibes?\n\nEn 2026 la retención de las boletas de honorarios es de 15,25%:\n• Boleta de $500.000 → retención $76.250 → recibes $423.750\n• 12 boletas así → $915.000 retenidos en el año\n• En la Operación Renta de abril, lo retenido paga tus cotizaciones de salud y pensión, luego tu impuesto anual si corresponde, y si sobra te lo devuelven.\n\n¿Acordaste $500.000 líquidos? La boleta debe ser por $589.971 (500.000 ÷ 0,8475).\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#BoletaDeHonorarios #Independientes #OperaciónRenta #SII #EducaciónTributaria #ContabilidadPyme",
       "archivo": "boleta-de-honorarios-cuanto-recibes.mp4",
       "serie": "Contabilidad en números · 1/3",
@@ -13421,23 +13427,29 @@
         "col": "piezas",
         "id": "p_panel_boleta-de-honorarios-cuanto-recibes"
       },
-      "temaContable": "honorarios"
+      "temaContable": "honorarios",
+      "porRenovar": false,
+      "actualizado": 1798318907654,
+      "duracion": 55
     },
     "v_boleta-que-hay-dentro-de-una-venta-de-11-900": {
       "tipo": "video",
       "titulo": "¿Qué hay dentro de una venta de $11.900?",
       "formato": "boleta",
-      "renovado": false,
-      "fecha": 1795895755501,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/boleta-que-hay-dentro-de-una-venta-de-11-900.mp4",
-      "portada": null,
-      "pie": "Montos de ejemplo: tus costos y gastos pueden ser distintos. El IVA en Chile es 19%.\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidad #iva #emprendedores #pymes",
+      "renovado": true,
+      "fecha": 1798318908654,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/boleta-que-hay-dentro-de-una-venta-de-11-900.mp4?v=2",
+      "portada": "salida/boleta-que-hay-dentro-de-una-venta-de-11-900-portada.png?v=2",
+      "pie": "Montos de ejemplo: tus costos y gastos pueden ser distintos. El IVA en Chile es 19 %.\n\n#contabilidad #iva #emprendedores #pymes #CreandoGestion",
       "archivo": "boleta-que-hay-dentro-de-una-venta-de-11-900.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_boleta_que-hay-dentro-de-una-venta"
       },
-      "temaContable": "iva"
+      "temaContable": "iva",
+      "porRenovar": false,
+      "actualizado": 1798318908654,
+      "duracion": 40
     },
     "v_bolsillo-facturaste-5-000-000-cuanto-queda-de-verdad": {
       "tipo": "video",
