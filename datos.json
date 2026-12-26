@@ -16488,6 +16488,22 @@
       "pie": "¿Cómo funciona el IVA en tu negocio? Explicado en fácil:\n\n1. Cuando vendes $119.000 (IVA incluido): $100.000 son de tu negocio y $19.000 son IVA que cobraste para el Estado.\n2. Cuando compras insumos del giro con factura por $59.500: $50.000 son neto y $9.500 son IVA que queda a tu favor.\n3. A fin de mes en tu F29 solo pagas la diferencia: $19.000 − $9.500 = $9.500.\n\nMarco legal de referencia: tasa IVA 19 % Art. 14 D.L. N° 825; débito y crédito fiscal Art. 20 y Art. 23 D.L. N° 825. Montos ilustrativos. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#teloexplicoenfacil #iva #pymeschile #f29 #contabilidadensimple #CreandoGestion",
       "archivo": "en_facil-como-funciona-el-iva-te-lo-explico-en-facil.mp4",
       "aprobado": true
+    },
+    "v_no_entiendo-que-es-ppm": {
+      "tipo": "video",
+      "titulo": "Soy dueña de PyME y no entiendo qué es el PPM",
+      "formato": "no_entiendo",
+      "motor": "remotion",
+      "serie": "Soy dueño de PyME y no entiendo… · En Simple",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798259836353,
+      "actualizado": 1798259836353,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-es-el-ppm.mp4",
+      "portada": "salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-es-el-ppm-portada.png",
+      "pie": "«Soy dueña de PyME y no entiendo qué es el PPM… si ya pago IVA cada mes, ¿por qué me cobran esto también?»\n\nExplicado en fácil:\n• El PPM (Pago Provisional Mensual) NO es un impuesto extra.\n• Es un pequeño adelanto mensual que vas juntando de enero a diciembre para cubrir tu Impuesto a la Renta de abril (tasa inicial Pro PyME: 0,25 % sobre ingresos brutos percibidos).\n• En Operación Renta se descuenta todo lo acumulado: si te faltó, pagas solo la diferencia; si juntaste de más, el SII te devuelve lo que sobró.\n\nMarco legal de referencia: Art. 84 letra a) y Art. 14 letra D) Ley sobre Impuesto a la Renta (D.L. N° 824). Montos de ejemplo ilustrativo. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#soydueñodepyme #ppm #operacionrenta #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-es-el-ppm.mp4",
+      "aprobado": false
     }
   },
   "ajustes": {
