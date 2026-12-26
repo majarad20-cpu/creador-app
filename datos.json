@@ -13565,7 +13565,7 @@
       "titulo": "¿En qué se va el dinero de un café?",
       "formato": "carrera",
       "renovado": true,
-      "fecha": "2026-12-26",
+      "fecha": 1798328542943,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/carrera-en-que-se-va-el-dinero-de-un-cafe.mp4?v=2",
       "portada": "salida/carrera-en-que-se-va-el-dinero-de-un-cafe-portada.png?v=2",
       "pie": "¿En qué se va el dinero de un café mes a mes?\n\nEn este ejemplo:\n• Enero y febrero: los insumos lideran el gasto.\n• Marzo: al contratar personal, los sueldos pasan al primer lugar.\n• Invierno: luz y gas superan incluso al arriendo.\n\nLos gastos de tu negocio se mueven cada mes: revísalos con frecuencia para ajustar precios y caja a tiempo. Montos de ejemplo con fines educativos.\n\n#FlujoDeCaja #GastosPyme #Emprendedores #PymesChile #GestiónFinanciera #ContabilidadPyme",
@@ -13578,7 +13578,7 @@
       "duracion": 28.8,
       "nota": "Renovado tanda 2: formato carrera original (sin «plata»), voz lorenzo, edición dinámica, música energia_pyme y cierre clásico botón verde.",
       "porRenovar": false,
-      "actualizado": "2026-12-26T21:40:00Z"
+      "actualizado": 1798328542943
     },
     "v_cascada-de-la-venta-a-tu-bolsillo": {
       "tipo": "video",
@@ -13729,7 +13729,7 @@
       "titulo": "Cuánto cuesta contratar a alguien",
       "formato": "panel",
       "renovado": true,
-      "fecha": "2026-12-26",
+      "fecha": 1798328543943,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/cuanto-cuesta-contratar-a-alguien.mp4?v=2",
       "portada": "salida/cuanto-cuesta-contratar-a-alguien-portada.png?v=2",
       "pie": "Un sueldo bruto de $1.000.000 no le cuesta $1.000.000 a tu empresa.\n\nCon contrato indefinido, desde agosto de 2026:\n• Aporte del empleador (reforma de pensiones): 3,5% → $35.000\n• Seguro de cesantía: 2,4% → $24.000\n• Seguro de accidentes (básica + Ley SANNA): 0,93% → $9.300\n• Costo mensual: $1.068.300 · Costo anual: $12.819.600\n\nEl trabajador recibe $819.400 líquidos (AFP con comisión de ejemplo 0,46%, Fonasa). La diferencia, $248.900, son cotizaciones y seguros.\n\nSin gratificación ni otros haberes; el seguro de accidentes puede tener tasa adicional según la actividad. Contenido educativo y general; revisa tu situación particular.\n\n#Remuneraciones #ReformaDePensiones #PymesChile #CostoLaboral #Contabilidad #ContabilidadPyme",
@@ -13743,14 +13743,14 @@
       "duracion": 58.3,
       "nota": "Renovado tanda 2: formato panel original con voz camila_pe, edición dinámica, música groove_editorial y cierre clásico botón verde.",
       "porRenovar": false,
-      "actualizado": "2026-12-26T21:40:00Z"
+      "actualizado": 1798328543943
     },
     "v_cuanto-separo-para-el-iva": {
       "tipo": "video",
       "titulo": "Cuánto separo para el IVA",
       "formato": "pantalla",
       "renovado": true,
-      "fecha": "2026-12-26",
+      "fecha": 1798328544943,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/cuanto-separo-para-el-iva.mp4?v=2",
       "portada": "salida/cuanto-separo-para-el-iva-portada.png?v=2",
       "pie": "Vendes $5.000.000 al mes con IVA incluido. ¿Cuánto de eso es IVA?\n\n$798.319. Se calcula así: 5.000.000 × 19 ÷ 119. Ese monto lo cobraste para el fisco, no es ingreso tuyo.\n\nLo que finalmente pagas es ese IVA de tus ventas menos el IVA de tus compras con factura.\n\nContenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#PymesChile #IVA #F29 #FlujoDeCaja #GestiónFinanciera #ContabilidadPyme",
@@ -13763,14 +13763,14 @@
       "duracion": 21.4,
       "nota": "Renovado tanda 2: formato pantalla original con voces camila_pe + lorenzo, edición dinámica + SFX, música rock_garaje y cierre clásico botón verde.",
       "porRenovar": false,
-      "actualizado": "2026-12-26T21:40:00Z"
+      "actualizado": 1798328544943
     },
     "v_de-donde-sale-tu-sueldo-liquido": {
       "tipo": "video",
       "titulo": "De dónde sale tu sueldo líquido",
       "formato": "panel",
       "renovado": true,
-      "fecha": "2026-12-26",
+      "fecha": 1798328545943,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/de-donde-sale-tu-sueldo-liquido.mp4?v=2",
       "portada": "salida/de-donde-sale-tu-sueldo-liquido-portada.png?v=2",
       "pie": "¿Por qué tu sueldo llega más chico que lo que dice tu contrato?\n\nCon un sueldo bruto de $1.500.000 (noviembre 2026):\n• AFP 10%: $150.000 · comisión AFP 0,46% (ejemplo): $6.900\n• Salud 7%: $105.000 · seguro de cesantía 0,6%: $9.000\n• Base del impuesto: $1.229.100 (16,97 UTM, tramo 2)\n• Impuesto único: $1.229.100 × 4% − 0,54 UTM = $10.046\n• Sueldo líquido: $1.219.054\n\nContrato indefinido, Fonasa, sin otros haberes ni descuentos; la comisión depende de tu AFP. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#SueldoLíquido #Liquidación #ImpuestoÚnico #AFP #EducaciónFinanciera #ContabilidadPyme",
@@ -13784,7 +13784,7 @@
       "duracion": 50.5,
       "nota": "Renovado tanda 2: formato panel original con voz lorenzo, edición dinámica, música electro_rock y cierre clásico botón verde.",
       "porRenovar": false,
-      "actualizado": "2026-12-26T21:40:00Z"
+      "actualizado": 1798328545943
     },
     "v_debate-emprendedor-vs-contadora": {
       "tipo": "video",
