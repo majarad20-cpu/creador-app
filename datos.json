@@ -16722,11 +16722,27 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798306980899,
-      "actualizado": 1798306980899,
+      "actualizado": 1798308402130,
       "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/corte_mito-mito-si-no-vendi-nada-no-declaro-el-f29.mp4",
       "portada": "salida/corte_mito-mito-si-no-vendi-nada-no-declaro-el-f29-portada.png",
       "pie": "MITO: «Si no vendí nada este mes, no tengo que declarar el F29».\nREALIDAD: FALSO. Si tienes inicio de actividades afecto a IVA vigente en Chile, debes declarar tu F29 Sin Movimiento igual.\n\n• Si lo omites o atrasas: te expones a multa desde 1 UTM (Art. 97 N° 2 Código Tributario) y observaciones en el SII.\n• Solución en 1 minuto:\n  1. Entra a sii.cl con tu Clave Tributaria.\n  2. Selecciona «Declarar IVA (F29) → Declaración Sin Movimiento».\n  3. Envíala en plazo (hasta el día 12 del mes siguiente, o hasta el día 20 si emites DTE).\n\nMarco legal: Art. 64 D.L. N° 825; Art. 97 N° 2 Código Tributario. Contenido educativo y general.\n\n#cortealmito #f29 #sii #pymeschile #contabilidadensimple #CreandoGestion",
       "archivo": "corte_mito-mito-si-no-vendi-nada-no-declaro-el-f29.mp4",
+      "aprobado": true
+    },
+    "v_regla_plazos-4-plazos-mes": {
+      "tipo": "video",
+      "titulo": "Los 4 plazos clave de cada mes en tu PyME",
+      "formato": "regla_plazos",
+      "motor": "remotion",
+      "serie": "Regla de Plazos · Calendario PyME",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798308402130,
+      "actualizado": 1798308402130,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/regla_plazos-los-4-plazos-clave-de-cada-mes-en-tu-pyme.mp4",
+      "portada": "salida/regla_plazos-los-4-plazos-clave-de-cada-mes-en-tu-pyme-portada.png",
+      "pie": "Los 4 plazos clave de cada mes para cualquier PyME en Chile:\n\n1. Día 10 / 13 — Cotizaciones Previsionales: plazo legal día 10; pagando en línea por Previred se extiende hasta el día 13 a las 13:45 hrs (Ley N° 17.322 / D.L. N° 3.500).\n2. Día 12 — F29 Regla General: declaración y pago de IVA, PPM y retenciones para quienes no emiten DTE (Art. 64 D.L. N° 825).\n3. Día 20 — F29 Facturadores Electrónicos (DTE): plazo extendido declarando y pagando por Internet en sii.cl (D.S. N° 1.001).\n4. Día 30 / Fin de mes — Sueldos y Cierre: pago de remuneraciones dentro de la periodicidad pactada (Art. 55 C. del Trabajo) y orden documental del mes.\n\nNota: cuando un vencimiento cae sábado, domingo o festivo, revisa la prórroga al día hábil siguiente según cada organismo. Contenido educativo y general.\n\n#regladeplazos #calendariotributario #f29 #previred #pymeschile #contabilidadensimple #CreandoGestion",
+      "archivo": "regla_plazos-los-4-plazos-clave-de-cada-mes-en-tu-pyme.mp4",
       "aprobado": false
     }
   },
