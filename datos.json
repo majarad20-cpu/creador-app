@@ -17070,21 +17070,21 @@
       "aprobado": true,
       "temaContable": "iva"
     },
-    "v_mapa_visual-sistema-tributario-chileno-completo-360": {
+    "v_en_facil-sistema-tributario-chileno-completo": {
       "tipo": "video",
-      "titulo": "El sistema tributario chileno en un mapa 360°",
-      "formato": "mapa_visual",
+      "titulo": "El sistema tributario chileno, completo en fácil",
+      "formato": "en_facil",
       "motor": "remotion",
-      "serie": "Mapas Conceptuales · Tipo 3 (Constelación 360°)",
+      "serie": "Te lo explico en Fácil · Estudio Maqueta",
       "renovado": true,
       "porRenovar": false,
-      "fecha": 1798390680064,
-      "actualizado": 1798390680064,
-      "duracion": 183,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360.mp4?v=2",
-      "portada": "salida/mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360-portada.png?v=2",
-      "pie": "El sistema tributario chileno, completo en un solo mapa 360° 🇨🇱\n\n🏛️ Los 3 actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n1️⃣ LO QUE GANAS · RENTA\n• Primera Categoría (empresas): 12,5% Pro Pyme General (Renta 2027) · 27% régimen general 14 A (baja gradual a 23% hacia 2030).\n• Segunda Categoría (sueldos y pensiones): exento hasta 13,5 UTM al mes.\n• Honorarios: retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): exento hasta 13,5 UTA al año; el impuesto de la empresa sirve de crédito.\n• Impuesto Adicional (no residentes): tasa general 35%.\n\n2️⃣ LO QUE COMPRAS · IVA Y CONSUMO\n• IVA 19%: Débito − Crédito, declarado en F29 (hasta el día 12 o 20 por internet).\n• Específicos: combustibles, tabacos, bebidas y suntuarios.\n• Timbres y Estampillas: 0,066% por mes, tope 0,8%.\n\n3️⃣ LO QUE TIENES · PATRIMONIO Y GIRO\n• Contribuciones: sobre avalúo fiscal, 4 cuotas (abr, jun, sep, nov).\n• Herencias y donaciones: progresivo de 1% a 25%.\n• Patente municipal: anual, al contado o en 2 cuotas (julio y enero).\n\n4️⃣ CALENDARIO ANUAL: F29 mensual · Marzo DDJJ · Abril F22 · Contribuciones y Patente.\n\nResumen general con fines educativos (SII / D.L. 824, 825, 3.063, 3.475).\n\n#SistemaTributario #ImpuestosChile #SII #MapaConceptual #PymesChile #ContabilidadPyme #CreandoGestion",
-      "archivo": "mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360.mp4",
+      "fecha": 1798394000682,
+      "actualizado": 1798394000682,
+      "duracion": 146,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/en_facil-el-sistema-tributario-chileno-completo-en-facil.mp4",
+      "portada": "salida/en_facil-el-sistema-tributario-chileno-completo-en-facil-portada.png",
+      "pie": "El sistema tributario chileno, completo y explicado en fácil 🇨🇱\n\n🏛️ Los 3 actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n1️⃣ LO QUE GANAS · RENTA\n• Primera Categoría (empresas): 12,5% Pro Pyme General (Renta 2027) · 27% régimen general 14 A (baja gradual a 23% hacia 2030).\n• Segunda Categoría (sueldos y pensiones): exento hasta 13,5 UTM al mes.\n• Honorarios: retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): exento hasta 13,5 UTA al año; el impuesto de la empresa sirve de crédito.\n• Impuesto Adicional (no residentes): tasa general 35%.\n\n2️⃣ LO QUE COMPRAS · IVA Y CONSUMO\n• IVA 19%: Débito − Crédito, declarado en F29 (hasta el día 12 o 20 por internet).\n• Específicos: combustibles, tabacos, bebidas y suntuarios.\n• Timbres y Estampillas: 0,066% por mes, tope 0,8%.\n\n3️⃣ LO QUE TIENES · PATRIMONIO Y GIRO\n• Contribuciones: sobre avalúo fiscal, 4 cuotas (abr, jun, sep, nov).\n• Herencias y donaciones: progresivo de 1% a 25%.\n• Patente municipal: anual, al contado o en 2 cuotas (julio y enero).\n\n4️⃣ CALENDARIO ANUAL: F29 mensual · Marzo DDJJ · Abril F22 · Contribuciones y Patente.\n\nResumen general con fines educativos (SII / D.L. 824, 825, 3.063, 3.475).\n\n#TeLoExplicoEnFacil #SistemaTributario #ImpuestosChile #SII #PymesChile #ContabilidadPyme #CreandoGestion",
+      "archivo": "en_facil-el-sistema-tributario-chileno-completo-en-facil.mp4",
       "temaContable": "renta"
     }
   },
