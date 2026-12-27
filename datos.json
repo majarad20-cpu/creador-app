@@ -17085,7 +17085,8 @@
       "portada": "salida/collage_papel-el-sistema-tributario-chileno-completo-collage-portada.png",
       "pie": "El sistema tributario chileno, completo y en simple (Collage Editorial) 🇨🇱\n\n🏛️ Los 3 actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n1️⃣ RENTA (lo que ganas)\n• Primera Categoría (empresas): 12,5% Pro Pyme General (Renta 2027) · 27% régimen general 14 A (baja gradual a 23% hacia 2030).\n• Segunda Categoría (sueldos y pensiones): exento hasta 13,5 UTM al mes.\n• Honorarios: retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): exento hasta 13,5 UTA al año; el impuesto de la empresa sirve de crédito.\n• Impuesto Adicional (no residentes): tasa general 35%.\n\n2️⃣ IVA Y CONSUMO (lo que compras)\n• IVA 19%: Débito − Crédito, declarado en F29 (hasta el día 12 o 20 por internet).\n• Específicos: combustibles, tabacos, bebidas y suntuarios.\n• Timbres y Estampillas: 0,066% por mes, tope 0,8%.\n\n3️⃣ PATRIMONIO Y GIRO (lo que tienes)\n• Contribuciones: sobre avalúo fiscal, 4 cuotas (abr, jun, sep, nov).\n• Herencias y donaciones: progresivo de 1% a 25%.\n• Patente municipal: anual, al contado o en 2 cuotas (julio y enero).\n\n4️⃣ CALENDARIO ANUAL: F29 mensual · Marzo DD.JJ. · Abril F22 · Contribuciones y Patente.\n\nResumen general con fines educativos (SII / D.L. 824, 825, 3.063, 3.475).\n\n#CollageEditorial #SistemaTributario #ImpuestosChile #SII #PymesChile #ContabilidadPyme #CreandoGestion",
       "archivo": "collage_papel-el-sistema-tributario-chileno-completo-collage.mp4",
-      "temaContable": "renta"
+      "temaContable": "renta",
+      "aprobado": true
     },
     "v_pizarra_pro-sistema-tributario-chileno": {
       "tipo": "video",
@@ -17102,7 +17103,8 @@
       "portada": "salida/pizarra_pro-el-sistema-tributario-chileno-completo-pizarra-portada.png",
       "pie": "El sistema tributario chileno, completo en pizarra 🇨🇱\n\n🏛️ Los 3 actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n1️⃣ RENTA (lo que ganas)\n• Primera Categoría (empresas): 12,5% Pro Pyme General (Renta 2027) · 27% régimen general 14 A (baja gradual a 23% hacia 2030).\n• Segunda Categoría (sueldos y pensiones): exento hasta 13,5 UTM al mes.\n• Honorarios: retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): exento hasta 13,5 UTA al año; el impuesto de la empresa sirve de crédito.\n• Impuesto Adicional (no residentes): tasa general 35%.\n\n2️⃣ IVA Y CONSUMO (lo que compras)\n• IVA 19%: Débito − Crédito, declarado en F29 (hasta el día 12 o 20 por internet).\n• Específicos: combustibles, tabacos, bebidas y suntuarios.\n• Timbres y Estampillas: 0,066% por mes, tope 0,8%.\n\n3️⃣ PATRIMONIO Y GIRO (lo que tienes)\n• Contribuciones: sobre avalúo fiscal, 4 cuotas (abr, jun, sep, nov).\n• Herencias y donaciones: progresivo de 1% a 25%.\n• Patente municipal: anual, al contado o en 2 cuotas (julio y enero).\n\n4️⃣ CALENDARIO ANUAL: F29 mensual · Marzo DD.JJ. · Abril F22 · Contribuciones y Patente.\n\nResumen general con fines educativos (SII / D.L. 824, 825, 3.063, 3.475).\n\n#PizarraPro #SistemaTributario #ImpuestosChile #SII #PymesChile #ContabilidadPyme #CreandoGestion",
       "archivo": "pizarra_pro-el-sistema-tributario-chileno-completo-pizarra.mp4",
-      "temaContable": "renta"
+      "temaContable": "renta",
+      "aprobado": true
     }
   },
   "ajustes": {
