@@ -13838,17 +13838,21 @@
       "tipo": "video",
       "titulo": "El IVA no es tuyo",
       "formato": "clip",
-      "renovado": false,
-      "fecha": 1795895756157,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/el-iva-no-es-tuyo.mp4",
-      "portada": null,
-      "pie": "El error más caro de quien empieza a vender: gastarse el IVA 💸\n\n¿Dudas con tu caso? Escríbenos.\n\n#contabilidadchile #IVA #F29 #SII #pymeschile #emprendedores #finanzas",
+      "renovado": true,
+      "fecha": 1798386978264,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/el-iva-no-es-tuyo.mp4?v=2",
+      "portada": "salida/el-iva-no-es-tuyo-portada.png?v=2",
+      "pie": "El error más caro de quien empieza a vender: gastarse el IVA.\n\nEse 19% lo cobras tú, pero le pertenece al fisco y lo declaras el mes siguiente en tu F29. Sepáralo en otra cuenta apenas cobras y evita apuros de caja.\n\nContenido educativo y general; revisa tu situación particular y la normativa vigente del SII.\n\n#ContabilidadPyme #IVA #F29 #SII #PymesChile #Emprendedores #FlujoDeCaja",
       "archivo": "el-iva-no-es-tuyo.mp4",
       "docOrigen": {
         "col": "piezas",
         "id": "p_clip_el-iva-no-es-tuyo"
       },
-      "temaContable": "iva"
+      "temaContable": "iva",
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1798386978264,
+      "duracion": 30
     },
     "v_el-sistema-tributario-chileno-completo": {
       "tipo": "video",
@@ -13872,17 +13876,21 @@
       "titulo": "El viaje de una factura",
       "formato": "recorrido",
       "renovado": true,
-      "fecha": 1795895756721,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/el-viaje-de-una-factura-marca.mp4",
-      "portada": null,
-      "pie": "Emitiste la factura. ¿Ya es plata tuya?\n\nEntre que facturas y cobras pueden pasar semanas. En ese tiempo el IVA de esa venta puede vencer, y proveedores, sueldos y arriendo siguen corriendo. Todo eso lo cubres con tu capital de trabajo.\n\nAntes de dar crédito a un cliente, calcula cuántos días puede operar tu negocio sin recibir ese pago.\n\nEl plazo de 30 días es un ejemplo. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n¿Dudas con tu caso? Escríbenos.\n\n#PymesChile #FlujoDeCaja #CapitalDeTrabajo #IVA #Cobranza #ContabilidadPyme",
+      "fecha": 1798386980264,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/el-viaje-de-una-factura-marca.mp4?v=2",
+      "portada": "salida/el-viaje-de-una-factura-marca-portada.png?v=2",
+      "pie": "Emitiste la factura. ¿Ya es dinero tuyo?\n\nEntre que facturas y cobras pueden pasar semanas. En ese tiempo el IVA de esa venta puede vencer, y proveedores, sueldos y arriendo siguen corriendo. Todo eso lo cubres con tu capital de trabajo.\n\nAntes de dar crédito a un cliente, calcula cuántos días puede operar tu negocio sin recibir ese pago.\n\nEl plazo de 30 días es un ejemplo. Contenido educativo y general; revisa tu situación particular y la información vigente del SII.\n\n#PymesChile #FlujoDeCaja #CapitalDeTrabajo #IVA #Cobranza #ContabilidadPyme",
       "archivo": "el-viaje-de-una-factura-marca.mp4",
       "serie": "Contabilidad en 60 segundos",
       "docOrigen": {
         "col": "piezas",
         "id": "p_recorrido_el-viaje-de-una-factura"
       },
-      "temaContable": "iva"
+      "temaContable": "iva",
+      "motor": "remotion",
+      "porRenovar": false,
+      "actualizado": 1798386980264,
+      "duracion": 51
     },
     "v_en-que-piensas": {
       "tipo": "video",
@@ -17061,6 +17069,23 @@
       "archivo": "tarjeta_vf-verdadero-o-falso-3-reglas-de-iva-y-sueldo-en-tu-p.mp4",
       "aprobado": true,
       "temaContable": "iva"
+    },
+    "v_mapa_visual-sistema-tributario-chileno-completo-360": {
+      "tipo": "video",
+      "titulo": "El sistema tributario chileno en un mapa 360°",
+      "formato": "mapa_visual",
+      "motor": "remotion",
+      "serie": "Mapas Conceptuales · Tipo 3 (Constelación 360°)",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798386979264,
+      "actualizado": 1798386979264,
+      "duracion": 119,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360.mp4",
+      "portada": "salida/mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360-portada.png",
+      "pie": "El sistema tributario chileno, completo en un solo mapa 360° 🇨🇱\n\n🏛️ Los 3 actores: SII (administra y fiscaliza), Tesorería (recauda) y Aduanas (comercio exterior).\n\n1️⃣ LO QUE GANAS · RENTA\n• Primera Categoría (empresas): 12,5% Pro Pyme General (Renta 2027) · 27% régimen general 14 A (baja gradual a 23% hacia 2030).\n• Segunda Categoría (sueldos y pensiones): exento hasta 13,5 UTM al mes.\n• Honorarios: retención 15,25% en 2026 → 17% en 2028.\n• Global Complementario (personas): exento hasta 13,5 UTA al año; el impuesto de la empresa sirve de crédito.\n• Impuesto Adicional (no residentes): tasa general 35%.\n\n2️⃣ LO QUE COMPRAS · IVA Y CONSUMO\n• IVA 19%: Débito − Crédito, declarado en F29 (hasta el día 12 o 20 por internet).\n• Específicos: combustibles, tabacos, bebidas y suntuarios.\n• Timbres y Estampillas: 0,066% por mes, tope 0,8%.\n\n3️⃣ LO QUE TIENES · PATRIMONIO Y GIRO\n• Contribuciones: sobre avalúo fiscal, 4 cuotas (abr, jun, sep, nov).\n• Herencias y donaciones: progresivo de 1% a 25%.\n• Patente municipal: anual, al contado o en 2 cuotas (julio y enero).\n\n4️⃣ CALENDARIO ANUAL: F29 mensual · Marzo DDJJ · Abril F22 · Contribuciones y Patente.\n\nResumen general con fines educativos (SII / D.L. 824, 825, 3.063, 3.475).\n\n#SistemaTributario #ImpuestosChile #SII #MapaConceptual #PymesChile #ContabilidadPyme #CreandoGestion",
+      "archivo": "mapa_visual-el-sistema-tributario-chileno-en-un-mapa-360.mp4",
+      "temaContable": "renta"
     }
   },
   "ajustes": {
