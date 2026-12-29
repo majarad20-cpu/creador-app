@@ -17275,6 +17275,23 @@
       "pie": "«Soy dueña de PyME y no entiendo qué son los gastos rechazados del artículo 21… ¿por qué salen tan caros en Renta?»\n\nExplicado en fácil para Operación Renta 2027 (Arts. 21 y 31 LIR):\n• Qué es un gasto aceptado (Art. 31 LIR): desembolso con aptitud para generar renta, asociado al interés, desarrollo o mantención del giro, efectivamente pagado (en 14 D) o adeudado, y acreditado fehacientemente ante el SII.\n• Ejemplos típicos de gastos rechazados: compras personales del dueño (supermercado, vestuario, vacaciones) con factura de la empresa, desembolsos sin respaldo ni relación con el giro, y gastos de automóviles o station wagons particulares cuando ese no es el giro habitual.\n• Sanción del Art. 21 LIR (en 14 D N° 3 y 14 A): si no es atribuible a un propietario, la empresa paga un Impuesto Único de 40% (inciso 1°); si beneficia al dueño, socio, cónyuge o hijos no emancipados (incluyendo uso de bienes de la empresa), tributa en su Impuesto Global Complementario o Adicional más un recargo del 10% (inciso 3°). Nota: en 14 D N° 8 Transparente, los egresos no necesarios o sin respaldo no pueden rebajarse y aumentan la base imponible asignada a los propietarios.\n• Regla de oro: mantén cuentas bancarias separadas, documenta cada compra del negocio y págate un sueldo empresarial formal o retiros registrados.\n\nMarco legal de referencia: Arts. 21 y 31 LIR (D.L. N° 824) y Circular SII N° 53/2020. Contenido educativo y general.\n\n#SoyDueñoDePyme #GastosRechazados #Articulo21 #OperacionRenta2027 #PymesChile #SII #CreandoGestion",
       "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-son-los-gastos.mp4",
       "temaContable": "renta"
+    },
+    "v_no_entiendo-operacion-renta-11-global-complementario": {
+      "tipo": "video",
+      "titulo": "Soy dueño de PyME y no entiendo el Global Complementario",
+      "formato": "no_entiendo",
+      "motor": "remotion",
+      "serie": "Soy dueño de PyME y no entiendo… · Operación Renta",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798524920485,
+      "actualizado": 1798524920485,
+      "duracion": 82,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-dueno-de-pyme-y-no-entiendo-el-global-compleme.mp4",
+      "portada": "salida/no_entiendo-soy-dueno-de-pyme-y-no-entiendo-el-global-compleme-portada.png",
+      "pie": "«Soy dueño de PyME y no entiendo eso del Impuesto Global Complementario… ¿por qué me cobran otra vez a mí si mi empresa ya declaró?»\n\nExplicado en fácil (Arts. 52 al 57 de la Ley sobre Impuesto a la Renta):\n• Por qué se llama «Global»: porque suma en una sola base anual todas las rentas que obtuviste como persona natural domiciliada o residente en Chile entre el 1 de enero y el 31 de diciembre (sueldos, boletas de honorarios, retiros o utilidades de tu PyME, arriendos, intereses, etc.).\n• Cómo funciona su tabla progresiva (8 tramos, Art. 52 LIR): funciona por escalones, NO sobre el total. Las primeras 13,5 UTA del año siempre están exentas (0%); de ahí las tasas marginales suben gradualmente desde 4% hasta 40% (sobre 310 UTA), aplicándose cada tasa solo a la parte del ingreso que cae en ese tramo.\n• Por qué se llama «Complementario»: porque no cobra doble. Al impuesto determinado se le rebajan los créditos y pagos ya enterados durante el año (Impuesto Único de Segunda Categoría de tu sueldo, retenciones de boletas de honorarios, crédito por Impuesto de Primera Categoría de tus retiros 14 D N° 3 o PPM traspasados en 14 D N° 8).\n• Resultado en tu F22 personal de abril: si tus créditos superan el impuesto, pides devolución; si faltan, pagas solo la diferencia.\n\nMarco legal de referencia: Arts. 52 a 57 y 56 N° 3 LIR (D.L. N° 824), sii.cl (Tabla Impuesto Global Complementario). Contenido educativo y general.\n\n#SoyDueñoDePyme #GlobalComplementario #OperacionRenta2027 #F22 #PymesChile #SII #CreandoGestion",
+      "archivo": "no_entiendo-soy-dueno-de-pyme-y-no-entiendo-el-global-compleme.mp4",
+      "temaContable": "renta"
     }
   },
   "ajustes": {
@@ -17288,5 +17305,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798523815356
+  "actualizado": 1798524920485
 }
