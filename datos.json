@@ -17157,23 +17157,6 @@
       "archivo": "no_entiendo-soy-dueno-de-pyme-y-no-entiendo-la-diferencia-entr.mp4",
       "temaContable": "renta"
     },
-    "v_no_entiendo-operacion-renta-04-sin-caja": {
-      "tipo": "video",
-      "titulo": "Soy dueña de PyME y no entiendo: ¿sin caja y pago Renta?",
-      "formato": "no_entiendo",
-      "motor": "remotion",
-      "serie": "Soy dueño de PyME y no entiendo… · Operación Renta",
-      "renovado": true,
-      "porRenovar": false,
-      "fecha": 1798424631053,
-      "actualizado": 1798424631053,
-      "duracion": 54,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-sin-caja-y-pago-re.mp4?v=2",
-      "portada": "salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-sin-caja-y-pago-re-portada.png",
-      "pie": "«Soy dueña de PyME y no entiendo… ¿cómo puedo tener que pagar Renta en abril si la cuenta del banco quedó casi en cero?»\n\nLa respuesta corta: saldo en el banco ≠ utilidad tributaria.\n• La Renta se calcula sobre Ingresos − Gastos necesarios del giro con respaldo (Art. 31 LIR).\n• Si usaste fondos de la empresa en gastos personales, compras sin documento tributario o amortización de capital de préstamos (solo el interés es gasto, no el capital), tu cuenta bancaria baja… pero tu base imponible sigue alta.\n• Además, los desembolsos ajenos al giro pueden quedar afectos al Art. 21 LIR como gastos rechazados: impuesto único de 40% (inc. 1°, no atribuibles) o impuestos finales más recargo de 10% (inc. 3°, atribuibles al dueño o socio).\n\nMarco legal de referencia: Art. 31 y Art. 21 de la Ley sobre Impuesto a la Renta (D.L. N° 824). Contenido educativo y general.\n\n#SoyDueñoDePyme #OperacionRenta2027 #GastosAceptados #FlujoDeCaja #PymesChile #SII #CreandoGestion",
-      "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-sin-caja-y-pago-re.mp4",
-      "temaContable": "renta"
-    },
     "v_no_entiendo-operacion-renta-05-observa-sii": {
       "tipo": "video",
       "titulo": "Soy dueño de PyME y no entiendo por qué el SII observa mi Renta",
@@ -17190,6 +17173,23 @@
       "pie": "«Soy dueño de PyME y no entiendo por qué el SII deja observada una declaración de Renta… ¡si acepté la propuesta!»\n\nLa propuesta del SII es un borrador; después corren cruces automáticos oficiales:\n1️⃣ 12 F29 y RCV vs F22: si ingresos, compras o PPM del año no cuadran con tus declaraciones mensuales.\n2️⃣ DD.JJ. y terceros vs F22: si hay diferencias en honorarios (DJ 1879 vs retenciones F29), retiros o créditos informados.\n3️⃣ LRE (Dirección del Trabajo) y F29 (cód. 48) vs DJ 1887: el SII arma y valida tu DJ 1887 con el Libro de Remuneraciones Electrónico de Mi DT y las retenciones de Impuesto Único declaradas en tus F29.\n\nCómo evitar observaciones en Operación Renta 2027: cuadra tus 12 F29 y RCV, revisa tu LRE, retenciones y DD.JJ. en marzo (DJ 1887 y 1879 vencen el 29 de marzo de 2027) y valida tu F22 antes de enviar.\n\nMarco legal de referencia: Res. Ex. SII N° 135/2026, instrucciones SII Propuesta DJ 1887 / Errores Comunes DD.JJ. y D.L. N° 824. Contenido educativo y general.\n\n#SoyDueñoDePyme #OperacionRenta2027 #SII #F22 #LRE #PymesChile #CreandoGestion",
       "archivo": "no_entiendo-soy-dueno-de-pyme-y-no-entiendo-por-que-el-sii-obs.mp4",
       "temaContable": "renta"
+    },
+    "v_no_entiendo-operacion-renta-04-dos-f22": {
+      "tipo": "video",
+      "titulo": "Soy dueña de PyME y no entiendo por qué presento dos F22",
+      "formato": "no_entiendo",
+      "motor": "remotion",
+      "serie": "Soy dueño de PyME y no entiendo… · Operación Renta",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798424631053,
+      "actualizado": 1798508837991,
+      "duracion": 62,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-por-que-presento-d.mp4",
+      "portada": "salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-por-que-presento-d-portada.png",
+      "pie": "«Soy dueña de PyME y no entiendo por qué en abril tengo que presentar dos Formularios 22: el de mi empresa y además el mío personal… ¿me cobran doble?»\n\nNo pagas doble. Si operas como SpA, Ltda. o EIRL, hay dos RUT distintos (nota: el Empresario Individual persona natural declara en un solo F22):\n• F22 Empresa (RUT empresa): declara el resultado tributario del negocio. En Pro PyME General (Art. 14 D N°3 LIR), la tasa de Primera Categoría para Operación Renta 2027 es de 12,5% (Ley 21.755).\n• F22 Personal (tu RUT): declara tus ingresos personales del año —sueldos, honorarios y los retiros o dividendos informados en la DJ 1948— para el Impuesto Global Complementario (tramo exento hasta 13,5 UTA al año).\n• Crédito integrado 100%: en Pro PyME General, el 100% del IDPC pagado por la empresa sobre esas utilidades se descuenta como crédito en tu F22 personal; pagas solo la diferencia o, si tu tramo es menor, el saldo con derecho a devolución vuelve a tu favor.\n\nMarco legal de referencia: Art. 14 D N°3, Art. 52, Art. 56 N°3 y Art. 63 LIR (D.L. N° 824) y Ley 21.755. Contenido educativo y general.\n\n#SoyDueñoDePyme #OperacionRenta2027 #F22 #ProPyme #GlobalComplementario #PymesChile #CreandoGestion",
+      "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-por-que-presento-d.mp4",
+      "temaContable": "renta"
     }
   },
   "ajustes": {
@@ -17203,5 +17203,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798424634053
+  "actualizado": 1798508837991
 }
