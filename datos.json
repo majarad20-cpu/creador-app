@@ -17241,6 +17241,40 @@
       "pie": "«Soy dueña de PyME y no entiendo cómo se tributa en el 14 D 8 Transparente… ¿de verdad la empresa paga cero impuesto?»\n\nExplicado en fácil para Operación Renta 2027 (Art. 14 D N° 8 LIR · Pro PyME Transparente):\n• Empresa: está liberada del Impuesto de Primera Categoría (0% IDPC) y de llevar contabilidad completa y Registros de Rentas Empresariales (lleva RCV + Libro de Caja, con base ingresos percibidos menos egresos pagados).\n• Dueños o socios (requisito: solo contribuyentes de impuestos finales, como personas naturales): el 100% de la base imponible anual se les asigna vía DJ 1947 (vence el 29 de marzo de 2027 para sociedades con socios PN; junto con F22 para EI), hayan retirado o no el dinero, tributando en su Impuesto Global Complementario (tramo exento hasta 13,5 UTA/año).\n• PPM: los PPM pagados por la empresa durante el año se ponen a disposición de los dueños en la DJ 1947 para imputarlos en su F22 personal (nota: en 14 D N° 8 no aplica la rebaja transitoria de PPM a la mitad de la Ley 21.755).\n• Cuándo conviene: suele favorecer a emprendedores en tramos bajos o exentos de Global; si tienes utilidades altas y quieres reinvertirlas, revisa con tu contador si te conviene más el 14 D N° 3.\n\nMarco legal de referencia: Arts. 14 D N° 8 y 52 LIR (D.L. N° 824), Circular SII N° 53/2025, Res. Ex. SII N° 14/2021 (Libro de Caja) y Res. Ex. SII N° 135/2026. Contenido educativo y general.\n\n#SoyDueñoDePyme #ProPymeTransparente #14D8 #OperacionRenta2027 #PymesChile #SII #CreandoGestion",
       "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-el-regimen-14-d8-t.mp4",
       "temaContable": "renta"
+    },
+    "v_no_entiendo-operacion-renta-09-14d3-vs-14d8": {
+      "tipo": "video",
+      "titulo": "Soy dueño de PyME y no entiendo si me conviene 14 D3 o 14 D8",
+      "formato": "no_entiendo",
+      "motor": "remotion",
+      "serie": "Soy dueño de PyME y no entiendo… · Operación Renta",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798523814356,
+      "actualizado": 1798523814356,
+      "duracion": 71,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-dueno-de-pyme-y-no-entiendo-si-me-conviene-14-.mp4",
+      "portada": "salida/no_entiendo-soy-dueno-de-pyme-y-no-entiendo-si-me-conviene-14--portada.png",
+      "pie": "«Soy dueño de PyME y no entiendo si me conviene el 14 D N° 3 o el 14 D N° 8… ¿cómo sé cuál elegir?»\n\nComparativa práctica para Operación Renta 2027 (Arts. 14 D N° 3 y N° 8 LIR):\n• Cuándo suele convenir 14 D N° 3 (Pro PyME General): tienes utilidades más altas o quieres reinvertirlas en el negocio. La empresa paga 12,5% de IDPC en AT 2027 (Ley 21.755 / Circular SII N° 53/2025), PPM rebajado a la mitad, y los socios solo tributan en Global Complementario cuando retiran (con 100% de crédito IDPC).\n• Cuándo suele convenir 14 D N° 8 (Pro PyME Transparente): tus dueños son exclusivamente contribuyentes de impuestos finales (como personas naturales) y la suma de la utilidad de la pyme más otros ingresos queda en tramos bajos o cerca del tramo exento de Global Complementario (13,5 UTA). La empresa paga 0% IDPC y lleva solo RCV + Libro de Caja, pero el 100% de la base pasa a los dueños retiren o no.\n• Plazo para cambiar de régimen: entre el 1 de enero y el 30 de abril del año comercial en que comienza a regir el cambio, en sii.cl (Servicios Online → Peticiones administrativas y otras solicitudes → Regímenes tributarios).\n\nMarco legal de referencia: Arts. 14 D N° 3, 14 D N° 8 y 52 LIR (D.L. N° 824), Ley 21.755, Circular SII N° 62/2020, Res. Ex. SII N° 82/2020 y Circular SII N° 53/2025. Contenido educativo y general; evalúa tu caso con un contador.\n\n#SoyDueñoDePyme #14D3vs14D8 #RegimenTributario #OperacionRenta2027 #PymesChile #SII #CreandoGestion",
+      "archivo": "no_entiendo-soy-dueno-de-pyme-y-no-entiendo-si-me-conviene-14-.mp4",
+      "temaContable": "renta"
+    },
+    "v_no_entiendo-operacion-renta-10-gastos-rechazados": {
+      "tipo": "video",
+      "titulo": "Soy dueña de PyME y no entiendo qué son los gastos rechazados",
+      "formato": "no_entiendo",
+      "motor": "remotion",
+      "serie": "Soy dueño de PyME y no entiendo… · Operación Renta",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798523815356,
+      "actualizado": 1798523815356,
+      "duracion": 56,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-son-los-gastos.mp4",
+      "portada": "salida/no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-son-los-gastos-portada.png",
+      "pie": "«Soy dueña de PyME y no entiendo qué son los gastos rechazados del artículo 21… ¿por qué salen tan caros en Renta?»\n\nExplicado en fácil para Operación Renta 2027 (Arts. 21 y 31 LIR):\n• Qué es un gasto aceptado (Art. 31 LIR): desembolso con aptitud para generar renta, asociado al interés, desarrollo o mantención del giro, efectivamente pagado (en 14 D) o adeudado, y acreditado fehacientemente ante el SII.\n• Ejemplos típicos de gastos rechazados: compras personales del dueño (supermercado, vestuario, vacaciones) con factura de la empresa, desembolsos sin respaldo ni relación con el giro, y gastos de automóviles o station wagons particulares cuando ese no es el giro habitual.\n• Sanción del Art. 21 LIR (en 14 D N° 3 y 14 A): si no es atribuible a un propietario, la empresa paga un Impuesto Único de 40% (inciso 1°); si beneficia al dueño, socio, cónyuge o hijos no emancipados (incluyendo uso de bienes de la empresa), tributa en su Impuesto Global Complementario o Adicional más un recargo del 10% (inciso 3°). Nota: en 14 D N° 8 Transparente, los egresos no necesarios o sin respaldo no pueden rebajarse y aumentan la base imponible asignada a los propietarios.\n• Regla de oro: mantén cuentas bancarias separadas, documenta cada compra del negocio y págate un sueldo empresarial formal o retiros registrados.\n\nMarco legal de referencia: Arts. 21 y 31 LIR (D.L. N° 824) y Circular SII N° 53/2020. Contenido educativo y general.\n\n#SoyDueñoDePyme #GastosRechazados #Articulo21 #OperacionRenta2027 #PymesChile #SII #CreandoGestion",
+      "archivo": "no_entiendo-soy-duena-de-pyme-y-no-entiendo-que-son-los-gastos.mp4",
+      "temaContable": "renta"
     }
   },
   "ajustes": {
@@ -17254,5 +17288,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798522016899
+  "actualizado": 1798523815356
 }
