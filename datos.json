@@ -17302,11 +17302,11 @@
       "renovado": true,
       "porRenovar": false,
       "fecha": 1798677215459,
-      "actualizado": 1798677215459,
-      "duracion": 62,
-      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien-.mp4",
-      "portada": "salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien--portada.png",
-      "pie": "«Soy contador y todos los meses escucho lo mismo: vendí súper bien, pero llegó el día 20 y no tengo dinero para pagar el IVA.»\n\nLo que ve tu contador detrás de ese problema (D.L. N° 825 · IVA 19%):\n• El 19% de IVA que cobras en tus ventas (débito fiscal) nunca es ingreso de tu negocio: solo lo recaudas temporalmente para el Fisco.\n• En tu F29 mensual restas el IVA de tus compras del giro con factura (crédito fiscal), y la diferencia se paga al Fisco.\n• Plazo oficial F29: hasta el día 12 del mes siguiente, o hasta el día 20 si eres facturador electrónico y declaras y pagas por internet en sii.cl (si vence en sábado, domingo o feriado, pasa al día hábil siguiente).\n• 3 hábitos para no sufrir cada mes:\n  1) Calcula siempre tus precios desde el valor neto.\n  2) Separa el IVA en una cuenta o subcuenta aparte apenas recibes el pago.\n  3) Revisa tu Registro de Compras y Ventas antes del día 15 para proyectar el F29 sin sorpresas.\n\nMarco legal de referencia: D.L. N° 825 (Arts. 14, 20 y 23 LIVS) y sii.cl (Preguntas Frecuentes F29). Contenido educativo y general.\n\n#SoyContador #IVA #F29 #PymesChile #ContabilidadChile #SII #CreandoGestion",
+      "actualizado": 1798678729546,
+      "duracion": 72,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien-.mp4?v=2",
+      "portada": "salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien--portada.png?v=2",
+      "pie": "«Soy contador y todos los meses escucho lo mismo: vendí súper bien, pero llegó el día 20 y no tengo dinero para pagar el IVA.»\n\nLo que ve tu contador detrás de ese problema (D.L. N° 825 · IVA 19%):\n• El 19% de IVA que cobras en tus ventas (débito fiscal) nunca es ingreso de tu negocio: solo lo recaudas temporalmente para el Fisco.\n• Ejemplo rápido: vendes $1.000.000 + IVA (entran $1.190.000: $1.000.000 es tu venta y $190.000 es IVA débito). Si compraste $500.000 + IVA con factura ($95.000 de crédito fiscal), los otros $95.000 se pagan en el F29.\n• Plazo oficial F29: hasta el día 12 del mes siguiente, o hasta el día 20 si eres facturador electrónico y declaras y pagas por internet en sii.cl (si vence en sábado, domingo o feriado, pasa al día hábil siguiente).\n• 3 hábitos para no sufrir cada mes:\n  1) Cotiza siempre desde el valor neto.\n  2) Aparta el 19% en otra cuenta apenas cobras.\n  3) Revisa tu Registro de Compras y Ventas antes del día 15.\n\nMarco legal de referencia: D.L. N° 825 (Arts. 14, 20 y 23 LIVS) y sii.cl (Preguntas Frecuentes F29). Contenido educativo y general.\n\n#SoyContador #IVA #F29 #PymesChile #ContabilidadChile #SII #CreandoGestion",
       "archivo": "soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien-.mp4",
       "temaContable": "iva"
     }
@@ -17322,5 +17322,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798677215459
+  "actualizado": 1798678729546
 }
