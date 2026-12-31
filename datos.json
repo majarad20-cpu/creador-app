@@ -17292,6 +17292,23 @@
       "pie": "«Soy dueño de PyME y no entiendo eso del Impuesto Global Complementario… ¿por qué me cobran otra vez a mí si mi empresa ya declaró?»\n\nExplicado en fácil (Arts. 52 al 57 de la Ley sobre Impuesto a la Renta):\n• Por qué se llama «Global»: porque suma en una sola base anual todas las rentas que obtuviste como persona natural domiciliada o residente en Chile entre el 1 de enero y el 31 de diciembre (sueldos, boletas de honorarios, retiros o utilidades de tu PyME, arriendos, intereses, etc.).\n• Cómo funciona su tabla progresiva (8 tramos, Art. 52 LIR): funciona por escalones, NO sobre el total. Las primeras 13,5 UTA del año siempre están exentas (0%); de ahí las tasas marginales suben gradualmente desde 4% hasta 40% (sobre 310 UTA), aplicándose cada tasa solo a la parte del ingreso que cae en ese tramo.\n• Por qué se llama «Complementario»: porque no cobra doble. Al impuesto determinado se le rebajan los créditos y pagos ya enterados durante el año (Impuesto Único de Segunda Categoría de tu sueldo, retenciones de boletas de honorarios, crédito por Impuesto de Primera Categoría de tus retiros 14 D N° 3 o PPM traspasados en 14 D N° 8).\n• Resultado en tu F22 personal de abril: si tus créditos superan el impuesto, pides devolución; si faltan, pagas solo la diferencia.\n\nMarco legal de referencia: Arts. 52 a 57 y 56 N° 3 LIR (D.L. N° 824), sii.cl (Tabla Impuesto Global Complementario). Contenido educativo y general.\n\n#SoyDueñoDePyme #GlobalComplementario #OperacionRenta2027 #F22 #PymesChile #SII #CreandoGestion",
       "archivo": "no_entiendo-soy-dueno-de-pyme-y-no-entiendo-el-global-compleme.mp4",
       "temaContable": "renta"
+    },
+    "v_soy_contador-01-iva-no-es-tuyo": {
+      "tipo": "video",
+      "titulo": "Soy contador y todos los meses escucho: vendí bien pero no tengo para el IVA",
+      "formato": "soy_contador",
+      "motor": "remotion",
+      "serie": "Soy contador · Caso real",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798677215459,
+      "actualizado": 1798677215459,
+      "duracion": 62,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien-.mp4",
+      "portada": "salida/soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien--portada.png",
+      "pie": "«Soy contador y todos los meses escucho lo mismo: vendí súper bien, pero llegó el día 20 y no tengo dinero para pagar el IVA.»\n\nLo que ve tu contador detrás de ese problema (D.L. N° 825 · IVA 19%):\n• El 19% de IVA que cobras en tus ventas (débito fiscal) nunca es ingreso de tu negocio: solo lo recaudas temporalmente para el Fisco.\n• En tu F29 mensual restas el IVA de tus compras del giro con factura (crédito fiscal), y la diferencia se paga al Fisco.\n• Plazo oficial F29: hasta el día 12 del mes siguiente, o hasta el día 20 si eres facturador electrónico y declaras y pagas por internet en sii.cl (si vence en sábado, domingo o feriado, pasa al día hábil siguiente).\n• 3 hábitos para no sufrir cada mes:\n  1) Calcula siempre tus precios desde el valor neto.\n  2) Separa el IVA en una cuenta o subcuenta aparte apenas recibes el pago.\n  3) Revisa tu Registro de Compras y Ventas antes del día 15 para proyectar el F29 sin sorpresas.\n\nMarco legal de referencia: D.L. N° 825 (Arts. 14, 20 y 23 LIVS) y sii.cl (Preguntas Frecuentes F29). Contenido educativo y general.\n\n#SoyContador #IVA #F29 #PymesChile #ContabilidadChile #SII #CreandoGestion",
+      "archivo": "soy_contador-soy-contador-y-todos-los-meses-escucho-vendi-bien-.mp4",
+      "temaContable": "iva"
     }
   },
   "ajustes": {
@@ -17305,5 +17322,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798524920485
+  "actualizado": 1798677215459
 }
