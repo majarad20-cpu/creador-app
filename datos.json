@@ -17326,6 +17326,23 @@
       "pie": "«Soy contador y todos los años en marzo escucho lo mismo: ¿para qué llevar contabilidad todo el año si el SII ya tiene mis facturas para la Operación Renta?»\n\nExplicado súper fácil:\n• La Operación Renta (Formulario 22) no es un trámite que se arma en abril: es la foto completa de tus 12 meses del año comercial (1 de enero al 31 de diciembre).\n• El SII ve tus facturas y boletas electrónicas, pero tu contabilidad ordena todo lo demás: qué facturas realmente cobraste, movimientos bancarios, sueldos, retiros y gastos necesarios del giro (Art. 31 LIR).\n• Ejemplo simple: si tu negocio ingresó $30.000.000 y tuvo $22.000.000 en gastos reales bien respaldados, tu utilidad real es $8.000.000. Sin contabilidad al día faltan gastos, la utilidad se infla y terminas pagando impuesto de más o con observaciones del SII.\n• Ruta oficial del SII: en marzo vencen las Declaraciones Juradas (por ejemplo DJ 1887 de sueldos y DJ 1879 de honorarios) y en abril se declara el Formulario 22.\n• 3 hábitos todo el año:\n  1) Cierra tu contabilidad cada mes revisando el banco.\n  2) Separa la cuenta de la empresa de tu cuenta personal.\n  3) Haz una revisión previa en enero antes de que parta marzo.\n\nMarco legal de referencia: Ley sobre Impuesto a la Renta (D.L. N° 824, Arts. 14, 31, 65 y 69), Res. Ex. SII N° 135/2026 y sii.cl. Contenido educativo y general.\n\n#SoyContador #OperacionRenta #Contabilidad #PymesChile #SII #F22 #CreandoGestion",
       "archivo": "soy_contador-soy-contador-y-todos-los-anos-en-marzo-escucho-el-.mp4",
       "temaContable": "renta"
+    },
+    "v_bento_vivo-01-anatomia-del-f29": {
+      "tipo": "video",
+      "titulo": "El Formulario 29 en 4 bloques: qué pagas de verdad cada mes en tu PyME",
+      "formato": "bento_vivo",
+      "motor": "remotion",
+      "serie": "Bento Financiero",
+      "renovado": true,
+      "porRenovar": false,
+      "fecha": 1798754129112,
+      "actualizado": 1798754129112,
+      "duracion": 78,
+      "video": "https://raw.githubusercontent.com/majarad20-cpu/creador-app/videos/salida/bento_vivo-el-formulario-29-en-4-bloques-que-pagas-de-verdad-.mp4?v=1",
+      "portada": "salida/bento_vivo-el-formulario-29-en-4-bloques-que-pagas-de-verdad--portada.png?v=1",
+      "pie": "El Formulario 29 NO es solo IVA: reúne 3 bloques clave cada mes en tu PyME.\n\nResumen en simple:\n1) IVA (19%, D.L. N° 825): pagas solo la diferencia entre el IVA de tus ventas y el IVA de tus compras con factura del giro.\n2) PPM (Pago Provisional Mensual): abono mensual a cuenta de tu Impuesto a la Renta de abril. En Pro PyME General (14 D N° 3), rebajado transitoriamente a la mitad hasta diciembre de 2027 (0,125% hasta 50.000 UF de ingresos, Ley 21.755).\n3) Retenciones: boletas de honorarios que te emitieron (16% en 2027 según Ley 21.133) e Impuesto Único de Segunda Categoría si corresponde.\n\nEjemplo práctico (ventas netas $4.000.000 en Pro PyME General):\n• IVA a pagar (diferencia): $280.000\n• PPM (0,125%): $5.000\n• Retención boleta de honorarios ($500.000 × 16%): $80.000\n= Total F29 del mes: $365.000\n\nPlazos oficiales F29 en sii.cl:\n• Día 12: plazo general.\n• Día 20: facturadores electrónicos que declaran y pagan online.\n• Día 28: F29 sin movimiento y sin pago por internet.\n\nMarco legal de referencia: D.L. N° 825, Ley N° 21.755, Ley N° 21.133 y sii.cl. Contenido educativo y general.\n\n#BentoFinanciero #F29 #IVA #PPM #PymesChile #ContabilidadEnFacil #SII #CreandoGestion",
+      "archivo": "bento_vivo-el-formulario-29-en-4-bloques-que-pagas-de-verdad-.mp4",
+      "temaContable": "iva"
     }
   },
   "ajustes": {
@@ -17339,5 +17356,5 @@
     }
   },
   "planes": {},
-  "actualizado": 1798694657811
+  "actualizado": 1798754129112
 }
